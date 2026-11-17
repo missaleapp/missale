@@ -1,0 +1,21 @@
+[Secreta]
+!Fora da igreja dedicada
+v. Dignai-Vos, Senhor, ouvir as nossas orações; e permiti que, oferecendo-Vos estes dons, alcancemos a felicidade eterna com vosso auxílio.
+$Per Dominum
+
+[Secreta 1 loco]
+!Na própria igreja dedicada
+v. Dignai-Vos, Senhor, ouvir as nossas orações de modo que todos os que nos encontramos neste santo Templo, de cuja Dedicação celebramos o aniversário, Vos agradecemos com a oferta inteira e perfeita, que Vos fazemos, do nosso corpo e da nossa alma; e permiti que, oferecendo-Vos estes dons, alcancemos a felicidade eterna com vosso auxílio.
+$Per Dominum
+
+[Secreta 2 loco]
+!No dia da dedicação
+v. Ó Deus, que sois o autor dos dons que Vos consagramos, lançai a vossa bênção sobre esta casa de oração, a fim de que todos aqueles que aqui invocarem o vosso Nome sintam o auxílio da vossa defesa.
+$Per Dominum
+
+[Postcommunio]
+
+[Postcommunio 2 loco]
+!No dia da dedicação
+v. Dignai-Vos conceder-nos, ó Deus omnipotente, que neste lugar, que, ainda que indignos, dedicámos ao vosso nome, ouçais benignamente todos os que Vos implorarem.
+$Per Dominum

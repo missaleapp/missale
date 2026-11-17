@@ -1,0 +1,26 @@
+[Officium]
+In benedictione et consecratione Virginum
+
+[Oratio]
+Da, quǽsumus, Dómine, huic fámulæ tuæ, quam virginitátis honóre dignátus es decoráre, inchoáti óperis consummátum efféctum: et, ut perféctam tibi ófferat plenitúdinem, inítia sua perdúcere mereátur ad finem.
+$Per Dominum
+
+[Oratio1]
+Da, quǽsumus, Dómine, his famulábus tuis, quas virginitátis honóre dignátus es decoráre, inchoáti óperis consummátum efféctum: et, ut perféctam tibi ófferant plenitúdinem, inítia sua perdúcere mereántur ad finem.
+$Per Dominum
+
+[Secreta]
+Oblátis hóstiis, quǽsumus, Dómine, præsénti fámulæ tuæ perseverántiam perpétuæ virginitátis accómmoda: ut, apértis jánuis, summi Regis advéntu, regnum cæléste cum lætítia mereátur intráre.
+$Per eundem
+
+[Secreta1]
+Oblátis hóstiis, quǽsumus, Dómine, præséntibus famulábus tuis perseverántiam perpétuæ virginitátis accómmoda: ut, apértis jánuis, summi Regis advéntu, regnum cæléste cum lætítia mereántur intráre.
+$Per eundem
+
+[Postcommunio]
+Deus, qui habitáculum tuum in corde pudíco fundásti: réspice super hanc fámulam tuam; et, quæ castigatiónibus assíduis póstulat, tua consolatióne percípiat.
+$Per Dominum
+
+[Postcommunio1]
+Deus, qui habitáculum tuum in corde pudíco fundásti: réspice super has fámulas tuas; et, quæ castigatiónibus assíduis póstulant, tua consolatióne percípiant.
+$Per Dominum

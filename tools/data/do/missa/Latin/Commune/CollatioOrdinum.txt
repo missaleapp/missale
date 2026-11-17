@@ -1,0 +1,14 @@
+[Officium]
+In collatione Ordinum
+
+[Oratio]
+Exáudi, quǽsumus, Dómine, súpplicum preces, et devóto tibi péctore famulántes perpétua defensióne custódi: ut, nullis perturbatiónibus impedíti, líberam servitútem tuis semper exhibeámus offíciis.
+$Per Dominum
+
+[Secreta]
+Tuis, quǽsumus, Dómine, operáre mystériis: ut hæc tibi múnera dignis méntibus offerámus.
+$Per Dominum
+
+[Postcommunio]
+Quos tuis, Dómine, réficis sacraméntis, contínuis attólle benígnus auxíliis: ut tuæ redemptiónis efféctum et mystériis capiámus, et móribus:
+$Qui vivis

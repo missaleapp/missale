@@ -1,0 +1,7 @@
+[Secreta]
+Prêtez attention, nous vous en prions, Seigneur, aux offrandes que nous déposons sur vos autels en la fête de vos saintes Vierges et Martyres N. et N., afin que, de même que vous leur avez accordé la gloire par ces bienheureux mystères, ainsi vous nous accordiez votre pardon.
+$Per Dominum
+
+[Postcommunio]
+Accordez-nous, nous vous en prions, Seigneur, par l’intercession de vos saintes Vierges et Martyres N. et N., de recevoir avec un cœur pur ce que nous avons touché de nos lèvres.
+$Per Dominum

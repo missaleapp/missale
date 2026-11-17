@@ -1,0 +1,446 @@
+[Officium]
+Orationes diversae
+
+[Oratio1]
+Concéde, quǽsumus, omnípotens Deus: ut intercéssio sanctæ Dei Genetrícis Maríæ, sanctorúmque ómnium Apostolórum, Mártyrum, Confessórum atque Vírginum, et ómnium electórum tuórum, nos ubíque lætíficet; ut, dum eórum mérita recólimus, patrocínia sentiámus.
+$Per eundem
+
+[Secreta1]
+Oblátis, Dómine, placáre munéribus: et, intercedénte beáta María semper Vírgine cum ómnibus Sanctis tuis, a cunctis nos defénde perículis.
+$Per Dominum
+
+[Postcommunio1]
+Súmpsimus, Dómine, beátæ Maríæ semper Vírginis et ómnium Sanctórum tuórum memóriam recoléntes, sacraménta cæléstia: præsta, quǽsumus; ut, quod temporáliter gérimus, ætérnis gáudiis consequámur.
+$Per Dominum
+
+[Oratio2]
+A cunctis nos, quǽsumus, Dómine, mentis et córporis defénde perículis: et, intercedénte beáta et gloriósa semper Vírgine Dei Genetríce María, cum beáto Joseph, beátis Apóstolis tuis Petro et Paulo, atque beáto N. et ómnibus Sanctis, salútem nobis tríbue benígnus et pacem; ut, destrúctis adversitátibus et erróribus univérsis, Ecclésia tua secúra tibi sérviat libertáte.
+$Per eundem
+
+[Secreta2]
+Exáudi nos, Deus, salutáris noster: ut, per hujus sacraménti virtútem, a cunctis nos mentis et córporis hóstibus tueáris; grátiam tríbuens in præsénti, et glóriam in futúro.
+$Per Dominum
+
+[Postcommunio2]
+Mundet et múniat nos, quǽsumus, Dómine, divíni sacraménti munus oblátum: et, intercedénte beáta Vírgine Dei Genetríce María, cum beáto Joseph, beátis Apóstolis tuis Petro et Paulo, atque beáto N. et ómnibus Sanctis; a cunctis nos reddat et perversitátibus expiátos, et adversitátibus expedítos.
+$Per eundem
+
+[Oratio2a]
+A cunctis nos, quǽsumus, Dómine, mentis et córporis defénde perículis: et, intercedénte beáto Joseph, cum beátis Apóstolis tuis Petro et Paulo, atque beáto N. et ómnibus Sanctis, salútem nobis tríbue benígnus et pacem; ut, destrúctis adversitátibus et erróribus univérsis, Ecclésia tua secúra tibi sérviat libertáte.
+$Per Dominum
+
+[Secreta2a]
+Exáudi nos, Deus, salutáris noster: ut, per hujus sacraménti virtútem, a cunctis nos mentis et córporis hóstibus tueáris; grátiam tríbuens in præsénti, et glóriam in futúro.
+$Per Dominum
+
+[Postcommunio2a]
+Mundet et múniat nos, quǽsumus, Dómine, divíni sacraménti munus oblátum: et, intercedénte beáto Joseph, cum beátis Apóstolis tuis Petro et Paulo, atque beáto N. et ómnibus Sanctis; a cunctis nos reddat et perversitátibus expiátos, et adversitátibus expedítos.
+$Per Dominum
+
+[Oratio3]
+Ecclésiæ tuæ, quǽsumus, Dómine, preces placátus admítte: ut, destrúctis adversitátibus et erróribus univérsis, secúra tibi sérviat libertáte.
+$Per Dominum
+
+[Secreta3]
+Prótege nos, Dómine, tuis mystériis serviéntes: ut, divínis rebus inhæréntes, et córpore tibi famulémur et mente.
+$Per Dominum
+
+[Postcommunio3]
+Quǽsumus, Dómine, Deus noster: ut, quos divína tríbuis participatióne gaudére, humánis non sinas subjacére perículis.
+$Per Dominum
+
+[Oratio4]
+Omnípotens sempitérne Deus, cujus Spíritu totum corpus Ecclésiæ sanctificátur et régitur: exáudi nos pro univérsis ordínibus supplicántes; ut, grátiæ tuæ múnere, ab ómnibus tibi grádibus fidéliter serviátur.
+$Per Dominum eiusdem
+
+[Secreta4]
+Da fámulis tuis, Dómine, indulgéntiam peccatórum, consolatiónem vitæ, gubernatiónem perpétuam: ut, tibi serviéntes, ad tuam júgiter misericórdiam perveníre mereántur.
+$Per Dominum
+
+[Postcommunio4]
+Líbera, quǽsumus, Dómine, a peccátis et hóstibus fámulos tuos, tibi supplicántes: ut, in sancta conversatióne vivéntes, nullis afficiántur advérsis.
+$Per Dominum
+
+[Oratio5]
+Deus, ómnium fidélium pastor et rector, fámulum tuum N., quem pastórem Ecclésiæ tuæ præésse voluísti, propítius réspice: da ei, quǽsumus, verbo et exémplo, quibus præest, profícere; ut ad vitam, una cum grege sibi crédito, pervéniat sempitérnam.
+$Per Dominum
+
+[Secreta5]
+Oblátis, quǽsumus, Dómine, placáre munéribus: et fámulum tuum N., quem pastórem Ecclésiæ tuæ præésse voluísti, assídua protectióne gubérna.
+$Per Dominum
+
+[Postcommunio5]
+Hæc nos, quǽsumus, Dómine, divíni sacraménti percéptio prótegat: et fámulum tuum N., quem pastórem Ecclésiæ tuæ præésse voluísti; una cum commísso sibi grege, salvet semper et múniat.
+$Per Dominum
+
+[Oratio6]
+Omnípotens sempitérne Deus, qui facis mirabília magna solus: præténde super fámulos tuos, et super congregatiónes illis commíssas, spíritum grátiæ salutáris; et, ut in veritáte tibi compláceant, perpétuum eis rorem tuæ benedictiónis infúnde.
+$Per Dominum
+
+[Secreta6]
+Hóstias, Dómine, famulórum tuórum placátus inténde: et, quas in honórem nóminis tui devóta mente pro eis celebrámus, profícere sibi séntiant ad medélam.
+$Per Dominum
+
+[Postcommunio6]
+Quos cælésti récreas múnere, perpétuo, Dómine, comitáre præsídio: et, quos fovére non désinis, dignos fíeri sempitérna redemptióne concéde.
+$Per Dominum
+
+[Oratio7]
+Deus, ómnium fidélium pastor et rector, fámulum tuum N., quem pastórem Ecclésiæ N. præésse voluísti, propítius réspice: da ei, quǽsumus, verbo et exémplo, quibus præest, profícere; ut ad vitam, una cum grege sibi crédito, pervéniat sempitérnam.
+$Per Dominum
+
+[Secreta7]
+Oblátis, quǽsumus, Dómine, placáre munéribus: et fámulum tuum N., quem pastórem Ecclésiæ N. præésse voluísti, assídua protectióne gubérna.
+$Per Dominum
+
+[Postcommunio7]
+Hæc nos, quǽsumus, Dómine, divíni sacraménti percéptio prótegat: et fámulum tuum N., quem pastórem Ecclésiæ N. præésse voluísti; una cum commísso sibi grege, salvet semper et múniat.
+$Per Dominum
+
+[Oratio8]
+Omnípotens et miséricors Deus, humilitátis meæ preces benígnus inténde: et me fámulum tuum, quem, nullis suffragántibus méritis, sed imménsa cleméntiæ tuæ largitáte cæléstibus mystériis servíre tribuísti, dignum sacris altáribus fac minístrum; ut, quod mea voce deprómitur, tua sanctificatióne firmétur.
+$Per Dominum
+
+[Secreta8]
+Hujus, Dómine, virtúte sacraménti, peccatórum meórum máculas abstérge: et præsta; ut, ad exsequéndum injúncti offícii ministérium, me tua grátia dignum effíciat.
+$Per Dominum
+
+[Postcommunio8]
+Omnípotens sempitérne Deus, qui me peccatórem sacris altáribus astáre voluísti, et sancti nóminis tui laudáre poténtiam: concéde propítius, per hujus sacraménti mystérium, meórum mihi véniam peccatórum; ut tuæ majestáti digne mérear famulári.
+$Per Dominum
+
+[Oratio9]
+Omnípotens sempitérne Deus, in cujus manu sunt ómnium potestátes et ómnium jura populórum: réspice benígnus ad eos, qui nos in potestáte regunt; ut ubíque terrárum, déxtera tua protegénte, et religiónis intégritas, et pátriæ secúritas indesinénter consístat.
+$Per Dominum
+
+[Secreta9]
+Propitiáre, Dómine, précibus et hóstiis famulórum tuórum, et propter nomen tuum pátriæ defénde rectóres; ut salus serviéntium tibi príncipum pax tuórum possit esse populórum.
+$Per Dominum
+
+[Postcommunio9]
+Prótege, Dómine, fámulos tuos subsídiis pacis; et, córporis et spirituálibus enútriens aliméntis, a cunctis hóstibus redde secúros.
+$Per Dominum
+
+[Oratio10]
+Quǽsumus, omnípotens Deus: ut fámulus tuus N. rex noster, qui tua miseratióne suscépit regni gubernácula, virtútum étiam ómnium percípiat increménta; quibus decénter ornátus, et vitiórum monstra devitáre, et ad te, qui via, véritas et vita es, gratiósus váleat perveníre.
+$Qui vivis
+
+[Secreta10]
+Múnera, Dómine, quǽsumus, obláta sanctífica: ut et nobis Unigéniti tui Corpus et Sanguis fiant; et regi nostro ad obtinéndam ánimæ corporísque salútem, et peragéndum injúnctum offícium, te largiénte, usquequáque profíciant.
+$Per eundem
+
+[Postcommunio10]
+Hæc, Dómine, oblátio salutáris fámulum tuum N. regem nostrum ab ómnibus tueátur advérsis: quátenus et ecclesiásticæ pacis obtíneat tranquillitátem; et, post hujus témporis decúrsum, ad ætérnam pervéniat hereditátem.
+$Per Dominum
+
+[Oratio11]
+Defénde, quǽsumus, Dómine, beáta María semper Vírgine intercedénte, istam ab omni adversitáte famíliam: et toto corde tibi prostrátam, ab hóstium propítius tuére cleménter insídiis.
+$Per Dominum
+
+[Secreta11]
+Súscipe, quǽsumus, omnípotens Deus, oblatiónem nostræ devotiónis: et, per virtútem hujus sacraménti, fámulos tuos a cunctis adversitátibus prótege.
+$Per Dominum
+
+[Postcommunio11]
+Sumptis redemptiónis nostræ munéribus: præsta, quǽsumus, miséricors Deus; eórum nobis celebratióne, tuæ protectiónis contra omnes adversitátes subsídium.
+$Per Dominum
+
+[Oratio12]
+Deus, largítor pacis et amátor caritátis: da fámulis tuis veram cum tua voluntáte concórdiam; ut ab ómnibus, quæ nos pulsant, tentatiónibus liberémur.
+$Per Dominum
+
+[Secreta12]
+His sacrifíciis, Dómine, quǽsumus, concéde placátus: ut, qui própriis orámus absólvi delíctis, non gravémur extérnis.
+$Per Dominum
+
+[Postcommunio12]
+Spíritum nobis, Dómine, tuæ caritátis infúnde: ut, quos uno pane cælésti satiásti, tua fácias pietáte concórdes.
+$Per Dominum eiusdem
+
+[Oratio13]
+Hóstium nostrórum, quǽsumus, Dómine, elíde supérbiam: et eórum contumáciam déxteræ tuæ virtúte prostérne.
+$Per Dominum
+
+[Secreta13]
+Hujus, Dómine, virtúte mystérii, et a própriis mundémur occúltis, et ab inimicórum liberémur insídiis.
+$Per Dominum
+
+[Postcommunio13]
+Protéctor noster, áspice, Deus, et ab inimicórum nos defénde perículis: ut, omni perturbatióne submóta, líberis tibi méntibus serviámus.
+$Per Dominum
+
+[Oratio14]
+Da nobis, quǽsumus, Dómine, piæ supplicatiónis efféctum: et famem propitiátus avérte; ut mortálium corda cognóscant, et te indignánte tália flagélla prodíre, et te miseránte cessáre.
+$Per Dominum
+
+[Secreta14]
+Deus, qui humáni géneris utrámque substántiam, præséntium múnerum et aliménto végetas et rénovas sacraménto: tríbue, quǽsumus; ut eórum et corpóribus nostris subsídium non desit et méntibus.
+$Per Dominum
+
+[Postcommunio14]
+Gubérna, quǽsumus, Dómine, temporálibus aliméntis: quos dignáris ætérnis informáre mystériis.
+$Per Dominum
+
+[Oratio15]
+Omnípotens sempitérne Deus, qui réspicis terram et facis eam trémere: parce metuéntibus, propitiáre supplícibus; ut, cujus iram terræ fundaménta concutiéntem expávimus, cleméntiam contritiónes ejus sanántem júgiter sentiámus.
+$Per Dominum
+
+[Secreta15]
+Deus, qui fundásti terram super stabilitátem suam, súscipe oblatiónes et preces pópuli tui: ac, treméntis terræ perículis pénitus amótis, divínæ tuæ iracúndiæ terróres in humánæ salútis remédia convérte; ut, qui de terra sunt et in terram reverténtur, gáudeant se fíeri sancta conversatióne cæléstes.
+$Per Dominum
+
+[Postcommunio15]
+Tuére nos, Dómine, quǽsumus, tua sancta suméntes: et terram, quam vídimus nostris iniquitátibus treméntem, supérno múnere firma; ut mortálium corda cognóscant, et te indignánte tália flagélla prodíre, et te miseránte cessáre.
+$Per Dominum
+
+[Oratio16]
+Deus, in quo vívimus, movémur et sumus: plúviam nobis tríbue congruéntem; ut, præséntibus subsídiis sufficiénter adjúti, sempitérna fiduciálius appetámus.
+$Per Dominum
+
+[Secreta16]
+Oblátis, quǽsumus, Dómine, placáre munéribus: et opportúnum nobis tríbue plúviæ sufficiéntis auxílium.
+$Per Dominum
+
+[Postcommunio16]
+Da nobis, quǽsumus, Dómine, plúviam salutárem: et áridam terræ fáciem fluéntis cæléstibus dignánter infúnde.
+$Per Dominum
+
+[Oratio17]
+Ad te nos, Dómine, clamántes exáudi: et áëris serenitátem nobis tríbue supplicántibus; ut, qui juste pro peccátis nostris afflígimur, misericórdia tua præveniénte, cleméntiam sentiámus.
+$Per Dominum
+
+[Secreta17]
+Prævéniat nos, quǽsumus, Dómine, grátia tua semper et subsequátur: et has oblatiónes, quas pro peccátis nostris nómini tuo consecrándas deférimus, benígnus assúme; ut, per intercessiónem Sanctórum tuórum, cunctis nobis profíciant ad salútem.
+$Per Dominum
+
+[Postcommunio17]
+Quǽsumus, omnípotens Deus, cleméntiam tuam: ut inundántiam coérceas imbrium, et hilaritátem vultus tui nobis impertíri dignéris.
+$Per Dominum
+
+[Oratio18]
+A domo tua, quǽsumus, Dómine, spiritáles nequítiæ repellántur: et aëreárum discédat malígnitas tempestátum.
+$Per Dominum
+
+[Secreta18]
+Offérimus tibi, Dómine, laudes et múnera, pro concéssis benefíciis grátias referéntes, et pro concedéndis semper supplíciter deprecántes.
+$Per Dominum
+
+[Postcommunio18]
+Omnípotens sempitérne Deus, qui nos et castigándo sanas, et ignoscéndo consérvas: præsta supplícibus tuis; ut et tranquillitátibus hujus optátæ consolatiónis lætémur, et dono tuæ pietátis semper utámur.
+$Per Dominum
+
+[Oratio19]
+Deus, qui labóribus hóminum étiam de mutis animálibus solácia subrogásti: súpplices te rogámus; ut, sine quibus non álitur humána condício, nostris fácias úsibus non períre.
+$Per Dominum
+
+[Secreta19]
+Sacrifíciis, Dómine, placátus oblátis: opem tuam nostris tempóribus cleménter impénde.
+$Per Dominum
+
+[Postcommunio19]
+Benedictiónem tuam, Dómine, pópulus fidélis accípiat, qua córpore salvétur et mente: et cóngruam tibi exhíbeat servitútem, et propitiatiónis tuæ benefícia semper invéniat.
+$Per Dominum
+
+[Oratio20]
+Deus, refúgium nostrum et virtus: adésto piis Ecclésiæ tuæ précibus, auctor ipse pietátis, et præsta; ut, quod fidéliter pétimus, efficáciter consequámur.
+$Per Dominum
+
+[Secreta20]
+Da, miséricors Deus: ut hæc salutáris oblátio, et a própriis nos reátibus indesinénter expédiat, et ab ómnibus tueátur advérsis.
+$Per Dominum
+
+[Postcommunio20]
+Súmpsimus, Dómine, sacri dona mystérii, humíliter deprecántes: ut, quæ in tui commemoratiónem nos fácere præcepísti, in nostræ profíciant infirmitátis auxílium:
+$Qui vivis
+
+[Oratio21]
+Ne despícias, omnípotens Deus, pópulum tuum in afflictióne clamántem: sed propter glóriam nóminis tui tribulátis succúrre placátus.
+$Per Dominum
+
+[Secreta21]
+Súscipe, Dómine, propítius hóstias, quibus et te placári voluísti, et nobis salútem poténti pietáte restítui.
+$Per Dominum
+
+[Postcommunio21]
+Tribulatiónem nostram, quǽsumus, Dómine, propítius réspice: et iram tuæ indignatiónis, quam juste merémur, avérte.
+$Per Dominum
+
+[Oratio22]
+Omnípotens et mitíssime Deus, qui sitiénti pópulo fontem vivéntis aquæ de petra produxísti: educ de cordis nostri durítia lácrimas compunctiónis; ut peccáta nostra plángere valeámus, remissionémque eórum, te miseránte, mereámur accípere.
+$Per Dominum
+
+[Secreta22]
+Hanc oblatiónem, quǽsumus, Dómine Deus, quam tuæ majestáti pro peccátis nostris offérimus, propítius réspice: et produc de óculis nostris lacrimárum flúmina, quibus débita flammárum incéndia valeámus exstínguere.
+$Per Dominum
+
+[Postcommunio22]
+Grátiam Spíritus Sancti, Dómine Deus, córdibus nostris cleménter infúnde: quæ nos gemítibus lacrimárum effíciat máculas nostrórum dilúere peccatórum; atque optátæ nobis, te largiénte, indulgéntiæ præstet efféctum.
+$Per Dominum eiusdem
+
+[Oratio23]
+Deus, qui nullum réspuis, sed quantúmvis peccántibus per pæniténtiam pia miseratióne placáris: réspice propítius ad preces humilitátis nostræ, et illúmina corda nostra; ut tua valeámus implére præcépta.
+$Per Dominum
+
+[Secreta23]
+Præsens sacrifícium, Dómine, quod tibi pro delíctis nostris offérimus, sit tibi munus accéptum: et tam vivéntibus quam defúnctis profíciat ad salútem.
+$Per Dominum
+
+[Postcommunio23]
+Exáudi preces famíliæ tuæ, omnípotens Deus: et præsta; ut sancta hæc, quæ a te súmpsimus, incorrúpta in nobis, te donánte, serventur.
+$Per Dominum
+
+[Oratio24]
+Deus, qui justíficas ímpium, et non vis mortem peccatóris, majestátem tuam supplíciter deprecámur: ut fámulos tuos de tua misericórdia confidéntes cælésti prótegas benígnus auxílio, et assídua protectióne consérves; ut tibi júgiter famuléntur, et nullis tentatiónibus a te separéntur.
+$Per Dominum
+
+[Secreta24]
+Hujus, quǽsumus, Dómine, virtúte mystérii, et a própriis nos munda delíctis, et fámulos tuos ab ómnibus absólve peccátis.
+$Per Dominum
+
+[Postcommunio24]
+Puríficent nos, quǽsumus, Dómine, sacraménta quæ súmpsimus: et fámulos tuos ab omni culpa líberos esse concéde; ut, qui consciéntiæ reátu constringúntur, cæléstis remédii plenitúdine gloriéntur.
+$Per Dominum
+
+[Oratio25]
+Omnípotens et mitíssime Deus, réspice propítius ad preces nostras: et líbera corda nostra de malárum tentatiónibus cogitatiónum; ut Sancti Spíritus dignum fíeri habitáculum mereámur.
+$Per Dominum eiusdem
+
+[Secreta25]
+Has tibi, Dómine, offérimus oblatiónes pro salúte nostra: quátenus ánimas nostras ab immúndis cogitatiónibus purges, illæsásque custódias, et Sancti Spíritus grátia illumináre dignéris.
+$Per Dominum eiusdem
+
+[Postcommunio25]
+Deus, qui illúminas omnem hóminem veniéntem in hunc mundum: illúmina, quǽsumus, corda nostra grátiæ tuæ splendóre; ut digna ac plácita majestáti tuæ cogitáre semper et te sincére dilígere valeámus.
+$Per Dominum
+
+[Oratio26]
+Ure igne Sancti Spíritus renes nostros et cor nostrum, Dómine: ut tibi casto córpore serviámus, et mundo corde placeámus.
+$Per Dominum eiusdem
+
+[Secreta26]
+Dirúmpe, Dómine, víncula peccatórum nostrórum: et, ut sacrificáre tibi hóstiam laudis absolúta libertáte ac munda mente possímus, retríbue quæ ante tribuísti; et salva nos per indulgéntiam, quos dignátus es salváre per grátiam.
+$Per Dominum
+
+[Postcommunio26]
+Dómine, adjútor et protéctor noster, ádjuva nos: et reflóreat cor et caro nostra vigóre pudicítiæ et castimóniæ novitáte; ut per hoc sacrifícium, quod tuæ obtúlimus pietáti, ab ómnibus tentatiónibus emundémur.
+$Per Dominum
+
+[Oratio27]
+Deus, qui supérbis resístis et grátiam præstas humílibus: concéde nobis veræ humilitátis virtútem, cujus in se formam fidélibus Unigénitus tuus exhíbuit; ut numquam indignatiónem tuam provocémus eláti, sed pótius grátiæ tuæ capiámus dona subjécti.
+$Per eundem
+
+[Secreta27]
+Hæc oblátio, Dómine, quǽsumus, veræ nobis humilitátis grátiam obtíneat: simúlque a córdibus nostris concupiscéntiam carnis et oculórum atque ambitiónem sǽculi áuferat; quátenus sóbrie, juste piéque vivéntes, prǽmia consequámur ætérna.
+$Per Dominum
+
+[Postcommunio27]
+Hujus, Dómine, sacraménti percéptio peccatórum nostrórum máculas abstérgat: et nos per humilitátis exhibitiónem ad cæléstia regna perdúcat.
+$Per Dominum
+
+[Oratio28]
+Deus, qui Unigéniti tui patiéntia antíqui hostis contrivísti supérbiam: da nobis, quǽsumus, quæ idem pie pro nobis pértulit, digne recólere; sicque, exémplo ejus, nobis adversántia æquanímiter toleráre.
+$Per eundem
+
+[Secreta28]
+Múnera nostræ oblatiónis, quǽsumus, Dómine, súscipe placátus: quæ, ut nobis patiéntiæ donum largíri dignéris, majestáti tuæ devóta offérimus actióne.
+$Per Dominum
+
+[Postcommunio28]
+Mystéria, Dómine, sacrosáncta quæ súmpsimus, amíssam nobis, quǽsumus, reconcílient grátiam: atque munus patiéntiæ in illátis ómnibus, semper et ubíque protegéndo, impértiant.
+$Per Dominum
+
+[Oratio29]
+Deus, qui diligéntibus te facis cuncta prodésse: da córdibus nostris inviolábilem tuæ caritátis afféctum; ut desidéria, de tua inspiratióne concépta, nulla possint tentatióne mutári.
+$Per Dominum
+
+[Secreta29]
+Deus, qui nos ad imáginem tuam sacraméntis rénovas et præcéptis: pérfice gressus nostros in sémitis tuis; ut caritátis donum, quod fecísti a nobis sperári, per hæc, quæ offérimus, sacrifícia, fácias veráciter apprehéndi.
+$Per Dominum
+
+[Postcommunio29]
+Sancti Spíritus grátia, quǽsumus, Dómine, corda nostra illúminet: et perféctæ caritátis dulcédine abundánter refíciat.
+$Per Dominum eiusdem
+
+[Oratio30]
+Deus, qui caritátis dona per grátiam Sancti Spíritus tuórum fidélium córdibus infudísti: da fámulis et famulábus tuis, pro quibus tuam deprecámur cleméntiam, salútem mentis et córporis; ut te tota virtúte díligant et, quæ tibi plácita sunt, tota dilectióne perfíciant.
+$Per Dominum eiusdem
+
+[Secreta30]
+Miserére, quǽsumus, Dómine, fámulis et famulábus tuis, pro quibus hoc sacrifícium laudis tuæ offérimus majestáti: ut, per hæc sancta, supérnæ benedictiónis grátiam obtíneant, et glóriam ætérnæ beatitúdinis acquírant.
+$Per Dominum
+
+[Postcommunio30]
+Divína libántes mystéria, quǽsumus, Dómine: ut hæc salutária sacraménta illis profíciant ad prosperitátem et pacem; pro quorum quarúmque dilectióne hæc tuæ obtúlimus majestáti.
+$Per Dominum
+
+[Oratio31]
+Deus, pacis caritatísque amátor et custos: da ómnibus inimícis nostris pacem caritatémque veram; et cunctórum eis remissiónem tríbue peccatórum, nosque ab eórum insídiis poténter éripe.
+$Per Dominum
+
+[Secreta31]
+Oblátis, quǽsumus, Dómine, placáre munéribus: et nos ab inimícis nostris cleménter éripe, eísque indulgéntiam tríbue delictórum.
+$Per Dominum
+
+[Postcommunio31]
+Hæc nos commúnio, Dómine, éruat a delíctis: et ab inimicórum deféndat insídiis.
+$Per Dominum
+
+[Oratio32]
+Deus, qui beátum Petrum Apóstolum, a vínculis absolútum, illǽsum abíre fecísti: famulórum tuórum in captivitáte positórum víncula absólve; eósque ipsíus méritis illǽsos abíre concéde.
+$Per Dominum
+
+[Secreta32]
+Super has, quǽsumus, Dómine, hóstias benedíctio copiósa descéndat: quæ captivórum horum víncula solvat, et de eórum liberatióne nos cito lætíficet.
+$Per Dominum
+
+[Postcommunio32]
+Preces nostras, quǽsumus, Dómine, cleménter exáudi: et per hæc sacraménta, quæ súmpsimus, fámulos tuos a vínculis eórum captivitátis absólve.
+$Per Dominum
+
+[Oratio32a]
+Deus, qui beátum Petrum Apóstolum, a vínculis absolútum, illǽsum abíre fecísti: fámuli tui in captivitáte pósiti víncula absólve; eúmque ipsíus méritis illǽsum abíre concéde.
+$Per Dominum
+
+[Secreta32a]
+Super has, quǽsumus, Dómine, hóstias benedíctio copiósa descéndat: quæ captívi hujus víncula solvat, et de ejus liberatióne nos cito lætíficet.
+$Per Dominum
+
+[Postcommunio32a]
+Preces nostras, quǽsumus, Dómine, cleménter exáudi: et per hæc sacraménta, quæ súmpsimus, fámulum tuum a vínculis suæ captivitátis absólve.
+$Per Dominum
+
+[Oratio33]
+Deus, qui transtulísti patres nostros per Mare Rubrum, et transvexísti eos per aquam nímiam, laudem tui nóminis decantántes: te supplíciter deprecámur; ut in navi fámulos tuos, repúlsis adversitátibus, portu semper optábili cursúque tranquíllo tueáris.
+$Per Dominum
+
+[Secreta33]
+Súscipe, quǽsumus, Dómine, preces famulórum tuórum, cum oblatiónibus hostiárum: et eos, pro quibus tua mystéria celebrámus, ab ómnibus defénde perículis.
+$Per Dominum
+
+[Postcommunio33]
+Sanctificáti divíno mystério, majestátem tuam, Dómine, supplíciter deprecámur et pétimus: ut fámulos tuos, quos donis facis cæléstibus memorári; per lignum sanctæ Crucis, et a peccátis abstráhas, et a perículis cunctis miserátus erípias.
+$Per Dominum
+
+[Oratio34]
+Prætende, Dómine, fidélibus tuis déxteram cæléstis auxílii: ut te toto corde perquírant, et, quæ digne póstulant, cónsequi mereántur.
+$Per Dominum
+
+[Secreta34]
+Propitiáre, Dómine, supplicatiónibus nostris, et has oblatiónes fidélium tuórum, quas tibi pro incolumitáte eórum offérimus, benígnus assúme: et, ut nullíus sit írritum votum, nullíus vácua postulátio, præsta, quǽsumus; ut, quod fidéliter pétimus, efficáciter consequámur.
+$Per Dominum
+
+[Postcommunio34]
+Da fidélibus tuis, quǽsumus, Dómine, in tua fide et sinceritáte constántiam: ut, in caritáte divína firmáti, nullis tentatiónibus ab ejus integritáte vellántur.
+$Per Dominum
+
+[Oratio35]
+Omnípotens sempitérne Deus, qui vivórum domináris simul et mortuórum, omniúmque miseréris, quos tuos fide et ópere futúros esse prænóscis: te súpplices exorámus; ut, pro quibus effúndere preces decrévimus, quosque vel præsens sǽculum adhuc in carne rétinet, vel futúrum jam exútos córpore suscépit, intercedéntibus ómnibus Sanctis tuis, pietátis tuæ cleméntia ómnium delictórum suórum véniam consequántur.
+$Per Dominum
+
+[Secreta35]
+Deus, cui soli cógnitus est númerus electórum in supérna felicitáte locándus: tríbue, quǽsumus; ut, intercedéntibus ómnibus Sanctis tuis, universórum, quos in oratióne commendátos suscépimus, et ómnium fidélium nómina, beátæ prædestinatiónis liber adscrípta retíneat.
+$Per Dominum
+
+[Postcommunio35]
+Puríficent nos, quǽsumus, omnípotens et miséricors Deus, sacraménta quæ súmpsimus: et, intercedéntibus ómnibus Sanctis tuis, præsta; ut hoc tuum sacraméntum non sit nobis reátus ad pœnam, sed intercéssio salutáris ad véniam: sit ablútio scélerum, sit fortitúdo frágilium, sit contra ómnia mundi perícula firmaméntum: sit vivórum atque mortuórum fidélium remíssio ómnium delictórum.
+$Per Dominum

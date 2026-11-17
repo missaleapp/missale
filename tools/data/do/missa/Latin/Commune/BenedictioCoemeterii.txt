@@ -1,0 +1,14 @@
+[Officium]
+In benedictione coemeterii
+
+[Oratio]
+Deus, cujus miseratióne ánimæ fidélium requiéscunt: huic cœmetério, quǽsumus, Dómine, Angelum tuum sanctum députa custódem, et quorum quarúmque córpora hic sepeliúntur, ánimas eórum ab ómnibus absólve vínculis delictórum; ut in te semper cum Sanctis tuis sine fine læténtur.
+$Per Dominum
+
+[Secreta]
+Múnera, Dómine, obláta sanctífica: et, qui te ipsum in sepúlcro póni voluísti, et exémplum resurgéndi fidélibus tuis largíri dignátus es, da, quǽsumus, fidélium tuórum animábus hic in te quiescéntium véniam peccatórum; ut hæc salutáris hóstia sit remédium et réquies animárum eórum et córporum:
+$Qui vivis
+
+[Postcommunio]
+Munéribus sacris satiáti, quǽsumus, Dómine Deus noster: ut plebs tua, quæ in futúro a morte córporis resurrectúra créditur, te miseránte, a morte ánimæ resúrgere mereátur.
+$Per Dominum

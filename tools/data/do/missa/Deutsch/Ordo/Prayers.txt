@@ -1,0 +1,67 @@
+[Alleluia]
+v. Alleluja.
+v. Lob sei Dir, o Herr, König der ewigen Herrlichkeit.
+
+[Dominus]
+V. Der Herr sei mit euch.
+R. Und mit deinem Geiste.
+V. Herr, erhöre mein Gebet.
+R. Und laß mein Rufen zu Dir kommen.
+!skip second O Lord hear my prayer
+
+[Dominus vobiscum]
+V. Der Herr sei mit euch.
+R. Und mit deinem Geiste.
+
+[Misereatur]
+v. Der allmächtige Gott erbarme sich unser, er lasse uns die Sünden nach~
+und führe uns zum ewigen Leben.
+Amen.
+
+[Indulgentiam]
+v. Nachlaß, + Vergebung und Verzeihung unserer Sünden~
+schenke uns der allmächtige und barmherzige Herr.
+Amen.
+
+[Laus tibi]
+R. Lob sei Dir, o Christus.
+S. Durch die Worte des Evangeliums mögen getilgt werden unsere Sünden.
+
+[Fidelium animae]
+V. Die Seelen der verstorbenen Gläubigen mögen durch die Barmherzigkeit Gottes ruhen in Frieden.
+R. Amen.
+
+[Per Dominum]
+r. Durch unsern Herrn Jesus Christus, Deinen Sohn, der mit Dir lebt und herrscht in der Einheit des Heiligen Geistes, Gott, von Ewigkeit zu Ewigkeit.
+R. Amen.
+
+[Per Dominum eiusdem]
+r. Durch unsern Herrn Jesus Christus, Deinen Sohn, der mit Dir lebt und herrscht in der Einheit desselben Heiligen Geistes, Gott, von Ewigkeit zu Ewigkeit.
+R. Amen.
+
+[Qui cum Patre]
+r. Der Du mit dem Vater und dem Heiligen Geiste lebst und herrschest, Gott, von Ewigkeit zu Ewigkeit.
+R. Amen.
+
+[Per eumdem]
+r. Durch ebendenselben unsern Herrn Jesus Christus, Deinen Sohn, der mit Dir lebt und herrscht in der Einheit des Heiligen Geistes, Gott, von Ewigkeit zu Ewigkeit.
+R. Amen.
+
+[Per eundem]
+r. Durch ebendenselben unsern Herrn Jesus Christus, Deinen Sohn, der mit Dir lebt und herrscht in der Einheit des Heiligen Geistes, Gott, von Ewigkeit zu Ewigkeit.
+R. Amen.
+
+[Qui vivis]
+r. Der Du lebst und herrschest mit Gott dem Vater in der Einheit des Heiligen Geistes, Gott, von Ewigkeit zu Ewigkeit.
+R. Amen.
+
+[Qui tecum]
+r. Der mit Dir lebt und herrscht in der Einheit des Heiligen Geistes, Gott, von Ewigkeit zu Ewigkeit.
+R. Amen.
+
+[Qui tecum eiusdem]
+r. Der mit Dir lebt und herrscht in der Einheit desselben Heiligen Geistes, Gott, von Ewigkeit zu Ewigkeit.
+R. Amen.
+
+[Oremus]
+v. Lasset uns beten.

@@ -1,0 +1,14 @@
+[Officium]
+In benedictione Abbatis
+
+[Oratio]
+Concéde, quǽsumus, Dómine, huic fámulo tuo: ut, prædicándo et exercéndo quæ recta sunt, per exémplum bonórum óperum ánimos suórum ínstruat subjectórum; et ætérnæ remuneratiónis mercédem a te piíssimo Pastóre percípiat.
+$Per Dominum
+
+[Secreta]
+Múnera nostra, quǽsumus, Dómine, súscipe placátus: et hunc fámulum tuum semper et ubíque misericórditer prótege.
+$Per Dominum
+
+[Postcommunio]
+Hæc nos commúnio, Dómine, purget a crímine: et hunc fámulum tuum benígna pietáte consérvet.
+$Per Dominum

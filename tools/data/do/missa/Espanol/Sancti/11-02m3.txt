@@ -1,0 +1,11 @@
+[Oratio]
+Oh Dios, dador del perdón y amante de la salvación humana, te rogamos que por tu clemencia concedas que las almas de tus siervos y siervas que partieron de este siglo, por intercesión de la bienaventurada María siempre Virgen con todos tus Santos, lleguen a la compañía de la perpetua bienaventuranza.
+$Per Dominum
+
+[Secreta]
+Oh Dios, cuya misericordia no tiene número, recibe propicio las súplicas de nuestra humildad, y por estos sacramentos de nuestra salud concede a las almas de todos los fieles difuntos, a quienes diste la confesión de tu nombre, la remisión de todos los pecados.
+$Per Dominum
+
+[Postcommunio]
+Concédenos, oh Dios omnipotente y misericordioso, que las almas de tus siervos y siervas, por las cuales presentamos a tu majestad este sacrificio de tu alabanza, limpias de todo pecado por la eficacia de este sacramento, alcancen, por tu piedad, la dicha de la luz eterna.
+$Per Dominum

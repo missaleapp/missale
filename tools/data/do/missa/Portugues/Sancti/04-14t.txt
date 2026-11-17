@@ -1,0 +1,11 @@
+[Oratio]
+Concedei-nos, Vos pedimos, ó Deus omnipotente, que, celebrando a solenidade dos vossos santos Mártires Tibúrcio, Valeriano e Máximo, imitemos também as suas virtudes.
+$Per Dominum
+
+[Postcommunio]
+Saciados com o dom sagrado, Vos suplicamos humildemente, Senhor, que, celebrando este ofício do serviço que Vos devemos, sintamos o aumento da vossa salvação.
+$Per Dominum
+
+[Secreta]
+Permiti, Senhor, Vos suplicamos, que esta hóstia, que Vos oferecemos em honra do nascimento no céu dos vossos Santos Mártires, nos livre dos laços dos nossos pecados e nos obtenha os dons da vossa misericórdia.
+$Per Dominum

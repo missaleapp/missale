@@ -1,0 +1,134 @@
+{
+  "@@locale": "en",
+  "homeOrdo": "Only the parts said at every Mass, without the day's readings and prayers",
+  "@homeOrdo": {
+    "description": "Subtitle of 'Ordo Missæ' on the home screen."
+  },
+  "homeToday": "Today's complete Mass: its readings, prayers and chants",
+  "@homeToday": {
+    "description": "Subtitle of 'Missa hodierna' on the home screen."
+  },
+  "homeChant": "The chants of the Mass, antiphons and hymns",
+  "homeOccasions": "Masses with no date of their own: for the dead, votive Masses, the Chrism Mass, the Commons of the Saints",
+  "@homeOccasions": {
+    "description": "Subtitle of 'Missæ votivæ' on the home screen: the Masses for occasions."
+  },
+  "homeSettings": "Settings: language, theme, font",
+  "settings": "Settings",
+  "previousDay": "Previous day",
+  "nextDay": "Next day",
+  "home": "Home",
+  "massForm": "Form of the Mass",
+  "loadError": "Could not load the texts: {error}",
+  "@loadError": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "appLanguage": "Language",
+  "appLanguageNote": "The language of the menus, and of the translation beside the Latin.",
+  "showTranslation": "Translation",
+  "showTranslationNote": "Show the translation beside the Latin. Off: Latin only.",
+  "appearance": "Appearance",
+  "themeClassic": "Classic",
+  "themeNight": "Night",
+  "themeOled": "Black (OLED)",
+  "themeEink": "E-ink",
+  "einkNote": "Black on white, no animations. Rubrics appear in italic instead of red.",
+  "layout": "Layout",
+  "layoutAuto": "Automatic",
+  "layoutSideBySide": "Side by side",
+  "layoutStacked": "Stacked",
+  "font": "Font",
+  "textSize": "Text size",
+  "uiScale": "Interface size",
+  "uiScaleAuto": "Automatic",
+  "uiScaleNote": "Menus and titles follow the text size. This adjusts them further: Automatic enlarges them on screens that draw text small, such as some e-readers.",
+  "homeTodayPropers": "Only today's own texts: its readings and prayers",
+  "boldResponses": "People's answers in bold",
+  "boldResponsesNote": "Print what the server and the people answer in bold, in the Latin and in the translation.",
+  "compactText": "Compact text",
+  "compactTextNote": "A prayer repeated word for word is shown once, with its count: (3×) Dómine, non sum dignus.",
+  "propersOnly": "Only the day's own texts",
+  "propersOnlyNote": "For those who know the Ordinary by heart: the day's Mass shows only what changes from day to day (Introit, Collect, readings, Preface...). The Ordo Missæ stays complete.",
+  "reading": "Reading",
+  "showRubrics": "Show rubrics",
+  "showRubricsNote": "The priest's instructions, printed in red",
+  "hideSilent": "Hide silent prayers",
+  "hideSilentNote": "Show only what is said aloud. Prayers the priest says in silence (Offertory, Canon, before Communion) become a short marker, so you don't wait for something that already happened.",
+  "pageMode": "Page mode",
+  "pageModeNote": "Turn pages instead of scrolling: tap the right of the screen (or the left to go back), or use the volume / page buttons.",
+  "guide": "Guide for newcomers",
+  "showActions": "People's actions",
+  "showActionsNote": "When to kneel, stand or sit, make the sign of the cross, strike the breast... Postures follow common custom; local practice varies.",
+  "explanations": "Explanations",
+  "explanationsNote": "What happens in each part of the Mass.",
+  "chant": "Chant",
+  "chantMode": "Chant in the Mass",
+  "chantOff": "Off",
+  "chantLinks": "Links",
+  "chantInline": "Scores in the text",
+  "chantModeNote": "Links: a ♪ on each sung part opens the day's score. Scores in the text: the score is shown before the words.",
+  "hideChantText": "Hide the text of sung parts",
+  "hideChantTextNote": "The score already carries the Latin words, so the text after it and its translation are left out.",
+  "chantLibrary": "Gregorian chant",
+  "chantKyriale": "Kyriale",
+  "chantCredo": "Credo",
+  "chantRequiem": "Mass for the dead",
+  "chantTones": "Tones of the Mass",
+  "chantAntiphons": "Marian antiphons",
+  "chantHymns": "Hymns and sequences",
+  "chantPrefaces": "Prefaces",
+  "chantSource": "Source: {source}",
+  "chantMode1": "Mode {mode}",
+  "chantToday": "Today's chants",
+  "chantOtherMass": "Another Mass",
+  "@chantSource": {
+    "placeholders": {
+      "source": {
+        "type": "String"
+      }
+    }
+  },
+  "@chantMode1": {
+    "placeholders": {
+      "mode": {
+        "type": "String"
+      }
+    }
+  },
+  "addedPrayers": "Prayers added to this Mass",
+  "addedJoined": "Under one conclusion with the Mass's prayer",
+  "addedVotive": "A votive prayer, after the commemorations",
+  "addedNone": "None",
+  "addedVotiveNotAllowed": "Only at a low Mass on a day of the IV class.",
+  "about": "About",
+  "aboutNote": "Sources, licences, version",
+  "aboutIntro": "A missal of the Traditional Latin Mass (Missale Romanum 1962), made to be read offline. Its texts come from the sources below; what none of them gives was translated for this missal.",
+  "aboutVersion": "Version {version}",
+  "@aboutVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "aboutTexts": "Texts",
+  "aboutChant": "Chant",
+  "aboutFonts": "Fonts",
+  "aboutDo": "The Latin, the calendar and most of the translations",
+  "aboutLasance": "English prayers and chants Divinum Officium lacks",
+  "aboutDouay": "English readings Divinum Officium lacks",
+  "aboutScio": "Spanish readings (New Testament) Divinum Officium lacks",
+  "aboutAllioli": "German readings",
+  "aboutGermanMissals": "German prayers and chants",
+  "aboutOwn": "What no source translates, the people's actions and the explanations",
+  "aboutGregobase": "Transcriptions of the chants",
+  "aboutGregorio": "The scores' engraving, and the notes' font, Greciliae",
+  "aboutFontList": "The reading fonts; Junicode also for ℣ ℟ ✠",
+  "publicDomain": "Public domain",
+  "aboutLicences": "Licences",
+  "aboutOwnLicence": "The app's code is under the MIT License; the texts written for this missal under the Creative Commons Attribution 4.0 License (CC BY 4.0)."
+}

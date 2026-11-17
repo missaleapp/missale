@@ -1,0 +1,6 @@
+[Oratio]
+O God, the rewarder of faithful souls, Who have hallowed this day by the martyrdom of blessed Apollinaris, Your Priest, grant that we, Your servants, may obtain pardon through the prayers of him whose venerable feast we are celebrating.
+$Per Dominum
+
+[Introitus]
+@Commune/C2-1

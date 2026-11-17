@@ -1,0 +1,2703 @@
+{
+ "source": "Divinum Officium (MIT) — missa/Deutsch/Ordo/Ordo.txt",
+ "lang": "de",
+ "sections": [
+  {
+   "title": "",
+   "blocks": [
+    {
+     "when": "S",
+     "lines": [
+      {
+       "k": "include",
+       "t": "Vidiaquam"
+      }
+     ],
+     "align": []
+    }
+   ]
+  },
+  {
+   "title": "Incipit",
+   "blocks": [
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Der Priester, den Altar bereitet um hinzuzutreten, und nachdem er dort die Reverenz erwiesen hat, bezeichnet sich mit dem großen Kreuzzeichen und spricht mit klarer Stimme:"
+      },
+      {
+       "k": "text",
+       "t": "Im Namen ✠ des Vaters und des Sohnes und des Heiligen Geistes. Amen."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "when": "D",
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "In den Totenmessen und in den Messen der Zeit vom Passionssonntag bis zum Karsamstag ausschließlich werden der Psalm Júdica me, Deus mit dem Glória Patri und die Wiederholung der Antiphon ausgelassen; nach dem In nómine Patris, dem Introíbo und dem Adjutórium folgt das Schuldbekenntnis wie unten:"
+      }
+     ],
+     "align": []
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Danach, die Hände gefaltet vor der Brust, beginnt er die Antiphon:"
+      },
+      {
+       "k": "priest",
+       "t": "Zum Altare Gottes will ich treten."
+      },
+      {
+       "k": "server",
+       "t": "Zu Gott, der mich erfreut von Jugend auf."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "when": "&Introibo",
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Er spricht abwechselnd mit dem Meßdiener:"
+      },
+      {
+       "k": "rubric",
+       "t": "Ps. 42, 1.-5."
+      },
+      {
+       "k": "priest",
+       "t": "Schaff Recht mir Gott, und führe meine Sache gegen ein unheiliges Volk; von frevelhaften, falschen Menschen rette mich."
+      },
+      {
+       "k": "server",
+       "t": "Gott, Du bist meine Stärke. Warum denn willst Du mich verstoßen? Was muß ich traurig gehen, weil mich der Feind bedrängt?"
+      },
+      {
+       "k": "priest",
+       "t": "Send mir Dein Licht, und Deine Wahrheit, daß sie zu Deinem heiligen Berg mich leiten und mich führen in Dein Zelt."
+      },
+      {
+       "k": "server",
+       "t": "Dort darf ich zum Altare Gottes treten, zu Gott, der mich erfreut von Jugend auf."
+      },
+      {
+       "k": "priest",
+       "t": "Dann will ich Dich mit Harfenspiel lobpreisen, Gott, mein Gott! Wie kannst Du da noch trauern, meine Seele, wie mich mit Kummer quälen?"
+      },
+      {
+       "k": "server",
+       "t": "Vertrau auf Gott, ich darf Ihn wieder preisen; Er bleibt mein Heiland und mein Gott."
+      },
+      {
+       "k": "priest",
+       "t": "Ehre sei dem Vater, und dem Sohne und dem Heiligen Geiste."
+      },
+      {
+       "k": "server",
+       "t": "Wie es war im Anfang, so auch jetzt und allezeit, und in Ewigkeit. Amen."
+      },
+      {
+       "k": "rubric",
+       "t": "Der Priester wiederholt die Antiphon:"
+      },
+      {
+       "k": "priest",
+       "t": "Zum Altare Gottes will ich treten."
+      },
+      {
+       "k": "server",
+       "t": "Zu Gott, der mich erfreut von Jugend auf."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Sich bekreuzigend, spricht er:"
+      },
+      {
+       "k": "versicle",
+       "t": "Unsere Hilfe ist ✠ im Namen des Herrn."
+      },
+      {
+       "k": "response",
+       "t": "Der Himmel und Erde erschaffen hat."
+      },
+      {
+       "k": "rubric",
+       "t": "Mit gefalteten Händen und tief verbeugt vollzieht er das Schuldbekenntnis."
+      },
+      {
+       "k": "text",
+       "t": "Ich bekenne Gott dem Allmächtigen, der seligen, allzeit reinen Jungfrau Maria, dem heiligen Erzengel Michael, dem heiligen Johannes dem Täufer, den heiligen Aposteln Petrus und Paulus, allen Heiligen, und euch, Brüder, daß ich viel gesündigt habe in Gedanken, Worten und Werken: durch meine Schuld, durch meine Schuld, durch meine große Schuld. Darum bitte ich die selige Jungfrau Maria, den heiligen Erzengel Michael, den heiligen Johannes den Täufer, die heiligen Apostel Petrus und Paulus, alle Heiligen und euch, Brüder, für mich zu beten bei Gott, unserm Herrn."
+      },
+      {
+       "k": "server",
+       "t": "Der allmächtige Gott erbarme sich deiner. Er lasse dir die Sünden nach und führe dich zum ewigen Leben."
+      },
+      {
+       "k": "rubric",
+       "t": "Der Priester antwortet"
+      },
+      {
+       "k": "priest",
+       "t": "Amen."
+      },
+      {
+       "k": "rubric",
+       "t": "und erhebt sich. Danach wiederholen die Meßdiener das Schuldbekenntnis: und wo der Priester sagte euch, Brüder, sagen die Meßdiener dir, Vater, bzw. dich, Vater."
+      },
+      {
+       "k": "server",
+       "t": "Ich bekenne Gott dem Allmächtigen, der seligen, allzeit reinen Jungfrau Maria, dem heiligen Erzengel Michael, dem heiligen Johannes dem Täufer, den heiligen Aposteln Petrus und Paulus, allen Heiligen, und dir, Vater, daß ich viel gesündigt habe in Gedanken, Worten und Werken: durch meine Schuld, durch meine Schuld, durch meine große Schuld. Darum bitte ich die selige Jungfrau Maria, den heiligen Erzengel Michael, den heiligen Johannes den Täufer, die heiligen Apostel Petrus und Paulus, alle Heiligen und dich, Vater, für mich zu beten bei Gott, unserm Herrn."
+      },
+      {
+       "k": "rubric",
+       "t": "Danach vollzieht der Priester mit gefalteten Händen die Absolution:"
+      },
+      {
+       "k": "priest",
+       "t": "Der allmächtige Gott erbarme sich euer. Er lasse euch die Sünden nach und führe euch zum ewigen Leben."
+      },
+      {
+       "k": "response",
+       "t": "Amen."
+      },
+      {
+       "k": "rubric",
+       "t": "Sich mit dem Zeichen des Kreuzes bezeichnend, sagt er:"
+      },
+      {
+       "k": "priest",
+       "t": "Nachlaß, Vergebung und Verzeihung unserer Sünden schenke uns der allmächtige und barmherzige Herr."
+      },
+      {
+       "k": "response",
+       "t": "Amen."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Und leicht verbeugt fährt er fort:"
+      },
+      {
+       "k": "versicle",
+       "t": "Gott, wende dich uns zu und gib uns neues Leben."
+      },
+      {
+       "k": "response",
+       "t": "Dann wird dein Volk sich in dir freuen."
+      },
+      {
+       "k": "versicle",
+       "t": "Erzeige, Herr, uns deine Huld."
+      },
+      {
+       "k": "response",
+       "t": "Und schenke uns dein Heil."
+      },
+      {
+       "k": "versicle",
+       "t": "Herr, erhöre mein Gebet."
+      },
+      {
+       "k": "response",
+       "t": "Und laß mein Rufen zu dir kommen."
+      },
+      {
+       "k": "versicle",
+       "t": "Der Herr sei mit euch."
+      },
+      {
+       "k": "response",
+       "t": "Und mit deinem Geiste."
+      },
+      {
+       "k": "rubric",
+       "t": "Und die Hände öffnend und zusammenführend, sagt er hörbar:"
+      },
+      {
+       "k": "text",
+       "t": "Lasset uns beten, ⟦und zum Altare emporsteigend, spricht er still:⟧"
+      },
+      {
+       "k": "text",
+       "t": "Herr, wir bitten Dich: nimm unsre Sünden von uns weg und laß uns mit reiner Seele ins Allerheiligste eingehen. Durch Christus, unsern Herrn. Amen."
+      },
+      {
+       "k": "rubric",
+       "t": "Danach, mit den Händen zusammen über dem Altar und leicht gebeugt:"
+      },
+      {
+       "k": "text",
+       "t": "Herr, wir bitten Dich: durch die Verdienste Deiner Heiligen, ⟦den Altar in der Mitte küssend⟧ deren Reliquien hier ruhen, sowie aller Heiligen, verzeih mir gnädig alle Sünden. Amen."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Incense",
+   "when": "S",
+   "blocks": [
+    {
+     "when": "S",
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Im Hochamt beräuchert der Zelebrant, bevor er den Introitus liest und bevor die Antiphon zum Introitus begonnen wird, den Altar."
+      },
+      {
+       "k": "rubric",
+       "t": "Der Diakon, ein wenig zum Priester geneigt, spricht:"
+      },
+      {
+       "k": "text",
+       "t": "Segnet, hochwürdiger Vater."
+      },
+      {
+       "k": "rubric",
+       "t": "Der Priester segnet den Weihrauch und spricht:"
+      },
+      {
+       "k": "text",
+       "t": "Sei geseg ✠ net von Ihm, zu dessen Ehre du verbrannt wirst. Amen."
+      },
+      {
+       "k": "rubric",
+       "t": "Und er nimmt vom Diakon das Rauchfass und beräuchert den Altar, ohne etwas zu sagen."
+      },
+      {
+       "k": "rubric",
+       "t": "Dann nimmt der Diakon das Rauchfass vom Zelebranten zurück und beräuchert nur ihn."
+      },
+      {
+       "k": "rubric",
+       "t": "Der Priester geht zur Epistelseite, bezeichnet sich mit dem Kreuzzeichen und beginnt mit vernehmlicher Stimme die Antiphon zum Introitus:"
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Introitus",
+   "blocks": [
+    {
+     "lines": [
+      {
+       "k": "proper",
+       "t": "introitus"
+      }
+     ],
+     "align": []
+    }
+   ]
+  },
+  {
+   "title": "Kyrie",
+   "blocks": [
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Wenn fertig, die Hände gefaltet, begibt sich der Priester zur Mitte des Altares und betet abwechselnd mit den Meßdienern:"
+      },
+      {
+       "k": "priest",
+       "t": "Herr, erbarme Dich."
+      },
+      {
+       "k": "server",
+       "t": "Herr, erbarme Dich."
+      },
+      {
+       "k": "priest",
+       "t": "Herr, erbarme Dich."
+      },
+      {
+       "k": "server",
+       "t": "Christus, erbarme Dich."
+      },
+      {
+       "k": "priest",
+       "t": "Christus, erbarme Dich."
+      },
+      {
+       "k": "server",
+       "t": "Christus, erbarme Dich."
+      },
+      {
+       "k": "priest",
+       "t": "Herr, erbarme Dich."
+      },
+      {
+       "k": "server",
+       "t": "Herr, erbarme Dich."
+      },
+      {
+       "k": "priest",
+       "t": "Herr, erbarme Dich."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "heading",
+       "t": "Gloria"
+      }
+     ],
+     "align": []
+    },
+    {
+     "when": "&GloriaM",
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Im Anschluß in der Mitte des Altares, die Hände öffnend und zusammenführend, den Kopf verbeugend, sagt er, wenn es zu beten ist, Glória in excélsis Deo,"
+      },
+      {
+       "k": "rubric",
+       "t": "und mit den Händen gefaltet fährt er fort. Beim Sagen des Adorámus te, Grátias agimus tibi, und Jesu Christe, und Suscipe deprecatiónem, verneigt er das Haupt; und am Ende, wenn er sagt: Cum Sancto Spíritu, bezeichnet er sich mit dem Zeichen des Kreuzes."
+      },
+      {
+       "k": "text",
+       "t": "Ehre sei Gott in der Höhe. Und auf Erden Frieden den Menschen, die guten Willens sind. Wir loben dich. Wir preisen dich. Wir beten dich an. Wir verherrlichen dich. Wir sagen dir Dank ob deiner großen Herrlichkeit. Herr und Gott, König des Himmels, Gott, allmächtiger Vater! Herr Jesus Christus, eingeborener Sohn! Herr und Gott, Lamm Gottes, Sohn des Vaters! Du nimmst hinweg die Sünden der Welt: erbarme dich unser. Du nimmst hinweg die Sünden der Welt: nimm unser Flehen gnädig auf. Du sitzest zur Rechten des Vaters: erbarme dich unser. Denn du allein bist der Heilige, du allein der Herr, du allein der Höchste, Jesus Christus, mit dem Heiligen Geiste, in der Herrlichkeit Gottes des Vaters. Amen."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Oratio",
+   "blocks": [
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Danach küßt er den Altar in der Mitte, und zum Volke spricht er:"
+      },
+      {
+       "k": "versicle",
+       "t": "Der Herr sei mit euch."
+      },
+      {
+       "k": "response",
+       "t": "Und mit deinem Geiste."
+      },
+      {
+       "k": "rubric",
+       "t": "Im Anschluß sagt er: Lasset uns beten, und die Gebete, eines oder mehrerer, wie es der Ordo des Offiziums vorgibt. Es folgen die Lesung, das Graduale, der Tractus oder das Allelúja mit Vers, oder eine Sequenz, wie es die Zeit oder die Art der Messe vorschreibt."
+      },
+      {
+       "k": "proper",
+       "t": "collect"
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Lectio",
+   "blocks": [
+    {
+     "lines": [
+      {
+       "k": "proper",
+       "t": "lectio"
+      },
+      {
+       "k": "response",
+       "t": "Dank sei Gott."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Graduale",
+   "blocks": [
+    {
+     "lines": [
+      {
+       "k": "proper",
+       "t": "graduale"
+      }
+     ],
+     "align": []
+    }
+   ]
+  },
+  {
+   "title": "Evangelium",
+   "when": "SnD",
+   "blocks": [
+    {
+     "when": "SnD",
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Danach legt im Hochamt der Diakon das Evangelienbuch auf die Mitte des Altars, und der Zelebrant segnet den Weihrauch wie oben; dann spricht der Diakon, vor dem Altar kniend, mit gefalteten Händen:"
+      },
+      {
+       "k": "text",
+       "t": "Reinige mein Herz und meine Lippen, allmächtiger Gott, der Du die Lippen des Propheten Isaias mit glühender Kohle gereinigt hast; so würdige Dich auch, mich in Deiner gnädigen Erbarmung zu reinigen, damit ich Dein heiliges Evangelium würdig verkünden könne. Durch Christus, unsern Herrn. Amen."
+      },
+      {
+       "k": "rubric",
+       "t": "Dann nimmt er das Buch vom Altar, kniet wieder nieder und erbittet den Segen vom Priester mit den Worten:"
+      },
+      {
+       "k": "deacon",
+       "t": "Herr, gib den Segen."
+      },
+      {
+       "k": "rubric",
+       "t": "Der Priester antwortet:"
+      },
+      {
+       "k": "priest",
+       "t": "Der Herr sei in deinem Herzen und auf deinen Lippen, damit du würdig und recht Sein Evangelium verkündest: Im Namen des Vaters und des Sohnes ✠ und des Heiligen Geistes. Amen."
+      },
+      {
+       "k": "rubric",
+       "t": "Und nachdem er den Segen empfangen hat, küsst er die Hand des Zelebranten; mit den übrigen Altardienern, mit Weihrauch und Lichtern zum Ort des Evangeliums gehend, spricht er stehend mit gefalteten Händen:"
+      },
+      {
+       "k": "versicle",
+       "t": "Der Herr sei mit euch."
+      },
+      {
+       "k": "response",
+       "t": "Und mit deinem Geiste."
+      },
+      {
+       "k": "rubric",
+       "t": "Bei den Worten „Aus dem heiligen Evangelium nach N.“ bezeichnet er mit dem Daumen der rechten Hand das Buch am Anfang des Evangeliums, das er lesen wird, dann sich selbst auf Stirn, Mund und Brust; und während die Altardiener antworten „Ehre sei Dir, o Herr“, beräuchert er das Buch dreimal und fährt dann mit gefalteten Händen im Evangelium fort. Danach bringt der Subdiakon das Buch dem Priester, der das Evangelium küsst und spricht:"
+      },
+      {
+       "k": "versicle",
+       "t": "✠ Aus dem heiligen Evangelium nach N."
+      },
+      {
+       "k": "response",
+       "t": "Ehre sei Dir, o Herr!"
+      },
+      {
+       "k": "proper",
+       "t": "evangelium"
+      },
+      {
+       "k": "response",
+       "t": "Lob sei Dir, o Christus."
+      },
+      {
+       "k": "priest",
+       "t": "Durch die Worte des Evangeliums mögen getilgt werden unsere Sünden."
+      },
+      {
+       "k": "rubric",
+       "t": "Dann wird der Priester vom Diakon beräuchert."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Evangelium",
+   "when": "RnD",
+   "blocks": [
+    {
+     "when": "RnD",
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Zelebriert der Priester aber ohne Diakon und Subdiakon, so spricht er, nachdem das Buch auf die andere Seite des Altars gebracht ist, in der Mitte geneigt, mit gefalteten Händen:"
+      },
+      {
+       "k": "text",
+       "t": "Reinige mein Herz und meine Lippen, allmächtiger Gott, der Du die Lippen des Propheten Isaias mit glühender Kohle gereinigt hast; so würdige Dich auch, mich in Deiner gnädigen Erbarmung zu reinigen, damit ich Dein heiliges Evangelium würdig verkünden könne. Durch Christus, unsern Herrn. Amen."
+      },
+      {
+       "k": "text",
+       "t": "Herr, gib mir den Segen. Der Herr sei in meinem Herzen und auf meinen Lippen, damit ich würdig und recht sein Evangelium verkünde. Amen."
+      },
+      {
+       "k": "rubric",
+       "t": "Dann spricht er, zum Buche gewandt, mit gefalteten Händen:"
+      },
+      {
+       "k": "versicle",
+       "t": "Der Herr sei mit euch."
+      },
+      {
+       "k": "response",
+       "t": "Und mit deinem Geiste."
+      },
+      {
+       "k": "rubric",
+       "t": "Bei den Worten „Aus dem heiligen Evangelium nach N.“ bezeichnet er das Buch und sich selbst auf Stirn, Mund und Brust und liest das Evangelium, wie gesagt. Danach antwortet der Ministrant: „Lob sei Dir, o Christus“, und der Priester küsst das Evangelium und spricht: „Durch die Worte des Evangeliums…“, wie oben."
+      },
+      {
+       "k": "versicle",
+       "t": "✠ Aus dem heiligen Evangelium nach N."
+      },
+      {
+       "k": "response",
+       "t": "Ehre sei Dir, o Herr!"
+      },
+      {
+       "k": "proper",
+       "t": "evangelium"
+      },
+      {
+       "k": "response",
+       "t": "Lob sei Dir, o Christus."
+      },
+      {
+       "k": "priest",
+       "t": "Durch die Worte des Evangeliums mögen getilgt werden unsere Sünden."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Evangelium",
+   "when": "D",
+   "blocks": [
+    {
+     "when": "D",
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "In den Totenmessen wird das „Reinige mein Herz“ gesagt, aber der Segen wird nicht erbeten, die Lichter werden nicht getragen, und der Zelebrant küsst das Buch nicht."
+      },
+      {
+       "k": "text",
+       "t": "Reinige mein Herz und meine Lippen, allmächtiger Gott, der Du die Lippen des Propheten Isaias mit glühender Kohle gereinigt hast; so würdige Dich auch, mich in Deiner gnädigen Erbarmung zu reinigen, damit ich Dein heiliges Evangelium würdig verkünden könne. Durch Christus, unsern Herrn. Amen."
+      },
+      {
+       "k": "rubric",
+       "t": "Dann spricht er, zum Buche gewandt, mit gefalteten Händen:"
+      },
+      {
+       "k": "versicle",
+       "t": "Der Herr sei mit euch."
+      },
+      {
+       "k": "response",
+       "t": "Und mit deinem Geiste."
+      },
+      {
+       "k": "rubric",
+       "t": "Bei den Worten „Aus dem heiligen Evangelium nach N.“ bezeichnet er das Buch und sich selbst auf Stirn, Mund und Brust und liest das Evangelium, wie gesagt. Danach antwortet der Ministrant: „Lob sei Dir, o Christus“, und der Priester küsst das Evangelium und spricht: „Durch die Worte des Evangeliums…“, wie oben."
+      },
+      {
+       "k": "versicle",
+       "t": "✠ Aus dem heiligen Evangelium nach N."
+      },
+      {
+       "k": "response",
+       "t": "Ehre sei Dir, o Herr!"
+      },
+      {
+       "k": "proper",
+       "t": "evangelium"
+      },
+      {
+       "k": "response",
+       "t": "Lob sei Dir, o Christus."
+      },
+      {
+       "k": "priest",
+       "t": "Durch die Worte des Evangeliums mögen getilgt werden unsere Sünden."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Glaubensbekenntnis",
+   "blocks": [
+    {
+     "when": "&Credo",
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Dann breitet er in der Mitte des Altars die Hände aus, erhebt und faltet sie und spricht, wenn es zu sagen ist, das Credo und fährt mit gefalteten Händen fort. Bei dem Wort „Gott“ neigt er das Haupt zum Kreuz, ebenso bei „Jesus Christus“ und bei „zugleich angebetet“. Bei den Worten „Und hat Fleisch angenommen“ kniet er nieder, bis „und ist Mensch geworden“ gesagt ist. Am Ende, bei „und das Leben der zukünftigen Welt“, bezeichnet er sich mit dem Kreuzzeichen von der Stirn zur Brust."
+      },
+      {
+       "k": "text",
+       "t": "Ich glaube an den einen Gott, den allmächtigen Vater, Schöpfer des Himmels und der Erde, aller sichtbaren und unsichtbaren Dinge. Und an den einen Herrn Jesus Christus, Gottes eingeborenen Sohn. Er ist aus dem Vater geboren vor aller Zeit. Gott von Gott, Licht vom Lichte, wahrer Gott vom wahren Gott, gezeugt, nicht geschaffen, eines Wesens mit dem Vater; durch ihn ist alles geschaffen. Für uns Menschen und um unseres Heiles willen ist er vom Himmel herabgestiegen. ⟦hier knien alle⟧ Er hat Fleisch angenommen durch den Heiligen Geist aus Maria, der Jungfrau, und ist Mensch geworden. Gekreuzigt wurde er auch für uns. Unter Pontius Pilatus hat er den Tod erlitten und ist begraben worden. Er ist auferstanden am dritten Tage, gemäß der Schrift; er ist aufgefahren in den Himmel und sitzet zur Rechten des Vaters. Er wird wiederkommen in Herrlichkeit, Gericht zu halten über Lebende und Tote, und seines Reiches wird kein Ende sein. Ich glaube an den Heiligen Geist, den Herrn und Lebensspender, der vom Vater und vom Sohne ausgeht. Er wird mit dem Vater und dem Sohne zugleich angebetet und verherrlicht. Er hat gesprochen durch die Propheten. Ich glaube an die eine, heilige, katholische und apostolische Kirche. Ich bekenne die eine Taufe zur Vergebung der Sünden. Ich erwarte die Auferstehung der Toten. Und das Leben der zukünftigen Welt. Amen."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Offertorium",
+   "blocks": [
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Dann küsst er den Altar und spricht, zum Volk gewandt:"
+      },
+      {
+       "k": "versicle",
+       "t": "Der Herr sei mit euch."
+      },
+      {
+       "k": "response",
+       "t": "Und mit deinem Geiste."
+      },
+      {
+       "k": "rubric",
+       "t": "Dann spricht er: Lasset uns beten, und das Offertorium."
+      },
+      {
+       "k": "text",
+       "t": "Lasset uns beten."
+      },
+      {
+       "k": "proper",
+       "t": "offertorium"
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Danach reicht im Hochamt der Diakon dem Zelebranten die Patene mit der Hostie; in der stillen Messe nimmt der Priester selbst die Patene mit der Hostie, opfert sie auf und spricht:"
+      },
+      {
+       "k": "text",
+       "t": "Heiliger Vater, allmächtiger ewiger Gott, nimm diese makellose Opfergabe gnädig an. Dir meinem lebendigen, wahren Gott, bringe ich, Dein unwürdiger Diener, sie dar für meine unzähligen Sünden, Fehler und Nachlässigkeiten. Ich opfere sie auf für alle Umstehenden und alle Christgläubigen, für die Lebenden und Verstorbenen. Gib, daß sie mir und ihnen zum Heile gereiche für das ewige Leben. Amen."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Dann macht er mit der Patene das Kreuzzeichen und legt die Hostie auf das Korporale. Der Diakon gießt Wein, der Subdiakon Wasser in den Kelch; in der stillen Messe gießt der Priester beides ein und segnet das Wasser, das beigemischt wird, mit dem Kreuzzeichen und spricht:"
+      },
+      {
+       "k": "text",
+       "t": "Gott, ✠ Du hast den Menschen in seiner Würde wunderbar erschaffen und noch wunderbarer erneuert; laß uns durch das Geheimnis dieses Wassers und Weines teilnehmen an der Gottheit Dessen, der Sich herabgelassen hat, unsere Menschennatur anzunehmen, Jesus Christus, Dein Sohn, unser Herr: der mit Dir lebt und herrscht in der Einheit des heiligen Geistes, Gott von Ewigkeit zu Ewigkeit. Amen."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "when": "D",
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "In den Totenmessen wird das vorstehende Gebet gesagt, aber das Wasser wird nicht gesegnet."
+      }
+     ],
+     "align": []
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Dann nimmt er den Kelch und opfert ihn auf mit den Worten:"
+      },
+      {
+       "k": "text",
+       "t": "Wir opfern Dir, Herr, den Kelch des Heiles und flehen Dich, den Allgütigen, an: laß ihn, uns zum Segen und der ganzen Welt zum Heile, wie lieblichen Wohlgeruch vor das Angesicht Deiner göttlichen Majestät emporsteigen. Amen."
+      },
+      {
+       "k": "rubric",
+       "t": "Dann macht er mit dem Kelch das Kreuzzeichen, stellt ihn auf das Korporale und bedeckt ihn mit der Palla; darauf spricht er, die gefalteten Hände auf dem Altar, ein wenig geneigt:"
+      },
+      {
+       "k": "text",
+       "t": "Laß uns, Herr, im Geiste der Demut und mit zerknirschtem Herzen bei Dir Aufnahme finden. So werde unser Opfer heute vor Deinem Angesichte, auf daß es Dir wohlgefalle, Herr und Gott."
+      },
+      {
+       "k": "rubric",
+       "t": "Aufgerichtet breitet er die Hände aus, erhebt und faltet sie, blickt zum Himmel auf und sogleich wieder nieder und spricht:"
+      },
+      {
+       "k": "text",
+       "t": "Komm, Heiligmacher, allmächtiger ewiger Gott, ⟦die Hostie segnend⟧ und ✠ segne dieses Opfer, das Deinem heiligen Namen bereitet ist."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Beweihräucherung",
+   "when": "S",
+   "blocks": [
+    {
+     "when": "S",
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Dann segnet er, wenn er feierlich zelebriert, den Weihrauch mit den Worten:"
+      },
+      {
+       "k": "text",
+       "t": "Auf die Fürsprache des heiligen Erzengels Michael, der zur Rechten des Rauchopferaltars steht, und aller seiner Auserwählten möge der Herr diesen Weihrauch seg ✠ nen und als lieblichen Wohlgeruch annehmen. Durch Christus, unsern Herrn. Amen."
+      },
+      {
+       "k": "rubric",
+       "t": "Und er nimmt vom Diakon das Rauchfass und beräuchert die Opfergaben auf die in den allgemeinen Rubriken vorgeschriebene Weise mit den Worten:"
+      },
+      {
+       "k": "text",
+       "t": "Dieser von Dir gesegnete Weihrauch steige zu Dir empor, o Herr, und auf uns komme herab Dein Erbarmen."
+      },
+      {
+       "k": "rubric",
+       "t": "Dann beräuchert er den Altar mit den Worten:"
+      },
+      {
+       "k": "rubric",
+       "t": "Ps. 140, 2-4."
+      },
+      {
+       "k": "text",
+       "t": "Wie Weihrauch steige mein Gebet vor Dir auf, o Herr; das Erheben meiner Hände sei wie das Abendopfer. Stelle, o Herr, eine Wache vor meinen Mund und eine schützende Tür vor meine Lippen, damit mein Herz sich nicht zu bösen Worten neige, um Ausflüchte zu suchen für die Sünden."
+      },
+      {
+       "k": "rubric",
+       "t": "Während er das Rauchfass dem Diakon zurückgibt, spricht er:"
+      },
+      {
+       "k": "text",
+       "t": "Der Herr entzünde in uns das Feuer seiner Liebe und die Flamme der ewigen Liebe. Amen."
+      },
+      {
+       "k": "rubric",
+       "t": "Dann wird der Priester vom Diakon beräuchert, danach die übrigen der Reihe nach."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Der Priester wäscht die Hände und spricht:"
+      },
+      {
+       "k": "rubric",
+       "t": "Ps. 25, 6-12."
+      },
+      {
+       "k": "text",
+       "t": "Ich wasche meine Hände unter den Unschuldigen und umschreite Deinen Altar, o Herr, um die Stimme des Lobes zu hören und alle Deine Wunder zu verkünden. Herr, ich liebe die Zierde Deines Hauses und den Ort, da Deine Herrlichkeit wohnt. Raffe, o Gott, meine Seele nicht hin mit den Gottlosen und mein Leben nicht mit den Blutmenschen, an deren Händen Frevel klebt und deren Rechte voll ist von Bestechung. Ich aber wandle in meiner Unschuld; erlöse mich und erbarme Dich meiner. Mein Fuß steht auf rechtem Wege; in den Versammlungen will ich Dich preisen, o Herr."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "when": "nD",
+     "lines": [
+      {
+       "k": "versicle",
+       "t": "Ehre sei dem Vater, und dem Sohne und dem Heiligen Geiste."
+      },
+      {
+       "k": "response",
+       "t": "Wie es war im Anfang, so auch jetzt und allezeit, und in Ewigkeit. Amen."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Dann spricht er, in der Mitte des Altars ein wenig geneigt, die gefalteten Hände auf ihm:"
+      },
+      {
+       "k": "text",
+       "t": "Heilige Dreifaltigkeit, nimm diese Opfergabe an, die wir Dir darbringen zum Andenken an das Leiden, die Auferstehung und die Himmelfahrt unseres Herrn Jesus Christus, zu Ehren der seligen, allzeit reinen Jungfrau Maria, des hl. Johannes des Täufers, der hll. Apostel Petrus und Paulus, dieser und aller Heiligen. Laß sie ihnen zur Ehre, uns aber zum Heile gereichen, und laß die im Himmel unsere Fürbitter sein, deren Gedächtnis wir auf Erden feiern."
+      },
+      {
+       "k": "text",
+       "t": "Durch Christus, unseren Herrn. Amen."
+      }
+     ],
+     "align": [
+      [
+       1,
+       2
+      ]
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Dann küsst er den Altar, wendet sich zum Volk, breitet die Hände aus und faltet sie und spricht mit ein wenig erhobener Stimme:"
+      },
+      {
+       "k": "priest",
+       "t": "Betet, Brüder, daß mein und euer Opfer wohlgefällig werde bei Gott, dem allmächtigen Vater."
+      },
+      {
+       "k": "rubric",
+       "t": "Der Ministrant oder die Umstehenden antworten, andernfalls der Priester selbst:"
+      },
+      {
+       "k": "server",
+       "t": "Der Herr nehme das Opfer an aus deiner ⟦oder meiner⟧ Hand zum Lob und Ruhme seines Namens, zum Segen für uns und seine ganze heilige Kirche."
+      },
+      {
+       "k": "rubric",
+       "t": "Der Priester spricht mit leiser Stimme:"
+      },
+      {
+       "k": "priest",
+       "t": "Amen."
+      },
+      {
+       "k": "rubric",
+       "t": "Dann fügt er mit ausgebreiteten Händen ohne Einleitung und ohne „Lasset uns beten“ die Stillgebete an."
+      },
+      {
+       "k": "separator",
+       "t": ""
+      },
+      {
+       "k": "heading",
+       "t": "Secreta"
+      },
+      {
+       "k": "proper",
+       "t": "secreta"
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Präfation",
+   "blocks": [
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Sind sie beendet, spricht er beim Schluss mit lauter Stimme „Von Ewigkeit zu Ewigkeit“ und die Präfation wie folgt. Die Präfation beginnt er, beide Hände zu beiden Seiten auf den Altar gelegt; er erhebt sie ein wenig bei „Erhebet die Herzen“, faltet sie vor der Brust und neigt das Haupt bei „Lasset uns danken dem Herrn, unserm Gott“. Dann breitet er die Hände aus und hält sie ausgebreitet bis zum Ende der Präfation; danach faltet er sie wieder und spricht geneigt „Heilig“. Bei „Hochgelobt sei, der da kommt“ bezeichnet er sich mit dem Kreuzzeichen von der Stirn zur Brust."
+      },
+      {
+       "k": "versicle",
+       "t": "Der Herr sei mit euch."
+      },
+      {
+       "k": "response",
+       "t": "Und mit deinem Geiste."
+      },
+      {
+       "k": "versicle",
+       "t": "Erhebet die Herzen."
+      },
+      {
+       "k": "response",
+       "t": "Wir haben sie beim Herrn."
+      },
+      {
+       "k": "versicle",
+       "t": "Lasset uns danken dem Herrn, unserm Gott."
+      },
+      {
+       "k": "response",
+       "t": "Das ist würdig und recht."
+      },
+      {
+       "k": "separator",
+       "t": ""
+      },
+      {
+       "k": "proper",
+       "t": "prefatio"
+      },
+      {
+       "k": "separator",
+       "t": ""
+      },
+      {
+       "k": "text",
+       "t": "Heilig, heilig, heilig, Herr, Gott der Heerscharen. Himmel und Erde sind erfüllt von deiner Herrlichkeit. Hosanna in der Höhe! Hochgelobt sei, der da kommt im Namen des Herrn! Hosanna in der Höhe!"
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Canon",
+   "blocks": [
+    {
+     "lines": [
+      {
+       "k": "text",
+       "t": "Dich, gütigster Vater, bitten und flehen wir demütig an durch Jesus Christus, Deinen Sohn, unsern Herrn, ⟦osculatur Altare et, junctis manibus ante pectus, dicit:⟧ Du wollest annehmen und segnen ⟦Signat ter super Hostiam et Calicem simul, dicens:⟧ diese ✠ Gaben, diese ✠ Geschenke, diese ✠ heiligen, makellosen Opfer, ⟦Extensis manibus prosequitur:⟧ die wir Dir vor allem darbringen für Deine heilige katholische Kirche; ihr wollest Du auf dem ganzen Erdkreis Frieden schenken, sie behüten, einen und leiten, samt Deinem Diener, unserem Papste N., und unserem Bischof N. und allen Rechtgläubigen, die den katholischen und apostolischen Glauben pflegen."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Gedächtnis der Lebenden"
+      },
+      {
+       "k": "text",
+       "t": "Gedenke, o Herr, Deiner Diener und Dienerinnen N. und N. ⟦Jungit manus, orat aliquantulum pro quibus orare intendit: deinde manibus extensis prosequitur:⟧ und aller Umstehenden, deren Glauben und Andacht Dir bekannt sind, für die wir Dir darbringen oder die Dir dieses Lobopfer darbringen für sich und alle die Ihrigen, zur Erlösung ihrer Seelen, in der Hoffnung auf ihr Heil und ihre Wohlfahrt, und die Dir, dem ewigen, lebendigen und wahren Gott, ihre Gelübde darbringen."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "proper",
+       "t": "communicantes"
+      },
+      {
+       "k": "text",
+       "t": "und Deiner heiligen Apostel und Martyrer Petrus und Paulus, Andreas, Jakobus, Johannes, Thomas, Jakobus, Philippus, Bartholomäus, Matthäus, Simon und Thaddäus, Linus, Kletus, Klemens, Xystus, Kornelius, Cyprianus, Laurentius, Chrysogonus, Johannes und Paulus, Kosmas und Damianus und aller Deiner Heiligen; um ihrer Verdienste und Fürbitten willen gewähre, dass wir in allem durch die Hilfe Deines Schutzes beschirmt werden. ⟦Jungit manus⟧ Durch denselben Christus, unsern Herrn. Amen."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Die Hände über die Opfergaben ausgebreitet, spricht er:"
+      },
+      {
+       "k": "text",
+       "t": "Diese Opfergabe also, die wir, Deine Diener, und Deine ganze Familie Dir darbringen,"
+      },
+      {
+       "k": "proper",
+       "t": "hancigitur"
+      },
+      {
+       "k": "text",
+       "t": "nimm, wir bitten Dich, o Herr, versöhnt an; ordne unsere Tage in Deinem Frieden, bewahre uns vor der ewigen Verdammnis und lass uns gezählt werden zur Schar Deiner Auserwählten. ⟦Jungit manus⟧ Durch Christus, unsern Herrn. Amen."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "text",
+       "t": "Diese Opfergabe wollest Du, o Gott, wir bitten Dich, in allem ⟦Signat ter super Oblata,⟧ geseg ✠ net, zu ✠ eigen, gül ✠ tig, geistig und wohlgefällig machen, ⟦Signat semel super Hostiam,⟧ damit sie uns werde Leib ✠ ⟦et semel super Calicem,⟧ und Blut ✠ Deines vielgeliebten Sohnes, ⟦Jungit manus,⟧ unseres Herrn Jesus Christus."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "text",
+       "t": "Er nahm am Tage vor Seinem Leiden ⟦Accipit Hostiam,⟧ Brot in Seine heiligen und ehrwürdigen Hände, ⟦Elevat oculos ad coelum,⟧ erhob die Augen zum Himmel, zu Dir, Gott, Seinem allmächtigen Vater, ⟦Caput inclinat,⟧ sagte Dir Dank, ⟦Signat super Hostiam,⟧ seg ✠ nete es, brach es und gab es Seinen Jüngern und sprach: Nehmet hin und esset alle davon."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Die Hostie mit beiden Händen zwischen Zeigefingern und Daumen haltend, spricht er die Worte der Wandlung leise, deutlich und aufmerksam über die Hostie und zugleich über alle, wenn mehrere zu konsekrieren sind."
+      },
+      {
+       "k": "separator",
+       "t": ""
+      },
+      {
+       "k": "consecration",
+       "t": "DAS IST MEIN LEIB."
+      },
+      {
+       "k": "separator",
+       "t": ""
+      },
+      {
+       "k": "rubric",
+       "t": "Sobald diese Worte gesprochen sind, betet er kniend die konsekrierte Hostie an, erhebt sich, zeigt sie dem Volk, legt sie wieder auf das Korporale und betet kniend nochmals an; von nun an hält er Daumen und Zeigefinger geschlossen, außer wenn er die Hostie berühren muss, bis zur Abwaschung der Finger."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "text",
+       "t": "In gleicher Weise nahm er nach dem Mahle diesen wunderbaren Kelch in seine heiligen und ehrwürdigen Hände ⟦Er nimmt den Kelch mit beiden Händen.⟧, dankte Dir abermals ⟦Er nimmt den Kelch in die linke Hand und bezeichnet ihn mit der rechten Hand mit dem Kreuzzeichen.⟧, segnete ✠ ihn und gab ihn seinen Jüngern mit den Worten: Nehmet hin und trinket alle daraus."
+      },
+      {
+       "k": "rubric",
+       "t": "Er spricht die Worte der Wandlung über den Kelch, aufmerksam, ohne Unterbrechung und leise, und hält ihn ein wenig erhoben."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "consecration",
+       "t": "DAS IST DER KELCH MEINES BLUTES, DES NEUEN UND EWIGEN BUNDES: GEHEIMNIS DES GLAUBENS: DAS FÜR EUCH UND FÜR DIE VIELEN VERGOSSEN WIRD ZUR VERGEBUNG DER SÜNDEN."
+      },
+      {
+       "k": "separator",
+       "t": ""
+      },
+      {
+       "k": "rubric",
+       "t": "Sobald diese Worte gesprochen sind, stellt er den Kelch auf das Korporale und spricht leise:"
+      },
+      {
+       "k": "text",
+       "t": "Sooft ihr dieses vollzieht, tut ihr dies zu meinem Gedächtnis."
+      },
+      {
+       "k": "rubric",
+       "t": "Er betet kniend an, erhebt sich, zeigt ihn dem Volk, stellt ihn nieder, bedeckt ihn und betet kniend nochmals an."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Dann spricht er mit ausgebreiteten Händen:"
+      },
+      {
+       "k": "text",
+       "t": "Darum, o Herr, eingedenk des seligen Leidens, der Auferstehung von den Toten und der glorreichen Himmelfahrt eben dieses Christus, Deines Sohnes, unseres Herrn, bringen wir, Deine Diener, und Dein heiliges Volk Deiner erhabenen Majestät von Deinen Geschenken und Gaben dar ⟦Jungit manus, et signat ter super Hostiam, et Calicem simul, dicens:⟧ das reine ✠ Opfer, das heilige ✠ Opfer, das makellose ✠ Opfer, ⟦Signat semel super Hostiam, dicens:⟧ das heilige ✠ Brot des ewigen Lebens ⟦et semel super Calicem, dicens:⟧ und den Kelch ✠ des immerwährenden Heiles."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "text",
+       "t": "⟦Extensis manibus prosequitur:⟧ Blicke darauf mit gnädigem und mildem Angesichte und nimm es wohlgefällig an, wie Du die Gaben Deines gerechten Dieners Abel, das Opfer unseres Patriarchen Abraham und das heilige Opfer, die makellose Opfergabe, die Dir Dein Hoherpriester Melchisedech dargebracht hat, wohlgefällig anzunehmen Dich gewürdigt hast."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Tief geneigt, die gefalteten Hände auf den Altar gelegt, spricht er:"
+      },
+      {
+       "k": "text",
+       "t": "Demütig bitten wir Dich, allmächtiger Gott: befiehl, dass dies durch die Hände Deines heiligen Engels auf Deinen erhabenen Altar vor das Angesicht Deiner göttlichen Majestät getragen werde, damit wir alle, die wir ⟦Osculatur Altare,⟧ durch die Teilnahme an diesem Altare den hochheiligen ⟦Jungit manus, et signat semel super Hostiam, et semel super Calicem,⟧ Leib ✠ und das Blut ✠ Deines Sohnes empfangen, ⟦Seipsum signat, dicens:⟧ mit allem himmlischen Segen und aller Gnade erfüllt werden. ⟦Jungit manus.⟧ Durch denselben Christus, unsern Herrn. Amen."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Gedächtnis der Verstorbenen"
+      },
+      {
+       "k": "text",
+       "t": "Gedenke auch, o Herr, Deiner Diener und Dienerinnen N. und N., die uns mit dem Zeichen des Glaubens vorausgegangen sind und im Schlafe des Friedens ruhen. ⟦Jungit manus, orat aliquántulum pro iis defunctis, pro quibus orare intendit, deinde extensis manibus prosequitur:⟧ Ihnen, o Herr, und allen, die in Christus ruhen, gewähre, so bitten wir, den Ort der Erquickung, des Lichtes und des Friedens. ⟦Jungit manus, et caput inclinat, dicens:⟧ Durch denselben Christus, unsern Herrn. Amen."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Mit der rechten Hand schlägt er an die Brust und spricht mit ein wenig erhobener Stimme:"
+      },
+      {
+       "k": "text",
+       "t": "Auch uns sündigen ⟦Extensis manibus ut prius, secrete prosequitur:⟧ Dienern, die wir auf die Fülle Deiner Erbarmungen hoffen, wollest Du einen Anteil und Gemeinschaft schenken mit Deinen heiligen Aposteln und Martyrern: mit Johannes, Stephanus, Matthias, Barnabas, Ignatius, Alexander, Marcellinus, Petrus, Felizitas, Perpetua, Agatha, Luzia, Agnes, Cäcilia, Anastasia und allen Deinen Heiligen; in ihre Gemeinschaft nimm uns auf, wir bitten Dich, nicht als Wäger des Verdienstes, sondern als Spender der Verzeihung. ⟦Jungit manus.⟧ Durch Christus, unsern Herrn."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "text",
+       "t": "Durch Ihn erschaffst Du, o Herr, all diese Gaben immerdar als gut, ⟦Signat ter super Hostiam, et Calicem simul, dicens:⟧ heiligst ✠ sie, belebst ✠ sie, seg ✠ nest sie und spendest sie uns."
+      },
+      {
+       "k": "rubric",
+       "t": "Er deckt den Kelch auf, kniet nieder, nimmt die Hostie zwischen Daumen und Zeigefinger der rechten Hand, hält mit der linken den Kelch und macht mit der Hostie dreimal das Kreuzzeichen von Rand zu Rand des Kelches mit den Worten:"
+      },
+      {
+       "k": "text",
+       "t": "Durch ✠ Ihn und mit ✠ Ihm und in ✠ Ihm ⟦Cum ipsa Hostia signat bis inter se et Calicem, dicens:⟧ ist Dir, Gott, dem allmächtigen Vater, in der Einheit des Heiligen ✠ Geistes"
+      },
+      {
+       "k": "rubric",
+       "t": "Er erhebt den Kelch mit der Hostie ein wenig und spricht:"
+      },
+      {
+       "k": "text",
+       "t": "alle Ehre und Verherrlichung."
+      },
+      {
+       "k": "rubric",
+       "t": "legt die Hostie nieder, bedeckt den Kelch mit der Palla, kniet nieder, erhebt sich und spricht vernehmlich oder singt:"
+      },
+      {
+       "k": "text",
+       "t": "Von Ewigkeit zu Ewigkeit."
+      },
+      {
+       "k": "response",
+       "t": "Amen."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Preparatio Communionis",
+   "blocks": [
+    {
+     "lines": [
+      {
+       "k": "text",
+       "t": "Lasset uns beten: Durch heilbringende Anordnung gemahnt und durch göttliche Belehrung angeleitet, wagen wir zu sprechen:"
+      },
+      {
+       "k": "text",
+       "t": "Vater unser, der Du bist im Himmel, geheiliget werde Dein Name. Zu uns komme Dein Reich. Dein Wille geschehe, wie im Himmel, also auch auf Erden. Unser tägliches Brot gib uns heute. Und vergib uns unsere Schuld, wie auch wir vergeben unseren Schuldigern. Und führe uns nicht in Versuchung."
+      },
+      {
+       "k": "response",
+       "t": "Sondern erlöse uns von dem Übel."
+      },
+      {
+       "k": "priest",
+       "t": "Amen."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Dann nimmt er mit der rechten Hand die Patene zwischen Zeige- und Mittelfinger, hält sie aufrecht über dem Altar und spricht leise:"
+      },
+      {
+       "k": "text",
+       "t": "Erlöse uns, Herr, wir bitten Dich, von allen Übeln, den vergangenen, gegenwärtigen und zukünftigen, und auf die Fürsprache der seligen, glorreichen, immerwährenden Jungfrau und Gottesgebärerin Maria, der hl. Apostel Petrus und Paulus sowie Andreas und aller Heiligen, ⟦Signat se cum Patena a fronte ad pectus,⟧ gib gnädig Frieden in unseren Tagen, ⟦Patenam osculatur,⟧ damit wir mit Hilfe Deiner Gnade allzeit von Sünden frei und vor jeder Verwirrung gesichert seien:"
+      },
+      {
+       "k": "rubric",
+       "t": "Er schiebt die Patene unter die Hostie, deckt den Kelch auf, kniet nieder, erhebt sich, nimmt die Hostie, hält sie mit beiden Händen über den Kelch und bricht sie in der Mitte mit den Worten:"
+      },
+      {
+       "k": "text",
+       "t": "Durch unsern Herrn Jesus Christus, Deinen Sohn."
+      },
+      {
+       "k": "rubric",
+       "t": "Und die Hälfte, die er in der rechten Hand hält, legt er auf die Patene. Dann bricht er von dem Teil, der in der linken geblieben war, ein Teilchen ab mit den Worten:"
+      },
+      {
+       "k": "text",
+       "t": "der mit Dir lebt und herrscht in der Einheit des Hl. Geistes, Gott"
+      },
+      {
+       "k": "rubric",
+       "t": "Die andere Hälfte, die er in der linken Hand hat, legt er zu der Hälfte auf der Patene, und das kleine Teilchen mit der rechten über dem Kelch haltend, den die linke am Knauf unter der Cuppa hält, spricht er vernehmlich oder singt:"
+      },
+      {
+       "k": "versicle",
+       "t": "Von Ewigkeit zu Ewigkeit."
+      },
+      {
+       "k": "response",
+       "t": "Amen."
+      },
+      {
+       "k": "rubric",
+       "t": "Mit dem Teilchen macht er dreimal das Kreuzzeichen über den Kelch mit den Worten:"
+      },
+      {
+       "k": "text",
+       "t": "Der Friede ✠ des Herrn sei ✠ allezeit mit ✠ euch."
+      },
+      {
+       "k": "response",
+       "t": "Und mit deinem Geiste."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Das Teilchen senkt er in den Kelch und spricht leise:"
+      },
+      {
+       "k": "text",
+       "t": "Diese Mischung und Weihung des Leibes und Blutes unseres Herrn Jesus Christus gereiche uns Empfangenden zum ewigen Leben. Amen."
+      },
+      {
+       "k": "rubric",
+       "t": "Er bedeckt den Kelch, kniet nieder, erhebt sich und spricht, zum Sakrament geneigt, mit gefalteten Händen und dreimal an die Brust schlagend, vernehmlich:"
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "when": "nD",
+     "lines": [
+      {
+       "k": "rubric",
+       "t": ""
+      },
+      {
+       "k": "text",
+       "t": "Lamm Gottes, Du nimmst hinweg die Sünden der Welt: erbarme Dich unser."
+      },
+      {
+       "k": "text",
+       "t": "Lamm Gottes, Du nimmst hinweg die Sünden der Welt: erbarme Dich unser."
+      },
+      {
+       "k": "text",
+       "t": "Lamm Gottes, Du nimmst hinweg die Sünden der Welt: gib uns den Frieden."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "when": "D",
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "In den Totenmessen wird nicht „erbarme Dich unser“ gesagt, sondern an seiner Stelle „gib ihnen die Ruhe“, und beim dritten Mal wird „ewige“ hinzugefügt."
+      },
+      {
+       "k": "text",
+       "t": "Lamm Gottes, Du nimmst hinweg die Sünden der Welt: gib ihnen die Ruhe."
+      },
+      {
+       "k": "text",
+       "t": "Lamm Gottes, Du nimmst hinweg die Sünden der Welt: gib ihnen die Ruhe."
+      },
+      {
+       "k": "text",
+       "t": "Lamm Gottes, Du nimmst hinweg die Sünden der Welt: gib ihnen die ewige Ruhe."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Dann spricht er, die gefalteten Hände auf dem Altar, geneigt und leise die folgenden Gebete:"
+      }
+     ],
+     "align": []
+    },
+    {
+     "when": "&CheckQuiDixisti",
+     "lines": [
+      {
+       "k": "text",
+       "t": "Herr Jesus Christus, der Du Deinen Aposteln gesagt hast: \"Den Frieden hinterlasse Ich euch, Meinen Frieden gebe Ich euch.\" Schau nicht auf meine Sünden, sondern auf den Glauben Deiner Kirche, und nach Deinem Willen verleihe ihr gnädig Frieden und Einheit, der Du lebst und herrschest, Gott von Ewigkeit zu Ewigkeit. Amen."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "when": "&CheckPax",
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Wenn der Friedenskuss zu geben ist, küsst er den Altar und spricht, indem er den Frieden gibt:"
+      },
+      {
+       "k": "text",
+       "t": "Friede sei mit dir."
+      },
+      {
+       "k": "response",
+       "t": "Und mit deinem Geiste."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "when": "D",
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "In den Totenmessen wird der Friede nicht gegeben und das Gebet „Herr Jesus Christus, der Du gesagt hast“ nicht gesprochen."
+      }
+     ],
+     "align": []
+    },
+    {
+     "lines": [
+      {
+       "k": "text",
+       "t": "Herr Jesus Christus, Sohn des lebendigen Gottes: dem Willen des Vaters gehorsam, hast Du unter Mitwirkung des Hl. Geistes durch Deinen Tod der Welt das Leben geschenkt: erlöse mich durch dieses Dein hochheiliges Fleisch und Blut von allen meinen Sünden und von jeglichem Übel. Gib, daß ich Deinen Geboten allzeit treu bleibe, und laß nicht zu, daß ich mich jemals von Dir trenne: der Du mit Gott dem Vater und dem Hl. Geiste lebst und herrschest, Gott von Ewigkeit zu Ewigkeit. Amen."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "text",
+       "t": "Der Genuß Deines Leibes, Herr Jesus Christus, den ich Unwürdiger zu empfangen wage, gereiche mir nicht zum Gerichte und zur Verdammnis, sondern durch Deine Güte zum Schutz für Leib und Seele und zu meiner Heilung: der Du lebst und herrschest mit Gott dem Vater in der Einheit des Hl. Geistes, Gott von Ewigkeit zu Ewigkeit. Amen."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Er kniet nieder, erhebt sich und spricht:"
+      },
+      {
+       "k": "text",
+       "t": "Ich will das Himmelsbrot nehmen und anrufen den Namen des Herrn."
+      },
+      {
+       "k": "rubric",
+       "t": "Dann nimmt er, ein wenig geneigt, beide Teile der Hostie zwischen Daumen und Zeigefinger der linken Hand, legt die Patene zwischen denselben Zeigefinger und den Mittelfinger darunter und spricht, dreimal mit der rechten an die Brust schlagend, mit ein wenig erhobener Stimme dreimal andächtig und demütig:"
+      },
+      {
+       "k": "versicle",
+       "t": "Herr, ich bin nicht würdig, ⟦Und still fährt er fort:⟧ daß Du eingehst unter mein Dach; aber sprich nur ein Wort, so wird meine Seele gesund."
+      },
+      {
+       "k": "versicle",
+       "t": "Herr, ich bin nicht würdig, ⟦Und still fährt er fort:⟧ daß Du eingehst unter mein Dach; aber sprich nur ein Wort, so wird meine Seele gesund."
+      },
+      {
+       "k": "versicle",
+       "t": "Herr, ich bin nicht würdig, ⟦Und still fährt er fort:⟧ daß Du eingehst unter mein Dach; aber sprich nur ein Wort, so wird meine Seele gesund."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Dann bezeichnet er sich mit der Rechten mit der Hostie über der Patene und spricht:"
+      },
+      {
+       "k": "text",
+       "t": "Der Leib unseres Herrn Jesu Christi bewahre meine Seele zum ewigen Leben. Amen."
+      },
+      {
+       "k": "rubric",
+       "t": "Und sich neigend, empfängt er ehrfürchtig beide Teile der Hostie; danach legt er die Patene auf das Korporale, richtet sich auf, faltet die Hände und verweilt eine Weile in der Betrachtung des Allerheiligsten Sakramentes."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Dann deckt er den Kelch auf, kniet nieder, sammelt die Teilchen, wenn welche da sind, wischt die Patene über dem Kelch ab und spricht währenddessen:"
+      },
+      {
+       "k": "text",
+       "t": "Was soll ich dem Herrn vergelten für alles, was er mir erwiesen hat? Den Kelch des Heiles will ich ergreifen und den Namen des Herrn anrufen. Lobpreisend will ich den Herrn anrufen, und vor meinen Feinden werde ich sicher sein."
+      },
+      {
+       "k": "rubric",
+       "t": "Er nimmt den Kelch mit der rechten Hand, bezeichnet sich mit ihm und spricht:"
+      },
+      {
+       "k": "text",
+       "t": "Das Blut unseres Herrn Jesu Christi bewahre meine Seele zum ewigen Leben. Amen."
+      },
+      {
+       "k": "rubric",
+       "t": "Und mit der linken die Patene unter den Kelch haltend, empfängt er ehrfürchtig das ganze Blut mit dem Teilchen. Danach reicht er, wenn welche zu kommunizieren sind, ihnen die Kommunion, bevor er sich purifiziert"
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Wenn in der Messe Gläubige kommunizieren, legt der Priester nach dem Empfang des Blutes, bevor er sich purifiziert, nach einer Kniebeuge die konsekrierten Partikeln in das Ziborium oder, wenn nur wenige kommunizieren, auf die Patene, falls sie nicht von Anfang an im Ziborium oder in einem anderen Kelch lagen. Unterdessen breitet der Ministrant vor ihnen ein weißes Tuch aus und spricht für sie das Schuldbekenntnis:"
+      },
+      {
+       "k": "server",
+       "t": "Ich bekenne Gott dem Allmächtigen, der seligen, allzeit reinen Jungfrau Maria, dem heiligen Erzengel Michael, dem heiligen Johannes dem Täufer, den heiligen Aposteln Petrus und Paulus, allen Heiligen, und dir, Vater, daß ich viel gesündigt habe in Gedanken, Worten und Werken: durch meine Schuld, durch meine Schuld, durch meine große Schuld. Darum bitte ich die selige Jungfrau Maria, den heiligen Erzengel Michael, den heiligen Johannes den Täufer, die heiligen Apostel Petrus und Paulus, alle Heiligen und dich, Vater, für mich zu beten bei Gott, unserm Herrn."
+      },
+      {
+       "k": "rubric",
+       "t": "Der Priester macht wiederum eine Kniebeuge, wendet sich mit gefalteten Händen auf der Evangelienseite zum Volk und spricht:"
+      },
+      {
+       "k": "priest",
+       "t": "Der allmächtige Gott erbarme sich euer. Er lasse euch die Sünden nach und führe euch zum ewigen Leben."
+      },
+      {
+       "k": "response",
+       "t": "Amen."
+      },
+      {
+       "k": "priest",
+       "t": "Nachlaß, ✠ Vergebung und Verzeihung eurer Sünden schenke euch der allmächtige und barmherzige Herr."
+      },
+      {
+       "k": "response",
+       "t": "Amen."
+      },
+      {
+       "k": "rubric",
+       "t": "und macht mit der rechten Hand das Kreuzzeichen über sie. Dann nimmt er nach einer Kniebeuge mit der linken Hand das Ziborium oder die Patene mit dem Sakrament, mit der rechten eine Partikel, die er zwischen Daumen und Zeigefinger ein wenig erhoben über das Ziborium oder die Patene hält, wendet sich in der Mitte des Altars zu den Kommunikanten und spricht:"
+      },
+      {
+       "k": "priest",
+       "t": "Seht das Lamm Gottes, seht, das hinwegnimmt die Sünden der Welt."
+      },
+      {
+       "k": "rubric",
+       "t": "Dann spricht er:"
+      },
+      {
+       "k": "priest",
+       "t": "Herr, ich bin nicht würdig, daß Du eingehst unter mein Dach; aber sprich nur ein Wort, so wird meine Seele gesund."
+      },
+      {
+       "k": "priest",
+       "t": "Herr, ich bin nicht würdig, daß Du eingehst unter mein Dach; aber sprich nur ein Wort, so wird meine Seele gesund."
+      },
+      {
+       "k": "priest",
+       "t": "Herr, ich bin nicht würdig, daß Du eingehst unter mein Dach; aber sprich nur ein Wort, so wird meine Seele gesund."
+      },
+      {
+       "k": "rubric",
+       "t": "Nachdem er diese Worte dreimal gesprochen hat, tritt er zu ihrer Rechten, das heißt zur Epistelseite, reicht jedem das Sakrament, macht damit das Kreuzzeichen über dem Ziborium oder der Patene und spricht zugleich:"
+      },
+      {
+       "k": "priest",
+       "t": "Der Leib unseres Herrn Jesus Christus bewahre deine Seele zum ewigen Leben. Amen."
+      },
+      {
+       "k": "rubric",
+       "t": "Wenn alle kommuniziert haben, kehrt er schweigend zum Altar zurück und gibt ihnen keinen Segen, da er ihn am Ende der Messe erteilen wird. Lagen die Partikeln auf dem Korporale, wischt er es mit der Patene ab und gibt etwaige Fragmente in den Kelch."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Dann spricht er:"
+      },
+      {
+       "k": "text",
+       "t": "Was wir mit dem Munde empfangen haben, Herr, das laß uns auch mit reinem Herzen aufnehmen, und aus dieser zeitlichen Gabe werde uns ewige Erquickung."
+      },
+      {
+       "k": "rubric",
+       "t": "Inzwischen reicht er den Kelch dem Ministranten, der ein wenig Wein eingießt, mit dem er sich purifiziert; dann fährt er fort:"
+      },
+      {
+       "k": "text",
+       "t": "Dein Leib, Herr, den ich empfangen, und das Blut, das ich getrunken habe, bleibe stets in meinem Herzen; laß keinen Sündenmakel in mir zurückbleiben, da mich dieses reine, heilige Sakrament gelabt hat:"
+      },
+      {
+       "k": "text",
+       "t": "der Du lebst und herrschest in alle Ewigkeit. Amen."
+      },
+      {
+       "k": "rubric",
+       "t": "Er wäscht und trocknet die Finger und nimmt die Ablution; er trocknet den Mund und den Kelch, bedeckt ihn, nachdem er das Korporale zusammengefaltet hat, und stellt ihn wie vorher auf den Altar; dann setzt er die Messe fort."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       2
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Communio",
+   "blocks": [
+    {
+     "lines": [
+      {
+       "k": "proper",
+       "t": "communio"
+      }
+     ],
+     "align": []
+    }
+   ]
+  },
+  {
+   "title": "Postcommunio",
+   "blocks": [
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Er küsst den Altar und spricht, zum Volk gewandt:"
+      },
+      {
+       "k": "priest",
+       "t": "Der Herr sei mit euch."
+      },
+      {
+       "k": "server",
+       "t": "Und mit deinem Geiste."
+      },
+      {
+       "k": "proper",
+       "t": "postcommunio"
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Conclusio",
+   "blocks": [
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Nach dem letzten Gebet"
+      },
+      {
+       "k": "priest",
+       "t": "Der Herr sei mit euch."
+      },
+      {
+       "k": "server",
+       "t": "Und mit deinem Geiste."
+      },
+      {
+       "k": "rubric",
+       "t": "spricht er, je nach der Art der Messe, entweder „Gehet hin, ihr seid entlassen“ oder „Lasset uns preisen den Herrn. Dank sei Gott.“"
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "when": "D",
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "In den Totenmessen spricht er: Sie mögen ruhen in Frieden. Amen."
+      }
+     ],
+     "align": []
+    },
+    {
+     "when": "nD",
+     "lines": [
+      {
+       "k": "versicle",
+       "t": "Gehet, die Messe ist vollendet."
+      },
+      {
+       "k": "response",
+       "t": "Dank sei Gott."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "when": "D",
+     "lines": [
+      {
+       "k": "versicle",
+       "t": "Sie mögen ruhen in Frieden."
+      },
+      {
+       "k": "response",
+       "t": "Amen."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "when": "&placeattibi",
+     "lines": [
+      {
+       "k": "text",
+       "t": "Heiliger, dreieiniger Gott, nimm die Huldigung Deines Dieners wohlgefällig an. Laß das Opfer, das ich Unwürdiger vor den Augen Deiner Majestät dargebracht habe, Dir wohlgefällig sein, und gib, daß es mir und allen, für die ich es dargebracht habe, durch Dein Erbarmen zur Versöhnung gereiche. Durch Christus, unsern Herrn. Amen."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "when": "&CheckBlessing",
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Dann küsst er den Altar, erhebt die Augen, breitet die Hände aus, erhebt und faltet sie, neigt das Haupt zum Kreuz und spricht:"
+      },
+      {
+       "k": "text",
+       "t": "Es segne euch der allmächtige Gott,"
+      },
+      {
+       "k": "rubric",
+       "t": "und zum Volk gewandt, segnet er nur einmal, auch im Hochamt; im Pontifikalamt wird dreimal gesegnet, wie es im Pontifikale steht. Dann fährt er fort:"
+      },
+      {
+       "k": "text",
+       "t": "der Vater, und der Sohn, ✠ und der Heilige Geist."
+      },
+      {
+       "k": "response",
+       "t": "Amen."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "when": "D",
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "In den Totenmessen wird der Segen nicht gegeben, sondern nach „Sie mögen ruhen in Frieden“ spricht er das „Lass Dir wohlgefallen, heilige Dreifaltigkeit“; dann küsst er den Altar und liest das Evangelium des heiligen Johannes."
+      }
+     ],
+     "align": []
+    },
+    {
+     "when": "&CheckUltimaEv",
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Dann spricht der Priester auf der Evangelienseite mit gefalteten Händen:"
+      },
+      {
+       "k": "priest",
+       "t": "Der Herr sei mit euch."
+      },
+      {
+       "k": "server",
+       "t": "Und mit deinem Geiste,"
+      },
+      {
+       "k": "rubric",
+       "t": "Und er bezeichnet mit dem Kreuzzeichen zuerst den Altar oder das Buch, dann sich auf Stirn, Mund und Brust und spricht:"
+      },
+      {
+       "k": "text",
+       "t": "Anfang ✠ des heiligen Evangeliums nach Johannes."
+      },
+      {
+       "k": "rubric",
+       "t": "Johannes 1, 1-14"
+      },
+      {
+       "k": "text",
+       "t": "Im Anfange war das Wort, und das Wort war bei Gott, und Gott war das Wort. Dieses war im Anfange bei Gott. Alles ist durch dasselbe gemacht, und ohne es ist nichts gemacht, was gemacht ist. In ihm war das Leben, und das Leben war das Licht der Menschen. Und das Licht leuchtet in der Finsternis; aber die Finsternis hat es nicht begriffen. Es war ein Mensch von Gott gesandt, der Johannes hieß. Dieser kam zum Zeugnisse, damit er Zeugnis von dem Lichte gäbe, auf daß alle durch ihn glaubten. Er war nicht das Licht, sondern er sollte Zeugnis von dem Lichte geben. Es war das wahre Licht, welches jeden Menschen erleuchtet, der in diese Welt kommt. Er war in der Welt, und die Welt ist durch ihn gemacht worden; aber die Welt hat ihn nicht erkannt. Er kam in sein Eigenthum, und die Seinigen nahmen ihn nicht auf. Allen aber, die ihn aufnahmen, gab er Macht, Kinder Gottes zu werden, denen, die an seinen Namen glauben, welche nicht aus dem Geblüte, nicht aus dem Willen des Fleisches, noch aus dem Willen des Mannes, sondern aus Gott geboren sind. UND DAS WORT IST FLEISCH GEWORDEN und hat unter uns gewohnt, und wir haben seine Herrlichkeit gesehen, die Herrlichkeit als des Eingeborenen vom Vater, voll der Gnade und Wahrheit."
+      },
+      {
+       "k": "rubric",
+       "t": "Nach dem Evangelium des heiligen Johannes spricht er, vom Altar weggehend, zur Danksagung die Antiphon „Der drei Jünglinge“ mit dem Übrigen, wie es am Anfang des Messbuchs steht."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       3,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Oratio Leonis XIII",
+   "when": "R",
+   "blocks": [
+    {
+     "when": "R",
+     "lines": [
+      {
+       "k": "priest",
+       "t": "Gegrüßet seist du, Maria, voll der Gnade; der Herr ist mit dir; du bist gebenedeit unter den Weibern, und gebenedeit ist die Frucht deines Leibes, Jesus."
+      },
+      {
+       "k": "all",
+       "t": "Heilige Maria, Mutter Gottes, bitte für uns Sünder jetzt und in der Stunde unsres Todes. Amen."
+      },
+      {
+       "k": "priest",
+       "t": "Gegrüßet seist du, Maria, voll der Gnade; der Herr ist mit dir; du bist gebenedeit unter den Weibern, und gebenedeit ist die Frucht deines Leibes, Jesus."
+      },
+      {
+       "k": "all",
+       "t": "Heilige Maria, Mutter Gottes, bitte für uns Sünder jetzt und in der Stunde unsres Todes. Amen."
+      },
+      {
+       "k": "priest",
+       "t": "Gegrüßet seist du, Maria, voll der Gnade; der Herr ist mit dir; du bist gebenedeit unter den Weibern, und gebenedeit ist die Frucht deines Leibes, Jesus."
+      },
+      {
+       "k": "all",
+       "t": "Heilige Maria, Mutter Gottes, bitte für uns Sünder jetzt und in der Stunde unsres Todes. Amen."
+      },
+      {
+       "k": "separator",
+       "t": ""
+      },
+      {
+       "k": "all",
+       "t": "Gegrüßet seist du, Königin, Mutter der Barmherzigkeit; unser Leben, unsre Süßigkeit und unsre Hoffnung, sei gegrüßt. Zu dir rufen wir elende Kinder Evas. Zu dir seufzen wir trauernd und weinend in diesem Tale der Tränen. Wohlan denn, unsre Fürsprecherin! Wende deine barmherzigen Augen zu uns, und nach diesem Elend zeige uns Jesus, die gebenedeite Frucht deines Leibes. O gütige, o milde, o süße Jungfrau Maria."
+      },
+      {
+       "k": "priest",
+       "t": "Bitte für uns, o heilige Gottesgebärerin."
+      },
+      {
+       "k": "all",
+       "t": "Auf daß wir würdig werden der Verheißungen Christi."
+      },
+      {
+       "k": "separator",
+       "t": ""
+      },
+      {
+       "k": "priest",
+       "t": "Lasset uns beten: Gott, unsre Zuflucht und Stärke, sieh gnädig an das Flehen Deines Volkes, und erhöre in Deiner Barmherzigkeit und Güte, auf die Fürbitte der glorreichen und unbefleckten Jungfrau und Gottesmutter Maria, ihres Bräutigams, des hl. Joseph, Deiner hll. Apostel Petrus und Paulus und aller Heiligen, die Gebete, die wir für die Bekehrung der Sünder, für die Freiheit und Erhöhung unsrer heiligen Mutter, der Kirche, flehentlich verrichten. Durch Christus, unsern Herrn. Amen."
+      },
+      {
+       "k": "all",
+       "t": "Amen."
+      },
+      {
+       "k": "separator",
+       "t": ""
+      },
+      {
+       "k": "all",
+       "t": "Heiliger Erzengel Michael, verteidige uns im Kampfe; gegen die Bosheit und die Nachstellungen des Teufels sei unser Schutz. \"Gott gebiete ihm\", so bitten wir flehentlich; du aber, Fürst der himmlischen Heerscharen, stoße den Satan und die andern bösen Geister, die in der Welt umhergehen, um die Seelen zu verderben, durch die Kraft Gottes in die Hölle. Amen."
+      },
+      {
+       "k": "separator",
+       "t": ""
+      },
+      {
+       "k": "priest",
+       "t": "Heiligstes Herz Jesu."
+      },
+      {
+       "k": "all",
+       "t": "Erbarme Dich unser."
+      },
+      {
+       "k": "priest",
+       "t": "Heiligstes Herz Jesu."
+      },
+      {
+       "k": "all",
+       "t": "Erbarme Dich unser."
+      },
+      {
+       "k": "priest",
+       "t": "Heiligstes Herz Jesu."
+      },
+      {
+       "k": "all",
+       "t": "Erbarme Dich unser."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

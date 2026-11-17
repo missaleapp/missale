@@ -1,0 +1,77 @@
+{
+ "Tempora/Quad6-4m1 [Introitus]": {
+  "status": "not the Vulgate",
+  "agreedLines": [
+   "Thou shalt make an oil of unction, and thou shalt say to the children of Israel: This oil of unction shall be holy unto Me throughout your generations.",
+   "The mercies of the Lord I will sing for ever: unto generation and generation I will show forth Thy truth with my mouth. Thou shalt make."
+  ],
+  "bible": [
+   "And thou shalt make the holy oil of unction, an ointment compounded after the art of the perfumer, And thou shalt say to the children of Israel: This oil of unction shall be holy unto me throughout your generations.",
+   "The mercies of the Lord I will sing for ever. I will shew forth thy truth with my mouth to generation and generation.",
+   ""
+  ]
+ },
+ "Tempora/Quad6-4rm1 [Introitus]": {
+  "status": "not the Vulgate",
+  "agreedLines": [
+   "Thou shalt make an oil of unction, and thou shalt say to the children of Israel: This oil of unction shall be holy unto Me throughout your generations.",
+   "The mercies of the Lord I will sing for ever: unto generation and generation I will show forth Thy truth with my mouth. Thou shalt make."
+  ],
+  "bible": [
+   "And thou shalt make the holy oil of unction, an ointment compounded after the art of the perfumer, And thou shalt say to the children of Israel: This oil of unction shall be holy unto me throughout your generations.",
+   "The mercies of the Lord I will sing for ever. I will shew forth thy truth with my mouth to generation and generation.",
+   ""
+  ]
+ },
+ "Tempora/Quad6-4m1 [Communio]": {
+  "status": "agrees",
+  "agreedLines": [
+   "The Apostles preached that men should do penance, and they anointed with oil many that were sick, and healed them."
+  ],
+  "bible": [
+   "And going forth they preached that men should do penance: And they cast out many devils, and anointed with oil many that were sick, and healed them."
+  ]
+ },
+ "Tempora/Quad6-4rm1 [Communio]": {
+  "status": "agrees",
+  "agreedLines": [
+   "The Apostles preached that men should do penance, and they anointed with oil many that were sick, and healed them."
+  ],
+  "bible": [
+   "And going forth they preached that men should do penance: And they cast out many devils, and anointed with oil many that were sick, and healed them."
+  ]
+ },
+ "Tempora/Quad6-4m1 [Graduale]": {
+  "status": "agrees",
+  "agreedLines": [
+   "In God hath my heart confided, and I have been helped; and my flesh hath flourished again; and with my will I will give praise to Him.",
+   "The Lord is the strength of His people, and the protector of the salvation of His anointed."
+  ],
+  "bible": [
+   "The Lord is my helper and my protector: in him hath my heart confided, and I have been helped. And my flesh hath flourished again, and with my will I will give praise to him.",
+   "The Lord is the strength of his people, and the protector of the salvation of his anointed."
+  ]
+ },
+ "Tempora/Quad6-4rm1 [Graduale]": {
+  "status": "agrees",
+  "agreedLines": [
+   "In God hath my heart confided, and I have been helped; and my flesh hath flourished again; and with my will I will give praise to Him.",
+   "The Lord is the strength of His people, and the protector of the salvation of His anointed."
+  ],
+  "bible": [
+   "The Lord is my helper and my protector: in him hath my heart confided, and I have been helped. And my flesh hath flourished again, and with my will I will give praise to him.",
+   "The Lord is the strength of his people, and the protector of the salvation of his anointed."
+  ]
+ },
+ "Sancti/07-04oct [Graduale]": {
+  "status": "agrees",
+  "agreedLines": [
+   "Thou shalt make them princes over all the earth: they shall remember Thy name, O Lord. V. Instead of thy fathers, sons are born to thee: therefore shall people praise Thee. Alleluia, alleluia.",
+   "I have prayed for thee, Peter, that thy faith fail not: and thou, being once converted, confirm thy brethren. Alleluia."
+  ],
+  "bible": [
+   "Instead of thy fathers, sons are born to thee: thou shalt make them princes over all the earth. They shall remember thy name throughout all generations. Therefore shall people praise thee for ever; yea, for ever and ever.",
+   "But I have prayed for thee, that thy faith fail not: and thou, being once converted, confirm thy brethren."
+  ]
+ }
+}

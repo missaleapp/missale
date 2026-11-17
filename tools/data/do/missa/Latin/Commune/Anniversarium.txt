@@ -1,0 +1,71 @@
+[Officium]
+Missa in anniversario defunctorum
+
+[Rule]
+no Gloria
+no Credo
+Prefatio=Defunctorum
+Sequentia
+
+[Oratio]
+Deus, indulgentiárum Dómine: da ánimæ fámuli tui N. (fámulæ tuæ N.), cujus anniversárium depositiónis diem commemorámus, refrigérii sedem, quiétis beatitúdinem et lúminis claritátem.
+$Per Dominum
+
+[Oratio1]
+Deus, indulgentiárum Dómine: da animábus famulórum famularúmque tuárum, quorum anniversárium depositiónis diem commemorámus, refrigérii sedem, quiétis beatitúdinem et lúminis claritátem.
+$Per Dominum
+
+[Secreta]
+Propitiáre, Dómine, supplicatiónibus nostris, pro ánima fámuli tui N. (fámulæ tuæ N.), cujus hódie ánnua dies ágitur: pro qua tibi offérimus sacrifícium laudis; ut eam Sanctórum tuórum consórtio sociáre dignéris.
+$Per Dominum
+
+[Secreta1]
+Propitiáre, Dómine, supplicatiónibus nostris, pro animábus famulórum famularúmque tuárum, quorum hódie ánnua dies ágitur: pro quibus tibi offérimus sacrifícium laudis; ut eas Sanctórum tuórum consórtio sociáre dignéris.
+$Per Dominum
+
+[Postcommunio]
+Præsta, quǽsumus, Dómine: ut ánima fámuli tui N. (fámulæ tuæ N.), cujus anniversárium depositiónis diem commemorámus; his purgáta sacrifíciis, indulgéntiam páriter et réquiem cápiat sempitérnam.
+$Per Dominum
+
+[Postcommunio1]
+Præsta, quǽsumus, Dómine: ut ánimæ famulórum famularúmque tuárum, quorum anniversárium depositiónis diem commemorámus; his purgátæ sacrifíciis, indulgéntiam páriter et réquiem cápiant sempitérnam.
+$Per Dominum
+
+[Post Missam]
+!!Ordo absolutionis in exsequiis absente defuncti corpore
+! Hic ritus servatur, quando exsequiæ fiunt absente defuncti corpore, sive in die tertio, septimo, trigesimo et anniversario ab obitu vel depositione defuncti, sive in alio die.
+! Si absolutio immediate Missam defunctorum sequitur, in ea ultimum Evangelium omittitur. Post Missam, celebrans deponit planetam seu casulam et manipulum, in plano ad latus Epistolæ, accipit pluviale nigri coloris, et, præcedentibus duobus acolythis, uno cum navicula incensi et thuribulo, altero cum vasculo aquæ benedictæ et aspersorio, post eos subdiacono cum cruce, et duobus ceroferariis cum luminaribus accensis, et clero, accedit cum diacono a sinistris ad locum tumuli. Subdiaconus cum cruce sistit se ad pedes tumuli seu lecticæ mortuorum contra altare, medius inter dictos acolythos tenentes luminaria; celebrans vero ex alia parte in capite loci inter altare et tumulum, aliquantulum versus latus Epistolæ, ita ut crucem subdiaconi respiciat; a sinistris ejus diaconus, et prope eum alii duo acolythi deferentes thuribulum et vas aquæ benedictæ. Tunc, omissa oratione Non intres, a clero circumstante cantatur responsorium Libera me, Domine. Interim ministratur incensum, benedicitur, et imponitur in thuribulo.
+v. Líbera me, Dómine, de morte ætérna, in die illa treménda: Quando cæli movéndi sunt et terra: Dum véneris judicáre sǽculum per ignem.
+V. Tremens factus sum ego, et tímeo, dum discússio vénerit, atque ventúra ira.
+R. Quando cæli movéndi sunt et terra.
+V. Dies illa, dies iræ, calamitátis et misériæ, dies magna et amára valde.
+R. Dum véneris judicáre sǽculum per ignem.
+V. Réquiem ætérnam dona eis, Dómine: et lux perpétua lúceat eis.
+! Repetitur Líbera me, Dómine, usque ad Tremens.
+! Postea dicitur:
+v. Kýrie, eléison. Christe, eléison. Kýrie, eléison.
+! Mox sacerdos dicit Pater noster, quod dum secreto continuatur, accipit aspersorium, et circuit tumulum aspergens, atque incensans eodem modo, ut supra dictum est. Postea dicit:
+V. Et ne nos indúcas in tentatiónem.
+R. Sed líbera nos a malo.
+V. A porta ínferi.
+R. Erue, Dómine, ánimam ejus (ánimas eórum vel eárum).
+V. Requiéscat (Requiéscant) in pace.
+R. Amen.
+V. Dómine, exáudi oratiónem meam.
+R. Et clamor meus ad te véniat.
+V. Dóminus vobíscum.
+R. Et cum spíritu tuo.
+v. Orémus.
+v. Absólve, quǽsumus, Dómine, ánimam fámuli tui N. (fámulæ tuæ N., vel ánimas famulórum tuórum N. et N., vel ánimas famulárum tuárum N. et N., vel ánimas famulórum famularúmque tuárum) ab omni vínculo delictórum: ut, in resurrectiónis glória, inter Sanctos et eléctos tuos resuscitátus (resuscitáta) respíret (resuscitáti vel resuscitátæ respírent). Per Christum Dóminum nostrum.
+R. Amen.
+! Si defunctus fuerit Sacerdos vel Episcopus, in oratione exprimitur nomen dignitatis. Loco præcedentis orationis, celebrans dicere potest orationem, quæ dicta est in Missa, vel aliam convenientem ex orationibus diversis pro defunctis, adhibita tamen conclusione brevi.
+! Deinde celebrans, faciens crucem manu dextera super tumulum, dicit:
+V. Réquiem ætérnam dona ei (eis), Dómine.
+R. Et lux perpétua lúceat ei (eis).
+! Et, dicto per cantores:
+V. Requiéscat (Requiéscant) in pace.
+R. Amen.
+! Celebrans dicit recto tono:
+V. Anima ejus (Animæ eórum vel eárum) et ánimæ ómnium fidélium defunctórum per misericórdiam Dei requiéscant in pace.
+R. Amen.
+! Versus supradictus omittitur, si absolutio pro omnibus fidelibus defunctis facta fuerit.

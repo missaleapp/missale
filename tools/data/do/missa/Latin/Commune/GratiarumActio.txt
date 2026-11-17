@@ -1,0 +1,14 @@
+[Officium]
+Pro gratiarum actione
+
+[Oratio]
+Deus, cujus misericórdiæ non est númerus, et bonitátis infinítus est thesáurus: piíssimæ majestáti tuæ pro collátis donis grátias ágimus, tuam semper cleméntiam exorántes; ut, qui peténtibus postuláta concédis, eósdem non déserens, ad prǽmia futúra dispónas.
+$Per Dominum
+
+[Secreta]
+Odórem, Dómine, sacrifícii hujus cum gratiárum actiónibus súscipe, et præsta: ut, quos exaudíre et incólumes serváre dignátus es, ab omni in pósterum adversitáte custódias; et in tuo servítio et amóre concréscant.
+$Per Dominum
+
+[Postcommunio]
+Deus, qui néminem, in te sperántem, nímium afflígi permíttis, sed pium précibus præstas audítum: pro postulatiónibus nostris votísque suscéptis grátias ágimus, te piíssime deprecántes; ut per hæc, quæ súmpsimus, a cunctis éripi mereámur advérsis.
+$Per Dominum

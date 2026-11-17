@@ -1,0 +1,1667 @@
+{
+  "_about": "Translations for this missal, made from the Latin for the texts neither Divinum Officium nor the public-domain missals have in English. Each: 'file [section]' -> the Latin block's lines in order, rubrics included, without the conclusion. In the English of DO's Prefaces ('It is truly meet and just'). To be reviewed.",
+
+  "Commune/C9 [Oratio1]": [
+    "O God, who didst raise Thy servants among the apostolic priesthood to the dignity of bishop or of priest: grant, we beseech Thee, that they may also be joined for ever to their fellowship."
+  ],
+  "Commune/C9 [Oratio2]": [
+    "O God, the giver of pardon and lover of man's salvation, we beseech Thy clemency, that, blessed Mary ever Virgin and all Thy Saints interceding, Thou wouldst grant to the brethren of our congregation, our kinsfolk and benefactors, who have passed out of this world, to come to the fellowship of everlasting bliss."
+  ],
+
+  "Commune/C8 [Postcommunio]": [
+    "O God, who of living and chosen stones preparest an everlasting dwelling for Thy Majesty: help Thy suppliant people; that what profiteth Thy Church in material space may be enlarged by spiritual increase."
+  ],
+
+  "Ordo/Prefationes [Chrismatis]": [
+    "Of the Chrism",
+    "It is truly meet and just, right and profitable unto salvation, humbly to entreat Thy clemency, that Thou wouldst confirm this creature of chrism as a sacrament of perfect salvation and life for them that are to be renewed in the baptism of the spiritual laver; that, the sanctification of the anointing being poured in, and the corruption of their first birth swallowed up, the holy temple of each one may give forth the fragrance of innocence of a life pleasing unto Thee; that, according to the sacrament of Thine ordinance, being filled with kingly, priestly and prophetic honor, they may be clothed with the garment of an incorruptible gift: through Christ our Lord. Through whom the Angels praise Thy Majesty, the Dominions adore it, the Powers are in awe. The heavens and the hosts of heaven, together with the blessed Seraphim, joyfully do magnify it. With whom we pray Thee command that our voices also be admitted, while we say with lowly praise:"
+  ],
+
+  "_chrism": "The Chrism Mass of Holy Thursday.",
+  "Tempora/Quad6-4rm1 [Introitus]": [
+    "Ex 30:25, 31",
+    "Thou shalt make an oil of unction, and thou shalt say to the children of Israel: This oil of unction shall be holy unto Me throughout your generations.",
+    "Ps 88:2",
+    "The mercies of the Lord I will sing for ever: unto generation and generation I will show forth Thy truth with my mouth. Thou shalt make.",
+    "Thou shalt make an oil of unction, and thou shalt say to the children of Israel: This oil of unction shall be holy unto Me throughout your generations."
+  ],
+  "Tempora/Quad6-4rm1 [Oratio]": [
+    "O Lord God, who in the regeneration of Thy peoples dost use the ministry of priests: grant us to persevere in Thy service according to Thy will; that in our days, by the gift of Thy grace, the people dedicated to Thee may increase both in merit and in number."
+  ],
+  "Tempora/Quad6-4rm1 [Secreta]": [
+    "May the power of this sacrifice, O Lord, we beseech Thee, mercifully cleanse away our old nature, and increase in us newness of life and salvation."
+  ],
+  "Tempora/Quad6-4rm1 [Communio]": [
+    "Mark 6:12-13",
+    "The Apostles preached that men should do penance, and they anointed with oil many that were sick, and healed them."
+  ],
+  "Tempora/Quad6-4rm1 [Graduale]": [
+    "Ps 27:7-8",
+    "In God hath my heart confided, and I have been helped; and my flesh hath flourished again; and with my will I will give praise to Him.",
+    "The Lord is the strength of His people, and the protector of the salvation of His anointed."
+  ],
+  "Sancti/07-04oct [Graduale]": [
+    "Ps 44:17; 44:18",
+    "Thou shalt make them princes over all the earth: they shall remember Thy name, O Lord. V. Instead of thy fathers, sons are born to thee: therefore shall people praise Thee. Alleluia, alleluia.",
+    "Luke 22:32.",
+    "I have prayed for thee, Peter, that thy faith fail not: and thou, being once converted, confirm thy brethren. Alleluia."
+  ],
+  "Tempora/Quad6-4rm1 [Postcommunio]": [
+    "Grant, we beseech Thee, O Lord: that as we pass from the old things to the new, so, the old man being put off, we may be renewed in sanctified minds."
+  ],
+
+  "Commune/Sponsis [Oratio]": [
+    "Graciously hear us, almighty and merciful God: that what is performed by our ministry may be more abundantly fulfilled by Thy blessing."
+  ],
+  "Commune/Sponsis [Graduale]": [
+    "Ps 127:3",
+    "Thy wife shall be as a fruitful vine on the sides of thy house.",
+    "Thy children as olive plants round about thy table. Alleluia, alleluia.",
+    "Ps 19:3",
+    "May the Lord send you help from the sanctuary: and defend you out of Sion. Alleluia."
+  ],
+  "Commune/Sponsis [Tractus]": [
+    "Ps 127:3",
+    "Thy wife shall be as a fruitful vine on the sides of thy house.",
+    "Thy children as olive plants round about thy table.",
+    "Tract",
+    "Ps 127:4-6",
+    "Behold, thus shall every man be blessed that feareth the Lord.",
+    "May the Lord bless thee out of Sion: and mayest thou see the good things of Jerusalem all the days of thy life.",
+    "And mayest thou see thy children's children: peace upon Israel."
+  ],
+  "Commune/Sponsis [Secreta]": [
+    "Receive, we beseech Thee, O Lord, the gift we offer for the sacred law of marriage: and be Thou the disposer of the work whereof Thou art the bestower."
+  ],
+  "Commune/Sponsis [BenedictioNuptialis]": [
+    "After the Pater noster, before saying Libera nos, quaesumus, Domine, the priest, standing at the Epistle side and turned towards the bride and bridegroom kneeling before the altar, says over them the following prayers:",
+    "Be favourable, O Lord, to our supplications, and graciously assist Thine own institutions, by which Thou hast ordained the propagation of mankind: that what is joined together by Thy authority may be preserved by Thy help."
+  ],
+  "Commune/Sponsis [BenedictioNuptialis1]": [
+    "O God, who by Thy mighty power didst make all things out of nothing; who, having set in order the beginnings of the universe, didst give to man, made to the image of God, the inseparable help of woman, giving to the woman's body its beginning from the flesh of man, and teaching that what it had pleased Thee to make from one may never lawfully be put asunder: O God, who hast consecrated the union of marriage by so excellent a mystery that in the covenant of marriage Thou didst foreshadow the sacrament of Christ and His Church: O God, by whom woman is joined to man, and the fellowship ordained from the beginning is endowed with that blessing which alone was taken away neither by the punishment of original sin nor by the sentence of the flood: look graciously upon this Thy handmaid, who, about to be joined in wedlock, seeks to be fortified by Thy protection. May the yoke of love and peace be upon her: may she marry in Christ faithful and chaste, and remain an imitator of holy women: may she be dear to her husband, like Rachel; wise, like Rebecca; long-lived and faithful, like Sara. May the author of sin work none of his deeds in her: may she abide bound to the faith and the commandments: united to one husband, may she flee all unlawful companionship: may she fortify her weakness by the strength of discipline: may she be grave in modesty, venerable in chastity, learned in heavenly doctrine: may she be fruitful in offspring, approved and innocent: and may she attain to the rest of the blessed and to the kingdom of heaven: and may they both see their children's children unto the third and fourth generation, and reach the old age they desire."
+  ],
+  "Commune/Sponsis [BenedictioNuptialis2]": [
+    "After the Ite, missa est, before blessing the people, the priest, turned towards the bride and bridegroom, says:",
+    "May the God of Abraham, the God of Isaac and the God of Jacob be with you: and may He fulfil His blessing in you: that you may see your children's children unto the third and fourth generation, and afterwards have life everlasting without end: by the help of our Lord Jesus Christ, who with the Father and the Holy Ghost liveth and reigneth God, world without end.",
+    "Amen.",
+    "The priest admonishes them in grave words to remain in the fear of God and to love one another, to keep mutual faith and conjugal chastity, and to bring up their children diligently in the Catholic religion. Then he sprinkles them with holy water and, having said Placeat tibi, sancta Trinitas, gives the blessing and reads, as usual, the beginning of the Gospel according to St John."
+  ],
+  "Commune/Obitus [Oratio1]": [
+    "We beseech Thee, O Lord, vouchsafe to grant to the soul of Thy servant N. (Thy handmaid N.), the third (or seventh, or thirtieth) day of whose burial we commemorate, the fellowship of Thy Saints and elect: and pour upon it the unfailing dew of Thy mercy."
+  ],
+  "Commune/Obitus [Lectio]": [
+    "Lesson from the letter of St. Paul the Apostle to the Thessalonians",
+    "1 Thess 4:13-18",
+    "Brethren: We will not have you ignorant concerning them that are asleep, that you be not sorrowful, even as others who have no hope. For if we believe that Jesus died, and rose again; even so them who have slept through Jesus, will God bring with him. For this we say unto you in the word of the Lord, that we who are alive, who remain unto the coming of the Lord, shall not prevent them who have slept. For the Lord himself shall come down from heaven with commandment, and with the voice of an archangel, and with the trumpet of God: and the dead who are in Christ, shall rise first. Then we who are alive, who are left, shall be taken up together with them in the clouds to meet Christ, into the air, and so shall we be always with the Lord. Wherefore, comfort ye one another with these words."
+  ],
+  "Commune/Obitus [Secreta1]": [
+    "Look graciously, we beseech Thee, O Lord, upon the gifts we offer Thee for the soul of Thy servant N. (Thy handmaid N.): that, cleansed by heavenly remedies, it may rest in Thy loving kindness."
+  ],
+  "Commune/Obitus [Postcommunio1]": [
+    "Receive, O Lord, our prayers for the soul of Thy servant N. (Thy handmaid N.): that if any stains of earthly defilement have clung to it, they may be blotted out by the mercy of Thy forgiveness."
+  ],
+  "Commune/Anniversarium [Oratio]": [
+    "O God, the Lord of pardon, grant to the soul of Thy servant N. (Thy handmaid N.), the anniversary of whose burial we commemorate, a place of refreshment, the happiness of rest, and the brightness of light."
+  ],
+  "Commune/Anniversarium [Oratio1]": [
+    "O God, the Lord of pardon, grant to the souls of Thy servants and handmaids, the anniversary of whose burial we commemorate, a place of refreshment, the happiness of rest, and the brightness of light."
+  ],
+  "Commune/Anniversarium [Secreta]": [
+    "Be favourable, O Lord, to our supplications for the soul of Thy servant N. (Thy handmaid N.), whose anniversary is kept this day, and for whom we offer Thee the sacrifice of praise: that Thou wouldst vouchsafe to join it to the fellowship of Thy Saints."
+  ],
+  "Commune/Anniversarium [Secreta1]": [
+    "Be favourable, O Lord, to our supplications for the souls of Thy servants and handmaids, whose anniversary is kept this day, and for whom we offer Thee the sacrifice of praise: that Thou wouldst vouchsafe to join them to the fellowship of Thy Saints."
+  ],
+  "Commune/Anniversarium [Postcommunio]": [
+    "Grant, we beseech Thee, O Lord, that the soul of Thy servant N. (Thy handmaid N.), the anniversary of whose burial we commemorate, being cleansed by this sacrifice, may obtain both pardon and everlasting rest."
+  ],
+  "Commune/Anniversarium [Postcommunio1]": [
+    "Grant, we beseech Thee, O Lord, that the souls of Thy servants and handmaids, the anniversary of whose burial we commemorate, being cleansed by this sacrifice, may obtain both pardon and everlasting rest."
+  ],
+
+  "_votive": "The votive Masses of the days of the week (Missal of 1962, Missae votivae I), this missal's own files: what neither DO nor Lasance gives. A Tract repeats the Gradual as the same Mass's Gradual words it.",
+  "Commune/Trinitas [Tractus]": [
+    "Dan 3:55-56",
+    "Blessed are You, O Lord, Who look into the depths from Your throne upon the Cherubim.",
+    "Blessed are You, O Lord, in the firmament of heaven, and worthy of praise for ever.",
+    "Tract",
+    "We confess with all our heart, we praise and we bless You, God the Father unbegotten, You the only-begotten Son, You the Holy Spirit the Paraclete, holy and undivided Trinity.",
+    "For You are great, and do wonderful things: You alone are God.",
+    "To You be praise, to You glory, to You thanksgiving for ever and ever, O blessed Trinity."
+  ],
+  "Commune/Angeli [Graduale]": [
+    "Ps 148:1-2",
+    "Praise the Lord from the heavens: praise Him in the high places.",
+    "Praise Him, all His Angels: praise Him, all His hosts. Alleluia, alleluia.",
+    "Ps 137:1-2",
+    "I will sing praise to You in the sight of the Angels: I will worship towards Your holy temple, and I will give glory to Your name. Alleluia."
+  ],
+  "Commune/Angeli [Tractus]": [
+    "Ps 148:1-2",
+    "Praise the Lord from the heavens: praise Him in the high places.",
+    "Praise Him, all His Angels: praise Him, all His hosts.",
+    "Tract",
+    "Ps 102:20",
+    "Bless the Lord, all you His Angels: you mighty in strength who do his bidding.",
+    "Ps 102:21-22",
+    "Bless the Lord, all you His hosts: you ministers, who do His will.",
+    "Bless the Lord, all His works, everywhere in His domain. Bless the Lord, O my soul!"
+  ],
+  "Commune/Angeli [Postcommunio]": [
+    "Filled with heavenly blessing, O Lord, we humbly implore Thee: that what we celebrate in our frail service, we may feel to profit us by the help of the holy Angels and Archangels."
+  ],
+  "Commune/PetrusPaulus [Tractus]": [
+    "Ps 44:17-18",
+    "You shall make them princes through all the land; they shall remember Your name, O Lord.",
+    "In place of your fathers sons have been born to you: therefore shall the peoples praise you.",
+    "Tract",
+    "Ps 125:5-6",
+    "Those that sow in tears shall reap rejoicing.",
+    "Although they go forth weeping, carrying, the seed to be sown.",
+    "They shall come back rejoicing, carrying their sheaves."
+  ],
+  "Commune/Apostoli [Oratio]": [
+    "O God, who hast granted us to come through Thy blessed Apostles to the knowledge of Thy name: grant us to celebrate their everlasting glory by advancing in virtue, and to advance by celebrating it."
+  ],
+  "Commune/Apostoli [Oratio1]": [
+    "We humbly entreat Thy majesty, O Lord: that, as blessed N. Thy Apostle was a preacher and ruler of Thy Church, so he may be with Thee a perpetual intercessor for us."
+  ],
+  "Commune/Apostoli [Tractus]": [
+    "Ps 44:17-18",
+    "You shall make them princes through all the land; they shall remember Your name, O Lord.",
+    "In place of your fathers sons have been born to you: therefore shall the peoples praise you.",
+    "Tract",
+    "Ps 125:5-6",
+    "Those that sow in tears shall reap rejoicing.",
+    "Although they go forth weeping, carrying, the seed to be sown.",
+    "They shall come back rejoicing, carrying their sheaves."
+  ],
+  "Commune/Apostoli [OffertoriumP]": [
+    "Ps 44:17-18",
+    "Thou shalt make them princes over all the earth: they shall remember Thy name, O Lord, throughout all generations, alleluia, alleluia."
+  ],
+  "Commune/Apostoli [Secreta]": [
+    "Venerating, O Lord, the everlasting glory of Thy holy Apostles, we beseech Thee: that, cleansed by these sacred mysteries, we may celebrate it more worthily."
+  ],
+  "Commune/Apostoli [Secreta1]": [
+    "May the holy prayer of blessed N. Thy Apostle, we beseech Thee, O Lord, commend our sacrifice to Thee: that what is solemnly offered in his honour may by his merits be made acceptable."
+  ],
+  "Commune/Apostoli [CommunioP]": [
+    "Ps 18:5",
+    "Their sound hath gone forth into all the earth: and their words unto the ends of the world, alleluia, alleluia."
+  ],
+  "Commune/Apostoli [Postcommunio1]": [
+    "We have received, O Lord, the divine mysteries, rejoicing in the memory of blessed N. Thy Apostle: grant, we beseech Thee, that as they bring glory to Thy Saints, so they may profit us unto pardon."
+  ],
+  "Commune/SpiritusSanctus [Oratio]": [
+    "O God, who didst teach the hearts of the faithful by the light of the Holy Spirit: grant us by the same Spirit to relish what is right, and ever to rejoice in His consolation."
+  ],
+  "Commune/SpiritusSanctus [Oratio1]": [
+    "O God, to whom every heart is open, every will speaketh, and from whom no secret is hidden: cleanse the thoughts of our hearts by the outpouring of the Holy Spirit; that we may deserve perfectly to love Thee and worthily to praise Thee."
+  ],
+  "Commune/SpiritusSanctus [Graduale]": [
+    "Ps 32:12; 32:6",
+    "Happy the nation whose God is the Lord, the people the Lord has chosen for His own inheritance.",
+    "By the word of the Lord the heavens were made; by the breath of His mouth all their host. Alleluia, alleluia.",
+    "Come, O Holy Spirit, fill the hearts of Your faithful: and kindle in them the fire of Your love. Alleluia."
+  ],
+  "Commune/SpiritusSanctus [Tractus]": [
+    "Ps 32:12; 32:6",
+    "Happy the nation whose God is the Lord, the people the Lord has chosen for His own inheritance.",
+    "By the word of the Lord the heavens were made; by the breath of His mouth all their host.",
+    "Tract",
+    "Ps 103:30",
+    "Send forth Your Spirit, and they shall be created: and You shall renew the face of the earth.",
+    "O how good and sweet, O Lord, is Your Spirit within us!",
+    "Come, O Holy Spirit, fill the hearts of Your faithful: and kindle in them the fire of Your love."
+  ],
+  "Commune/SpiritusSanctus [GradualeP]": [
+    "Alleluia, alleluia.",
+    "Ps 103:30",
+    "Send forth Your Spirit, and they shall be created: and You shall renew the face of the earth. Alleluia.",
+    "Come, O Holy Spirit, fill the hearts of Your faithful: and kindle in them the fire of Your love. Alleluia."
+  ],
+  "Commune/SpiritusSanctus [OffertoriumS]": [
+    "Ps 67:29-30",
+    "Confirm, O God, what Thou hast wrought in us: from Thy temple, which is in Jerusalem, kings shall offer presents to Thee."
+  ],
+  "Commune/SpiritusSanctus [Secreta1]": [
+    "May this oblation, we beseech Thee, O Lord, cleanse the stains of our hearts: that they may become a worthy dwelling-place of the Holy Spirit."
+  ],
+  "Commune/SpiritusSanctus [CommunioS]": [
+    "Acts 2:2; 2:4",
+    "Suddenly there came a sound from heaven, as of a mighty wind coming, where they were sitting: and they were all filled with the Holy Spirit, speaking the wonderful works of God."
+  ],
+  "Commune/SpiritusSanctus [Postcommunio1]": [
+    "Grant, we beseech Thee, almighty God, that we may merit the Holy Spirit by earnest prayers: so that by His grace we may both be delivered from all temptations, and deserve to receive the forgiveness of our sins."
+  ],
+  "Commune/Eucharistia [Graduale]": [
+    "Ps 144:15-16",
+    "The eyes of all look hopefully to You, O Lord, and You give them their food in due season.",
+    "You open Your hand; and satisfy the desire of every living thing. Alleluia, alleluia.",
+    "John 6:56-57",
+    "My flesh is meat indeed, and My blood is drink indeed: he that eateth My flesh and drinketh My blood abideth in Me, and I in him. Alleluia."
+  ],
+  "Commune/Eucharistia [Tractus]": [
+    "Ps 144:15-16",
+    "The eyes of all look hopefully to You, O Lord, and You give them their food in due season.",
+    "You open Your hand and satisfy the desire of every living thing.",
+    "Tract",
+    "Mal 1:11",
+    "From the rising of the sun even to the going down, My name is great among the Gentiles.",
+    "And in every place there is sacrifice, and there is offered to My name a clean oblation: for My name is great among the Gentiles.",
+    "Prov 9:5",
+    "Come, eat My bread: and drink the wine which I have mingled for you."
+  ],
+  "Commune/Sacerdos [Introitus]": [
+    "Ps 109:4",
+    "The Lord hath sworn, and He will not repent: Thou art a priest for ever according to the order of Melchisedech.",
+    "Ps 109:1",
+    "The Lord said to my Lord: Sit Thou at My right hand.",
+    "The Lord hath sworn, and He will not repent: Thou art a priest for ever according to the order of Melchisedech."
+  ],
+  "Commune/Sacerdos [Oratio]": [
+    "O God, who for the glory of Thy majesty and the salvation of mankind didst appoint Thine only-begotten Son the sovereign and eternal Priest: grant that those whom He hath chosen to be His ministers and the dispensers of His mysteries may be found faithful in fulfilling the ministry they have received."
+  ],
+  "Commune/Sacerdos [Tractus]": [
+    "Luke 4:18",
+    "The Spirit of the Lord is upon me: because He hath anointed me.",
+    "To preach the gospel to the poor He hath sent me, to heal the contrite of heart.",
+    "Tract",
+    "Ps 9:34-36",
+    "Arise, O Lord God, let Thy hand be exalted: forget not the poor.",
+    "Thou dost see, for Thou considerest labour and sorrow.",
+    "To Thee is the poor man left: Thou wilt be a helper to the orphan."
+  ],
+  "Commune/Sacerdos [Postcommunio]": [
+    "May the divine Victim which we have offered and received, we beseech Thee, O Lord, give us life: that, bound to Thee by everlasting charity, we may bring forth fruit that shall ever remain."
+  ],
+  "Commune/Crux [Oratio]": [
+    "O God, who didst will to hallow the standard of the life-giving Cross with the precious blood of Thine only-begotten Son: grant, we beseech Thee, that they who rejoice in honouring the same holy Cross may also rejoice everywhere in Thy protection."
+  ],
+  "Commune/Crux [Tractus]": [
+    "Phil 2:8-9",
+    "Christ became obedient for us unto death, even to the death of the cross.",
+    "For which cause God also exalted Him and hath given Him a Name which is above all names.",
+    "Tract",
+    "We adore Thee, O Christ, and we bless Thee: because by Thy Cross Thou hast redeemed the world.",
+    "We adore Thy Cross, O Lord, we recall Thy glorious Passion: have mercy on us, Thou who didst suffer for us.",
+    "O blessed Cross, which alone wast worthy to bear the King of heaven and the Lord."
+  ],
+  "Commune/Passio [Graduale]": [
+    "Ps 68:21-22",
+    "My heart expected reproach and misery; I looked for sympathy, but there was none; and for comforters, and I found none.",
+    "They gave me gall for my food, and in my thirst they gave me vinegar to drink. Alleluia, alleluia.",
+    "Hail, our King: Thou alone hast had pity on our errors: obedient to the Father, Thou wast led to be crucified, as a meek lamb to the slaughter. Alleluia."
+  ],
+  "Commune/Passio [Tractus]": [
+    "Ps 68:21-22",
+    "My heart expected reproach and misery; I looked for sympathy, but there was none; and for comforters, and I found none.",
+    "They gave me gall for my food, and in my thirst they gave me vinegar to drink.",
+    "Tract",
+    "Isa 53:4-5",
+    "Surely He hath borne our infirmities, and carried our sorrows.",
+    "And we have thought Him as it were a leper, and as one struck by God and afflicted.",
+    "But He was wounded for our iniquities, He was bruised for our sins.",
+    "The chastisement of our peace was upon Him: and by His bruises we are healed."
+  ],
+  "Commune/Passio [Secreta]": [
+    "May the sacrifice offered to Thee, O Lord, by the intercession of the Passion of Thine only-begotten Son, ever give us life and defend us:"
+  ],
+  "Commune/CorJesu [OffertoriumP]": [
+    "Ps 39:7-9",
+    "Burnt offering and sin offering Thou didst not require: then said I: Behold I come. In the head of the book it is written of me that I should do Thy will: O my God, I have desired it, and Thy law in the midst of my Heart, alleluia."
+  ],
+  "Commune/CorJesu [CommunioP]": [
+    "John 7:37",
+    "If any man thirst, let him come to Me and drink, alleluia, alleluia."
+  ],
+  "Commune/RemissioPeccatorum [Tractus]": {
+    "do": [
+      "Ps 78:9-10",
+      "Pardon our sins, O Lord; why should the nations say, Where is their God?",
+      "Ps 78:9",
+      "Help us, O God our Saviour; because of the glory of Your name, O Lord, deliver us.",
+      "Tract",
+      "Ps 129:1-4",
+      "Out of the depths I cry to You, O Lord; Lord, hear my voice!",
+      "Let Your ears be attentive to the prayer of Your servant.",
+      "If You, O Lord, mark iniquities, Lord, who can stand it?",
+      "But with You is forgiveness, and by reason of Your law I have waited for You, O Lord."
+    ]
+  },
+  "Commune/Peregrini [Tractus]": {
+    "do": [
+      "Ps 22:4",
+      "Even though I walk in the dark valley, I fear no evil; for You are at my side, O Lord.",
+      "With Your rod and Your staff that give me courage.",
+      "Tract",
+      "Ps 90:11-13",
+      "To His angels God has given command about you, that they guard you in all your ways.",
+      "Upon their hands they shall bear you up, lest you dash your foot against a stone.",
+      "You shall tread upon the asp and the viper; you shall trample down the lion and the dragon."
+    ]
+  },
+  "Commune/BeneMoriendi [Tractus]": {
+    "do": [
+      "Ps 22:4",
+      "Even though I walk in the dark valley, I fear no evil; for You are at my side, O Lord.",
+      "With Your rod and Your staff that give me courage.",
+      "Tract",
+      "Ps 24:17-18; 24:1-4",
+      "Bring me out of distress, O Lord; put an end to my affliction and my suffering, and take away all my sins.",
+      "To You, I lift up my soul, O Lord. In You, O my God, I trust; let me not be put to shame, let not my enemies exult over me.",
+      "No one who waits for You shall be put to shame; those shall be put to shame who heedlessly break faith."
+    ]
+  },
+  "_needs": "The votive Masses for various needs (Missal of 1962, Missae votivae II), this missal's own files: what neither DO nor Lasance gives.",
+  "Commune/EligendoPapa [Introitus]": [
+    "1 Kings 2:35",
+    "I will raise me up a faithful priest, who shall do according to My heart and My soul: and I will build him a faithful house, and he shall walk all days before My anointed.",
+    "Ps 131:1",
+    "Remember, O Lord, David and all his meekness.",
+    "I will raise me up a faithful priest, who shall do according to My heart and My soul: and I will build him a faithful house, and he shall walk all days before My anointed."
+  ],
+  "Commune/EligendoPapa [Graduale]": [
+    "Lev 21:10",
+    "The high priest among his brethren, upon whose head the oil of unction hath been poured, and whose hands have been consecrated for the priesthood, and who hath been vested with the holy vestments: it behoved him in all things to be made like unto his brethren.",
+    "Heb 2:17",
+    "That he might become a merciful and faithful high priest before God, that he might be a propitiation for the sins of the people. Alleluia, alleluia.",
+    "Lev 21:8",
+    "Let the priest be holy, because I also am holy, the Lord, who sanctify you. Alleluia."
+  ],
+  "Commune/EligendoPapa [Tractus]": [
+    "Lev 21:10",
+    "The high priest among his brethren, upon whose head the oil of unction hath been poured, and whose hands have been consecrated for the priesthood, and who hath been vested with the holy vestments: it behoved him in all things to be made like unto his brethren.",
+    "Heb 2:17",
+    "That he might become a merciful and faithful high priest before God, that he might be a propitiation for the sins of the people.",
+    "Tract",
+    "Ps 131:8-10",
+    "Arise, O Lord, into Thy resting place: Thou and the ark which Thou hast sanctified.",
+    "Let Thy priests be clothed with justice: and let Thy saints rejoice.",
+    "For Thy servant David's sake, turn not away the face of Thine anointed."
+  ],
+  "Commune/EligendoPapa [GradualeP]": [
+    "Alleluia, alleluia.",
+    "Lev 21:8",
+    "Let the priest be holy, because I also am holy, the Lord, who sanctify you. Alleluia.",
+    "John 10:14",
+    "I am the good Shepherd: and I know My sheep, and Mine know Me. Alleluia."
+  ],
+  "Commune/EligendoPapa [Offertorium]": [
+    "3 Esdr 5:40",
+    "Let them not partake of the holy things, till there arise a high priest for manifestation and truth."
+  ],
+  "Commune/Bellum [Graduale]": [
+    "Ps 76:15-16",
+    "You are the God Who alone works wonders; among the peoples You have made known Your power.",
+    "With Your arm You redeemed Your people, the sons of Israel and Joseph. Alleluia, alleluia.",
+    "Ps 58:2",
+    "Rescue me from my enemies, O my God; from my adversaries defend me. Alleluia."
+  ],
+  "Commune/Bellum [Tractus]": [
+    "Ps 76:15-16",
+    "You are the God Who alone works wonders; among the peoples You have made known Your power.",
+    "With Your arm You redeemed Your people, the sons of Israel and Joseph.",
+    "Tract",
+    "Ps 102:10",
+    "O Lord, deal with us not according to our sins, nor requite us according to our crimes.",
+    "Ps 78:8-9",
+    "O Lord, remember not against us the iniquities of the past; may Your compassion quickly come to us, for we are brought very low.",
+    "Help us, O God, our Saviour, because of the glory of Your Name, O Lord; deliver us and pardon our sins for Your Name’s sake."
+  ],
+  "Commune/Bellum [Secreta]": [
+    "Look graciously, O Lord, upon the sacrifice we offer: that it may deliver us from all the evils of war, and establish us in the safety of Thy protection."
+  ],
+  "Commune/Bellum [Postcommunio]": [
+    "O God, ruler of all kingdoms and kings, who by chastising dost heal us, and by pardoning dost preserve us: stretch forth Thy mercy upon us; that, the peace of tranquillity being secured by Thy power, we may turn our chastisement to our amendment."
+  ],
+  "Commune/Pax [Graduale]": [
+    "Ps 121:6-7",
+    "Pray ye for the things that are for the peace of Jerusalem: and abundance for them that love thee.",
+    "May peace be within your walls, prosperity in your buildings. Alleluia, alleluia.",
+    "Ps 147:12",
+    "Praise the Lord, O Jerusalem: praise thy God, O Sion. Alleluia."
+  ],
+  "Commune/Pax [Tractus]": [
+    "Ps 121:6-7",
+    "Pray ye for the things that are for the peace of Jerusalem: and abundance for them that love thee.",
+    "May peace be within your walls, prosperity in your buildings.",
+    "Tract",
+    "Ps 75:2-4",
+    "In Judea God is known: His name is great in Israel.",
+    "And His place is in peace: and His abode in Sion.",
+    "There hath He broken the powers of bows, the shield, the sword, and the battle."
+  ],
+  "Commune/Pax [GradualeP]": [
+    "Alleluia, alleluia.",
+    "Ps 147:12",
+    "Praise the Lord, O Jerusalem: praise thy God, O Sion. Alleluia.",
+    "Ps 147:14",
+    "Who hath placed peace in thy borders, and filleth thee with the fat of corn. Alleluia."
+  ],
+  "Commune/Pax [Postcommunio]": [
+    "O God, author and lover of peace, to know whom is to live, to serve whom is to reign: protect Thy suppliants from all assaults; that we who trust in Thy defence may fear the arms of no enemy."
+  ],
+  "Commune/Mortalitas [Introitus]": [
+    "2 Kings 24:16",
+    "Remember, O Lord, Thy covenant, and say to the destroying Angel: Now hold thy hand, and let not the land be made desolate, and destroy not every living soul.",
+    "Ps 79:2",
+    "O Shepherd of Israel, hearken, O Guide of the flock of Joseph!",
+    "Remember, O Lord, Thy covenant, and say to the destroying Angel: Now hold thy hand, and let not the land be made desolate, and destroy not every living soul."
+  ],
+  "Commune/Mortalitas [Oratio]": [
+    "O God, who desirest not the death but the repentance of sinners: look graciously upon Thy people returning to Thee; that while they are devoted to Thee, Thou mayest mercifully turn away from them the scourges of Thine anger."
+  ],
+  "Commune/Mortalitas [Graduale]": [
+    "Ps 106:20-21",
+    "He sent His word, and healed them: and delivered them from their destructions.",
+    "Let them give thanks to the Lord for His kindness and His wondrous deeds to the children of men. Alleluia, alleluia.",
+    "Ps 68:2",
+    "Save me, O God, for the waters are come in even unto my soul. Alleluia."
+  ],
+  "Commune/Mortalitas [Tractus]": [
+    "Ps 106:20-21",
+    "He sent His word, and healed them: and delivered them from their destructions.",
+    "Let them give thanks to the Lord for His kindness and His wondrous deeds to the children of men.",
+    "Tract",
+    "Ps 102:10",
+    "O Lord, deal with us not according to our sins, nor requite us according to our crimes.",
+    "Ps 78:8-9",
+    "O Lord, remember not against us the iniquities of the past; may Your compassion quickly come to us, for we are brought very low.",
+    "Help us, O God, our Saviour, because of the glory of Your Name, O Lord; deliver us and pardon our sins for Your Name’s sake."
+  ],
+  "Commune/Mortalitas [GradualeP]": [
+    "Alleluia, alleluia.",
+    "Ps 68:2",
+    "Save me, O God, for the waters are come in even unto my soul. Alleluia.",
+    "Zach 8:7-8",
+    "I will save My people Israel in the evil day, and I will be their God in truth and in justice. Alleluia."
+  ],
+  "Commune/Mortalitas [Offertorium]": [
+    "Num 16:48",
+    "The high priest stood between the dead and the living, having a golden censer in his hand: and offering the sacrifice of incense, he appeased the wrath of God, and the affliction from the Lord ceased."
+  ],
+  "Commune/Mortalitas [Secreta]": [
+    "May the offering of this present sacrifice, we beseech Thee, O Lord, help us: that it may mightily absolve us from all our errors, and rescue us from the onslaught of all destruction."
+  ],
+  "Commune/RemissioPeccatorum [Oratio]": [
+    "Graciously hear, we beseech Thee, O Lord, the prayers of Thy suppliants, and spare the sins of those who confess to Thee: that in Thy goodness Thou mayest grant us both pardon and peace."
+  ],
+  "Commune/RemissioPeccatorum [Graduale]": [
+    "Ps 78:9-10",
+    "Pardon our sins, O Lord; why should the nations say, Where is their God?",
+    "Ps 78:9",
+    "Help us, O God our Saviour; because of the glory of Your name, O Lord, deliver us. Alleluia, alleluia.",
+    "Ps 7:12",
+    "God is a just judge, strong and patient: is He angry every day? Alleluia."
+  ],
+  "Commune/RemissioPeccatorum [GradualeP]": [
+    "Alleluia, alleluia.",
+    "Ps 7:12",
+    "God is a just judge, strong and patient: is He angry every day? Alleluia.",
+    "Ps 50:10",
+    "To my hearing Thou shalt give joy and gladness: and the bones that have been humbled shall rejoice. Alleluia."
+  ],
+  "Commune/Peregrini [Graduale]": [
+    "Ps 22:4",
+    "Even though I walk in the dark valley, I fear no evil; for You are at my side, O Lord.",
+    "Your rod and Your staff, they have comforted me. Alleluia, alleluia.",
+    "Ps 118:133",
+    "Direct my steps according to Your word: and let no iniquity have dominion over me. Alleluia."
+  ],
+  "Commune/Peregrini [Postcommunio]": [
+    "May the sacraments we have received, O Lord, guard Thy servants who hope in Thee: and defend them against all hostile assaults."
+  ],
+  "Commune/Infirmi [Oratio1]": [
+    "Almighty and everlasting God, the eternal salvation of them that believe: hear us on behalf of Thy servant (Thy handmaid), who is sick, for whom we implore the aid of Thy mercy; that, being restored to health, he (she) may render thanks to Thee in Thy Church."
+  ],
+  "Commune/Infirmi [Oratio2]": [
+    "Almighty and merciful God, who hast bestowed on mankind both the remedies of salvation and the gifts of eternal life: look graciously upon Thy servant (Thy handmaid), suffering from bodily infirmity, and refresh the soul which Thou hast created; that in the hour of his (her) departure he (she) may be worthy to be presented without stain of sin to Thee, his (her) Creator, by the hands of the holy Angels."
+  ],
+  "Commune/Infirmi [Oratio3]": [
+    "Almighty and merciful God, who hast bestowed on mankind both the remedies of salvation and the gifts of eternal life: look graciously upon Thy servants, suffering from bodily infirmity, and refresh the souls which Thou hast created; that in the hour of their departure they may be worthy to be presented without stain of sin to Thee, their Creator, by the hands of the holy Angels."
+  ],
+  "Commune/Infirmi [Graduale]": [
+    "Ps 6:3-4",
+    "Have mercy on me, O Lord, for I am weak: heal me, O Lord.",
+    "All my bones are troubled: and my soul is troubled exceedingly. Alleluia, alleluia.",
+    "Ps 101:2",
+    "Hear, O Lord, my prayer: and let my cry come to Thee. Alleluia."
+  ],
+  "Commune/Infirmi [Tractus]": [
+    "Ps 6:3-4",
+    "Have mercy on me, O Lord, for I am weak: heal me, O Lord.",
+    "All my bones are troubled: and my soul is troubled exceedingly.",
+    "Tract",
+    "Ps 30:10-11",
+    "Have mercy on me, O Lord, for I am afflicted: my eye is troubled with wrath, my soul, and my belly.",
+    "For my life is wasted with grief: and my years in sighs.",
+    "My strength is weakened through poverty: and my bones are disturbed."
+  ],
+  "Commune/Infirmi [Secreta]": [
+    "O God, by whose will the moments of our life run their course: receive the prayers and offerings of Thy servants, for whom in their sickness we implore Thy mercy; that we who fear for them in their danger may rejoice in their recovery."
+  ],
+  "Commune/Infirmi [Secreta1]": [
+    "O God, by whose will the moments of our life run their course: receive the prayers and offerings of Thy servant (Thy handmaid), for whom in his (her) sickness we implore Thy mercy; that we who fear for him (her) in his (her) danger may rejoice in his (her) recovery."
+  ],
+  "Commune/Infirmi [Secreta2]": [
+    "Receive, we beseech Thee, O Lord, the Victim which we offer Thee for Thy servant (Thy handmaid) at the end of his (her) life: and grant that by it all his (her) sins may be cleansed away; that he (she) who in this life is afflicted by the scourges of Thy providence may obtain eternal rest in the life to come."
+  ],
+  "Commune/Infirmi [Secreta3]": [
+    "Receive, we beseech Thee, O Lord, the Victim which we offer Thee for Thy servants at the end of their life: and grant that by it all their sins may be cleansed away; that they who in this life are afflicted by the scourges of Thy providence may obtain eternal rest in the life to come."
+  ],
+  "Commune/Infirmi [Postcommunio]": [
+    "O God, the singular protection of human weakness: show forth the power of Thy help upon Thy sick servants; that, aided by Thy mercy, they may be worthy to be presented safe and sound in Thy holy Church."
+  ],
+  "Commune/Infirmi [Postcommunio1]": [
+    "O God, the singular protection of human weakness: show forth the power of Thy help upon Thy sick servant (Thy sick handmaid); that, aided by Thy mercy, he (she) may be worthy to be presented safe and sound in Thy holy Church."
+  ],
+  "Commune/Infirmi [Postcommunio2]": [
+    "We beseech Thy clemency, almighty God, that by the power of this sacrament Thou wouldst vouchsafe to strengthen Thy servant (Thy handmaid) with Thy grace: that in the hour of his (her) death the enemy may not prevail against him (her); but that he (she) may be worthy to pass with Thine Angels into life."
+  ],
+  "Commune/Infirmi [Postcommunio3]": [
+    "We beseech Thy clemency, almighty God, that by the power of this sacrament Thou wouldst vouchsafe to strengthen Thy servants with Thy grace: that in the hour of their death the enemy may not prevail against them; but that they may be worthy to pass with Thine Angels into life."
+  ],
+  "Commune/BeneMoriendi [Graduale]": [
+    "Ps 22:4",
+    "Even though I walk in the dark valley, I fear no evil; for You are at my side, O Lord.",
+    "Your rod and Your staff, they have comforted me. Alleluia, alleluia.",
+    "Ps 30:2-3",
+    "In You, O Lord, I have hoped, let me never be confounded: deliver me in Your justice, and rescue me: bow down Your ear to me, make haste to deliver me. Alleluia."
+  ],
+  "Commune/BeneMoriendi [GradualeP]": [
+    "Alleluia, alleluia.",
+    "Ps 113:1",
+    "When Israel went out of Egypt, the house of Jacob from a barbarous people. Alleluia.",
+    "Ps 107:2",
+    "My heart is ready, O God, my heart is ready: I will sing, and will give praise to You, my glory. Alleluia."
+  ],
+  "Commune/BeneMoriendi [Secreta]": [
+    "Receive, we beseech Thee, O Lord, the Victim which we offer Thee for the end of our life: and grant that by it all our sins may be cleansed away; that we who in this life are afflicted by the scourges of Thy providence may obtain eternal rest in the life to come."
+  ],
+  "Commune/Necessitas [Oratio]": [
+    "Mercifully show us, O Lord, Thine unspeakable mercy: that Thou mayest both free us from all our sins, and deliver us from the punishments which we deserve for them."
+  ],
+  "Commune/Necessitas [Graduale]": [
+    "Ps 43:8-9",
+    "Thou hast saved us, O Lord, from them that afflict us: and hast put them to shame that hate us.",
+    "In God shall we glory all the day long: and in Thy name we will give praise for ever. Alleluia, alleluia.",
+    "Ps 78:9-10",
+    "Forgive us our sins, O Lord: lest the Gentiles should say, Where is their God? Alleluia."
+  ],
+  "Commune/Necessitas [Tractus]": [
+    "Ps 43:8-9",
+    "Thou hast saved us, O Lord, from them that afflict us: and hast put them to shame that hate us.",
+    "In God shall we glory all the day long: and in Thy name we will give praise for ever.",
+    "Tract",
+    "Ps 24:17-18; 24:1-4",
+    "Bring me out of distress, O Lord; put an end to my affliction and my suffering, and take away all my sins.",
+    "To You, I lift up my soul, O Lord. In You, O my God, I trust; let me not be put to shame, let not my enemies exult over me.",
+    "No one who waits for You shall be put to shame; those shall be put to shame who heedlessly break faith."
+  ],
+  "Commune/Necessitas [GradualeP]": [
+    "Alleluia, alleluia.",
+    "Ps 78:9-10",
+    "Forgive us our sins, O Lord: lest the Gentiles should say, Where is their God? Alleluia.",
+    "Ps 30:8",
+    "I will be glad and rejoice in Thy mercy, for Thou hast regarded my humility: Thou hast saved my soul out of distresses. Alleluia."
+  ],
+  "Commune/Necessitas [Secreta]": [
+    "May the offering of this present gift, we beseech Thee, O Lord, cleanse us: and make us worthy to partake of this sacred mystery."
+  ],
+  "Commune/Necessitas [Postcommunio]": [
+    "Grant, we beseech Thee, O Lord: that, cleansed from earthly affections, we may tend towards the fullness of the heavenly sacrament, whose holy things we have tasted."
+  ],
+  "Commune/UnitasEcclesiae [Graduale]": [
+    "Ps 121:6-7",
+    "Pray ye for the things that are for the peace of Jerusalem: and abundance for them that love thee.",
+    "May peace be within your walls, prosperity in your buildings. Alleluia, alleluia.",
+    "Ps 147:12",
+    "Praise the Lord, O Jerusalem: praise thy God, O Sion. Alleluia."
+  ],
+  "Commune/UnitasEcclesiae [Tractus]": [
+    "Ps 121:6-7",
+    "Pray ye for the things that are for the peace of Jerusalem: and abundance for them that love thee.",
+    "May peace be within your walls, prosperity in your buildings.",
+    "Tract",
+    "Ps 75:2-4",
+    "In Judea God is known: His name is great in Israel.",
+    "And His place is in peace: and His abode in Sion.",
+    "There hath He broken the powers of bows, the shield, the sword, and the battle."
+  ],
+  "Commune/AnniversariumEpiscopi [Tractus]": [
+    "Ps 131:16-17",
+    "Her priests I will clothe with salvation, and her faithful ones shall shout merrily for joy.",
+    "In her will I make a horn to sprout for David; I will place a lamp for My anointed.",
+    "Tract",
+    "Ps 111:1-3",
+    "Happy the man who fears the Lord, who greatly delights in His commands.",
+    "His posterity shall be mighty upon the earth; the upright generation shall be blessed.",
+    "Wealth and riches shall be in his house; his justice shall endure forever."
+  ],
+  "Commune/ProfessioReligiosorum [Introitus]": [
+    "Ps 39:8-9",
+    "In the head of the book it is written of me that I should do Thy will: O my God, I have desired it, and Thy law in the midst of my heart.",
+    "Ps 39:2",
+    "With expectation I have waited for the Lord, and He was attentive to me.",
+    "In the head of the book it is written of me that I should do Thy will: O my God, I have desired it, and Thy law in the midst of my heart."
+  ],
+  "Commune/ProfessioReligiosorum [Oratio]": [
+    "Almighty and everlasting God, who hast vouchsafed to call Thy servants, rescued from the dangers of the world, to follow more fully the footsteps of Thy Son: grant, we beseech Thee, that they may attain the evangelical perfection they have set before them."
+  ],
+  "Commune/ProfessioReligiosorum [Graduale]": [
+    "Ps 65:13-14",
+    "I will go into Thy house with burnt offerings: I will pay Thee my vows, which my lips have uttered.",
+    "Ps 65:16",
+    "Come and hear, all ye that fear God, and I will tell you what great things He hath done for my soul. Alleluia, alleluia.",
+    "Gal 6:14",
+    "God forbid that I should glory, save in the Cross of our Lord Jesus Christ, by whom the world is crucified to me, and I to the world. Alleluia."
+  ],
+  "Commune/ProfessioReligiosorum [Tractus]": [
+    "Ps 65:13-14",
+    "I will go into Thy house with burnt offerings: I will pay Thee my vows, which my lips have uttered.",
+    "Ps 65:16",
+    "Come and hear, all ye that fear God, and I will tell you what great things He hath done for my soul.",
+    "Tract",
+    "Ps 62:2",
+    "O God, my God, to Thee do I watch at break of day.",
+    "For Thee my soul hath thirsted, for Thee my flesh, O how many ways.",
+    "Ps 50:12",
+    "Create a clean heart in me, O God: and renew a right spirit within my bowels."
+  ],
+  "Commune/ProfessioReligiosorum [GradualeP]": [
+    "Alleluia, alleluia.",
+    "Gal 6:14",
+    "God forbid that I should glory, save in the Cross of our Lord Jesus Christ, by whom the world is crucified to me, and I to the world. Alleluia.",
+    "Ps 132:4",
+    "Behold how good and how pleasant it is for brethren to dwell together in unity! Alleluia."
+  ],
+  "Commune/ProfessioReligiosorum [Offertorium]": [
+    "1 Par 29:17-18",
+    "O Lord God, in the simplicity of my heart I have joyfully offered all these things: O God of Israel, keep this will for ever."
+  ],
+  "Commune/ProfessioReligiosorum [Secreta]": [
+    "Graciously receive, O Lord, the sacrifice of Thy servants; and strengthen with Thy love those who vow to Thee poverty, chastity and obedience."
+  ],
+  "Commune/ProfessioReligiosorum [Postcommunio]": [
+    "Refreshed by the precious Body and Blood of Thy Son, we pray Thee, O Lord: that they who by Thine inspiration have made their sacred vows may by Thy help keep them."
+  ],
+  "Commune/ProfessioReligiosarum [Introitus]": [
+    "Ps 44:11-12",
+    "Hearken, O daughter, and see, and incline thine ear: and forget thy people and thy father's house; and the King shall greatly desire thy beauty.",
+    "Ps 44:2",
+    "My heart overflows with a goodly theme; as I sing my ode to the King.",
+    "Hearken, O daughter, and see, and incline thine ear: and forget thy people and thy father's house; and the King shall greatly desire thy beauty."
+  ],
+  "Commune/ProfessioReligiosarum [Oratio]": [
+    "O God, who dost kindle in these Thy handmaids, turned from the vanity of the world, the desire of the prize of their heavenly calling: pour forth Thy grace upon them; that, mindful of their profession, they may by Thy help fulfil what by Thine inspiration they promise."
+  ],
+  "Commune/ProfessioReligiosarum [Graduale]": [
+    "The kingdom of this world and all the glory of it I have despised, for the love of my Lord Jesus Christ: whom I have seen, whom I have loved, in whom I have believed, whom I have preferred.",
+    "Ps 44:2",
+    "My heart overflows with a goodly theme; as I sing my ode to the King. Alleluia, alleluia.",
+    "Cant 2:16",
+    "My beloved to me, and I to him, who feedeth among the lilies. Alleluia."
+  ],
+  "Commune/ProfessioReligiosarum [Tractus]": [
+    "The kingdom of this world and all the glory of it I have despised, for the love of my Lord Jesus Christ: whom I have seen, whom I have loved, in whom I have believed, whom I have preferred.",
+    "Ps 44:2",
+    "My heart overflows with a goodly theme; as I sing my ode to the King.",
+    "Tract",
+    "Ps 26:7-8; 26:10",
+    "Hear, O Lord, my voice, with which I have cried to Thee: have mercy on me and hear me.",
+    "My heart hath said to Thee, my face hath sought Thee: Thy face, O Lord, will I still seek.",
+    "Be Thou my helper, forsake me not; do not Thou despise me, O God my Saviour."
+  ],
+  "Commune/ProfessioReligiosarum [GradualeP]": [
+    "Alleluia, alleluia.",
+    "Cant 2:16",
+    "My beloved to me, and I to him, who feedeth among the lilies. Alleluia.",
+    "Ps 83:5",
+    "Blessed are they that dwell in Thy house, O Lord: they shall praise Thee for ever and ever. Alleluia."
+  ],
+  "Commune/ProfessioReligiosarum [Offertorium]": [
+    "Ps 115:16-17",
+    "Thou hast broken my bonds, O Lord: I will sacrifice to Thee the sacrifice of praise, and I will call upon the name of the Lord."
+  ],
+  "Commune/ProfessioReligiosarum [Secreta]": [
+    "Receive, we beseech Thee, O Lord, our offering: and look graciously upon these Thy handmaids, who devote themselves to Thy majesty in poverty, chastity and obedience, and prepare them for the rewards to come."
+  ],
+  "Commune/ProfessioReligiosarum [Communio]": [
+    "Ps 72:28",
+    "It is good for me to adhere to my God, to put my hope in the Lord God."
+  ],
+  "Commune/ProfessioReligiosarum [Postcommunio]": [
+    "O God, who preparest an everlasting dwelling in heaven for those who leave all things in this world for Thee: strengthen the hearts of Thy handmaids, and grant that they may be worthy to come to the heavenly marriage of the Lamb."
+  ],
+  "Commune/VocationesPetendas [Oratio]": [
+    "Send, we beseech Thee, O Lord, labourers into Thy harvest: that the commandments of Thine only-begotten Son may be kept unceasingly, and His sacrifice renewed everywhere:"
+  ],
+  "Commune/VocationesPetendas [Graduale]": [
+    "Ps 26:4",
+    "One thing I ask of the Lord; this I seek: to dwell in the house of the Lord all the days of my life.",
+    "That I may see the delight of the Lord, and may visit His temple. Alleluia, alleluia.",
+    "Ps 83:5",
+    "Blessed are they that dwell in Thy house, O Lord: they shall praise Thee for ever and ever. Alleluia."
+  ],
+  "Commune/VocationesPetendas [Tractus]": [
+    "Ps 26:4",
+    "One thing I ask of the Lord; this I seek: to dwell in the house of the Lord all the days of my life.",
+    "That I may see the delight of the Lord, and may visit His temple.",
+    "Tract",
+    "Ps 83:2-4",
+    "How lovely is Your dwelling place, O Lord of Hosts! My soul yearns and pines for the courts of the Lord.",
+    "My heart and my flesh cry out for the living God.",
+    "For the sparrow hath found herself a house, and the turtle a nest for herself where she may lay her young ones: Thine altars, O Lord of hosts, my King and my God."
+  ],
+  "Commune/VocationesPetendas [GradualeP]": [
+    "Alleluia, alleluia.",
+    "Ps 83:5",
+    "Blessed are they that dwell in Thy house, O Lord: they shall praise Thee for ever and ever. Alleluia.",
+    "Eccli 39:19",
+    "Send forth flowers, as the lily, and yield a smell, and bring forth leaves in grace, and praise with canticles, and bless the Lord in His works. Alleluia."
+  ],
+  "Commune/VocationesPetendas [Offertorium]": [
+    "Ps 15:5",
+    "The Lord is the portion of my inheritance and of my cup: it is Thou that wilt restore my inheritance to me."
+  ],
+  "Commune/VocationesPetendas [Secreta]": [
+    "Make the gift we offer, O Lord, a life-giving sacrament for Thy people: that Thy ministers, multiplied around Thy table, may present to Thee their prayers and offerings."
+  ],
+  "Commune/VocationesPetendas [Communio]": [
+    "Ps 65:16",
+    "Come and hear, all ye that fear God, and I will tell you what great things He hath done for my soul."
+  ],
+  "Commune/VocationesPetendas [Postcommunio]": [
+    "Filled with heavenly mysteries, we beseech Thee, almighty God: both to increase the number of Thy ministers and to sanctify them in charity."
+  ],
+  "Commune/VocationesServandae [Oratio]": [
+    "Stir up, O Lord, in Thy Church the spirit of piety and fortitude: that it may make ministers worthy of Thine altars, and zealous defenders of Thy word."
+  ],
+  "Commune/VocationesServandae [Graduale]": [
+    "Ps 72:24; 72:1",
+    "You have hold of my right hand; with Your counsel You guide me, and in the end You will receive me in glory.",
+    "How good God is to Israel, to those who are clean of heart! Alleluia, alleluia.",
+    "Ps 51:10",
+    "I, as a fruitful olive tree in the house of God, have hoped in the mercy of God for ever, and for ever and ever. Alleluia."
+  ],
+  "Commune/VocationesServandae [Tractus]": [
+    "Ps 72:24; 72:1",
+    "You have hold of my right hand; with Your counsel You guide me, and in the end You will receive me in glory.",
+    "How good God is to Israel, to those who are clean of heart!",
+    "Tract",
+    "Ps 23:3-5",
+    "Who shall ascend into the mountain of the Lord, or who shall stand in His holy place?",
+    "The innocent in hands and clean of heart, who hath not taken his soul in vain, nor sworn deceitfully to his neighbour.",
+    "He shall receive a blessing from the Lord, and mercy from God his Saviour."
+  ],
+  "Commune/VocationesServandae [GradualeP]": [
+    "Alleluia, alleluia.",
+    "Ps 51:10",
+    "I, as a fruitful olive tree in the house of God, have hoped in the mercy of God for ever, and for ever and ever. Alleluia.",
+    "Ps 65:16",
+    "Come and hear, all ye that fear God, and I will tell you what great things He hath done for my soul. Alleluia."
+  ],
+  "Commune/VocationesServandae [Secreta]": [
+    "Look graciously, we beseech Thee, O Lord, upon the prayers and offerings of Thy people: that the dispensers of Thy mysteries may be multiplied, and persevere unceasingly in Thy love."
+  ],
+  "Commune/VocationesServandae [Communio]": [
+    "John 17:11; 17:17",
+    "Holy Father, keep them in Thy name whom Thou hast given Me, that they may be one, as We also are: sanctify them in truth."
+  ],
+  "Commune/VocationesServandae [Postcommunio]": [
+    "Grant us, we beseech Thee, O Lord, to draw new life from the mysteries we have celebrated: and grant that those whom Thou hast chosen as ministers of the Redemption may serve Thine infinite charity with a pure mind."
+  ],
+  "Commune/VocationesReligiosae [Introitus]": [
+    "Ps 79:15-16",
+    "Look down from heaven, and see, and visit this vineyard: and perfect the same which Thy right hand hath planted.",
+    "Ps 79:2",
+    "O Shepherd of Israel, hearken, O Guide of the flock of Joseph!",
+    "Look down from heaven, and see, and visit this vineyard: and perfect the same which Thy right hand hath planted."
+  ],
+  "Commune/VocationesReligiosae [Oratio]": [
+    "Look graciously, we beseech Thee, O Lord, upon Thy family, and ever enlarge it with new offspring: that it may both lead its children to the holiness set before them, and effectually procure the salvation of others."
+  ],
+  "Commune/VocationesReligiosae [Graduale]": [
+    "Ps 99:2-3",
+    "Serve ye the Lord with gladness: come in before His presence with exceeding great joy.",
+    "Know ye that the Lord He is God: He made us, and not we ourselves. Alleluia, alleluia.",
+    "Ps 113:15",
+    "Blessed be you of the Lord, who made heaven and earth. Alleluia."
+  ],
+  "Commune/VocationesReligiosae [Tractus]": [
+    "Ps 99:2-3",
+    "Serve ye the Lord with gladness: come in before His presence with exceeding great joy.",
+    "Know ye that the Lord He is God: He made us, and not we ourselves.",
+    "Tract",
+    "Ps 121:6; 121:8-9",
+    "Pray ye for the things that are for the peace of Jerusalem: and abundance for them that love thee.",
+    "For the sake of my brethren and of my neighbours, I spoke peace of thee.",
+    "Because of the house of the Lord our God, I have sought good things for thee."
+  ],
+  "Commune/VocationesReligiosae [GradualeP]": [
+    "Alleluia, alleluia.",
+    "Ps 113:15",
+    "Blessed be you of the Lord, who made heaven and earth. Alleluia.",
+    "Ps 32:12",
+    "Blessed is the nation whose God is the Lord: the people whom He hath chosen for His inheritance. Alleluia."
+  ],
+  "Commune/VocationesReligiosae [Secreta]": [
+    "Graciously accept, O Lord, the sacrifice of our devotion which we offer Thee: that Thy family may deserve to serve Thee faithfully, and ever receive new increase."
+  ],
+  "Commune/VocationesReligiosae [Communio]": [
+    "Ps 132:1; 132:3",
+    "Behold how good and how pleasant it is for brethren to dwell together in unity: for there the Lord hath commanded blessing."
+  ],
+  "Commune/VocationesReligiosae [Postcommunio]": [
+    "By the power of this sacrament, O Lord, grant us, we beseech Thee, persevering service in Thy will: that in our days the family serving Thee may increase both in merit and in number."
+  ],
+  "Commune/DefensioEcclesiae [Tractus]": [
+    "Ps 82:19; 82:14",
+    "Let the gentiles know that God is Thy name: Thou alone art the Most High over all the earth.",
+    "O my God, make them like a wheel, and as stubble before the face of the wind.",
+    "Tract",
+    "Ps 78:9-11",
+    "Help us, O God, our Saviour: and for the glory of Thy name, O Lord, deliver us: and forgive us our sins for Thy name's sake.",
+    "Lest they should say among the gentiles: Where is their God? and let Him be made known among the nations before our eyes.",
+    "Revenge the blood of Thy servants, which hath been shed: let the sighing of the prisoners come in before Thee."
+  ],
+  "Commune/DefensioEcclesiae [Offertorium]": [
+    "Ps 17:28; 17:32",
+    "Thou wilt save the humble people, O Lord, and wilt bring down the eyes of the proud: for who is God but Thee, O Lord?"
+  ],
+  "Commune/DefensioEcclesiae [Secreta]": [
+    "Look, O Lord, upon the sacrifice which we offer: that Thou mayest deliver Thy defenders from all the wickedness of the heathen, and establish them in the safety of Thy protection."
+  ],
+  "Commune/DefensioEcclesiae [Postcommunio]": [
+    "Behold, O God our protector: and defend Thy champions from the dangers of the heathen; that, all disturbance removed, they may serve Thee with free minds."
+  ],
+  "Commune/UnitasEcclesiae [Introitus]": [
+    "Ps 105:47",
+    "Save us, O Lord our God, and gather us from among the nations: that we may give thanks to Thy holy name, and may glory in Thy praise.",
+    "Ps 105:1",
+    "Give praise to Lord, for he is good: for his mercy endureth for ever.",
+    "Save us, O Lord our God, and gather us from among the nations: that we may give thanks to Thy holy name, and may glory in Thy praise."
+  ],
+  "Commune/UnitasEcclesiae [Offertorium]": [
+    "Rom 15:5-6",
+    "May God grant you to be of one mind one towards another: that with one mind and with one mouth you may glorify our God."
+  ],
+  "Commune/UnitasEcclesiae [Secreta]": [
+    "Sanctify, O Lord, these gifts offered to Thee for the union of the Christian people: and through them grant to Thy Church the gifts of unity and peace."
+  ],
+  "Commune/UnitasEcclesiae [Postcommunio]": [
+    "May this Thy holy communion which we have received, O Lord, as it foreshows the union of the faithful in Thee, so work, we beseech Thee, the effect of unity in Thy Church."
+  ],
+  "Commune/NomenJesu [Tractus]": [
+    "Ps 105:47",
+    "Save us, O Lord, our God, and gather us from among the nations, that we may give thanks to Your holy Name and glory in praising You.",
+    "Isa 63:16",
+    "You, O Lord, are our Father and our Redeemer, from everlasting is Your Name.",
+    "Tract",
+    "Ps 79:20; Cant 2:14",
+    "O Lord, God of hosts, convert us; and show Thy face, and we shall be saved; let Thy voice sound in my ears. For Thy voice is sweet, and Thy face exceedingly beautiful.",
+    "Cant 1:2",
+    "Thy name, O Jesus, is oil poured out, therefore the maidens have loved Thee."
+  ],
+  "Commune/NomenJesu [OffertoriumS]": [
+    "Ps 85:12; 85:5",
+    "I will praise Thee, O Lord my God, with my whole heart, and I will glorify Thy name for ever: for Thou, O Lord, art sweet and mild, and plenteous in mercy to all that call upon Thee."
+  ],
+  "Commune/NomenJesu [CommunioS]": [
+    "Ps 85:9-10",
+    "All the nations Thou hast made shall come and adore before Thee, O Lord, and they shall glorify Thy name: for Thou art great and dost wonderful things: Thou art God alone."
+  ],
+  "Commune/PretiosissimusSanguis [Tractus]": [
+    "1 John 5:6-8",
+    "This is He Who came in water and in blood, Jesus Christ; not in the water only, but in the water and in the blood.",
+    "There are three that bear witness in heaven: the Father, the Word, and the Holy Spirit; and these three are one. And there are three that bear witness on earth: the Spirit, the water, and the blood; and these three are one.",
+    "Tract",
+    "Ephes 1:6-8",
+    "God hath graced us in His beloved Son: in Whom we have redemption through His blood.",
+    "The remission of sins, according to the riches of His grace, which hath superabounded in us.",
+    "Rom 3:24-25",
+    "Being justified freely by His grace, through the redemption, which is in Christ Jesus.",
+    "Whom God hath set forth to be a propitiation through faith in His blood."
+  ],
+  "Commune/ChristusRex [Tractus]": [
+    "Ps 71:8, 11",
+    "He shall rule from sea to sea, and from the River to the ends of the earth.",
+    "All kings shall pay Him homage, all nations shall serve Him.",
+    "Tract",
+    "Ps 88:27-28, 30",
+    "He shall say to Me, You are My Father, My God, My Rock, My Saviour.",
+    "And I will make Him the firstborn, highest of the kings of the earth.",
+    "I will make His posterity endure forever and His throne as the days of heaven."
+  ],
+  "Commune/SanctaFamilia [Tractus]": [
+    "Ps 26:4",
+    "One thing I ask of the Lord; this I seek: to dwell in the house of the Lord all the days of my life.",
+    "Ps 83:5",
+    "Happy they who dwell in Your house, O Lord; continually they praise You.",
+    "Tract",
+    "Heb 10:5",
+    "Sacrifice and oblation Thou wouldst not, but a body Thou hast fitted unto me.",
+    "Ps 39:7-8",
+    "Burnt offering and sin-offering Thou didst not require: then said I: Behold I come.",
+    "Heb 10:7",
+    "In the head of the book it is written of Me that I should do Thy will."
+  ],
+  "Commune/ConceptioImmaculata [Tractus]": [
+    "Judith 13:23",
+    "Blessed are you, O Virgin Mary, by the Lord the most high God, above all women upon the earth.",
+    "Judith 15:10",
+    "You are the glory of Jerusalem, you are the joy of Israel, you are the honor of our people.",
+    "Tract",
+    "Ps 86:1-2",
+    "The foundations thereof are in the holy mountains. The Lord loveth the gates of Sion, above all the tabernacles of Jacob.",
+    "Ps 86:3",
+    "Glorious things are said of thee, O city of God.",
+    "Ps 86:5",
+    "This man and that man is born in her and the Highest Himself hath founded her."
+  ],
+  "Commune/ConceptioImmaculata [OffertoriumS]": [
+    "Luke 1:28",
+    "Hail, Mary, full of grace; the Lord is with thee: blessed art thou among women."
+  ],
+  "Commune/ConsecratioEpiscopi [Oratio]": [
+    "Be present, almighty God, at our supplications: that what is to be done by the ministry of our lowliness may be fulfilled by the working of Thy power."
+  ],
+  "Commune/ConsecratioEpiscopi [Secreta]": [
+    "Receive, O Lord, the gifts we offer Thee for this Thy servant: that Thou mayest graciously keep Thy gifts in him."
+  ],
+  "Commune/ConsecratioEpiscopi [Postcommunio]": [
+    "Work in us, we beseech Thee, O Lord, the full healing of Thy mercy: and graciously make us such, and so cherish us, that we may please Thee in all things."
+  ],
+  "Commune/BenedictioAbbatis [Oratio]": [
+    "Grant, we beseech Thee, O Lord, to this Thy servant: that, by preaching and doing what is right, he may instruct the minds of those under him by the example of good works; and may receive from Thee, the most loving Shepherd, the reward of eternal recompense."
+  ],
+  "Commune/BenedictioAbbatis [Secreta]": [
+    "Graciously receive our gifts, we beseech Thee, O Lord: and mercifully protect this Thy servant always and everywhere."
+  ],
+  "Commune/BenedictioAbbatis [Postcommunio]": [
+    "May this communion, O Lord, cleanse us from sin: and in Thy kind goodness preserve this Thy servant."
+  ],
+  "Commune/BenedictioAbbatissae [Oratio]": [
+    "Grant, we beseech Thee, O Lord, to this Thy handmaid, whom Thou hast vouchsafed to adorn with the honour of virginity, the fulfilment of the work begun: and that she may offer Thee its perfect fullness, may she be worthy to bring her beginnings to their end."
+  ],
+  "Commune/BenedictioAbbatissae [Secreta]": [
+    "Through the victims offered, we beseech Thee, O Lord, grant to this Thy handmaid perseverance in perpetual virginity: that, when the gates are opened at the coming of the great King, she may be worthy to enter with joy the heavenly kingdom."
+  ],
+  "Commune/BenedictioAbbatissae [Postcommunio]": [
+    "Look, O Lord, upon the service Thy handmaid owes Thee: that, amid the uncertainties of human frailty, she who trusts in Thy protection may be overwhelmed by no adversity."
+  ],
+  "Commune/ConsecratioVirginum [Oratio]": [
+    "Grant, we beseech Thee, O Lord, to this Thy handmaid, whom Thou hast vouchsafed to adorn with the honour of virginity, the fulfilment of the work begun: and that she may offer Thee its perfect fullness, may she be worthy to bring her beginnings to their end."
+  ],
+  "Commune/ConsecratioVirginum [Oratio1]": [
+    "Grant, we beseech Thee, O Lord, to these Thy handmaids, whom Thou hast vouchsafed to adorn with the honour of virginity, the fulfilment of the work begun: and that they may offer Thee its perfect fullness, may they be worthy to bring their beginnings to their end."
+  ],
+  "Commune/ConsecratioVirginum [Secreta]": [
+    "Through the victims offered, we beseech Thee, O Lord, grant to this Thy handmaid perseverance in perpetual virginity: that, when the gates are opened at the coming of the great King, she may be worthy to enter with joy the heavenly kingdom."
+  ],
+  "Commune/ConsecratioVirginum [Secreta1]": [
+    "Through the victims offered, we beseech Thee, O Lord, grant to these Thy handmaids perseverance in perpetual virginity: that, when the gates are opened at the coming of the great King, they may be worthy to enter with joy the heavenly kingdom."
+  ],
+  "Commune/ConsecratioVirginum [Postcommunio]": [
+    "O God, who hast founded Thy dwelling in a chaste heart: look upon this Thy handmaid; and grant that what she asks with constant penance she may obtain by Thy consolation."
+  ],
+  "Commune/ConsecratioVirginum [Postcommunio1]": [
+    "O God, who hast founded Thy dwelling in a chaste heart: look upon these Thy handmaids; and grant that what they ask with constant penance they may obtain by Thy consolation."
+  ],
+  "Commune/BenedictioCoemeterii [Oratio]": [
+    "O God, by whose mercy the souls of the faithful find rest: appoint, we beseech Thee, O Lord, Thy holy Angel as guardian of this cemetery, and absolve from all the bonds of sin the souls of all whose bodies are buried here; that they may rejoice in Thee with Thy Saints for ever without end."
+  ],
+  "Commune/BenedictioCoemeterii [Secreta]": [
+    "Sanctify, O Lord, the gifts offered: and Thou who didst will to be laid in the tomb, and didst vouchsafe to give Thy faithful the example of rising again, grant, we beseech Thee, pardon of their sins to the souls of Thy faithful who rest here in Thee; that this saving Victim may be the healing and the rest of their souls and bodies:"
+  ],
+  "Commune/BenedictioCoemeterii [Postcommunio]": [
+    "Filled with the sacred gifts, we beseech Thee, O Lord our God: that Thy people, who are believed to rise hereafter from the death of the body, may by Thy mercy be worthy to rise from the death of the soul."
+  ],
+  "Commune/ReconciliatioEcclesiae [Oratio]": [
+    "O God, who hast said: My house shall be called the house of prayer: vouchsafe to cleanse and sanctify this house defiled by the uncleanness of unbelievers; and mercifully hear and graciously receive the prayers and vows of all who call upon Thee in this place."
+  ],
+  "Commune/ReconciliatioEcclesiae [Secreta]": [
+    "May this Victim, we beseech Thee, O Lord, purge this place from all uncleanness: and make our supplications always and everywhere acceptable to Thee."
+  ],
+  "Commune/ReconciliatioEcclesiae [Postcommunio]": [
+    "Receiving, O Lord, the gifts of eternal salvation, we humbly entreat Thee: that this temple and cemetery, cleansed from the defilements of unbelievers, may remain sanctified by Thy blessing; and that our hearts, estranged from every stain of vice, may ever be devoted to Thee."
+  ],
+  "Commune/Propaganda [Graduale]": [
+    "Ps 66:6-8",
+    "Let the people confess to Thee, O God: let all the people give praise to Thee: the earth hath yielded her fruit.",
+    "May God, our God, bless us, may God bless us: and all the ends of the earth fear Him.",
+    "Alleluia, alleluia.",
+    "Ps 99:1",
+    "Sing joyfully to God, all the earth: serve ye the Lord with gladness: come in before His presence with exceeding great joy. Alleluia."
+  ],
+  "Commune/C9 [Secreta1]": [
+    "Receive, O Lord, we beseech Thee, the sacrifices which we offer for the souls of Thy servants, Bishops or Priests: that those to whom in this world Thou didst give the dignity of the episcopate or priesthood, Thou mayest bid to be joined to the fellowship of Thy Saints in the heavenly kingdom."
+  ],
+  "Commune/C9 [Secreta2]": [
+    "O God, whose mercies are without number, graciously receive the prayers of our lowliness: and by these sacraments of our salvation grant to the souls of our brethren, relatives and benefactors, to whom Thou didst give the grace to confess Thy name, the remission of all their sins."
+  ],
+  "Commune/C9 [Postcommunio1]": [
+    "May the clemency of Thy mercy which we have implored, O Lord, we beseech Thee, avail the souls of Thy servants, Bishops or Priests: that, through Thy mercy, they may enjoy the everlasting fellowship of Him in whom they hoped and believed."
+  ],
+  "Commune/C9 [Postcommunio2]": [
+    "Grant, we beseech Thee, almighty and merciful God: that the souls of our brethren, relatives and benefactors, for whom we have offered this sacrifice of praise to Thy majesty, being cleansed from all sins by the power of this sacrament, may, through Thy mercy, receive the beatitude of everlasting light."
+  ],
+  "Commune/C4c [Oratio]": [
+    "Grant, we beseech Thee, almighty God: that the venerable festival of Thy blessed Confessors and Bishops N. and N. may increase in us both devotion and salvation."
+  ],
+  "Commune/C5c [Oratio]": [
+    "O God, who dost gladden us by the yearly festival of Thy blessed Confessors N. and N.: mercifully grant that we who celebrate their heavenly birthday may also imitate their actions."
+  ],
+  "Commune/C5c-1 [Oratio]": [
+    "Be present, O Lord, to the supplications which we offer Thee on the festival of Thy blessed Confessors N. and N.: that we, who put no trust in our own righteousness, may be helped by the prayers of those who were pleasing to Thee."
+  ],
+  "Commune/OrationesDiversae [Oratio1]": [
+    "Grant, we beseech Thee, almighty God: that the intercession of holy Mary, Mother of God, and of all the holy Apostles, Martyrs, Confessors and Virgins, and of all Thine elect, may everywhere gladden us; that, while we recall their merits, we may feel their patronage."
+  ],
+  "Commune/OrationesDiversae [Secreta1]": [
+    "Be appeased, O Lord, by the gifts we offer: and, by the intercession of blessed Mary ever Virgin with all Thy Saints, defend us from all dangers."
+  ],
+  "Commune/OrationesDiversae [Postcommunio1]": [
+    "We have received, O Lord, the heavenly sacraments, recalling the memory of blessed Mary ever Virgin and of all Thy Saints: grant, we beseech Thee; that what we celebrate in time we may obtain in everlasting joys."
+  ],
+  "Commune/OrationesDiversae [Oratio2]": [
+    "Defend us, we beseech Thee, O Lord, from all dangers of mind and body: and, by the intercession of the blessed and glorious ever Virgin Mary, Mother of God, with blessed Joseph, Thy blessed Apostles Peter and Paul, blessed N. and all the Saints, graciously grant us salvation and peace; that, all adversities and errors being overcome, Thy Church may serve Thee in secure freedom."
+  ],
+  "Commune/OrationesDiversae [Secreta2]": [
+    "Hear us, O God our Saviour: that, by the power of this sacrament, Thou mayest defend us from all enemies of mind and body; granting us grace in the present, and glory in the world to come."
+  ],
+  "Commune/OrationesDiversae [Postcommunio2]": [
+    "May the offering of this divine sacrament cleanse and strengthen us, we beseech Thee, O Lord: and, by the intercession of the blessed Virgin Mary, Mother of God, with blessed Joseph, Thy blessed Apostles Peter and Paul, blessed N. and all the Saints, may it make us both cleansed from all perversity and freed from all adversity."
+  ],
+  "Commune/OrationesDiversae [Oratio3]": [
+    "Graciously receive, we beseech Thee, O Lord, the prayers of Thy Church: that, all adversities and errors being overcome, she may serve Thee in secure freedom."
+  ],
+  "Commune/OrationesDiversae [Secreta3]": [
+    "Protect us, O Lord, who minister at Thy mysteries: that, cleaving to divine things, we may serve Thee both in body and in mind."
+  ],
+  "Commune/OrationesDiversae [Postcommunio3]": [
+    "We beseech Thee, O Lord our God: that Thou suffer not to be subject to human dangers those whom Thou givest to rejoice in partaking of things divine."
+  ],
+  "Commune/OrationesDiversae [Oratio4]": [
+    "Almighty and everlasting God, by whose Spirit the whole body of the Church is sanctified and governed: hear our supplications for all its orders; that, by the gift of Thy grace, Thou mayest be faithfully served by all ranks."
+  ],
+  "Commune/OrationesDiversae [Secreta4]": [
+    "Grant to Thy servants, O Lord, pardon of their sins, comfort in life, Thy perpetual guidance: that, serving Thee, they may be worthy to come to Thine everlasting mercy."
+  ],
+  "Commune/OrationesDiversae [Postcommunio4]": [
+    "Deliver, we beseech Thee, O Lord, Thy servants who make supplication to Thee from sins and from enemies: that, living in holy conversation, they may be touched by no adversity."
+  ],
+  "Commune/OrationesDiversae [Oratio6]": [
+    "Almighty and everlasting God, who alone doest great wonders: send down upon Thy servants, and upon the communities entrusted to them, the spirit of saving grace; and, that they may please Thee in truth, pour forth upon them the continual dew of Thy blessing."
+  ],
+  "Commune/OrationesDiversae [Secreta6]": [
+    "Look favourably, O Lord, upon the offerings of Thy servants: and grant that the sacrifices which we devoutly celebrate for them in honour of Thy name may avail them for healing."
+  ],
+  "Commune/OrationesDiversae [Postcommunio6]": [
+    "Accompany with Thy perpetual help, O Lord, those whom Thou refreshest with the heavenly gift: and make those whom Thou ceasest not to cherish worthy of everlasting redemption."
+  ],
+  "Commune/OrationesDiversae [Oratio7]": [
+    "O God, the Shepherd and Ruler of all the faithful, look mercifully upon Thy servant N., whom Thou hast been pleased to set as shepherd over the Church of N.: grant him, we beseech Thee, by word and example so to profit those over whom he is set; that, together with the flock entrusted to him, he may come to life everlasting."
+  ],
+  "Commune/OrationesDiversae [Secreta7]": [
+    "Be appeased, we beseech Thee, O Lord, by the gifts we have offered: and govern with Thy constant protection Thy servant N., whom Thou hast been pleased to set as shepherd over the Church of N."
+  ],
+  "Commune/OrationesDiversae [Postcommunio7]": [
+    "May the receiving of this divine sacrament protect us, we beseech Thee, O Lord: and may it ever save and defend Thy servant N., whom Thou hast been pleased to set as shepherd over the Church of N., together with the flock committed to him."
+  ],
+  "Commune/OrationesDiversae [Oratio8]": [
+    "Almighty and merciful God, graciously hearken to the prayers of my lowliness: and make me, Thy servant, whom, with no merits to commend me, but by the boundless bounty of Thy mercy, Thou hast granted to serve the heavenly mysteries, a worthy minister of Thy holy altars; that what is uttered by my voice may be confirmed by Thy sanctifying power."
+  ],
+  "Commune/OrationesDiversae [Secreta8]": [
+    "By the power of this sacrament, O Lord, wipe away the stains of my sins: and grant that, for the fulfilling of the ministry of the office laid upon me, Thy grace may make me worthy."
+  ],
+  "Commune/OrationesDiversae [Postcommunio8]": [
+    "Almighty and everlasting God, who hast willed that I, a sinner, should stand at Thy holy altars, and praise the might of Thy holy name: mercifully grant me, through the mystery of this sacrament, pardon of my sins; that I may be worthy to serve Thy majesty."
+  ],
+  "Commune/OrationesDiversae [Oratio9]": [
+    "Almighty and everlasting God, in whose hand are all powers and the rights of all peoples: look graciously upon those who rule over us; that throughout the world, Thy right hand protecting us, both the integrity of religion and the security of the country may continually endure."
+  ],
+  "Commune/OrationesDiversae [Secreta9]": [
+    "Be appeased, O Lord, by the prayers and offerings of Thy servants, and for Thy name's sake defend those who rule the country; that the welfare of rulers who serve Thee may be the peace of Thy peoples."
+  ],
+  "Commune/OrationesDiversae [Postcommunio9]": [
+    "Protect, O Lord, Thy servants with the help of peace; and, nourishing them with food for body and soul, make them safe from all enemies."
+  ],
+  "Commune/OrationesDiversae [Oratio10]": [
+    "We beseech Thee, almighty God: that Thy servant N., our king, who by Thy mercy has received the government of the realm, may also receive the increase of all virtues; that, being fittingly adorned with them, he may avoid the monstrous evils of vice, and come in Thy favour to Thee, who art the Way, the Truth and the Life."
+  ],
+  "Commune/OrationesDiversae [Secreta10]": [
+    "Sanctify, O Lord, we beseech Thee, the gifts offered: that they may become for us the Body and Blood of Thine only-begotten Son; and that, by Thy bounty, they may profit our king in every way for the obtaining of the salvation of soul and body, and for the fulfilling of the office laid upon him."
+  ],
+  "Commune/OrationesDiversae [Postcommunio10]": [
+    "May this saving offering, O Lord, defend Thy servant N., our king, from all adversities: that he may both obtain the tranquillity of the Church's peace; and, after the course of this life, come to the everlasting inheritance."
+  ],
+  "Commune/OrationesDiversae [Oratio11]": [
+    "Defend, we beseech Thee, O Lord, through the intercession of blessed Mary ever Virgin, this household from all adversity: and, as it lies prostrate before Thee with all its heart, mercifully protect it from the snares of the enemy."
+  ],
+  "Commune/OrationesDiversae [Secreta11]": [
+    "Receive, we beseech Thee, almighty God, the offering of our devotion: and, by the power of this sacrament, protect Thy servants from all adversities."
+  ],
+  "Commune/OrationesDiversae [Postcommunio11]": [
+    "Having received the gifts of our redemption: grant, we beseech Thee, O merciful God; that by their celebration we may have the help of Thy protection against all adversities."
+  ],
+  "Commune/OrationesDiversae [Oratio12]": [
+    "O God, the giver of peace and lover of charity: grant to Thy servants true concord with Thy will; that we may be delivered from all temptations which assail us."
+  ],
+  "Commune/OrationesDiversae [Secreta12]": [
+    "Graciously grant, O Lord, we beseech Thee, by these sacrifices: that we, who pray to be absolved from our own sins, may not be burdened with those of others."
+  ],
+  "Commune/OrationesDiversae [Oratio13]": [
+    "Crush, we beseech Thee, O Lord, the pride of our enemies: and by the might of Thy right hand cast down their stubbornness."
+  ],
+  "Commune/OrationesDiversae [Secreta13]": [
+    "By the power of this mystery, O Lord, may we be both cleansed from our secret sins, and delivered from the snares of our enemies."
+  ],
+  "Commune/OrationesDiversae [Postcommunio13]": [
+    "Behold, O God our protector, and defend us from the dangers of our enemies: that, all disturbance being removed, we may serve Thee with free minds."
+  ],
+  "Commune/OrationesDiversae [Oratio14]": [
+    "Grant us, we beseech Thee, O Lord, the effect of our devout supplication: and, being appeased, turn away famine; that the hearts of men may know that such scourges come forth from Thine anger, and cease by Thy mercy."
+  ],
+  "Commune/OrationesDiversae [Secreta14]": [
+    "O God, who dost sustain both parts of man's nature, nourishing it with the food of these gifts and renewing it with the sacrament: grant, we beseech Thee; that their help may fail neither our bodies nor our souls."
+  ],
+  "Commune/OrationesDiversae [Postcommunio14]": [
+    "Govern, we beseech Thee, O Lord, with temporal food those whom Thou vouchsafest to instruct by everlasting mysteries."
+  ],
+  "Commune/OrationesDiversae [Oratio15]": [
+    "Almighty and everlasting God, who lookest upon the earth and makest it tremble: spare those who fear Thee, be merciful to Thy suppliants; that we who have dreaded Thy wrath shaking the foundations of the earth may ever feel Thy mercy healing its breaches."
+  ],
+  "Commune/OrationesDiversae [Secreta15]": [
+    "O God, who hast founded the earth upon its own firmness, receive the offerings and prayers of Thy people: and, the dangers of the trembling earth being wholly removed, turn the terrors of Thy divine wrath into remedies for man's salvation; that they who are of the earth and shall return to the earth may rejoice to become citizens of heaven by holy living."
+  ],
+  "Commune/OrationesDiversae [Postcommunio15]": [
+    "Protect us, O Lord, we beseech Thee, who receive Thy holy things: and by Thy heavenly gift make firm the earth which we have seen trembling for our iniquities; that the hearts of men may know that such scourges come forth from Thine anger, and cease by Thy mercy."
+  ],
+  "Commune/OrationesDiversae [Oratio16]": [
+    "O God, in whom we live, and move, and are: grant us seasonable rain; that, being sufficiently helped with present aids, we may seek the more confidently the things that are everlasting."
+  ],
+  "Commune/OrationesDiversae [Secreta16]": [
+    "Be appeased, we beseech Thee, O Lord, by the gifts we have offered: and grant us the timely help of sufficient rain."
+  ],
+  "Commune/OrationesDiversae [Postcommunio16]": [
+    "Grant us, we beseech Thee, O Lord, a saving rain: and graciously pour heavenly streams upon the dry face of the earth."
+  ],
+  "Commune/OrationesDiversae [Oratio17]": [
+    "Hear us, O Lord, who cry unto Thee: and grant fair weather to us who make supplication; that we, who are justly afflicted for our sins, may, Thy mercy going before us, feel Thy clemency."
+  ],
+  "Commune/OrationesDiversae [Secreta17]": [
+    "May Thy grace, we beseech Thee, O Lord, ever go before us and follow us: and graciously accept these offerings, which we bring to be consecrated to Thy name for our sins; that, through the intercession of Thy Saints, they may profit us all unto salvation."
+  ],
+  "Commune/OrationesDiversae [Postcommunio17]": [
+    "We beseech Thy clemency, almighty God: that Thou wouldst restrain the flood of rains, and vouchsafe to show us the brightness of Thy countenance."
+  ],
+  "Commune/OrationesDiversae [Oratio18]": [
+    "From Thy house, we beseech Thee, O Lord, may the spiritual powers of wickedness be driven away: and may the malignity of the storms of the air depart."
+  ],
+  "Commune/OrationesDiversae [Secreta18]": [
+    "We offer Thee, O Lord, praises and gifts, giving thanks for the benefits granted, and ever humbly praying for those yet to be granted."
+  ],
+  "Commune/OrationesDiversae [Postcommunio18]": [
+    "Almighty and everlasting God, who healest us by chastising, and preservest us by forgiving: grant to Thy suppliants; that we may both rejoice in the calm of this longed-for consolation, and ever use the gift of Thy goodness."
+  ],
+  "Commune/OrationesDiversae [Oratio19]": [
+    "O God, who even by dumb animals hast given relief to the labours of men: we humbly beseech Thee; that Thou wouldst not suffer to perish those creatures for our use, without which mankind is not sustained."
+  ],
+  "Commune/OrationesDiversae [Secreta19]": [
+    "Be appeased, O Lord, by the sacrifices offered: and mercifully grant Thy help in these our times."
+  ],
+  "Commune/OrationesDiversae [Postcommunio19]": [
+    "May Thy faithful people, O Lord, receive Thy blessing, whereby they may be saved in body and soul: may they render Thee fitting service, and ever find the benefits of Thy mercy."
+  ],
+  "Commune/OrationesDiversae [Oratio21]": [
+    "Despise not, O almighty God, Thy people crying out in affliction: but for the glory of Thy name graciously succour those in tribulation."
+  ],
+  "Commune/OrationesDiversae [Postcommunio21]": [
+    "Look mercifully, we beseech Thee, O Lord, upon our tribulation: and turn away the wrath of Thine indignation, which we justly deserve."
+  ],
+  "Commune/OrationesDiversae [Oratio22]": [
+    "Almighty and most gentle God, who for Thy thirsting people didst bring forth from the rock a fountain of living water: bring forth from the hardness of our hearts tears of compunction; that we may be able to bewail our sins, and by Thy mercy be worthy to receive their remission."
+  ],
+  "Commune/OrationesDiversae [Secreta22]": [
+    "Look mercifully, O Lord God, we beseech Thee, upon this offering which we bring to Thy majesty for our sins: and bring forth from our eyes streams of tears, whereby we may be able to quench the burning flames we have deserved."
+  ],
+  "Commune/OrationesDiversae [Postcommunio22]": [
+    "Mercifully pour, O Lord God, the grace of the Holy Spirit into our hearts: which may make us wash away with sighs and tears the stains of our sins; and by Thy bounty obtain for us the pardon we long for."
+  ],
+  "Commune/OrationesDiversae [Oratio23]": [
+    "O God, who rejectest none, but art appeased in Thy loving mercy by penance, however much men have sinned: look mercifully upon the prayers of our lowliness, and enlighten our hearts; that we may be able to fulfil Thy commandments."
+  ],
+  "Commune/OrationesDiversae [Secreta23]": [
+    "May this present sacrifice, O Lord, which we offer Thee for our sins, be an acceptable gift unto Thee: and avail for the salvation both of the living and of the dead."
+  ],
+  "Commune/OrationesDiversae [Postcommunio23]": [
+    "Hear the prayers of Thy family, O almighty God: and grant; that these holy things which we have received from Thee may, by Thy gift, be kept incorrupt within us."
+  ],
+  "Commune/OrationesDiversae [Oratio24]": [
+    "O God, who justifiest the ungodly, and willest not the death of the sinner, we humbly beseech Thy majesty: that Thou wouldst graciously protect with heavenly help Thy servants who trust in Thy mercy, and keep them with continual protection; that they may serve Thee without ceasing, and be separated from Thee by no temptations."
+  ],
+  "Commune/OrationesDiversae [Secreta24]": [
+    "By the power of this mystery, we beseech Thee, O Lord, cleanse us from our own sins, and absolve Thy servants from all their transgressions."
+  ],
+  "Commune/OrationesDiversae [Postcommunio24]": [
+    "May the sacraments we have received, we beseech Thee, O Lord, purify us: and grant that Thy servants may be free from all guilt; that they who are bound by the guilt of conscience may glory in the fullness of the heavenly remedy."
+  ],
+  "Commune/OrationesDiversae [Oratio25]": [
+    "Almighty and most gentle God, look mercifully upon our prayers: and deliver our hearts from the temptations of evil thoughts; that we may be worthy to become a fit dwelling-place for the Holy Spirit."
+  ],
+  "Commune/OrationesDiversae [Secreta25]": [
+    "We offer Thee, O Lord, these oblations for our salvation: that Thou mayest cleanse our souls from unclean thoughts, keep them unharmed, and vouchsafe to enlighten them by the grace of the Holy Spirit."
+  ],
+  "Commune/OrationesDiversae [Postcommunio25]": [
+    "O God, who enlightenest every man that cometh into this world: enlighten our hearts, we beseech Thee, with the splendour of Thy grace; that we may ever think what is worthy and pleasing to Thy majesty, and love Thee sincerely."
+  ],
+  "Commune/OrationesDiversae [Oratio26]": [
+    "Burn, O Lord, our reins and our heart with the fire of the Holy Spirit: that we may serve Thee with a chaste body, and please Thee with a clean heart."
+  ],
+  "Commune/OrationesDiversae [Secreta26]": [
+    "Break asunder, O Lord, the bonds of our sins: and, that we may be able to sacrifice to Thee the victim of praise with perfect freedom and a clean mind, restore what Thou didst give before; and save us through pardon, whom Thou hast vouchsafed to save through grace."
+  ],
+  "Commune/OrationesDiversae [Postcommunio26]": [
+    "O Lord, our helper and protector, help us: and may our heart and our flesh flourish anew with the vigour of modesty and the freshness of chastity; that through this sacrifice, which we have offered to Thy goodness, we may be cleansed from all temptations."
+  ],
+  "Commune/OrationesDiversae [Oratio27]": [
+    "O God, who resistest the proud and givest grace to the humble: grant us the virtue of true humility, whereof Thine only-begotten Son showed in Himself a pattern to the faithful; that we may never provoke Thine indignation by being lifted up, but rather receive the gifts of Thy grace by being subject."
+  ],
+  "Commune/OrationesDiversae [Secreta27]": [
+    "May this offering, O Lord, we beseech Thee, obtain for us the grace of true humility: and at the same time take away from our hearts the concupiscence of the flesh and of the eyes, and the ambition of the world; that, living soberly, justly and godly, we may obtain everlasting rewards."
+  ],
+  "Commune/OrationesDiversae [Postcommunio27]": [
+    "May the receiving of this sacrament, O Lord, wipe away the stains of our sins: and lead us by the practice of humility to the heavenly kingdom."
+  ],
+  "Commune/OrationesDiversae [Oratio28]": [
+    "O God, who by the patience of Thine only-begotten Son didst crush the pride of the ancient enemy: grant us, we beseech Thee, worthily to recall what He lovingly bore for us; and so, after His example, to bear with equanimity the things that are against us."
+  ],
+  "Commune/OrationesDiversae [Secreta28]": [
+    "Graciously receive, we beseech Thee, O Lord, the gifts of our offering: which we offer to Thy majesty with devout service, that Thou mayest vouchsafe to bestow on us the gift of patience."
+  ],
+  "Commune/OrationesDiversae [Postcommunio28]": [
+    "May the most holy mysteries which we have received, O Lord, we beseech Thee, restore to us the grace we have lost: and, protecting us always and everywhere, bestow on us the gift of patience in all that befalls us."
+  ],
+  "Commune/OrationesDiversae [Oratio29]": [
+    "O God, who makest all things work together for good to them that love Thee: grant to our hearts an unchangeable affection of Thy love; that the desires conceived by Thine inspiration may not be changed by any temptation."
+  ],
+  "Commune/OrationesDiversae [Secreta29]": [
+    "O God, who renewest us after Thine image by Thy sacraments and commandments: perfect our steps in Thy paths; that, through these sacrifices which we offer, Thou mayest make us truly attain the gift of charity which Thou hast caused us to hope for."
+  ],
+  "Commune/OrationesDiversae [Postcommunio29]": [
+    "May the grace of the Holy Spirit, we beseech Thee, O Lord, enlighten our hearts: and abundantly refresh them with the sweetness of perfect charity."
+  ],
+  "Commune/OrationesDiversae [Oratio30]": [
+    "O God, who by the grace of the Holy Spirit hast poured the gifts of charity into the hearts of Thy faithful: grant to Thy servants and handmaids, for whom we implore Thy clemency, health of mind and body; that they may love Thee with all their strength and with all their love fulfil what is pleasing to Thee."
+  ],
+  "Commune/OrationesDiversae [Secreta30]": [
+    "Have mercy, we beseech Thee, O Lord, on Thy servants and handmaids, for whom we offer this sacrifice of praise to Thy majesty: that by these holy things they may obtain the grace of heavenly blessing, and gain the glory of everlasting bliss."
+  ],
+  "Commune/OrationesDiversae [Postcommunio30]": [
+    "Partaking of the divine mysteries, we beseech Thee, O Lord: that these saving sacraments may profit unto prosperity and peace all those for love of whom we have offered them to Thy majesty."
+  ],
+  "Commune/OrationesDiversae [Oratio31]": [
+    "O God, lover and keeper of peace and charity: grant to all our enemies true peace and charity; give them remission of all their sins, and mightily deliver us from their snares."
+  ],
+  "Commune/OrationesDiversae [Secreta31]": [
+    "Be appeased, we beseech Thee, O Lord, by the gifts we have offered: mercifully deliver us from our enemies, and grant them pardon of their sins."
+  ],
+  "Commune/OrationesDiversae [Postcommunio31]": [
+    "May this communion, O Lord, rescue us from our sins: and defend us from the snares of our enemies."
+  ],
+  "Commune/OrationesDiversae [Oratio32]": [
+    "O God, who didst release blessed Peter the Apostle from his chains and make him go forth unharmed: loose the bonds of Thy servants held in captivity; and through his merits grant that they may go forth unharmed."
+  ],
+  "Commune/OrationesDiversae [Secreta32]": [
+    "May an abundant blessing, we beseech Thee, O Lord, come down upon these offerings: that it may loose the bonds of these captives, and speedily gladden us by their deliverance."
+  ],
+  "Commune/OrationesDiversae [Postcommunio32]": [
+    "Mercifully hear our prayers, we beseech Thee, O Lord: and by these sacraments which we have received, release Thy servants from the bonds of their captivity."
+  ],
+  "Commune/OrationesDiversae [Oratio33]": [
+    "O God, who didst bring our fathers through the Red Sea, and carry them over through the great waters, singing the praise of Thy name: we humbly beseech Thee; that Thou wouldst protect Thy servants on the ship, all adversities being driven away, with ever a welcome haven and a peaceful voyage."
+  ],
+  "Commune/OrationesDiversae [Secreta33]": [
+    "Receive, we beseech Thee, O Lord, the prayers of Thy servants, together with the offering of these victims: and defend from all dangers those for whom we celebrate Thy mysteries."
+  ],
+  "Commune/OrationesDiversae [Postcommunio33]": [
+    "Sanctified by the divine mystery, we humbly beseech and pray Thy majesty, O Lord: that, by the wood of the holy Cross, Thou wouldst both draw away from their sins Thy servants whom Thou makest mindful of Thy heavenly gifts, and in Thy mercy deliver them from all dangers."
+  ],
+  "Commune/OrationesDiversae [Secreta34]": [
+    "Be appeased, O Lord, by our supplications, and graciously accept these offerings of Thy faithful, which we offer Thee for their welfare: and, that no one's vow may be in vain, no one's petition empty, grant, we beseech Thee; that what we ask in faith we may effectually obtain."
+  ],
+  "Commune/OrationesDiversae [Postcommunio34]": [
+    "Grant to Thy faithful, we beseech Thee, O Lord, steadfastness in Thy faith and sincerity: that, being established in divine charity, they may be torn away from its integrity by no temptations."
+  ],
+  "Commune/OrationesDiversae [Oratio35]": [
+    "Almighty and everlasting God, who hast dominion over the living and the dead, and hast mercy on all whom Thou foreknowest will be Thine by faith and works: we humbly beseech Thee; that they for whom we have resolved to pour forth our prayers, whether this present world still holds them in the flesh or the world to come has already received them stripped of the body, may, by the intercession of all Thy Saints, obtain from the clemency of Thy goodness the pardon of all their sins."
+  ],
+  "Commune/OrationesDiversae [Secreta35]": [
+    "O God, to whom alone is known the number of the elect to be placed in heavenly bliss: grant, we beseech Thee; that, by the intercession of all Thy Saints, the book of blessed predestination may keep written in it the names of all those whom we have undertaken to commend in prayer, and of all the faithful."
+  ],
+  "Commune/OrationesDiversae [Postcommunio35]": [
+    "May the sacraments we have received purify us, we beseech Thee, almighty and merciful God: and, by the intercession of all Thy Saints, grant; that this Thy sacrament may be to us not guilt unto punishment, but a saving intercession unto pardon: may it be the washing away of sins, the strength of the weak, a defence against all the dangers of the world: may it be the remission of all sins for the faithful, living and dead."
+  ],
+  "Commune/OrationesDiversae [Oratio2a]": [
+    "Defend us, we beseech Thee, O Lord, from all dangers of mind and body: and, by the intercession of blessed Joseph, with Thy blessed Apostles Peter and Paul, blessed N. and all the Saints, graciously grant us salvation and peace; that, all adversities and errors being overcome, Thy Church may serve Thee in secure freedom."
+  ],
+  "Commune/OrationesDiversae [Secreta2a]": [
+    "Hear us, O God our Saviour: that, by the power of this sacrament, Thou mayest defend us from all enemies of mind and body; granting us grace in the present, and glory in the world to come."
+  ],
+  "Commune/OrationesDiversae [Postcommunio2a]": [
+    "May the offering of this divine sacrament cleanse and strengthen us, we beseech Thee, O Lord: and, by the intercession of blessed Joseph, with Thy blessed Apostles Peter and Paul, blessed N. and all the Saints, may it make us both cleansed from all perversity and freed from all adversity."
+  ],
+  "Commune/OrationesDiversae [Oratio32a]": [
+    "O God, who didst release blessed Peter the Apostle from his chains and make him go forth unharmed: loose the bonds of Thy servant held in captivity; and through his merits grant that he may go forth unharmed."
+  ],
+  "Commune/OrationesDiversae [Secreta32a]": [
+    "May an abundant blessing, we beseech Thee, O Lord, come down upon these offerings: that it may loose the bonds of this captive, and speedily gladden us by his deliverance."
+  ],
+  "Commune/OrationesDiversae [Postcommunio32a]": [
+    "Mercifully hear our prayers, we beseech Thee, O Lord: and by these sacraments which we have received, release Thy servant from the bonds of his captivity."
+  ],
+  "Commune/OrationesDefunctorum [Oratio1]": [
+    "O God, who in Thine unspeakable providence wast pleased to number Thy servant N. among the high Priests: grant, we beseech Thee; that he, who held on earth the place of Thine only-begotten Son, may be joined for ever to the fellowship of Thy holy Pontiffs."
+  ],
+  "Commune/OrationesDefunctorum [Secreta1]": [
+    "Receive, O Lord, we beseech Thee, the offerings we make for the soul of Thy servant N., the Sovereign Pontiff: that Thou mayest bid him, on whom Thou didst confer in this world the dignity of the pontificate, to be joined to the fellowship of Thy Saints in the heavenly kingdom."
+  ],
+  "Commune/OrationesDefunctorum [Postcommunio1]": [
+    "May the clemency of Thy mercy, which we have implored, avail, we beseech Thee, O Lord, the soul of Thy servant N., the Sovereign Pontiff: that, through Thy mercy, he may enjoy the everlasting fellowship of Him in whom he hoped and believed."
+  ],
+  "Commune/OrationesDefunctorum [Oratio3]": [
+    "O God, who didst raise Thy servant N., Bishop (or Priest or Deacon) Cardinal, to the dignity of the pontificate among the apostolic Priests: grant, we beseech Thee; that he may also be joined to their fellowship for ever."
+  ],
+  "Commune/OrationesDefunctorum [Secreta3]": [
+    "Receive, O Lord, we beseech Thee, the offerings we make for the soul of Thy servant N., Bishop (or Priest or Deacon) Cardinal: that Thou mayest bid him, on whom Thou didst confer in this world the dignity of the pontificate, to be joined to the fellowship of Thy Saints in the heavenly kingdom."
+  ],
+  "Commune/OrationesDefunctorum [Postcommunio3]": [
+    "May the clemency of Thy mercy, which we have implored, avail, we beseech Thee, O Lord, the soul of Thy servant N., Bishop (or Priest or Deacon) Cardinal: that, through Thy mercy, he may enjoy the everlasting fellowship of Him in whom he hoped and believed."
+  ],
+  "Commune/OrationesDefunctorum [Oratio4]": [
+    "O God, who didst raise Thy servant N. to the dignity of the pontificate among the apostolic Priests: grant, we beseech Thee; that he may also be joined to their fellowship for ever."
+  ],
+  "Commune/OrationesDefunctorum [Secreta4]": [
+    "Receive, O Lord, we beseech Thee, the offerings we make for the soul of Thy servant N., Bishop: that Thou mayest bid him, on whom Thou didst confer in this world the dignity of the pontificate, to be joined to the fellowship of Thy Saints in the heavenly kingdom."
+  ],
+  "Commune/OrationesDefunctorum [Postcommunio4]": [
+    "May the clemency of Thy mercy, which we have implored, avail, we beseech Thee, O Lord, the soul of Thy servant N., Bishop: that, through Thy mercy, he may enjoy the everlasting fellowship of Him in whom he hoped and believed."
+  ],
+  "Commune/OrationesDefunctorum [Oratio5]": [
+    "Grant us, O Lord, that Thou mayest make the soul of Thy servant N., Bishop, whom Thou hast brought forth from the toilsome conflict of this world, a sharer in the fellowship of Thy Saints."
+  ],
+  "Commune/OrationesDefunctorum [Secreta5]": [
+    "Grant us, we beseech Thee, O Lord, that this offering may profit the soul of Thy servant N., Bishop: by the immolation of which Thou didst grant the sins of the whole world to be loosed."
+  ],
+  "Commune/OrationesDefunctorum [Postcommunio5]": [
+    "Cleansed by these sacrifices, we beseech Thee, almighty God, may the soul of Thy servant N., Bishop, be worthy to come to pardon and everlasting refreshment."
+  ],
+  "Commune/OrationesDefunctorum [Oratio6]": [
+    "O God, who didst raise Thy servant N. to the dignity of the priesthood among the apostolic Priests: grant, we beseech Thee; that he may also be joined to their fellowship for ever."
+  ],
+  "Commune/OrationesDefunctorum [Secreta6]": [
+    "Receive, O Lord, we beseech Thee, the offerings we make for the soul of Thy servant N., Priest: that Thou mayest bid him, on whom Thou didst confer in this world the dignity of the priesthood, to be joined to the fellowship of Thy Saints in the heavenly kingdom."
+  ],
+  "Commune/OrationesDefunctorum [Postcommunio6]": [
+    "May the clemency of Thy mercy, which we have implored, avail, we beseech Thee, O Lord, the soul of Thy servant N., Priest: that, through Thy mercy, he may enjoy the everlasting fellowship of Him in whom he hoped and believed."
+  ],
+  "Commune/OrationesDefunctorum [Oratio7]": [
+    "Grant, we beseech Thee, O Lord: that the soul of Thy servant N., Priest, whom, while he dwelt in this world, Thou didst adorn with sacred offices, may ever rejoice in glory in the heavenly abode."
+  ],
+  "Commune/OrationesDefunctorum [Secreta7]": [
+    "Receive, O Lord, we beseech Thee, the offerings we make for the soul of Thy servant N., Priest: that to him on whom Thou didst confer the dignity of the priesthood Thou mayest give also its reward."
+  ],
+  "Commune/OrationesDefunctorum [Postcommunio7]": [
+    "Grant, we beseech Thee, almighty God: that Thou mayest bid the soul of Thy servant N., Priest, to share in everlasting bliss in the assembly of the just."
+  ],
+  "Commune/OrationesDefunctorum [Oratio8]": [
+    "Incline Thine ear, O Lord, unto our prayers, wherein we humbly entreat Thy mercy: that Thou wouldst establish in the region of peace and light the soul of Thy servant N., which Thou hast bidden to depart from this world, and bid him be a sharer in the fellowship of Thy Saints."
+  ],
+  "Commune/OrationesDefunctorum [Secreta8]": [
+    "Grant us, we beseech Thee, O Lord, that this offering may profit the soul of Thy servant N.: by the immolation of which Thou didst grant the sins of the whole world to be loosed."
+  ],
+  "Commune/OrationesDefunctorum [Postcommunio8]": [
+    "Absolve, we beseech Thee, O Lord, the soul of Thy servant N. from every bond of sin: that, being raised again in the glory of the resurrection, he may live anew among Thy Saints and elect."
+  ],
+  "Commune/OrationesDefunctorum [Oratio9]": [
+    "We beseech Thee, O Lord, in Thy loving kindness have mercy on the soul of Thy handmaid N.: and, now that she is freed from the defilements of mortality, restore her to her portion in everlasting salvation."
+  ],
+  "Commune/OrationesDefunctorum [Secreta9]": [
+    "By these sacrifices, we beseech Thee, O Lord, may the soul of Thy handmaid N. be freed from all sins, without which no one has lived free from fault: that, by these offices of loving propitiation, she may obtain everlasting mercy."
+  ],
+  "Commune/OrationesDefunctorum [Postcommunio9]": [
+    "May the soul of Thy handmaid N., we beseech Thee, O Lord, find the fellowship of everlasting light: since she has received the sacrament of Thine everlasting mercy."
+  ],
+  "Commune/OrationesDefunctorum [Oratio10]": [
+    "O God, who hast commanded us to honour our father and our mother: in Thy mercy have pity on the souls of my father and mother (our parents), and forgive them their sins; and make me (us) to see them in the joy of everlasting brightness."
+  ],
+  "Commune/OrationesDefunctorum [Secreta10]": [
+    "Receive, O Lord, the sacrifice which I offer Thee for the souls of my father and mother (our parents): grant them everlasting joy in the land of the living; and join me (us) with them in the happiness of the Saints."
+  ],
+  "Commune/OrationesDefunctorum [Postcommunio10]": [
+    "May the partaking of the heavenly sacrament, we beseech Thee, O Lord, obtain rest and everlasting light for the souls of my father and mother (our parents): and may Thy grace crown me (us) together with them with everlasting glory."
+  ],
+  "Commune/OrationesDefunctorum [Oratio11]": [
+    "O God, who hast commanded us to honour our father and our mother: in Thy mercy have pity on the soul of my (our) father, and forgive him his sins; and make me (us) to see him in the joy of everlasting brightness."
+  ],
+  "Commune/OrationesDefunctorum [Secreta11]": [
+    "Receive, O Lord, the sacrifice which I offer Thee for the soul of my (our) father: grant him everlasting joy in the land of the living; and join me (us) with him in the happiness of the Saints."
+  ],
+  "Commune/OrationesDefunctorum [Postcommunio11]": [
+    "May the partaking of the heavenly sacrament, we beseech Thee, O Lord, obtain rest and everlasting light for the soul of my (our) father: and may Thy grace crown me (us) together with him with everlasting glory."
+  ],
+  "Commune/OrationesDefunctorum [Oratio12]": [
+    "O God, who hast commanded us to honour our father and our mother: in Thy mercy have pity on the soul of my (our) mother, and forgive her her sins; and make me (us) to see her in the joy of everlasting brightness."
+  ],
+  "Commune/OrationesDefunctorum [Secreta12]": [
+    "Receive, O Lord, the sacrifice which I offer Thee for the soul of my (our) mother: grant her everlasting joy in the land of the living; and join me (us) with her in the happiness of the Saints."
+  ],
+  "Commune/OrationesDefunctorum [Postcommunio12]": [
+    "May the partaking of the heavenly sacrament, we beseech Thee, O Lord, obtain rest and everlasting light for the soul of my (our) mother: and may Thy grace crown me (us) together with her with everlasting glory."
+  ],
+  "Commune/OrationesDefunctorum [Oratio14]": [
+    "O God, by whose mercy the souls of the faithful find rest: mercifully grant pardon of their sins to Thy servants and handmaids, and to all who here and everywhere rest in Christ; that, being absolved from all guilt, they may rejoice with Thee for ever."
+  ],
+  "Commune/OrationesDefunctorum [Secreta14]": [
+    "Graciously receive, O Lord, the victim offered for the souls of Thy servants and handmaids, and of all Catholics who here and everywhere sleep in Christ: that, freed by this singular sacrifice from the bonds of dreadful death, they may be worthy of eternal life."
+  ],
+  "Commune/OrationesDefunctorum [Postcommunio14]": [
+    "O God, the light of faithful souls, be present to our supplications: and grant to Thy servants and handmaids, whose bodies here and everywhere rest in Christ, a place of refreshment, the blessedness of rest, and the brightness of light."
+  ],
+  "Commune/OrationesDefunctorum [Oratio15]": [
+    "O God, whose property is ever to have mercy and to spare: be merciful to the souls of Thy servants and handmaids, and forgive them all their sins; that, being freed from the bonds of mortality, they may be worthy to pass to life."
+  ],
+  "Commune/OrationesDefunctorum [Secreta15]": [
+    "Grant us, we beseech Thee, O Lord, that this offering may profit the souls of Thy servants and handmaids: by the immolation of which Thou didst grant the sins of the whole world to be loosed."
+  ],
+  "Commune/OrationesDefunctorum [Postcommunio15]": [
+    "O God, to whom alone it belongs to give healing after death: grant, we beseech Thee; that the souls of Thy servants and handmaids, freed from earthly defilements, may be numbered among those whom Thou hast redeemed:"
+  ],
+  "Commune/OrationesDefunctorum [Oratio16]": [
+    "Grant, we beseech Thee, O Lord, everlasting mercy to the souls of Thy servants and handmaids: that it may profit them for ever that they hoped and believed in Thee."
+  ],
+  "Commune/OrationesDefunctorum [Secreta16]": [
+    "Look favourably, O Lord, we beseech Thee, upon these gifts: and may what we offer in supplication to the praise of Thy name avail for the pardon of the departed."
+  ],
+  "Commune/OrationesDefunctorum [Postcommunio16]": [
+    "We pour forth our prayers, O Lord, in supplication for the souls of Thy servants and handmaids: beseeching Thee; that Thou wouldst mercifully pardon whatever they contracted in human life, and set them in the abode of Thy redeemed who rejoice."
+  ],
+  "Commune/OrationesDefunctorum [Oratio4p]": [
+    "O God, who didst raise Thy servants N. and N. to the dignity of the pontificate among the apostolic Priests: grant, we beseech Thee; that they may also be joined to their fellowship for ever."
+  ],
+  "Commune/OrationesDefunctorum [Secreta4p]": [
+    "Receive, O Lord, we beseech Thee, the offerings we make for the souls of Thy servants N. and N., Bishops: that Thou mayest bid them, on whom Thou didst confer in this world the dignity of the pontificate, to be joined to the fellowship of Thy Saints in the heavenly kingdom."
+  ],
+  "Commune/OrationesDefunctorum [Postcommunio4p]": [
+    "May the clemency of Thy mercy, which we have implored, avail, we beseech Thee, O Lord, the souls of Thy servants N. and N., Bishops: that, through Thy mercy, they may enjoy the everlasting fellowship of Him in whom they hoped and believed."
+  ],
+  "Commune/OrationesDefunctorum [Oratio5p]": [
+    "Grant us, O Lord, that Thou mayest make the souls of Thy servants N. and N., Bishops, whom Thou hast brought forth from the toilsome conflict of this world, sharers in the fellowship of Thy Saints."
+  ],
+  "Commune/OrationesDefunctorum [Secreta5p]": [
+    "Grant us, we beseech Thee, O Lord, that this offering may profit the souls of Thy servants N. and N., Bishops: by the immolation of which Thou didst grant the sins of the whole world to be loosed."
+  ],
+  "Commune/OrationesDefunctorum [Postcommunio5p]": [
+    "Cleansed by these sacrifices, we beseech Thee, almighty God, may the souls of Thy servants N. and N., Bishops, be worthy to come to pardon and everlasting refreshment."
+  ],
+  "Commune/OrationesDefunctorum [Oratio6p]": [
+    "O God, who didst raise Thy servants N. and N. to the dignity of the priesthood among the apostolic Priests: grant, we beseech Thee; that they may also be joined to their fellowship for ever."
+  ],
+  "Commune/OrationesDefunctorum [Secreta6p]": [
+    "Receive, O Lord, we beseech Thee, the offerings we make for the souls of Thy servants N. and N., Priests: that Thou mayest bid them, on whom Thou didst confer in this world the dignity of the priesthood, to be joined to the fellowship of Thy Saints in the heavenly kingdom."
+  ],
+  "Commune/OrationesDefunctorum [Postcommunio6p]": [
+    "May the clemency of Thy mercy, which we have implored, avail, we beseech Thee, O Lord, the souls of Thy servants N. and N., Priests: that, through Thy mercy, they may enjoy the everlasting fellowship of Him in whom they hoped and believed."
+  ],
+  "Commune/OrationesDefunctorum [Oratio7p]": [
+    "Grant, we beseech Thee, O Lord: that the souls of Thy servants N. and N., Priests, whom, while they dwelt in this world, Thou didst adorn with sacred offices, may ever rejoice in glory in the heavenly abode."
+  ],
+  "Commune/OrationesDefunctorum [Secreta7p]": [
+    "Receive, O Lord, we beseech Thee, the offerings we make for the souls of Thy servants N. and N., Priests: that to them on whom Thou didst confer the dignity of the priesthood Thou mayest give also its reward."
+  ],
+  "Commune/OrationesDefunctorum [Postcommunio7p]": [
+    "Grant, we beseech Thee, almighty God: that Thou mayest bid the souls of Thy servants N. and N., Priests, to share in everlasting bliss in the assembly of the just."
+  ],
+  "Commune/OrationesDefunctorum [Oratio8p]": [
+    "Incline Thine ear, O Lord, unto our prayers, wherein we humbly entreat Thy mercy: that Thou wouldst establish in the region of peace and light the souls of Thy servants N. and N., which Thou hast bidden to depart from this world, and bid them be sharers in the fellowship of Thy Saints."
+  ],
+  "Commune/OrationesDefunctorum [Secreta8p]": [
+    "Grant us, we beseech Thee, O Lord, that this offering may profit the souls of Thy servants N. and N.: by the immolation of which Thou didst grant the sins of the whole world to be loosed."
+  ],
+  "Commune/OrationesDefunctorum [Postcommunio8p]": [
+    "Absolve, we beseech Thee, O Lord, the souls of Thy servants N. and N. from every bond of sin: that, being raised again in the glory of the resurrection, they may live anew among Thy Saints and elect."
+  ],
+  "Commune/OrationesDefunctorum [Oratio9p]": [
+    "We beseech Thee, O Lord, in Thy loving kindness have mercy on the souls of Thy handmaids N. and N.: and, now that they are freed from the defilements of mortality, restore them to their portion in everlasting salvation."
+  ],
+  "Commune/OrationesDefunctorum [Secreta9p]": [
+    "By these sacrifices, we beseech Thee, O Lord, may the souls of Thy handmaids N. and N. be freed from all sins, without which no one has lived free from fault: that, by these offices of loving propitiation, they may obtain everlasting mercy."
+  ],
+  "Commune/OrationesDefunctorum [Postcommunio9p]": [
+    "May the souls of Thy handmaids N. and N., we beseech Thee, O Lord, find the fellowship of everlasting light: since they have received the sacrament of Thine everlasting mercy."
+  ],
+  "Commune/Obitus [Post Missam]": [
+    "When the Mass of the funeral is ended, the Last Gospel being omitted, the celebrant puts off the chasuble and maniple on the Epistle side at the foot of the altar and puts on a black cope, the deacon and subdeacon remaining vested, but without their maniples. Then the subdeacon takes the cross and, preceded by two acolytes, one with the thurible and incense boat, the other with the vessel of holy water and the sprinkler, goes to the bier and stands with the cross at the head of the deceased, between two acolytes or candle-bearers with lighted candles. After him all the other clergy come in order of rank with lighted candles, and stand around the bier: last comes the celebrant with the deacon at his left and, having first made reverence to the altar, stands facing the cross at the feet of the deceased, the two acolytes standing behind him at his left, one with the thurible and incense boat, the other with the holy water and sprinkler. Then, the deacon holding the book, with joined hands he says absolutely the following prayer, making no change of number or gender, even if it is said for several or for a woman:",
+    "Enter not into judgment with Thy servant, O Lord, for no man shall be justified in Thy sight, unless through Thee he be granted remission of all his sins. Let not therefore, we beseech Thee, the sentence of Thy judgment weigh heavily upon him, whom the true supplication of Christian faith commends unto Thee: but, by the help of Thy grace, may he be worthy to escape the judgment of vengeance, who, while he lived, was signed with the seal of the Holy Trinity: Who livest and reignest for ever and ever.",
+    "Amen.",
+    "Then, the cantor beginning, the clergy standing around sing the following responsory:",
+    "Deliver me, O Lord, from eternal death in that awful day: When the heavens and the earth shall be moved: When Thou shalt come to judge the world by fire.",
+    "I am made to tremble, and I fear, when the judgment shall come, and the wrath to come.",
+    "When the heavens and the earth shall be moved.",
+    "That day, a day of wrath, of calamity and misery, a great day and exceeding bitter.",
+    "When Thou shalt come to judge the world by fire.",
+    "Eternal rest give unto them, O Lord: and let perpetual light shine upon them.",
+    "Deliver me, O Lord, is repeated as far as I am made to tremble.",
+    "While the responsory is repeated, the priest, the deacon ministering, puts incense from the boat into the thurible, blessing it in the usual way. When the responsory is ended, the cantor with the first choir says:",
+    "Lord, have mercy.",
+    "And the second choir answers:",
+    "Christ, have mercy.",
+    "Then all together say:",
+    "Lord, have mercy.",
+    "Then the priest says aloud:",
+    "Our Father.",
+    "And it is continued by all in silence. Meanwhile he takes the holy water sprinkler from the deacon's hand and, the deacon accompanying him on the right and raising the front edge of the cope, goes round the bier and sprinkles the body of the deceased with holy water, three times on its left side and three times on its right. When he passes before the altar and the cross opposite, he bows profoundly, the deacon genuflecting; if he passes before the Blessed Sacrament he genuflects. Then, returning to his place, the deacon ministering, he takes the thurible, goes round the bier in the same way as he sprinkled it, and incenses the body; then, giving back the thurible and standing in his place, the deacon holding the book open before him, with joined hands he says:",
+    "And lead us not into temptation.",
+    "But deliver us from evil.",
+    "From the gate of hell.",
+    "Deliver his soul (their souls), O Lord.",
+    "May he (they) rest in peace.",
+    "Amen.",
+    "O Lord, hear my prayer.",
+    "And let my cry come unto Thee.",
+    "O God, whose property is ever to have mercy and to spare, we humbly entreat Thee for the soul of Thy servant N. (Thy handmaid N.), whom Thou hast bidden this day to pass out of this world: that Thou wouldst not deliver it into the hands of the enemy, nor forget it for ever, but command it to be received by the holy Angels and led to our home in paradise; that, as he (she) hoped and believed in Thee, he (she) may not suffer the pains of hell, but possess everlasting joys. Through Christ our Lord.",
+    "Amen.",
+    "If the deceased was a Priest or Bishop, the prayer says: for the soul of Thy servant N., Priest or Bishop, whom, and so on.",
+    "When the prayer is ended, the body is carried to the grave, if it is to be carried then; while it is carried, or in the same place, if it is not carried then, the clergy sing the antiphon:",
+    "May the Angels lead thee into paradise: at thy coming may the Martyrs receive thee, and bring thee into the holy city Jerusalem. May the choir of Angels receive thee, and with Lazarus, who once was poor, mayest thou have eternal rest.",
+    "Then, even if the body is not then carried to the burial, the priest continues the Office, as below, which is never omitted; and intones the antiphon:",
+    "I am the resurrection and the life: he that believeth in Me, although he be dead, shall live: and every one that liveth and believeth in Me, shall not die for ever.",
+    "Canticle of Zachary",
+    "Luke 1:68-79",
+    "Blessed be the Lord God of Israel; * because He hath visited and wrought the redemption of His people:",
+    "And hath raised up a horn of salvation to us, * in the house of David His servant:",
+    "As He spoke by the mouth of His holy prophets, * who are from the beginning:",
+    "Salvation from our enemies, * and from the hand of all that hate us:",
+    "To perform mercy to our fathers, * and to remember His holy testament,",
+    "The oath which He swore to Abraham our father, * that He would grant to us,",
+    "That being delivered from the hand of our enemies, * we may serve Him without fear,",
+    "In holiness and justice before Him, * all our days.",
+    "And thou, child, shalt be called the prophet of the Highest: * for thou shalt go before the face of the Lord to prepare His ways:",
+    "To give knowledge of salvation to His people, * unto the remission of their sins:",
+    "Through the bowels of the mercy of our God, * in which the Orient from on high hath visited us:",
+    "To enlighten them that sit in darkness, and in the shadow of death: * to direct our feet into the way of peace.",
+    "Eternal rest * give unto him, O Lord.",
+    "And let perpetual light * shine upon him.",
+    "And, if the length of the way requires, the psalm Out of the depths and other psalms of the Office of the Dead are said, and at the end of each psalm: Eternal rest give unto him, O Lord.",
+    "At the entrance of the cemetery the antiphon I am the resurrection is repeated, as above.",
+    "When he has come to the grave, if it is not blessed, the priest blesses it, saying this prayer:",
+    "O God, by whose mercy the souls of the faithful find rest, vouchsafe to bless ✠ this grave, and appoint Thy holy Angel to guard it: and absolve from every bond of sin the souls of all whose bodies are buried here; that they may rejoice in Thee with Thy Saints for ever. Through Christ our Lord.",
+    "Amen.",
+    "If the grave is for one only, it says: and absolve the soul of him whose body is buried here, and so on.",
+    "After the prayer the priest sprinkles holy water, then incenses the body of the deceased and the grave. If the grave is already blessed, both the blessing of the grave and the sprinkling and incensing of the body and grave are omitted.",
+    "Then the priest says:",
+    "Lord, have mercy.",
+    "The choir continues:",
+    "Christ, have mercy. Lord, have mercy.",
+    "The priest:",
+    "Our Father.",
+    "Meanwhile he sprinkles the body, without going round it.",
+    "And lead us not into temptation.",
+    "But deliver us from evil.",
+    "From the gate of hell.",
+    "Deliver his soul, O Lord.",
+    "May he rest in peace.",
+    "Amen.",
+    "O Lord, hear my prayer.",
+    "And let my cry come unto Thee.",
+    "Grant, we beseech Thee, O Lord, this mercy to Thy servant departed (Thy handmaid departed), that he (she) who in desire kept Thy will may not receive in punishment the requital of his (her) deeds: that, as here the true faith joined him (her) to the company of the faithful, so there Thy mercy may join him (her) to the choirs of Angels. Through Christ our Lord.",
+    "Amen.",
+    "Then the celebrant, making the sign of the cross with his right hand over the bier, says:",
+    "Eternal rest give unto him, O Lord.",
+    "And let perpetual light shine upon him.",
+    "And, the cantors having sung:",
+    "May he rest in peace.",
+    "Amen.",
+    "The celebrant says on one note:",
+    "May his soul and the souls of all the faithful departed, through the mercy of God, rest in peace.",
+    "Amen."
+  ],
+  "Commune/Anniversarium [Post Missam]": [
+    "This rite is kept when the funeral rites are held without the body of the deceased, whether on the third, seventh, thirtieth day or the anniversary of the death or burial, or on another day.",
+    "If the absolution follows immediately upon a Mass for the dead, the Last Gospel is omitted in it. After Mass the celebrant puts off the chasuble and maniple at the foot of the altar on the Epistle side, puts on a black cope and, preceded by two acolytes, one with the incense boat and thurible, the other with the vessel of holy water and the sprinkler, after them the subdeacon with the cross, two candle-bearers with lighted candles, and the clergy, goes with the deacon at his left to the place of the catafalque. The subdeacon with the cross stands at the foot of the catafalque or bier, facing the altar, between the acolytes holding the candles; the celebrant on the other side, at the head of the place between the altar and the catafalque, a little towards the Epistle side, so that he faces the subdeacon's cross; at his left the deacon, and near him the two other acolytes with the thurible and the vessel of holy water. Then, the prayer Enter not into judgment being omitted, the clergy standing around sing the responsory Deliver me, O Lord. Meanwhile incense is put in, blessed, and placed in the thurible.",
+    "Deliver me, O Lord, from eternal death in that awful day: When the heavens and the earth shall be moved: When Thou shalt come to judge the world by fire.",
+    "I am made to tremble, and I fear, when the judgment shall come, and the wrath to come.",
+    "When the heavens and the earth shall be moved.",
+    "That day, a day of wrath, of calamity and misery, a great day and exceeding bitter.",
+    "When Thou shalt come to judge the world by fire.",
+    "Eternal rest give unto them, O Lord: and let perpetual light shine upon them.",
+    "Deliver me, O Lord, is repeated as far as I am made to tremble.",
+    "Then is said:",
+    "Lord, have mercy. Christ, have mercy. Lord, have mercy.",
+    "Then the priest says Our Father, and while it is continued in silence, he takes the sprinkler and goes round the catafalque sprinkling it, and incensing it in the same way, as was said above. Then he says:",
+    "And lead us not into temptation.",
+    "But deliver us from evil.",
+    "From the gate of hell.",
+    "Deliver his soul (their souls), O Lord.",
+    "May he (they) rest in peace.",
+    "Amen.",
+    "O Lord, hear my prayer.",
+    "And let my cry come unto Thee.",
+    "Absolve, we beseech Thee, O Lord, the soul of Thy servant N. (of Thy handmaid N., or the souls of Thy servants N. and N., or the souls of Thy handmaids N. and N., or the souls of Thy servants and handmaids) from every bond of sin: that, in the glory of the resurrection, he (she) may be raised up and live anew (they may be raised up and live anew) among Thy Saints and elect. Through Christ our Lord.",
+    "Amen.",
+    "If the deceased was a Priest or Bishop, his dignity is named in the prayer. In place of the preceding prayer the celebrant may say the prayer said at the Mass, or another fitting one from the various prayers for the dead, but with the short conclusion.",
+    "Then the celebrant, making the sign of the cross with his right hand over the catafalque, says:",
+    "Eternal rest give unto him (them), O Lord.",
+    "And let perpetual light shine upon him (them).",
+    "And, the cantors having sung:",
+    "May he (they) rest in peace.",
+    "Amen.",
+    "The celebrant says on one note:",
+    "May his soul (their souls) and the souls of all the faithful departed, through the mercy of God, rest in peace.",
+    "Amen.",
+    "This verse is omitted if the absolution is made for all the faithful departed."
+  ]
+}

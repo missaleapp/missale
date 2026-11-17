@@ -1,0 +1,54 @@
+[Officium]
+Missa votiva de Ssmo Corde Jesu
+
+[Rule]
+no Gloria
+no Credo
+Prefatio=Cord
+
+[Introitus]
+@Tempora/Pent02-5:Introitus
+
+[Oratio]
+@Tempora/Pent02-5:Oratio
+
+[Lectio]
+@Tempora/Pent02-5:Lectio
+
+[Graduale]
+@Tempora/Pent02-5:Graduale
+
+[Tractus]
+!Ps 24:8-9
+Dulcis et rectus Dóminus: propter hoc legem dabit delinquéntibus in via.
+V. Díriget mansuétos in judício, docébit mites vias suas.
+_
+!Tractus
+!Ps 102:8-10
+Miséricors et miserátor Dóminus, longánimis, et multum miséricors.
+V. Non in perpétuum irascétur, neque in ætérnum comminábitur.
+V. Non secúndum peccáta nostra fecit nobis, neque secúndum iniquitátes nostras retríbuit nobis.
+
+[GradualeP]
+@Tempora/Pent02-5:GradualeP
+
+[Evangelium]
+@Tempora/Pent02-5:Evangelium
+
+[Offertorium]
+@Tempora/Pent02-5:Offertorium
+
+[OffertoriumP]
+@Tempora/Pent02-5:OffertoriumP
+
+[Secreta]
+@Tempora/Pent02-5:Secreta
+
+[Communio]
+@Tempora/Pent02-5:Communio
+
+[CommunioP]
+@Tempora/Pent02-5:CommunioP
+
+[Postcommunio]
+@Tempora/Pent02-5:Postcommunio

@@ -1,0 +1,14 @@
+[Commemoratio Oratio] (rubrica divino aut rubrica 196)
+!Für die Ausbreitung des Glaubens
+O Gott, der Du willst, dass alle Menschen gerettet werden und zur Erkenntnis der Wahrheit gelangen, sende, wir bitten Dich, Arbeiter in Deine Ernte und gib ihnen, Dein Wort mit aller Zuversicht zu verkünden, damit Dein Wort laufe und verherrlicht werde und alle Völker Dich, den allein wahren Gott, erkennen und Den Du gesandt hast, Jesus Christus, Deinen Sohn, unsern Herrn.
+$Qui tecum
+
+[Commemoratio Secreta] (rubrica divino aut rubrica 196)
+!Für die Ausbreitung des Glaubens
+Unser Beschützer, schau her, o Gott, und blicke auf das Angesicht Deines Gesalbten, der Sich selbst als Lösegeld für alle hingegeben hat, und mache, dass vom Aufgang der Sonne bis zu ihrem Untergang Dein Name unter den Völkern verherrlicht und an jedem Orte Deinem Namen geopfert und eine reine Opfergabe dargebracht werde.
+$Per eundem
+
+[Commemoratio Postcommunio] (rubrica divino aut rubrica 196)
+!Für die Ausbreitung des Glaubens
+Gestärkt durch die Gabe unserer Erlösung, bitten wir Dich, o Herr, dass durch diese Hilfe zum ewigen Heile der wahre Glaube allezeit wachse.
+$Per Dominum

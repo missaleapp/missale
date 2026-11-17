@@ -1,0 +1,19 @@
+.dart_tool/
+.idea/
+.vscode/
+*.iml
+.cache/
+
+# Reference missals (large scans, not ours to redistribute)
+data/sources/*.pdf
+data/sources/lasance/
+data/sources/Messbuch*/
+data/sources/Das Messbuch*/
+data/sources/saint_andrew/
+data/sources/*.png
+data/sources/El misal*/
+data/sources/Eucologio*/
+data/sources/MISA TRIDENTINA*.epub
+data/sources/Misal diario*/
+data/sources/Misal diario, año*/
+data/sources/mariawald/

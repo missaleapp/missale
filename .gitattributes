@@ -1,0 +1,4 @@
+# Plain newlines (LF) in every text file, on every system: the app reads its data files (the
+# compact chant scores) line by line, and a Windows checkout would otherwise give them CRLF.
+* text=auto eol=lf
+*.bat text eol=crlf

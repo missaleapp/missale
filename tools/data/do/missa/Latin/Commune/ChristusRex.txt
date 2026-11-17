@@ -1,0 +1,55 @@
+[Officium]
+Missa votiva de D. N. Jesu Christo Rege
+
+[Rule]
+no Gloria
+no Credo
+Prefatio=Regis
+
+[Introitus]
+!Apoc 5:12; 1:6
+v. Dignus est Agnus, qui occísus est, accípere virtútem, et divinitátem, et sapiéntiam, et fortitúdinem, et honórem. Ipsi glória et impérium in sǽcula sæculórum. (Allelúja, allelúja.)
+!Ps 71:1
+Deus, judícium tuum Regi da: et justítiam tuam Fílio Regis.
+&Gloria
+v. Dignus est Agnus, qui occísus est, accípere virtútem, et divinitátem, et sapiéntiam, et fortitúdinem, et honórem. Ipsi glória et impérium in sǽcula sæculórum. (Allelúja, allelúja.)
+
+[Oratio]
+@Sancti/10-DU:Oratio
+
+[Lectio]
+@Sancti/10-DU:Lectio
+
+[Graduale]
+@Sancti/10-DU:Graduale
+
+[Tractus]
+!Ps 71:8; 78:11
+Dominábitur a mari usque ad mare, et a flúmine usque ad términos orbis terrárum.
+V. Et adorábunt eum omnes reges terræ: omnes gentes sérvient ei.
+_
+!Tractus
+!Ps 88:27-28; 88:30
+Ipse invocábit me; Pater meus es tu: Deus meus, et suscéptor salútis meæ.
+V. Et ego primogénitum ponam illum: excélsum præ régibus terræ.
+V. Et ponam in sǽculum sǽculi semen ejus: et thronum ejus sicut dies cæli.
+
+[GradualeP]
+@Sancti/10-DU:GradualeP
+
+[Evangelium]
+@Sancti/10-DU:Evangelium
+
+[Offertorium]
+!Ps 2:8
+Póstula a me, et dabo tibi gentes hereditátem tuam, et possessiónem tuam términos terræ. (Allelúja.)
+
+[Secreta]
+@Sancti/10-DU:Secreta
+
+[Communio]
+!Ps 28:10; 28:11
+Sedébit Dóminus Rex in ætérnum: Dóminus benedícet pópulo suo in pace. (Allelúja.)
+
+[Postcommunio]
+@Sancti/10-DU:Postcommunio

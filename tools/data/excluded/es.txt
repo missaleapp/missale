@@ -1,0 +1,2416 @@
+# Divinum Officium's Spanish Propers taken from Lefebvre's Spanish missals (Germán Prado's Spanish of
+# Lefebvre, 1946; the Misal diario y vesperal, 1962; both protected in Spain until 2047), and the few in
+# Ribera's or Pérez de Urbel's daily missals (1957, 1963): sections at least half of whose six-word runs
+# are in one of those books and under 30% in any public-domain source (Scío, the 1877 Eucologio, the 1917
+# Misal de los fieles). Measured 2026-11-17 on DO at 56c89a3b (data/SOURCES.md, "DO's Propers").
+# The importer leaves them out (propers_import.dart, _dropExcluded): what fills a missing section fills
+# them (Scío's New Testament for the readings), else the Latin shows alone. Only file and section names
+# here, never the text.
+
+Commune/Angeli [Introitus]
+Commune/Angeli [Offertorium]
+Commune/AnniversariumEpiscopi [Communio]
+Commune/AnniversariumEpiscopi [GradualeP]
+Commune/AnniversariumEpiscopi [Graduale]
+Commune/AnniversariumEpiscopi [Introitus]
+Commune/AnniversariumEpiscopi [Offertorium]
+Commune/Apostoli [Evangelium]
+Commune/Apostoli [Introitus]
+Commune/Apostoli [Offertorium]
+Commune/Bellum [Introitus]
+Commune/Bellum [Offertorium]
+Commune/BeneMoriendi [Communio]
+Commune/BeneMoriendi [Introitus]
+Commune/C10 [Evangelium]
+Commune/C10 [Lectio]
+Commune/C10Pasc [Lectio]
+Commune/C10Pasc [Offertorium]
+Commune/C10a [Evangelium]
+Commune/C10a [Lectio]
+Commune/C10a [Oratio]
+Commune/C10b [Offertorium]
+Commune/C10c [Evangelium]
+Commune/C10c [Lectio]
+Commune/C10c [Offertorium]
+Commune/C10n [Evangelium]
+Commune/C10n [Lectio]
+Commune/C11 [Evangelium]
+Commune/C11 [Lectio]
+Commune/C12A [Oratio]
+Commune/C1v [Communio]
+Commune/C1v [Graduale]
+Commune/C1v [Offertorium]
+Commune/C2 [Communio]
+Commune/C2 [Graduale]
+Commune/C2 [Introitus]
+Commune/C2 [Offertorium]
+Commune/C2-1 [Introitus]
+Commune/C2-1 [Offertorium]
+Commune/C2-1p [Lectio in 2 loco]
+Commune/C2-1p [Lectio]
+Commune/C2-1p [Offertorium]
+Commune/C2a [Offertorium]
+Commune/C2a-1 [Lectio]
+Commune/C2a-1 [Offertorium]
+Commune/C2a-1p [Lectio in 2 loco]
+Commune/C2a-1p [Lectio]
+Commune/C2a-1p [Offertorium]
+Commune/C2ap [Lectio in 2 loco]
+Commune/C2ap [Lectio]
+Commune/C2ap [Offertorium]
+Commune/C2b [Evangelium]
+Commune/C2b [Graduale]
+Commune/C2b [Introitus]
+Commune/C2b [Lectio]
+Commune/C2b [Offertorium]
+Commune/C2b [Oratio]
+Commune/C2b [Secreta pro commemoratio]
+Commune/C2b [Secreta]
+Commune/C2b-1 [Evangelium]
+Commune/C2b-1 [Graduale]
+Commune/C2b-1 [Introitus]
+Commune/C2b-1 [Lectio]
+Commune/C2b-1 [Offertorium]
+Commune/C2b-1 [Oratio]
+Commune/C2b-1 [Secreta pro commemoratio]
+Commune/C2b-1 [Secreta]
+Commune/C2b-1p [Evangelium]
+Commune/C2b-1p [Graduale]
+Commune/C2b-1p [Introitus]
+Commune/C2b-1p [Lectio in 2 loco]
+Commune/C2b-1p [Lectio]
+Commune/C2b-1p [Offertorium]
+Commune/C2b-1p [Oratio]
+Commune/C2b-1p [Secreta pro commemoratio]
+Commune/C2b-1p [Secreta]
+Commune/C2bp [Evangelium]
+Commune/C2bp [Graduale]
+Commune/C2bp [Introitus]
+Commune/C2bp [Lectio in 2 loco]
+Commune/C2bp [Lectio]
+Commune/C2bp [Offertorium]
+Commune/C2bp [Oratio]
+Commune/C2bp [Secreta pro commemoratio]
+Commune/C2bp [Secreta]
+Commune/C2p [Lectio in 2 loco]
+Commune/C2p [Lectio]
+Commune/C2p [Offertorium]
+Commune/C3a [Evangelium]
+Commune/C3a-1 [Evangelium]
+Commune/C3a-1p [Lectio in 2 loco]
+Commune/C3ap [Lectio in 2 loco]
+Commune/C3b [Evangelium]
+Commune/C3b [Graduale]
+Commune/C3b [Introitus]
+Commune/C3b [Lectio]
+Commune/C3b [Offertorium]
+Commune/C3b [Secreta]
+Commune/C3bp [Evangelium]
+Commune/C3bp [Graduale]
+Commune/C3bp [Introitus]
+Commune/C3bp [Lectio in 2 loco]
+Commune/C3bp [Lectio]
+Commune/C3bp [Offertorium]
+Commune/C3bp [Secreta]
+Commune/C3p [Lectio in 2 loco]
+Commune/C4 [Communio]
+Commune/C4 [Evangelium]
+Commune/C4 [Graduale]
+Commune/C4 [Introitus]
+Commune/C4 [Lectio]
+Commune/C4 [Offertorium]
+Commune/C4-1 [GradualeP]
+Commune/C4-1 [Graduale]
+Commune/C4-1 [Introitus]
+Commune/C4-1 [Offertorium]
+Commune/C4-1 [Secreta]
+Commune/C4a [Evangelium]
+Commune/C4a [Graduale]
+Commune/C4a [Introitus]
+Commune/C4a [Lectio]
+Commune/C4a [Offertorium]
+Commune/C4b [Evangelium]
+Commune/C4b [Graduale]
+Commune/C4b [Introitus]
+Commune/C4b [Lectio]
+Commune/C4b [Offertorium]
+Commune/C4b [Oratio]
+Commune/C4b [Postcommunio pro commemoratio]
+Commune/C4b [Secreta pro commemoratio]
+Commune/C4b [Secreta]
+Commune/C4b-1 [Evangelium]
+Commune/C4b-1 [Graduale]
+Commune/C4b-1 [Introitus]
+Commune/C4b-1 [Lectio]
+Commune/C4b-1 [Offertorium]
+Commune/C4b-1 [Oratio]
+Commune/C4b-1 [Postcommunio pro commemoratio]
+Commune/C4b-1 [Secreta pro commemoratio]
+Commune/C4b-1 [Secreta]
+Commune/C4b-2 [Evangelium]
+Commune/C4b-2 [Graduale]
+Commune/C4b-2 [Introitus]
+Commune/C4b-2 [Lectio]
+Commune/C4b-2 [Offertorium]
+Commune/C4b-2 [Oratio]
+Commune/C4b-2 [Postcommunio pro commemoratio]
+Commune/C4b-2 [Secreta pro commemoratio]
+Commune/C4b-2 [Secreta]
+Commune/C4b-3 [Evangelium]
+Commune/C4b-3 [Graduale]
+Commune/C4b-3 [Introitus]
+Commune/C4b-3 [Lectio]
+Commune/C4b-3 [Offertorium]
+Commune/C4b-3 [Postcommunio pro commemoratio]
+Commune/C4b-3 [Secreta pro commemoratio]
+Commune/C4b-3 [Secreta]
+Commune/C4c [Evangelium]
+Commune/C4c [Graduale]
+Commune/C4c [Introitus]
+Commune/C4c [Lectio]
+Commune/C4c [Offertorium]
+Commune/C5 [Communio]
+Commune/C5 [Evangelium]
+Commune/C5 [GradualeP]
+Commune/C5 [Graduale]
+Commune/C5 [Introitus]
+Commune/C5 [Lectio]
+Commune/C5 [Offertorium]
+Commune/C5-1 [Graduale]
+Commune/C5-1 [Lectio]
+Commune/C5-1 [Offertorium]
+Commune/C5a [Graduale]
+Commune/C5a [Introitus]
+Commune/C5a [Lectio]
+Commune/C5a [Offertorium]
+Commune/C5b [Evangelium]
+Commune/C5b [Graduale]
+Commune/C5b [Introitus]
+Commune/C5b [Lectio]
+Commune/C5b [Offertorium]
+Commune/C5c [Communio]
+Commune/C5c [Evangelium]
+Commune/C5c [GradualeP]
+Commune/C5c [Graduale]
+Commune/C5c [Introitus]
+Commune/C5c [Lectio]
+Commune/C5c [Offertorium]
+Commune/C5c-1 [Graduale]
+Commune/C5c-1 [Lectio]
+Commune/C5c-1 [Offertorium]
+Commune/C6 [Communio]
+Commune/C6 [Evangelium]
+Commune/C6 [Introitus]
+Commune/C6 [Lectio]
+Commune/C6 [Offertorium]
+Commune/C6-1 [Communio]
+Commune/C6-1 [Introitus]
+Commune/C6-1 [Lectio]
+Commune/C6-1 [Oratio]
+Commune/C6a [Communio]
+Commune/C6a [Evangelium]
+Commune/C6a [Graduale]
+Commune/C6a [Introitus]
+Commune/C6a [Lectio]
+Commune/C6a [Offertorium]
+Commune/C6a-1 [Offertorium]
+Commune/C6b [Communio]
+Commune/C6b [Introitus]
+Commune/C6b [Oratio]
+Commune/C7 [Graduale]
+Commune/C7 [Introitus]
+Commune/C7 [Lectio]
+Commune/C7a [Introitus]
+Commune/C7b [Graduale]
+Commune/C7b [Introitus]
+Commune/C7b [Lectio]
+Commune/C8 [Evangelium]
+Commune/C8 [Graduale]
+Commune/C8 [Introitus]
+Commune/C8 [Lectio]
+Commune/C8 [Offertorium]
+Commune/C8 [Oratio]
+Commune/C8 [Postcommunio]
+Commune/C8 [Secreta 1 loco]
+Commune/C8 [Tractus]
+Commune/C9 [Communio]
+Commune/C9 [Graduale]
+Commune/C9 [Introitus]
+Commune/C9 [Offertorium]
+Commune/C9 [Sequentia]
+Commune/ChristusRex [Communio]
+Commune/ChristusRex [Evangelium]
+Commune/ChristusRex [Introitus]
+Commune/ChristusRex [Postcommunio]
+Commune/ConceptioImmaculata [Evangelium]
+Commune/ConceptioImmaculata [Graduale]
+Commune/ConceptioImmaculata [Introitus]
+Commune/ConceptioImmaculata [Oratio]
+Commune/ConceptioImmaculata [Secreta]
+Commune/CorJesu [Communio]
+Commune/CorJesu [Evangelium]
+Commune/CorJesu [GradualeP]
+Commune/CorJesu [Graduale]
+Commune/CorJesu [Introitus]
+Commune/CorJesu [Lectio]
+Commune/CorJesu [Offertorium]
+Commune/CorJesu [Oratio]
+Commune/CorJesu [Postcommunio]
+Commune/Coronatio [Evangelium]
+Commune/Coronatio [Graduale]
+Commune/Coronatio [Introitus]
+Commune/Coronatio [Lectio]
+Commune/Coronatio [Oratio]
+Commune/Coronatio [Postcommunio pro commemoratio]
+Commune/Coronatio [Postcommunio]
+Commune/Coronatio [Secreta pro commemoratio]
+Commune/Crux [Communio]
+Commune/Crux [Introitus]
+Commune/Crux [Offertorium]
+Commune/DefensioEcclesiae [Lectio]
+Commune/Eucharistia [Graduale]
+Commune/Eucharistia [Offertorium]
+Commune/Eucharistia [Oratio]
+Commune/Eucharistia [Postcommunio]
+Commune/Infirmi [Communio]
+Commune/Infirmi [Introitus]
+Commune/Infirmi [Offertorium]
+Commune/Joseph [Tractus]
+Commune/Mortalitas [Communio]
+Commune/Mortalitas [Evangelium]
+Commune/Necessitas [Introitus]
+Commune/Necessitas [Offertorium]
+Commune/NomenJesu [Communio]
+Commune/NomenJesu [Graduale]
+Commune/NomenJesu [Offertorium]
+Commune/NomenJesu [Secreta]
+Commune/OrationesDiversae [Oratio5]
+Commune/OrationesDiversae [Postcommunio20]
+Commune/OrationesDiversae [Postcommunio5]
+Commune/Pax [Introitus]
+Commune/Peregrini [Communio]
+Commune/Peregrini [Introitus]
+Commune/PetrusPaulus [Evangelium]
+Commune/PetrusPaulus [Introitus]
+Commune/PetrusPaulus [OffertoriumP]
+Commune/PetrusPaulus [Offertorium]
+Commune/PretiosissimusSanguis [Introitus]
+Commune/PretiosissimusSanguis [Postcommunio]
+Commune/PretiosissimusSanguis [Secreta]
+Commune/ProfessioReligiosarum [Evangelium]
+Commune/ProfessioReligiosorum [Communio]
+Commune/Propaganda [Evangelium]
+Commune/Propaganda [Graduale]
+Commune/Propaganda [Introitus]
+Commune/Propaganda [Lectio]
+Commune/Propaganda [Offertorium]
+Commune/Propaganda [Oratio]
+Commune/Propaganda [Secreta]
+Commune/Propaganda [Tractus]
+Commune/RemissioPeccatorum [Introitus]
+Commune/Sacerdos [Communio]
+Commune/SanctaFamilia [Evangelium]
+Commune/SanctaFamilia [Graduale]
+Commune/SanctaFamilia [Introitus]
+Commune/SanctaFamilia [Oratio]
+Commune/SanctaFamilia [Postcommunio]
+Commune/Trinitas [Graduale]
+Commune/VocationesServandae [Introitus]
+Commune/VocationesServandae [Lectio]
+Ordo/Prefationes [C-common1962]
+Ordo/Prefationes [C-common]
+Ordo/Prefationes [Cord]
+Ordo/Prefationes [Defunctorum]
+Ordo/Prefationes [Regis]
+Ordo/Prefationes [Trinitate]
+Sancti/01-00 [Communio]
+Sancti/01-00 [Graduale]
+Sancti/01-00 [Offertorium]
+Sancti/01-00 [Secreta]
+Sancti/01-01 [Introitus]
+Sancti/01-03n [Communio]
+Sancti/01-03n [Graduale]
+Sancti/01-03n [Offertorium]
+Sancti/01-03n [Secreta]
+Sancti/01-05 [Communio]
+Sancti/01-05 [Graduale]
+Sancti/01-05 [Introitus]
+Sancti/01-05 [Oratio]
+Sancti/01-06 [Graduale]
+Sancti/01-06 [Introitus]
+Sancti/01-06 [Offertorium]
+Sancti/01-06 [Oratio]
+Sancti/01-06 [Secreta]
+Sancti/01-13 [Evangelium]
+Sancti/01-13 [Graduale]
+Sancti/01-13 [Introitus]
+Sancti/01-13 [Lectio]
+Sancti/01-13 [Offertorium]
+Sancti/01-13 [Oratio]
+Sancti/01-13 [Postcommunio]
+Sancti/01-13 [Secreta]
+Sancti/01-15 [Graduale]
+Sancti/01-15 [Lectio]
+Sancti/01-15 [Offertorium]
+Sancti/01-17 [Evangelium]
+Sancti/01-18 [Evangelium]
+Sancti/01-18 [Graduale]
+Sancti/01-18 [Lectio]
+Sancti/01-18 [Oratio]
+Sancti/01-18 [Postcommunio]
+Sancti/01-18 [Secreta]
+Sancti/01-19 [Evangelium]
+Sancti/01-19o [Oratio]
+Sancti/01-20 [Communio]
+Sancti/01-20 [Evangelium]
+Sancti/01-20 [Graduale]
+Sancti/01-20 [Lectio]
+Sancti/01-20 [Offertorium]
+Sancti/01-21 [Communio]
+Sancti/01-21 [Evangelium]
+Sancti/01-21 [Graduale]
+Sancti/01-21 [Introitus]
+Sancti/01-21 [Lectio]
+Sancti/01-21 [Offertorium]
+Sancti/01-21 [Oratio]
+Sancti/01-23 [Oratio]
+Sancti/01-25 [Offertorium]
+Sancti/01-25 [Oratio Petri]
+Sancti/01-25 [Secreta]
+Sancti/01-25r [Evangelium]
+Sancti/01-25r [Offertorium]
+Sancti/01-25r [Postcommunio]
+Sancti/01-25r [Secreta]
+Sancti/01-26 [Introitus]
+Sancti/01-26 [Offertorium]
+Sancti/01-27 [Introitus]
+Sancti/01-27 [Lectio]
+Sancti/01-27 [Offertorium]
+Sancti/01-28t [Graduale]
+Sancti/01-28t [Lectio]
+Sancti/02-01 [Offertorium]
+Sancti/02-02 [Evangelium]
+Sancti/02-02 [Graduale]
+Sancti/02-02 [Introitus]
+Sancti/02-02 [Oratio]
+Sancti/02-02-quadp [Evangelium]
+Sancti/02-02-quadp [Graduale]
+Sancti/02-02-quadp [Introitus]
+Sancti/02-02-quadp [Oratio]
+Sancti/02-06 [Evangelium]
+Sancti/02-06 [Graduale]
+Sancti/02-06 [Lectio]
+Sancti/02-06 [Offertorium]
+Sancti/02-09 [Oratio]
+Sancti/02-11 [Graduale]
+Sancti/02-11 [Lectio]
+Sancti/02-12 [Evangelium]
+Sancti/02-12 [Lectio]
+Sancti/02-22 [Evangelium]
+Sancti/02-22 [Graduale]
+Sancti/02-22 [Introitus]
+Sancti/02-22 [Lectio]
+Sancti/02-22 [Oratio Petri]
+Sancti/02-22 [Oratio]
+Sancti/02-22 [Postcommunio]
+Sancti/02-22 [Secreta Pauli]
+Sancti/02-22 [Secreta]
+Sancti/02-24 [Introitus]
+Sancti/02-24 [Lectio]
+Sancti/02-24 [Offertorium]
+Sancti/02-24 [Tractus]
+Sancti/02-27 [Evangelium]
+Sancti/02-27 [Introitus]
+Sancti/02-27 [Lectio]
+Sancti/02-27 [Offertorium]
+Sancti/02-27 [Oratio]
+Sancti/02-27 [Postcommunio]
+Sancti/02-27 [Secreta]
+Sancti/02-27 [Tractus]
+Sancti/03-04 [Oratio]
+Sancti/03-06 [Communio]
+Sancti/03-07 [Lectio]
+Sancti/03-07 [Oratio]
+Sancti/03-10 [Evangelium]
+Sancti/03-10 [Lectio]
+Sancti/03-10 [Offertorium]
+Sancti/03-19 [Communio]
+Sancti/03-19 [Graduale]
+Sancti/03-19 [Lectio]
+Sancti/03-19 [Offertorium]
+Sancti/03-19 [Oratio]
+Sancti/03-19 [Secreta]
+Sancti/03-19t [Communio]
+Sancti/03-19t [Lectio]
+Sancti/03-19t [Offertorium]
+Sancti/03-19t [Oratio]
+Sancti/03-19t [Secreta]
+Sancti/03-24 [Introitus]
+Sancti/03-24 [Lectio]
+Sancti/03-24 [Offertorium]
+Sancti/03-24 [Oratio]
+Sancti/03-24 [Tractus]
+Sancti/03-25 [Evangelium]
+Sancti/03-25 [GradualeP]
+Sancti/03-25 [Oratio]
+Sancti/03-28 [Oratio]
+Sancti/04-02 [Lectio]
+Sancti/04-14t [Lectio]
+Sancti/04-23 [Lectio]
+Sancti/04-23pl [Offertorium]
+Sancti/04-24 [Oratio]
+Sancti/04-25 [Evangelium]
+Sancti/04-25 [Offertorium]
+Sancti/04-28 [Evangelium]
+Sancti/04-29 [Lectio]
+Sancti/04-29 [Oratio]
+Sancti/05-01 [Lectio]
+Sancti/05-01 [Offertorium]
+Sancti/05-01cist [Lectio]
+Sancti/05-01cist [Offertorium]
+Sancti/05-02 [Secreta]
+Sancti/05-03 [Communio]
+Sancti/05-03 [Introitus]
+Sancti/05-03 [Secreta]
+Sancti/05-03pl [Communio]
+Sancti/05-03pl [Lectio]
+Sancti/05-03pl [Offertorium]
+Sancti/05-03t [Communio]
+Sancti/05-03t [Introitus]
+Sancti/05-03t [Secreta]
+Sancti/05-04 [Oratio]
+Sancti/05-04pl [Oratio]
+Sancti/05-06 [Evangelium]
+Sancti/05-06 [Lectio]
+Sancti/05-06 [Offertorium]
+Sancti/05-08pl [Offertorium]
+Sancti/05-08pl [Oratio]
+Sancti/05-10 [Oratio]
+Sancti/05-11r [Lectio]
+Sancti/05-11r [Offertorium]
+Sancti/05-12 [Evangelium]
+Sancti/05-12 [Graduale]
+Sancti/05-12 [Lectio]
+Sancti/05-12 [Offertorium]
+Sancti/05-12 [Secreta]
+Sancti/05-13 [GradualeP]
+Sancti/05-13 [Lectio]
+Sancti/05-13 [Offertorium]
+Sancti/05-13 [Oratio]
+Sancti/05-13 [Postcommunio]
+Sancti/05-15 [Communio]
+Sancti/05-15 [Graduale]
+Sancti/05-15 [Introitus]
+Sancti/05-15 [Lectio]
+Sancti/05-15 [Offertorium]
+Sancti/05-15 [Oratio]
+Sancti/05-16pl [Lectio]
+Sancti/05-16pl [Offertorium]
+Sancti/05-18 [Oratio]
+Sancti/05-20 [Communio]
+Sancti/05-20 [Evangelium]
+Sancti/05-20 [GradualeP]
+Sancti/05-20 [Introitus]
+Sancti/05-20 [Lectio]
+Sancti/05-20 [Offertorium]
+Sancti/05-20 [Oratio]
+Sancti/05-24pl [Evangelium]
+Sancti/05-24pl [Lectio]
+Sancti/05-25 [Introitus]
+Sancti/05-25 [Oratio]
+Sancti/05-25o [Oratio]
+Sancti/05-25o [Secreta]
+Sancti/05-26 [Evangelium]
+Sancti/05-26 [Introitus]
+Sancti/05-26 [Lectio]
+Sancti/05-27 [Introitus]
+Sancti/05-27 [Lectio]
+Sancti/05-27 [Oratio]
+Sancti/05-28 [Communio]
+Sancti/05-28 [Evangelium]
+Sancti/05-28 [GradualeP]
+Sancti/05-28 [Graduale]
+Sancti/05-28 [Introitus]
+Sancti/05-28 [Lectio]
+Sancti/05-28 [Offertorium]
+Sancti/05-28 [Oratio]
+Sancti/05-28 [Secreta]
+Sancti/05-29 [Oratio]
+Sancti/05-31 [Communio]
+Sancti/05-31 [Evangelium]
+Sancti/05-31 [Graduale]
+Sancti/05-31 [Lectio]
+Sancti/05-31 [Offertorium]
+Sancti/05-31 [Oratio]
+Sancti/06-02 [Communio]
+Sancti/06-02 [GradualeP]
+Sancti/06-02 [Oratio]
+Sancti/06-04 [Evangelium]
+Sancti/06-04 [Graduale]
+Sancti/06-04 [Lectio]
+Sancti/06-04 [Offertorium]
+Sancti/06-04 [Oratio]
+Sancti/06-04 [Secreta]
+Sancti/06-05 [Graduale]
+Sancti/06-05 [Introitus]
+Sancti/06-05 [Lectio]
+Sancti/06-05 [Offertorium]
+Sancti/06-09 [Evangelium]
+Sancti/06-09 [GradualeP]
+Sancti/06-10pl [Evangelium]
+Sancti/06-10pl [Graduale]
+Sancti/06-10pl [Lectio]
+Sancti/06-11 [Evangelium]
+Sancti/06-11 [Graduale]
+Sancti/06-11 [Introitus]
+Sancti/06-11 [Lectio]
+Sancti/06-11 [Offertorium]
+Sancti/06-11 [Oratio]
+Sancti/06-12 [Communio]
+Sancti/06-12 [Evangelium]
+Sancti/06-12 [Graduale]
+Sancti/06-12 [Introitus]
+Sancti/06-12 [Lectio]
+Sancti/06-12o [Evangelium]
+Sancti/06-12o [Oratio]
+Sancti/06-12o [Secreta]
+Sancti/06-13 [Lectio]
+Sancti/06-14 [Graduale]
+Sancti/06-14 [Introitus]
+Sancti/06-14 [Lectio]
+Sancti/06-14 [Offertorium]
+Sancti/06-14 [Oratio]
+Sancti/06-14 [Secreta]
+Sancti/06-15 [Graduale]
+Sancti/06-15 [Offertorium]
+Sancti/06-18 [Oratio]
+Sancti/06-18t [Communio]
+Sancti/06-18t [Lectio]
+Sancti/06-19o [Evangelium]
+Sancti/06-19o [Offertorium]
+Sancti/06-21 [Communio]
+Sancti/06-21 [Evangelium]
+Sancti/06-21 [Graduale]
+Sancti/06-21 [Offertorium]
+Sancti/06-21 [Oratio]
+Sancti/06-22 [Graduale]
+Sancti/06-22 [Introitus]
+Sancti/06-22 [Lectio]
+Sancti/06-22 [Oratio]
+Sancti/06-22 [Postcommunio]
+Sancti/06-22t [Graduale]
+Sancti/06-22t [Introitus]
+Sancti/06-22t [Lectio]
+Sancti/06-22t [Offertorium]
+Sancti/06-23 [Communio]
+Sancti/06-23 [Graduale]
+Sancti/06-23 [Introitus]
+Sancti/06-23 [Offertorium]
+Sancti/06-23 [Oratio]
+Sancti/06-24 [Communio]
+Sancti/06-24 [Evangelium]
+Sancti/06-24 [Graduale]
+Sancti/06-24 [Introitus]
+Sancti/06-24 [Lectio]
+Sancti/06-24 [Offertorium]
+Sancti/06-24 [Postcommunio]
+Sancti/06-24 [Secreta]
+Sancti/06-25 [Oratio]
+Sancti/06-26 [Evangelium]
+Sancti/06-26 [Graduale]
+Sancti/06-26 [Lectio]
+Sancti/06-26 [Offertorium]
+Sancti/06-26 [Oratio]
+Sancti/06-28 [Communio]
+Sancti/06-28 [Evangelium]
+Sancti/06-28 [Ultima Evangelium]
+Sancti/06-28r [Communio]
+Sancti/06-28r [Evangelium]
+Sancti/06-28r [Graduale]
+Sancti/06-28r [Introitus]
+Sancti/06-28r [Lectio]
+Sancti/06-28r [Offertorium]
+Sancti/06-29 [Evangelium]
+Sancti/06-29 [Graduale]
+Sancti/06-29 [Offertorium]
+Sancti/06-29 [Oratio]
+Sancti/06-30 [Evangelium]
+Sancti/06-30 [Offertorium]
+Sancti/06-30 [Oratio]
+Sancti/06-30 [Postcommunio]
+Sancti/06-30 [Secreta]
+Sancti/07-01 [Communio]
+Sancti/07-01 [Introitus]
+Sancti/07-01 [Oratio]
+Sancti/07-01 [Postcommunio]
+Sancti/07-01 [Secreta]
+Sancti/07-01oct [Oratio]
+Sancti/07-02 [Evangelium]
+Sancti/07-02 [Graduale]
+Sancti/07-02 [Lectio]
+Sancti/07-02 [Offertorium]
+Sancti/07-02o [Evangelium]
+Sancti/07-02o [Graduale]
+Sancti/07-02o [Lectio]
+Sancti/07-02o [Offertorium]
+Sancti/07-03oct [Oratio]
+Sancti/07-03r [Communio]
+Sancti/07-03r [Evangelium]
+Sancti/07-04oct [Evangelium]
+Sancti/07-04oct [Introitus]
+Sancti/07-04oct [Offertorium]
+Sancti/07-04oct [Oratio]
+Sancti/07-05 [Communio]
+Sancti/07-05 [Evangelium]
+Sancti/07-05 [Graduale]
+Sancti/07-05 [Introitus]
+Sancti/07-05 [Lectio]
+Sancti/07-05 [Offertorium]
+Sancti/07-05 [Oratio]
+Sancti/07-05 [Postcommunio]
+Sancti/07-05oct [Oratio]
+Sancti/07-06 [Lectio]
+Sancti/07-06o [Lectio]
+Sancti/07-07 [Evangelium]
+Sancti/07-07 [Oratio]
+Sancti/07-10 [Evangelium]
+Sancti/07-10 [GradualeP]
+Sancti/07-12o [Postcommunio]
+Sancti/07-13pl [Evangelium]
+Sancti/07-14 [Graduale]
+Sancti/07-14 [Offertorium]
+Sancti/07-14 [Secreta]
+Sancti/07-15 [Communio]
+Sancti/07-15 [Oratio]
+Sancti/07-16 [Communio]
+Sancti/07-16 [Evangelium]
+Sancti/07-16 [Introitus]
+Sancti/07-16 [Lectio]
+Sancti/07-16 [Offertorium]
+Sancti/07-16 [Oratio]
+Sancti/07-16 [Postcommunio]
+Sancti/07-17 [Evangelium]
+Sancti/07-17 [Lectio]
+Sancti/07-18 [Graduale]
+Sancti/07-18 [Lectio]
+Sancti/07-18 [Offertorium]
+Sancti/07-18 [Oratio]
+Sancti/07-18 [Secreta]
+Sancti/07-18o [Evangelium]
+Sancti/07-18o [Graduale]
+Sancti/07-18o [Lectio]
+Sancti/07-18pl [Graduale]
+Sancti/07-18pl [Lectio]
+Sancti/07-18pl [Offertorium]
+Sancti/07-19 [Evangelium]
+Sancti/07-20 [Evangelium]
+Sancti/07-20 [Graduale]
+Sancti/07-20 [Introitus]
+Sancti/07-20 [Lectio]
+Sancti/07-20 [Oratio]
+Sancti/07-20 [Secreta]
+Sancti/07-20pl [Communio]
+Sancti/07-20pl [Evangelium]
+Sancti/07-20pl [GradualeP]
+Sancti/07-20pl [Graduale]
+Sancti/07-20pl [Introitus]
+Sancti/07-20pl [Lectio]
+Sancti/07-20pl [Offertorium]
+Sancti/07-21 [Graduale]
+Sancti/07-21 [Introitus]
+Sancti/07-22 [Communio]
+Sancti/07-22 [Evangelium]
+Sancti/07-22 [Graduale]
+Sancti/07-22 [Introitus]
+Sancti/07-22 [Lectio]
+Sancti/07-22 [Offertorium]
+Sancti/07-22 [Oratio]
+Sancti/07-22 [Postcommunio]
+Sancti/07-22 [Secreta]
+Sancti/07-23 [Evangelium]
+Sancti/07-23 [Graduale]
+Sancti/07-23 [Introitus]
+Sancti/07-23 [Lectio]
+Sancti/07-23 [Offertorium]
+Sancti/07-23 [Oratio]
+Sancti/07-24pl [Communio]
+Sancti/07-24pl [Evangelium]
+Sancti/07-24pl [Introitus]
+Sancti/07-25 [Evangelium]
+Sancti/07-25 [Graduale]
+Sancti/07-25 [Introitus]
+Sancti/07-25 [Lectio]
+Sancti/07-25 [Offertorium]
+Sancti/07-26 [Graduale]
+Sancti/07-26 [Introitus]
+Sancti/07-26 [Offertorium]
+Sancti/07-28 [Lectio]
+Sancti/07-29 [Communio]
+Sancti/07-29 [Evangelium]
+Sancti/07-29 [Graduale]
+Sancti/07-29 [Introitus]
+Sancti/07-29 [Lectio]
+Sancti/07-29 [Offertorium]
+Sancti/07-29cc [Oratio]
+Sancti/07-30 [Oratio]
+Sancti/07-30 [Secreta]
+Sancti/07-31 [Communio]
+Sancti/07-31 [Evangelium]
+Sancti/07-31 [Introitus]
+Sancti/07-31 [Lectio]
+Sancti/07-31 [Offertorium]
+Sancti/07-31 [Oratio]
+Sancti/07-31 [Secreta]
+Sancti/07-DP [Communio]
+Sancti/07-DP [Introitus]
+Sancti/07-DP [Oratio]
+Sancti/07-DP [Postcommunio]
+Sancti/07-DP [Secreta]
+Sancti/08-01 [Evangelium]
+Sancti/08-01 [Graduale]
+Sancti/08-01 [Offertorium]
+Sancti/08-01r [Evangelium]
+Sancti/08-01r [Graduale]
+Sancti/08-02 [Communio]
+Sancti/08-02 [Evangelium]
+Sancti/08-02 [Graduale]
+Sancti/08-02 [Introitus]
+Sancti/08-02 [Lectio]
+Sancti/08-02 [Offertorium]
+Sancti/08-02 [Oratio]
+Sancti/08-02 [Postcommunio]
+Sancti/08-02 [Secreta]
+Sancti/08-04 [Introitus]
+Sancti/08-04 [Lectio]
+Sancti/08-04 [Offertorium]
+Sancti/08-04 [Oratio]
+Sancti/08-06 [Evangelium]
+Sancti/08-06 [Graduale]
+Sancti/08-06 [Introitus]
+Sancti/08-06 [Lectio]
+Sancti/08-06 [Oratio]
+Sancti/08-07 [Communio]
+Sancti/08-07 [Introitus]
+Sancti/08-07 [Offertorium]
+Sancti/08-07o [Introitus]
+Sancti/08-07o [Offertorium]
+Sancti/08-07o [Postcommunio]
+Sancti/08-08 [Evangelium]
+Sancti/08-08 [Offertorium]
+Sancti/08-08 [Oratio]
+Sancti/08-09 [Oratio]
+Sancti/08-09t [Lectio]
+Sancti/08-10 [Postcommunio]
+Sancti/08-11 [Lectio]
+Sancti/08-14 [Evangelium]
+Sancti/08-14 [Graduale]
+Sancti/08-14 [Lectio]
+Sancti/08-14 [Offertorium]
+Sancti/08-15 [Evangelium]
+Sancti/08-15 [Graduale]
+Sancti/08-15 [Lectio]
+Sancti/08-15 [Offertorium]
+Sancti/08-15 [Oratio]
+Sancti/08-15t [Evangelium]
+Sancti/08-16 [Offertorium]
+Sancti/08-16 [Oratio]
+Sancti/08-17t [Offertorium]
+Sancti/08-17t [Secreta]
+Sancti/08-19 [Oratio]
+Sancti/08-22 [Communio]
+Sancti/08-22 [GradualeP]
+Sancti/08-22 [Graduale]
+Sancti/08-22 [Lectio]
+Sancti/08-22 [Offertorium]
+Sancti/08-22 [Tractus]
+Sancti/08-23 [Oratio]
+Sancti/08-24 [Evangelium]
+Sancti/08-24 [Graduale]
+Sancti/08-24 [Introitus]
+Sancti/08-24 [Offertorium]
+Sancti/08-25 [Communio]
+Sancti/08-25 [Introitus]
+Sancti/08-25 [Offertorium]
+Sancti/08-25 [Oratio]
+Sancti/08-25 [Secreta]
+Sancti/08-26pl [Evangelium]
+Sancti/08-27 [Graduale]
+Sancti/08-27 [Oratio]
+Sancti/08-28 [Introitus]
+Sancti/08-28 [Lectio]
+Sancti/08-28 [Offertorium]
+Sancti/08-29 [Evangelium]
+Sancti/08-29 [Graduale]
+Sancti/08-29 [Offertorium]
+Sancti/08-30o [Lectio]
+Sancti/08-dom-oct [Offertorium]
+Sancti/08-dom-oct [Oratio]
+Sancti/09-01pl [Communio]
+Sancti/09-01pl [Evangelium]
+Sancti/09-01pl [Introitus]
+Sancti/09-02 [Postcommunio]
+Sancti/09-03 [Evangelium]
+Sancti/09-03 [Graduale]
+Sancti/09-03 [Introitus]
+Sancti/09-03 [Lectio]
+Sancti/09-03 [Oratio]
+Sancti/09-05 [Evangelium]
+Sancti/09-05 [Graduale]
+Sancti/09-05 [Introitus]
+Sancti/09-05 [Lectio]
+Sancti/09-05 [Offertorium]
+Sancti/09-07pl [Lectio]
+Sancti/09-07pl [Offertorium]
+Sancti/09-08 [Graduale]
+Sancti/09-08 [Offertorium]
+Sancti/09-08 [Secreta]
+Sancti/09-09 [Postcommunio]
+Sancti/09-09dom-oct [Evangelium]
+Sancti/09-09dom-oct [Lectio]
+Sancti/09-09dom-oct [Oratio]
+Sancti/09-09n [Secreta]
+Sancti/09-12 [Evangelium]
+Sancti/09-12 [Lectio]
+Sancti/09-12 [Oratio]
+Sancti/09-14 [Communio]
+Sancti/09-14 [Evangelium]
+Sancti/09-14 [Graduale]
+Sancti/09-14 [Introitus]
+Sancti/09-14 [Offertorium]
+Sancti/09-14 [Oratio]
+Sancti/09-14 [Secreta]
+Sancti/09-15 [Graduale]
+Sancti/09-15 [Lectio]
+Sancti/09-15 [Offertorium]
+Sancti/09-15 [Postcommunio]
+Sancti/09-15 [Secreta]
+Sancti/09-16cc [Oratio]
+Sancti/09-17 [Graduale]
+Sancti/09-17 [Introitus]
+Sancti/09-17 [Lectio]
+Sancti/09-17 [Offertorium]
+Sancti/09-17 [Postcommunio]
+Sancti/09-18 [Communio]
+Sancti/09-18 [Graduale]
+Sancti/09-18 [Introitus]
+Sancti/09-18 [Lectio]
+Sancti/09-19 [Evangelium]
+Sancti/09-21 [Introitus]
+Sancti/09-21 [Offertorium]
+Sancti/09-22 [Oratio]
+Sancti/09-22 [Secreta]
+Sancti/09-25pl [Graduale]
+Sancti/09-25pl [Lectio]
+Sancti/09-25pl [Offertorium]
+Sancti/09-26n [Evangelium]
+Sancti/09-27 [Graduale]
+Sancti/09-27 [Offertorium]
+Sancti/09-29 [Introitus]
+Sancti/09-30 [Secreta]
+Sancti/09-DT [Graduale]
+Sancti/09-DT [Lectio]
+Sancti/09-DT [Offertorium]
+Sancti/09-DT [Postcommunio]
+Sancti/09-DT [Secreta]
+Sancti/09-dom-oct [Evangelium]
+Sancti/09-dom-oct [Lectio]
+Sancti/09-dom-oct [Oratio]
+Sancti/09-sab-oct [Graduale]
+Sancti/09-sab-oct [Offertorium]
+Sancti/09-sab-oct [Secreta]
+Sancti/10-01pl [Graduale]
+Sancti/10-01pl [Lectio]
+Sancti/10-01pl [Offertorium]
+Sancti/10-02 [Introitus]
+Sancti/10-02 [Lectio]
+Sancti/10-03 [Communio]
+Sancti/10-03 [GradualeP]
+Sancti/10-03 [Graduale]
+Sancti/10-03 [Lectio]
+Sancti/10-03 [Offertorium]
+Sancti/10-03 [Oratio]
+Sancti/10-03 [Tractus]
+Sancti/10-04 [Graduale]
+Sancti/10-04 [Introitus]
+Sancti/10-04 [Lectio]
+Sancti/10-04 [Offertorium]
+Sancti/10-04 [Oratio]
+Sancti/10-07 [Evangelium]
+Sancti/10-07 [Offertorium]
+Sancti/10-09 [Evangelium]
+Sancti/10-09t [Evangelium]
+Sancti/10-10 [Oratio]
+Sancti/10-11 [Lectio]
+Sancti/10-11 [Offertorium]
+Sancti/10-11 [Oratio]
+Sancti/10-18 [Evangelium]
+Sancti/10-18 [Graduale]
+Sancti/10-18 [Introitus]
+Sancti/10-18 [Offertorium]
+Sancti/10-19 [Graduale]
+Sancti/10-19 [Lectio]
+Sancti/10-19 [Offertorium]
+Sancti/10-23r [Communio]
+Sancti/10-23r [Graduale]
+Sancti/10-23r [Offertorium]
+Sancti/10-24 [Introitus]
+Sancti/10-27 [Lectio]
+Sancti/10-28 [Introitus]
+Sancti/10-28 [Offertorium]
+Sancti/10-31 [Communio]
+Sancti/10-31 [Evangelium]
+Sancti/10-DU [Communio]
+Sancti/10-DU [Evangelium]
+Sancti/10-DU [Introitus]
+Sancti/10-DU [Postcommunio]
+Sancti/10-DUr [Communio]
+Sancti/10-DUr [Evangelium]
+Sancti/10-DUr [Introitus]
+Sancti/10-DUr [Postcommunio]
+Sancti/11-02m1 [Lectio]
+Sancti/11-02m1 [Oratio]
+Sancti/11-03secm1 [Lectio]
+Sancti/11-03secm1 [Oratio]
+Sancti/11-04 [Evangelium]
+Sancti/11-04 [Introitus]
+Sancti/11-04 [Lectio]
+Sancti/11-04 [Offertorium]
+Sancti/11-04r [Evangelium]
+Sancti/11-04r [Introitus]
+Sancti/11-04r [Lectio]
+Sancti/11-08r [Lectio]
+Sancti/11-10o [Evangelium]
+Sancti/11-10o [Offertorium]
+Sancti/11-11 [Communio]
+Sancti/11-11 [Introitus]
+Sancti/11-11 [Lectio]
+Sancti/11-11 [Offertorium]
+Sancti/11-12pl [Evangelium]
+Sancti/11-12pl [Graduale]
+Sancti/11-12pl [Lectio]
+Sancti/11-12pl [Offertorium]
+Sancti/11-13pl [Evangelium]
+Sancti/11-13pl [Introitus]
+Sancti/11-14 [Graduale]
+Sancti/11-16 [Oratio]
+Sancti/11-18 [Oratio]
+Sancti/11-18o [Oratio]
+Sancti/11-18r [Oratio]
+Sancti/11-22 [Graduale]
+Sancti/11-22 [Lectio]
+Sancti/11-23 [Lectio]
+Sancti/11-30 [Introitus]
+Sancti/11-30 [Offertorium]
+Sancti/12-02 [Oratio]
+Sancti/12-02pl [Graduale]
+Sancti/12-02pl [Introitus]
+Sancti/12-02pl [Lectio]
+Sancti/12-03 [Communio]
+Sancti/12-03 [Evangelium]
+Sancti/12-03 [Introitus]
+Sancti/12-03 [Offertorium]
+Sancti/12-03 [Oratio]
+Sancti/12-04 [Graduale]
+Sancti/12-04 [Introitus]
+Sancti/12-04 [Lectio]
+Sancti/12-04o [Oratio]
+Sancti/12-06 [Communio]
+Sancti/12-06 [Evangelium]
+Sancti/12-06 [Graduale]
+Sancti/12-06 [Introitus]
+Sancti/12-06 [Offertorium]
+Sancti/12-07 [Communio]
+Sancti/12-07 [Graduale]
+Sancti/12-07 [Introitus]
+Sancti/12-07 [Lectio]
+Sancti/12-07 [Offertorium]
+Sancti/12-07 [Postcommunio]
+Sancti/12-08 [Communio]
+Sancti/12-08 [Evangelium]
+Sancti/12-08 [Graduale]
+Sancti/12-08 [Introitus]
+Sancti/12-08 [Oratio]
+Sancti/12-08 [Secreta]
+Sancti/12-08o [Oratio]
+Sancti/12-08o [Secreta]
+Sancti/12-12n [Communio]
+Sancti/12-12n [Evangelium]
+Sancti/12-12n [Graduale]
+Sancti/12-12n [Lectio]
+Sancti/12-12n [Offertorium]
+Sancti/12-12n [Oratio]
+Sancti/12-13 [Communio]
+Sancti/12-13 [Graduale]
+Sancti/12-13 [Introitus]
+Sancti/12-13 [Lectio]
+Sancti/12-13r [Communio]
+Sancti/12-13r [Graduale]
+Sancti/12-13r [Introitus]
+Sancti/12-13r [Lectio]
+Sancti/12-13t [Communio]
+Sancti/12-13t [Graduale]
+Sancti/12-13t [Introitus]
+Sancti/12-13t [Lectio]
+Sancti/12-21 [Communio]
+Sancti/12-21 [Graduale]
+Sancti/12-21 [Introitus]
+Sancti/12-21 [Offertorium]
+Sancti/12-21 [Secreta]
+Sancti/12-24 [Communio]
+Sancti/12-24 [Graduale]
+Sancti/12-24 [Introitus]
+Sancti/12-24 [Offertorium]
+Sancti/12-24 [Oratio]
+Sancti/12-24 [Secreta]
+Sancti/12-24o [Communio]
+Sancti/12-24o [Graduale]
+Sancti/12-24o [Introitus]
+Sancti/12-24o [Offertorium]
+Sancti/12-24o [Oratio]
+Sancti/12-24o [Secreta]
+Sancti/12-24s [Communio]
+Sancti/12-24s [Evangelium]
+Sancti/12-24s [Offertorium]
+Sancti/12-24so [Communio]
+Sancti/12-24so [Evangelium]
+Sancti/12-24so [Offertorium]
+Sancti/12-25m1 [Communio]
+Sancti/12-25m1 [Introitus]
+Sancti/12-25m1 [Oratio]
+Sancti/12-25m1 [Postcommunio]
+Sancti/12-25m1 [Secreta]
+Sancti/12-25m2 [Communio]
+Sancti/12-25m2 [Graduale]
+Sancti/12-25m2 [Offertorium]
+Sancti/12-25m3 [Graduale]
+Sancti/12-25m3 [Introitus]
+Sancti/12-25m3 [Offertorium]
+Sancti/12-25m3 [Postcommunio]
+Sancti/12-27 [Introitus]
+Sancti/12-27 [Offertorium]
+Sancti/12-27o [Introitus]
+Sancti/12-27o [Offertorium]
+Sancti/12-29 [Graduale]
+Sancti/12-29 [Offertorium]
+Sancti/12-29o [Graduale]
+Sancti/12-29o [Offertorium]
+Sancti/12-31 [Evangelium]
+Sancti/12-31 [Lectio]
+Sancti/12-31 [Offertorium]
+Sancti/12-31 [Oratio]
+Sancti/12-31 [Secreta]
+Sancti/12-31o [Evangelium]
+Sancti/12-31o [Lectio]
+Sancti/12-31o [Offertorium]
+Sancti/12-31o [Oratio]
+Sancti/12-31o [Secreta]
+Tempora/093-3 [Communio]
+Tempora/093-3 [Evangelium]
+Tempora/093-3 [GradualeL1]
+Tempora/093-3 [Graduale]
+Tempora/093-3 [Introitus]
+Tempora/093-3 [LectioL1]
+Tempora/093-3 [Lectio]
+Tempora/093-3 [Offertorium]
+Tempora/093-5 [Communio]
+Tempora/093-5 [Evangelium]
+Tempora/093-5 [Introitus]
+Tempora/093-5 [Lectio]
+Tempora/093-5 [Offertorium]
+Tempora/093-5 [Secreta]
+Tempora/093-6 [Communio]
+Tempora/093-6 [Evangelium]
+Tempora/093-6 [GradualeL1]
+Tempora/093-6 [Introitus]
+Tempora/093-6 [LectioL1]
+Tempora/093-6 [Lectio]
+Tempora/093-6 [Offertorium]
+Tempora/093-6 [Oratio]
+Tempora/104-0 [Commemoratio Oratio]
+Tempora/104-0 [Commemoratio Secreta]
+Tempora/Adv1-0 [Communio]
+Tempora/Adv1-0 [GradualeF]
+Tempora/Adv1-0 [Graduale]
+Tempora/Adv1-0 [Introitus]
+Tempora/Adv1-0 [Offertorium]
+Tempora/Adv1-0 [Oratio]
+Tempora/Adv1-0o [Communio]
+Tempora/Adv1-0o [GradualeF]
+Tempora/Adv1-0o [Graduale]
+Tempora/Adv1-0o [Introitus]
+Tempora/Adv1-0o [Offertorium]
+Tempora/Adv1-0o [Oratio]
+Tempora/Adv2-0 [Communio]
+Tempora/Adv2-0 [GradualeF]
+Tempora/Adv2-0 [Graduale]
+Tempora/Adv2-0 [Offertorium]
+Tempora/Adv2-0 [Oratio]
+Tempora/Adv2-0o [Communio]
+Tempora/Adv2-0o [GradualeF]
+Tempora/Adv2-0o [Graduale]
+Tempora/Adv2-0o [Offertorium]
+Tempora/Adv2-0o [Oratio]
+Tempora/Adv3-0 [Communio]
+Tempora/Adv3-0 [Evangelium]
+Tempora/Adv3-0 [GradualeF]
+Tempora/Adv3-0 [Graduale]
+Tempora/Adv3-0 [Offertorium]
+Tempora/Adv3-0 [Oratio]
+Tempora/Adv3-0o [Communio]
+Tempora/Adv3-0o [Evangelium]
+Tempora/Adv3-0o [GradualeF]
+Tempora/Adv3-0o [Graduale]
+Tempora/Adv3-0o [Offertorium]
+Tempora/Adv3-0o [Oratio]
+Tempora/Adv3-3 [Evangelium]
+Tempora/Adv3-3 [GradualeL1]
+Tempora/Adv3-3 [Graduale]
+Tempora/Adv3-3 [LectioL1]
+Tempora/Adv3-3 [Lectio]
+Tempora/Adv3-3 [Offertorium]
+Tempora/Adv3-3 [OratioL1]
+Tempora/Adv3-3o [Evangelium]
+Tempora/Adv3-3o [GradualeL1]
+Tempora/Adv3-3o [Graduale]
+Tempora/Adv3-3o [LectioL1]
+Tempora/Adv3-3o [Lectio]
+Tempora/Adv3-3o [Offertorium]
+Tempora/Adv3-3o [OratioL1]
+Tempora/Adv3-5 [Communio]
+Tempora/Adv3-5 [Evangelium]
+Tempora/Adv3-5 [Graduale]
+Tempora/Adv3-5 [Introitus]
+Tempora/Adv3-5 [Lectio]
+Tempora/Adv3-5 [Offertorium]
+Tempora/Adv3-5 [Oratio]
+Tempora/Adv3-5o [Communio]
+Tempora/Adv3-5o [Evangelium]
+Tempora/Adv3-5o [Graduale]
+Tempora/Adv3-5o [Introitus]
+Tempora/Adv3-5o [Lectio]
+Tempora/Adv3-5o [Offertorium]
+Tempora/Adv3-5o [Oratio]
+Tempora/Adv3-6 [Communio]
+Tempora/Adv3-6 [Evangelium]
+Tempora/Adv3-6 [GradualeL1]
+Tempora/Adv3-6 [GradualeL2]
+Tempora/Adv3-6 [GradualeL3]
+Tempora/Adv3-6 [GradualeL4]
+Tempora/Adv3-6 [Graduale]
+Tempora/Adv3-6 [Introitus]
+Tempora/Adv3-6 [LectioL1]
+Tempora/Adv3-6 [LectioL2]
+Tempora/Adv3-6 [LectioL3]
+Tempora/Adv3-6 [LectioL4]
+Tempora/Adv3-6 [Lectio]
+Tempora/Adv3-6 [OratioL1]
+Tempora/Adv3-6 [OratioL2]
+Tempora/Adv3-6 [OratioL4]
+Tempora/Adv3-6 [Oratio]
+Tempora/Adv3-6o [Communio]
+Tempora/Adv3-6o [Evangelium]
+Tempora/Adv3-6o [GradualeL1]
+Tempora/Adv3-6o [GradualeL2]
+Tempora/Adv3-6o [GradualeL3]
+Tempora/Adv3-6o [GradualeL4]
+Tempora/Adv3-6o [Graduale]
+Tempora/Adv3-6o [Introitus]
+Tempora/Adv3-6o [LectioL1]
+Tempora/Adv3-6o [LectioL2]
+Tempora/Adv3-6o [LectioL3]
+Tempora/Adv3-6o [LectioL4]
+Tempora/Adv3-6o [Lectio]
+Tempora/Adv3-6o [OratioL1]
+Tempora/Adv3-6o [OratioL2]
+Tempora/Adv3-6o [OratioL4]
+Tempora/Adv3-6o [Oratio]
+Tempora/Adv4-0 [Evangelium]
+Tempora/Adv4-0 [GradualeF]
+Tempora/Adv4-0 [Graduale]
+Tempora/Adv4-0 [Introitus]
+Tempora/Adv4-0 [Oratio]
+Tempora/Adv4-0o [Evangelium]
+Tempora/Adv4-0o [GradualeF]
+Tempora/Adv4-0o [Graduale]
+Tempora/Adv4-0o [Introitus]
+Tempora/Adv4-0o [Oratio]
+Tempora/Epi1-0 [Evangelium]
+Tempora/Epi1-0 [Graduale]
+Tempora/Epi1-0 [Introitus]
+Tempora/Epi1-0 [Oratio]
+Tempora/Epi1-0 [Postcommunio]
+Tempora/Epi2-0 [Communio]
+Tempora/Epi2-0 [Evangelium]
+Tempora/Epi2-0 [Graduale]
+Tempora/Epi2-0 [Introitus]
+Tempora/Epi2-0 [Offertorium]
+Tempora/Epi2-0tt [Communio]
+Tempora/Epi2-0tt [Evangelium]
+Tempora/Epi2-0tt [Graduale]
+Tempora/Epi2-0tt [Introitus]
+Tempora/Epi2-0tt [Offertorium]
+Tempora/Epi3-0 [Communio]
+Tempora/Epi3-0 [Graduale]
+Tempora/Epi3-0 [Offertorium]
+Tempora/Epi3-0tt [Communio]
+Tempora/Epi3-0tt [Graduale]
+Tempora/Epi3-0tt [Offertorium]
+Tempora/Epi4-0 [Communio]
+Tempora/Epi4-0 [Graduale]
+Tempora/Epi4-0tt [Communio]
+Tempora/Epi4-0tt [Graduale]
+Tempora/Epi5-0 [Communio]
+Tempora/Epi5-0 [Graduale]
+Tempora/Epi5-0tt [Communio]
+Tempora/Epi5-0tt [Graduale]
+Tempora/Epi6-0 [Communio]
+Tempora/Epi6-0 [Graduale]
+Tempora/Epi6-0tt [Communio]
+Tempora/Epi6-0tt [Graduale]
+Tempora/Nat1-0 [Communio]
+Tempora/Nat1-0 [Graduale]
+Tempora/Nat1-0 [Introitus]
+Tempora/Nat1-0 [Oratio]
+Tempora/Nat1-0a [Communio]
+Tempora/Nat1-0a [Graduale]
+Tempora/Nat1-0a [Introitus]
+Tempora/Nat1-0a [Oratio]
+Tempora/Nat2-0 [Communio]
+Tempora/Nat2-0 [Graduale]
+Tempora/Nat2-0 [Offertorium]
+Tempora/Nat2-0 [Secreta]
+Tempora/Nat29 [Graduale]
+Tempora/Nat29 [Introitus]
+Tempora/Nat29 [Postcommunio]
+Tempora/Nat29o [Graduale]
+Tempora/Nat29o [Introitus]
+Tempora/Nat29o [Postcommunio]
+Tempora/Nat30 [Graduale]
+Tempora/Nat30 [Introitus]
+Tempora/Nat30 [Postcommunio]
+Tempora/Nat30o [Graduale]
+Tempora/Nat30o [Introitus]
+Tempora/Nat30o [Postcommunio]
+Tempora/Nat31 [Graduale]
+Tempora/Nat31 [Introitus]
+Tempora/Nat31 [Postcommunio]
+Tempora/Nat31o [Graduale]
+Tempora/Nat31o [Introitus]
+Tempora/Nat31o [Postcommunio]
+Tempora/Pasc0-1 [Offertorium]
+Tempora/Pasc1-0 [Graduale]
+Tempora/Pasc1-0 [Offertorium]
+Tempora/Pasc1-0t [Graduale]
+Tempora/Pasc1-0t [Offertorium]
+Tempora/Pasc3-0 [Offertorium]
+Tempora/Pasc3-0r [Offertorium]
+Tempora/Pasc4-0 [Offertorium]
+Tempora/Pasc4-0t [Offertorium]
+Tempora/Pasc7-0 [Communio]
+Tempora/Pasc7-0 [Evangelium]
+Tempora/Pasc7-0 [Graduale]
+Tempora/Pasc7-0 [Introitus]
+Tempora/Pasc7-0 [Lectio]
+Tempora/Pasc7-0 [Sequentia]
+Tempora/Pasc7-1 [Sequentia]
+Tempora/Pasc7-2 [Sequentia]
+Tempora/Pasc7-3 [Graduale]
+Tempora/Pasc7-3 [Sequentia]
+Tempora/Pasc7-4 [Introitus]
+Tempora/Pasc7-4 [Sequentia]
+Tempora/Pasc7-4t [Introitus]
+Tempora/Pasc7-4t [Sequentia]
+Tempora/Pasc7-5 [Communio]
+Tempora/Pasc7-5 [Evangelium]
+Tempora/Pasc7-5 [Graduale]
+Tempora/Pasc7-5 [Introitus]
+Tempora/Pasc7-5 [Lectio]
+Tempora/Pasc7-5 [Offertorium]
+Tempora/Pasc7-5 [Postcommunio]
+Tempora/Pasc7-5 [Sequentia]
+Tempora/Pasc7-5t [Communio]
+Tempora/Pasc7-5t [Introitus]
+Tempora/Pasc7-5t [Offertorium]
+Tempora/Pasc7-5t [Postcommunio]
+Tempora/Pasc7-5t [Sequentia]
+Tempora/Pasc7-6 [Evangelium]
+Tempora/Pasc7-6 [GradualeL4]
+Tempora/Pasc7-6 [Lectio]
+Tempora/Pasc7-6 [Sequentia]
+Tempora/Pasc7-6t [Evangelium]
+Tempora/Pasc7-6t [GradualeL4]
+Tempora/Pasc7-6t [Lectio]
+Tempora/Pasc7-6t [Sequentia]
+Tempora/Pent01-0 [Communio]
+Tempora/Pent01-0 [Evangelium]
+Tempora/Pent01-0 [Graduale]
+Tempora/Pent01-0 [Introitus]
+Tempora/Pent01-0 [Lectio]
+Tempora/Pent01-0 [Oratio]
+Tempora/Pent01-0a [Communio]
+Tempora/Pent01-0a [Offertorium]
+Tempora/Pent01-0r [Evangelium]
+Tempora/Pent01-0t [Evangelium]
+Tempora/Pent01-4 [Graduale]
+Tempora/Pent01-4 [Offertorium]
+Tempora/Pent01-4 [Oratio]
+Tempora/Pent01-4 [Postcommunio]
+Tempora/Pent01-4 [Sequentia]
+Tempora/Pent02-0 [Commemoratio Oratio]
+Tempora/Pent02-0 [Commemoratio Postcommunio]
+Tempora/Pent02-0 [Communio]
+Tempora/Pent02-0 [Evangelium]
+Tempora/Pent02-0 [Graduale]
+Tempora/Pent02-0 [Introitus]
+Tempora/Pent02-0 [Lectio]
+Tempora/Pent02-0o [Commemoratio Oratio]
+Tempora/Pent02-0o [Commemoratio Postcommunio]
+Tempora/Pent02-0o [Communio]
+Tempora/Pent02-0o [Evangelium]
+Tempora/Pent02-0o [Graduale]
+Tempora/Pent02-0o [Introitus]
+Tempora/Pent02-0o [Lectio]
+Tempora/Pent02-0r [Commemoratio Oratio]
+Tempora/Pent02-0r [Commemoratio Postcommunio]
+Tempora/Pent02-0r [Communio]
+Tempora/Pent02-0r [Evangelium]
+Tempora/Pent02-0r [Graduale]
+Tempora/Pent02-0r [Introitus]
+Tempora/Pent02-0r [Lectio]
+Tempora/Pent02-5 [Communio]
+Tempora/Pent02-5 [Evangelium]
+Tempora/Pent02-5 [GradualeP]
+Tempora/Pent02-5 [Graduale]
+Tempora/Pent02-5 [Introitus]
+Tempora/Pent02-5 [Lectio]
+Tempora/Pent02-5 [Offertorium]
+Tempora/Pent02-5 [Oratio]
+Tempora/Pent02-5 [Postcommunio]
+Tempora/Pent03-0 [Commemoratio Oratio]
+Tempora/Pent03-0 [Commemoratio Postcommunio]
+Tempora/Pent03-0 [Graduale]
+Tempora/Pent03-0 [Introitus]
+Tempora/Pent03-0 [Offertorium]
+Tempora/Pent03-0 [Oratio]
+Tempora/Pent03-0o [Graduale]
+Tempora/Pent03-0o [Introitus]
+Tempora/Pent03-0o [Offertorium]
+Tempora/Pent03-0o [Oratio]
+Tempora/Pent03-0r [Graduale]
+Tempora/Pent03-0r [Introitus]
+Tempora/Pent03-0r [Offertorium]
+Tempora/Pent03-0r [Oratio]
+Tempora/Pent04-0 [Communio]
+Tempora/Pent04-0 [Graduale]
+Tempora/Pent04-0 [Introitus]
+Tempora/Pent04-0 [Offertorium]
+Tempora/Pent04-0o [Communio]
+Tempora/Pent04-0o [Introitus]
+Tempora/Pent04-0o [Offertorium]
+Tempora/Pent05-0 [Graduale]
+Tempora/Pent05-0 [Introitus]
+Tempora/Pent05-0 [Offertorium]
+Tempora/Pent05-0 [Secreta]
+Tempora/Pent05-0o [Graduale]
+Tempora/Pent06-0 [Communio]
+Tempora/Pent06-0 [Graduale]
+Tempora/Pent06-0 [Introitus]
+Tempora/Pent06-0 [Offertorium]
+Tempora/Pent06-0 [Secreta]
+Tempora/Pent07-0 [Graduale]
+Tempora/Pent07-0 [Introitus]
+Tempora/Pent07-0 [Offertorium]
+Tempora/Pent07-0 [Secreta]
+Tempora/Pent08-0 [Graduale]
+Tempora/Pent08-0 [Introitus]
+Tempora/Pent08-0 [Offertorium]
+Tempora/Pent09-0 [Graduale]
+Tempora/Pent09-0 [Introitus]
+Tempora/Pent09-0 [Offertorium]
+Tempora/Pent10-0 [Communio]
+Tempora/Pent10-0 [Graduale]
+Tempora/Pent10-0 [Introitus]
+Tempora/Pent10-0 [Offertorium]
+Tempora/Pent10-0 [Oratio]
+Tempora/Pent11-0 [Evangelium]
+Tempora/Pent11-0 [Oratio]
+Tempora/Pent12-0 [Oratio]
+Tempora/Pent13-0 [Evangelium]
+Tempora/Pent13-0 [Introitus]
+Tempora/Pent14-0 [Communio]
+Tempora/Pent14-0 [Offertorium]
+Tempora/Pent14-0 [Oratio]
+Tempora/Pent15-0 [Graduale]
+Tempora/Pent15-0 [Lectio]
+Tempora/Pent15-0 [Offertorium]
+Tempora/Pent16-0 [Graduale]
+Tempora/Pent18-0 [Communio]
+Tempora/Pent18-0 [Evangelium]
+Tempora/Pent18-0 [Graduale]
+Tempora/Pent18-0 [Introitus]
+Tempora/Pent18-0 [Lectio]
+Tempora/Pent18-0 [Offertorium]
+Tempora/Pent18-0 [Secreta]
+Tempora/Pent19-0 [Communio]
+Tempora/Pent19-0 [Graduale]
+Tempora/Pent19-0 [Offertorium]
+Tempora/Pent20-0 [Communio]
+Tempora/Pent20-0 [Evangelium]
+Tempora/Pent20-0 [Graduale]
+Tempora/Pent20-0 [Introitus]
+Tempora/Pent20-0 [Lectio]
+Tempora/Pent20-0 [Offertorium]
+Tempora/Pent21-0 [Evangelium]
+Tempora/Pent21-0 [Graduale]
+Tempora/Pent21-0 [Offertorium]
+Tempora/Pent22-0 [Graduale]
+Tempora/Pent22-0 [Introitus]
+Tempora/Pent22-0 [Offertorium]
+Tempora/Pent22-0 [Postcommunio]
+Tempora/Pent23-0 [Evangelium]
+Tempora/Pent23-0 [Graduale]
+Tempora/Pent23-0 [Introitus]
+Tempora/Pent23-0 [Lectio]
+Tempora/Pent23-0tt [Evangelium]
+Tempora/Pent23-0tt [Graduale]
+Tempora/Pent23-0tt [Introitus]
+Tempora/Pent23-0tt [Lectio]
+Tempora/Pent24-0 [Graduale]
+Tempora/Pent24-0 [Introitus]
+Tempora/Pent24-0 [Secreta]
+Tempora/PentEpi3-0 [Graduale]
+Tempora/PentEpi3-0 [Introitus]
+Tempora/PentEpi4-0 [Graduale]
+Tempora/PentEpi4-0 [Introitus]
+Tempora/PentEpi5-0 [Graduale]
+Tempora/PentEpi5-0 [Introitus]
+Tempora/PentEpi6-0 [Graduale]
+Tempora/PentEpi6-0 [Introitus]
+Tempora/Quad1-0 [Communio]
+Tempora/Quad1-0 [Graduale]
+Tempora/Quad1-0 [Introitus]
+Tempora/Quad1-0 [Offertorium]
+Tempora/Quad1-0 [Oratio]
+Tempora/Quad1-1 [Communio]
+Tempora/Quad1-1 [Evangelium]
+Tempora/Quad1-1 [Graduale]
+Tempora/Quad1-1 [Introitus]
+Tempora/Quad1-1 [Lectio]
+Tempora/Quad1-1 [Offertorium]
+Tempora/Quad1-2 [Communio]
+Tempora/Quad1-2 [Evangelium]
+Tempora/Quad1-2 [Introitus]
+Tempora/Quad1-2 [Lectio]
+Tempora/Quad1-2 [Offertorium]
+Tempora/Quad1-3 [Communio]
+Tempora/Quad1-3 [Evangelium]
+Tempora/Quad1-3 [GradualeL1]
+Tempora/Quad1-3 [Graduale]
+Tempora/Quad1-3 [Introitus]
+Tempora/Quad1-3 [LectioL1]
+Tempora/Quad1-3 [Lectio]
+Tempora/Quad1-3 [Offertorium]
+Tempora/Quad1-3 [OratioL1]
+Tempora/Quad1-3 [Super populum]
+Tempora/Quad1-4 [Evangelium]
+Tempora/Quad1-4 [Graduale]
+Tempora/Quad1-4 [Introitus]
+Tempora/Quad1-4 [Lectio]
+Tempora/Quad1-4 [Offertorium]
+Tempora/Quad1-4 [Oratio]
+Tempora/Quad1-5 [Evangelium]
+Tempora/Quad1-5 [Graduale]
+Tempora/Quad1-5 [Introitus]
+Tempora/Quad1-5 [Lectio]
+Tempora/Quad1-6 [Communio]
+Tempora/Quad1-6 [GradualeL1]
+Tempora/Quad1-6 [Graduale]
+Tempora/Quad1-6 [Introitus]
+Tempora/Quad1-6 [LectioL1]
+Tempora/Quad1-6 [Lectio]
+Tempora/Quad1-6 [Offertorium]
+Tempora/Quad1-6 [Super populum]
+Tempora/Quad2-0 [Communio]
+Tempora/Quad2-0 [Evangelium]
+Tempora/Quad2-0 [Graduale]
+Tempora/Quad2-0 [Introitus]
+Tempora/Quad2-0 [Offertorium]
+Tempora/Quad2-1 [Communio]
+Tempora/Quad2-1 [Evangelium]
+Tempora/Quad2-1 [Graduale]
+Tempora/Quad2-1 [Introitus]
+Tempora/Quad2-1 [Lectio]
+Tempora/Quad2-1 [Offertorium]
+Tempora/Quad2-2 [Communio]
+Tempora/Quad2-2 [Evangelium]
+Tempora/Quad2-2 [Graduale]
+Tempora/Quad2-2 [Lectio]
+Tempora/Quad2-2 [Offertorium]
+Tempora/Quad2-3 [Communio]
+Tempora/Quad2-3 [Evangelium]
+Tempora/Quad2-3 [Graduale]
+Tempora/Quad2-3 [Introitus]
+Tempora/Quad2-3 [Lectio]
+Tempora/Quad2-3 [Super populum]
+Tempora/Quad2-4 [Evangelium]
+Tempora/Quad2-4 [Graduale]
+Tempora/Quad2-4 [Lectio]
+Tempora/Quad2-4 [Offertorium]
+Tempora/Quad2-4 [Super populum]
+Tempora/Quad2-5 [Communio]
+Tempora/Quad2-5 [Evangelium]
+Tempora/Quad2-5 [Graduale]
+Tempora/Quad2-5 [Introitus]
+Tempora/Quad2-5 [Lectio]
+Tempora/Quad2-5 [Offertorium]
+Tempora/Quad2-6 [Communio]
+Tempora/Quad2-6 [Evangelium]
+Tempora/Quad2-6 [Graduale]
+Tempora/Quad2-6 [Introitus]
+Tempora/Quad2-6 [Lectio]
+Tempora/Quad2-6 [Super populum]
+Tempora/Quad3-0 [Communio]
+Tempora/Quad3-0 [Graduale]
+Tempora/Quad3-0 [Introitus]
+Tempora/Quad3-0 [Offertorium]
+Tempora/Quad3-1 [Communio]
+Tempora/Quad3-1 [Evangelium]
+Tempora/Quad3-1 [Graduale]
+Tempora/Quad3-1 [Introitus]
+Tempora/Quad3-1 [Lectio]
+Tempora/Quad3-1 [Offertorium]
+Tempora/Quad3-2 [Communio]
+Tempora/Quad3-2 [Evangelium]
+Tempora/Quad3-2 [Graduale]
+Tempora/Quad3-2 [Introitus]
+Tempora/Quad3-2 [Lectio]
+Tempora/Quad3-2 [Offertorium]
+Tempora/Quad3-3 [Communio]
+Tempora/Quad3-3 [Graduale]
+Tempora/Quad3-3 [Introitus]
+Tempora/Quad3-3 [Offertorium]
+Tempora/Quad3-3t [Communio]
+Tempora/Quad3-3t [Graduale]
+Tempora/Quad3-3t [Introitus]
+Tempora/Quad3-3t [Offertorium]
+Tempora/Quad3-4 [Communio]
+Tempora/Quad3-4 [Evangelium]
+Tempora/Quad3-4 [Graduale]
+Tempora/Quad3-4 [Introitus]
+Tempora/Quad3-4 [Lectio]
+Tempora/Quad3-4 [Offertorium]
+Tempora/Quad3-4 [Oratio]
+Tempora/Quad3-4t [Communio]
+Tempora/Quad3-4t [Evangelium]
+Tempora/Quad3-4t [Graduale]
+Tempora/Quad3-4t [Introitus]
+Tempora/Quad3-4t [Lectio]
+Tempora/Quad3-4t [Offertorium]
+Tempora/Quad3-4t [Oratio]
+Tempora/Quad3-5 [Communio]
+Tempora/Quad3-5 [Evangelium]
+Tempora/Quad3-5 [Graduale]
+Tempora/Quad3-5 [Introitus]
+Tempora/Quad3-5 [Lectio]
+Tempora/Quad3-5t [Communio]
+Tempora/Quad3-5t [Evangelium]
+Tempora/Quad3-5t [Graduale]
+Tempora/Quad3-5t [Introitus]
+Tempora/Quad3-5t [Lectio]
+Tempora/Quad3-6 [Communio]
+Tempora/Quad3-6 [Evangelium]
+Tempora/Quad3-6 [Graduale]
+Tempora/Quad3-6 [Lectio]
+Tempora/Quad3-6 [Postcommunio]
+Tempora/Quad3-6t [Communio]
+Tempora/Quad3-6t [Evangelium]
+Tempora/Quad3-6t [Graduale]
+Tempora/Quad3-6t [Lectio]
+Tempora/Quad3-6t [Postcommunio]
+Tempora/Quad4-0 [Communio]
+Tempora/Quad4-0 [Graduale]
+Tempora/Quad4-0 [Introitus]
+Tempora/Quad4-0t [Communio]
+Tempora/Quad4-0t [Graduale]
+Tempora/Quad4-0t [Introitus]
+Tempora/Quad4-1 [Communio]
+Tempora/Quad4-1 [Evangelium]
+Tempora/Quad4-1 [Graduale]
+Tempora/Quad4-1 [Introitus]
+Tempora/Quad4-1 [Lectio]
+Tempora/Quad4-2 [Communio]
+Tempora/Quad4-2 [Evangelium]
+Tempora/Quad4-2 [Graduale]
+Tempora/Quad4-2 [Introitus]
+Tempora/Quad4-2 [Lectio]
+Tempora/Quad4-2 [Offertorium]
+Tempora/Quad4-2t [Communio]
+Tempora/Quad4-2t [Evangelium]
+Tempora/Quad4-2t [Graduale]
+Tempora/Quad4-2t [Introitus]
+Tempora/Quad4-2t [Lectio]
+Tempora/Quad4-2t [Offertorium]
+Tempora/Quad4-3 [Communio]
+Tempora/Quad4-3 [Evangelium]
+Tempora/Quad4-3 [Graduale]
+Tempora/Quad4-3 [Introitus]
+Tempora/Quad4-3 [LectioL1]
+Tempora/Quad4-3 [Lectio]
+Tempora/Quad4-3 [OratioL1]
+Tempora/Quad4-3 [Oratio]
+Tempora/Quad4-3 [Super populum]
+Tempora/Quad4-3t [Communio]
+Tempora/Quad4-3t [Evangelium]
+Tempora/Quad4-3t [Graduale]
+Tempora/Quad4-3t [Introitus]
+Tempora/Quad4-3t [LectioL1]
+Tempora/Quad4-3t [Lectio]
+Tempora/Quad4-3t [OratioL1]
+Tempora/Quad4-3t [Oratio]
+Tempora/Quad4-3t [Super populum]
+Tempora/Quad4-4 [Communio]
+Tempora/Quad4-4 [Evangelium]
+Tempora/Quad4-4 [Graduale]
+Tempora/Quad4-4 [Introitus]
+Tempora/Quad4-4 [Lectio]
+Tempora/Quad4-4 [Offertorium]
+Tempora/Quad4-4 [Oratio]
+Tempora/Quad4-4 [Super populum]
+Tempora/Quad4-4t [Communio]
+Tempora/Quad4-4t [Evangelium]
+Tempora/Quad4-4t [Graduale]
+Tempora/Quad4-4t [Introitus]
+Tempora/Quad4-4t [Lectio]
+Tempora/Quad4-4t [Offertorium]
+Tempora/Quad4-4t [Oratio]
+Tempora/Quad4-4t [Super populum]
+Tempora/Quad4-5 [Communio]
+Tempora/Quad4-5 [Evangelium]
+Tempora/Quad4-5 [Graduale]
+Tempora/Quad4-5 [Lectio]
+Tempora/Quad4-5 [Offertorium]
+Tempora/Quad4-5t [Communio]
+Tempora/Quad4-5t [Evangelium]
+Tempora/Quad4-5t [Graduale]
+Tempora/Quad4-5t [Lectio]
+Tempora/Quad4-5t [Offertorium]
+Tempora/Quad4-6 [Communio]
+Tempora/Quad4-6 [Evangelium]
+Tempora/Quad4-6 [Graduale]
+Tempora/Quad4-6 [Introitus]
+Tempora/Quad4-6 [Lectio]
+Tempora/Quad4-6 [Offertorium]
+Tempora/Quad4-6 [Super populum]
+Tempora/Quad4-6t [Communio]
+Tempora/Quad4-6t [Evangelium]
+Tempora/Quad4-6t [Graduale]
+Tempora/Quad4-6t [Introitus]
+Tempora/Quad4-6t [Lectio]
+Tempora/Quad4-6t [Offertorium]
+Tempora/Quad4-6t [Super populum]
+Tempora/Quad5-0 [Communio]
+Tempora/Quad5-0 [Graduale]
+Tempora/Quad5-0 [Introitus]
+Tempora/Quad5-0 [Offertorium]
+Tempora/Quad5-0t [Communio]
+Tempora/Quad5-0t [Graduale]
+Tempora/Quad5-0t [Introitus]
+Tempora/Quad5-0t [Offertorium]
+Tempora/Quad5-1 [Communio]
+Tempora/Quad5-1 [Evangelium]
+Tempora/Quad5-1 [Graduale]
+Tempora/Quad5-1 [Introitus]
+Tempora/Quad5-1 [Lectio]
+Tempora/Quad5-2 [Evangelium]
+Tempora/Quad5-2 [Graduale]
+Tempora/Quad5-2 [Introitus]
+Tempora/Quad5-2 [Lectio]
+Tempora/Quad5-2 [Offertorium]
+Tempora/Quad5-2 [Super populum]
+Tempora/Quad5-2t [Evangelium]
+Tempora/Quad5-2t [Graduale]
+Tempora/Quad5-2t [Introitus]
+Tempora/Quad5-2t [Lectio]
+Tempora/Quad5-2t [Offertorium]
+Tempora/Quad5-2t [Super populum]
+Tempora/Quad5-3 [Communio]
+Tempora/Quad5-3 [Evangelium]
+Tempora/Quad5-3 [Graduale]
+Tempora/Quad5-3 [Introitus]
+Tempora/Quad5-3 [Lectio]
+Tempora/Quad5-3 [Offertorium]
+Tempora/Quad5-3t [Communio]
+Tempora/Quad5-3t [Evangelium]
+Tempora/Quad5-3t [Graduale]
+Tempora/Quad5-3t [Introitus]
+Tempora/Quad5-3t [Lectio]
+Tempora/Quad5-3t [Offertorium]
+Tempora/Quad5-4 [Evangelium]
+Tempora/Quad5-4 [Graduale]
+Tempora/Quad5-4 [Introitus]
+Tempora/Quad5-4 [Lectio]
+Tempora/Quad5-4 [Offertorium]
+Tempora/Quad5-4 [Secreta]
+Tempora/Quad5-4 [Super populum]
+Tempora/Quad5-4t [Evangelium]
+Tempora/Quad5-4t [Graduale]
+Tempora/Quad5-4t [Introitus]
+Tempora/Quad5-4t [Lectio]
+Tempora/Quad5-4t [Offertorium]
+Tempora/Quad5-4t [Secreta]
+Tempora/Quad5-4t [Super populum]
+Tempora/Quad5-5 [GradualeA]
+Tempora/Quad5-5 [GradualeP]
+Tempora/Quad5-5 [Graduale]
+Tempora/Quad5-5 [Lectio]
+Tempora/Quad5-5 [Offertorium]
+Tempora/Quad5-5 [Postcommunio]
+Tempora/Quad5-5 [Secreta]
+Tempora/Quad5-5Feria [Commemoratio Postcommunio]
+Tempora/Quad5-5Feria [Commemoratio Secreta]
+Tempora/Quad5-5Feria [Communio]
+Tempora/Quad5-5Feria [Evangelium]
+Tempora/Quad5-5Feria [Graduale]
+Tempora/Quad5-5Feria [Introitus]
+Tempora/Quad5-5Feria [Lectio]
+Tempora/Quad5-5Feria [Offertorium]
+Tempora/Quad5-5Feriat [Commemoratio Postcommunio]
+Tempora/Quad5-5Feriat [Commemoratio Secreta]
+Tempora/Quad5-5Feriat [Communio]
+Tempora/Quad5-5Feriat [Evangelium]
+Tempora/Quad5-5Feriat [Graduale]
+Tempora/Quad5-5Feriat [Introitus]
+Tempora/Quad5-5Feriat [Lectio]
+Tempora/Quad5-5Feriat [Offertorium]
+Tempora/Quad5-6 [Communio]
+Tempora/Quad5-6 [Evangelium]
+Tempora/Quad5-6 [Graduale]
+Tempora/Quad5-6 [Introitus]
+Tempora/Quad5-6 [Lectio]
+Tempora/Quad5-6 [Offertorium]
+Tempora/Quad5-6 [Oratio]
+Tempora/Quad5-6 [Super populum]
+Tempora/Quad6-1 [Communio]
+Tempora/Quad6-1 [Evangelium]
+Tempora/Quad6-1 [Graduale]
+Tempora/Quad6-1 [Introitus]
+Tempora/Quad6-1 [Lectio]
+Tempora/Quad6-1 [Offertorium]
+Tempora/Quad6-1 [Oratio]
+Tempora/Quad6-1t [Communio]
+Tempora/Quad6-1t [Evangelium]
+Tempora/Quad6-1t [Graduale]
+Tempora/Quad6-1t [Introitus]
+Tempora/Quad6-1t [Lectio]
+Tempora/Quad6-1t [Offertorium]
+Tempora/Quad6-1t [Oratio]
+Tempora/Quad6-2 [Communio]
+Tempora/Quad6-2 [Evangelium]
+Tempora/Quad6-2 [Graduale]
+Tempora/Quad6-2 [Lectio]
+Tempora/Quad6-2 [Offertorium]
+Tempora/Quad6-3 [Communio]
+Tempora/Quad6-3 [Evangelium]
+Tempora/Quad6-3 [GradualeL1]
+Tempora/Quad6-3 [Graduale]
+Tempora/Quad6-3 [LectioL1]
+Tempora/Quad6-3 [Lectio]
+Tempora/Quad6-3 [Offertorium]
+Tempora/Quad6-3 [Oratio]
+Tempora/Quad6-3 [Super populum]
+Tempora/Quad6-4m1 [Lectio]
+Tempora/Quad6-4m2 [Introitus]
+Tempora/Quad6-4m2 [Oratio]
+Tempora/Quad6-4rm1 [Lectio]
+Tempora/Quad6-4rm2 [Introitus]
+Tempora/Quad6-4rm2 [Oratio]
+Tempora/Quad6-4t [Introitus]
+Tempora/Quad6-4t [Oratio]
+Tempora/Quadp1-0 [Communio]
+Tempora/Quadp1-0 [GradualeF]
+Tempora/Quadp1-0 [Graduale]
+Tempora/Quadp1-0 [Introitus]
+Tempora/Quadp1-0 [Offertorium]
+Tempora/Quadp1-1 [Graduale]
+Tempora/Quadp1-2 [Graduale]
+Tempora/Quadp1-3 [Graduale]
+Tempora/Quadp1-4 [Graduale]
+Tempora/Quadp1-5 [Graduale]
+Tempora/Quadp1-6 [Graduale]
+Tempora/Quadp2-0 [GradualeF]
+Tempora/Quadp2-0 [Graduale]
+Tempora/Quadp2-0 [Offertorium]
+Tempora/Quadp2-1 [Graduale]
+Tempora/Quadp2-2 [Graduale]
+Tempora/Quadp2-3 [Graduale]
+Tempora/Quadp2-4 [Graduale]
+Tempora/Quadp2-5 [Graduale]
+Tempora/Quadp2-6 [Graduale]
+Tempora/Quadp3-0 [Communio]
+Tempora/Quadp3-0 [GradualeF]
+Tempora/Quadp3-0 [Graduale]
+Tempora/Quadp3-0 [Introitus]
+Tempora/Quadp3-0 [Lectio]
+Tempora/Quadp3-1 [Graduale]
+Tempora/Quadp3-2 [Graduale]
+Tempora/Quadp3-3 [Communio]
+Tempora/Quadp3-3 [Graduale]
+Tempora/Quadp3-3 [Introitus]
+Tempora/Quadp3-3 [Offertorium]
+Tempora/Quadp3-3 [Prelude]
+Tempora/Quadp3-3 [Super populum]
+Tempora/Quadp3-4 [Oratio]
+Tempora/Quadp3-5 [Communio]
+Tempora/Quadp3-5 [Graduale]
+Tempora/Quadp3-5 [Introitus]
+Tempora/Quadp3-6 [Communio]
+Tempora/Quadp3-6 [Evangelium]
+Tempora/Quadp3-6 [Graduale]
+Tempora/Quadp3-6 [Lectio]
+hash:0004b0d869951318
+hash:00466323770b960f
+hash:004de64645dd53b1
+hash:0056b3b0423b5b12
+hash:00949230e15ea97c
+hash:01d81b50cbb01f31
+hash:027e1231a3e4ae1a
+hash:030683373e226c22
+hash:031afcc39394da03
+hash:031df1f5773318c7
+hash:031fad872cfefdbc
+hash:0322d16800a28d3c
+hash:03249f940bb40414
+hash:036923f2358b929d
+hash:040c6d43ffa8dea6
+hash:048e4c923ccf1229
+hash:04a67e414a4aafdf
+hash:052dc971db65cafa
+hash:0652c4fac65a93d9
+hash:0668499f7c828f95
+hash:06d2a5a300c9f765
+hash:06d7119937032ac8
+hash:07fe4c8136e48fb9
+hash:0889c62ca0075bd0
+hash:089aedd115694d61
+hash:08b663fa169049ed
+hash:08c4ed6805e0f81f
+hash:095a447fc764c1d2
+hash:09cd4f4e16eed6d0
+hash:0a206c72bfec3011
+hash:0ac9655ef6039332
+hash:0bbf5b8053c1424f
+hash:0c4482822e7d4c90
+hash:0ca244455f7c8610
+hash:0caf848ad7bda244
+hash:0cb14de77d16319d
+hash:0ea3220042591d20
+hash:0f03b0c32f0f74dd
+hash:0f1383f63f1d6c48
+hash:0fb681bfb9b4b5b5
+hash:11b3479466c46830
+hash:11bec413588f3321
+hash:1240bb1edf3eb050
+hash:12b4789dce5da175
+hash:1332832d96a53e4a
+hash:133e88dbecfdd45a
+hash:13901e4ea249a757
+hash:139bcea31757d3af
+hash:14d94b5857f76d50
+hash:1514ad9911eed2f2
+hash:154b76aac065c299
+hash:15dc19ee4b547b25
+hash:15ddb44f97f92d34
+hash:1698f9956a1b3f22
+hash:18f62f4cabc75102
+hash:19a3a38063ad9471
+hash:19c51275070dc4f6
+hash:1a15c535f1080c75
+hash:1a6eee6e1edc41d9
+hash:1aa8f26e16b6e7bc
+hash:1aadb06604840fad
+hash:1ad783a6659aadbf
+hash:1b4cf2c2bff9c2cd
+hash:1b4e59d8feeca046
+hash:1b534956acc72686
+hash:1b7337b5cdf750f6
+hash:1c417f2ab934e7cb
+hash:1c7160a572bf3d41
+hash:1d51c56cdd507f65
+hash:1d62a3fcee9de6e0
+hash:1e00e6c70c26dac2
+hash:1e6df292b1a07a25
+hash:1f5b45ff17ffeb82
+hash:1f8c559696efff02
+hash:1fefb178f4367313
+hash:20e33e546d276190
+hash:2184ae82032e32e0
+hash:219aae37afe82133
+hash:21ac784d7e9a774e
+hash:2215a0db75cdf9e7
+hash:226a1e18d0c12256
+hash:228c2c77d5574754
+hash:229b98a0ff82544e
+hash:23e33aa0d2718f8d
+hash:23f8aa570da42035
+hash:24046d4e06ace022
+hash:24500c60abaed26e
+hash:24c913b53f17885c
+hash:25d35293f3372ea5
+hash:25e7737273fe1d78
+hash:25f2aa04fbc25cf0
+hash:260415946b9d8193
+hash:269e35c17d304359
+hash:273910dfb8389ccb
+hash:275ad532de3a280e
+hash:27f633236806d1e7
+hash:27f66138ef000b7c
+hash:27f9637b19684543
+hash:281588de1393fd64
+hash:289ac191dc44d2b4
+hash:29d4ca3e91b095a8
+hash:29d643ef22caf66b
+hash:2a04f090ac689d6b
+hash:2a8c236a2368b4a9
+hash:2aa2eed753055259
+hash:2d0c60c4793909d3
+hash:2e81491c1ea95f65
+hash:2e977d18e0af5829
+hash:2ea0f4efff5a633d
+hash:2fa90f774c41d8fa
+hash:3087ed36bdb227fd
+hash:3088cf497954edd3
+hash:32532aac24df057d
+hash:33bbc3de501ec1e3
+hash:33d436abea3c7246
+hash:33e585290ad7daa6
+hash:33f83a5030885207
+hash:33fbb8e9e7ece5a4
+hash:3428e1d62c78b670
+hash:343085892e1b2d73
+hash:347b442f6e93ebfc
+hash:34dc85b4e1ce221b
+hash:3511995c5aeab4f7
+hash:352cfa17759970c4
+hash:358ef0c8d0f90f6c
+hash:35c5e5dfc18c047b
+hash:3852e0095314605d
+hash:386588a18c629b4c
+hash:387350402cb06bab
+hash:38841b914d19794a
+hash:38889a6c269239cb
+hash:38efaa05a77c4568
+hash:393ee30be7ae7187
+hash:3988f3c3dd44f5ea
+hash:3af0de7940e6709b
+hash:3b9a96aa47136f38
+hash:3c09fc5add803d3d
+hash:3c358d965ac18dfa
+hash:3c5f2d27c55b5bb9
+hash:3d8eefbcc4d607f6
+hash:3e5c052120f40e0d
+hash:3edc6dc2b37d4b84
+hash:3f3ff2893eb7901b
+hash:4041754466b317aa
+hash:416d7d73c0d38116
+hash:42001c0e46f3cfa7
+hash:424f27314e73ae49
+hash:4313bd9c19fb76ef
+hash:4397c2aa7d21fbad
+hash:4420b0d72518b0e9
+hash:442c78668d72a84d
+hash:447a157477f1c345
+hash:44bcb41ba83e813e
+hash:44d1d1767a641dd9
+hash:453dbd4329e0c9bb
+hash:46a1916214350b0a
+hash:46bb1280e3ed8f42
+hash:46cf1892ac3fde62
+hash:472a529eeb772d49
+hash:47d95ccda1814c70
+hash:48fc74db9545151e
+hash:49572f34a55eb3ab
+hash:4977033fcdbb478e
+hash:49b0544ec84139c7
+hash:49c478999eb43712
+hash:49d7b32d94c4b599
+hash:49dc7e6c756a3c13
+hash:4a1b7f0e8415aee9
+hash:4ae8b97d9db7caa9
+hash:4b0703b0610e2b6f
+hash:4b70974accac8a1f
+hash:4baf3209a752fb64
+hash:4be6857a1cb9449d
+hash:4c4626e2b526630b
+hash:4c7b853c650f5471
+hash:4cb0a6bda8f679d4
+hash:4d28a2584e5b5d3c
+hash:4d7593fd59749732
+hash:4da5a03ed50e2f88
+hash:4e32375928888be9
+hash:4e42f3bbe8b69f69
+hash:4e614d82b4ebe5f5
+hash:4ee8fd6ba4d3247f
+hash:4f4ffff4f05e9782
+hash:4fb0d1d1b354cfa3
+hash:4ffe96761f7a9808
+hash:50fbbf955298d4fd
+hash:512628a5bb01f8ac
+hash:515f3ce17f8a9dd7
+hash:522fdf20bdb9fd7b
+hash:523be28f0ca36350
+hash:5319125ac42101f5
+hash:53963ffb4a3269c3
+hash:539eb8b18d62886f
+hash:53ec11f021373e83
+hash:54e34c02620d5da9
+hash:55adbb08c97c2135
+hash:55e44a9502c9489f
+hash:56226a4b22625836
+hash:57afeba48aca63f7
+hash:5810fe18f22f834e
+hash:58fbed9b8d3cd856
+hash:590a80fbce2e3875
+hash:5937e9090b72779a
+hash:5968da88b2dbce23
+hash:5995e1a9b17185bd
+hash:5aa8b45b9cbeed0c
+hash:5b32edf3e84d1a30
+hash:5b9738b1f4e036ec
+hash:5bbd1a9744d1852c
+hash:5c4288d241236d19
+hash:5ca6563763c31b9c
+hash:5cf4d283b911958a
+hash:5d18e97f1ef4d4be
+hash:5d73dad349a983b0
+hash:5d7a9314644d68bc
+hash:5df563f1cbc3194c
+hash:5df985790357259c
+hash:5e03afe7d477cd06
+hash:5e217bb939b43a80
+hash:5e7be176904c3a5e
+hash:5eea4b4997c1d1a8
+hash:5ef5b2c152efda01
+hash:5f4c108a6e4afbec
+hash:5f8c3d5ba29f5a6d
+hash:5ffcbf5d64b94d96
+hash:602ffe85801bc537
+hash:60400c18cca89420
+hash:611a6d351c56e86e
+hash:61708d8ccacf4284
+hash:617299578bf332ba
+hash:62afbc0b03849207
+hash:62b908f02f81fc84
+hash:64fa9f6c941297e0
+hash:65a78c4f5e850609
+hash:65eea9813949524e
+hash:6660f36c45e7e9f9
+hash:6721481f5ed35648
+hash:68018db463365dd8
+hash:6898fb6a3b44a3c2
+hash:68aab62434fb440e
+hash:68aec6faa038d4ee
+hash:693c69ed022c7b52
+hash:699fb27317e22c9a
+hash:6af6b06902210323
+hash:6b08aeac28afa39d
+hash:6cf3ddb7cfeed8e6
+hash:6d4e16c1e8731f35
+hash:6e54fef82221d706
+hash:6e85dae8555688c1
+hash:6e9b332087582791
+hash:70034cbe89ff3f9b
+hash:702ce83a856f5080
+hash:7079cfaeb8ace786
+hash:70ce4da0604f5fcd
+hash:7228d635f24fd712
+hash:72c8742498fea3bd
+hash:73f04ded2e9223b0
+hash:75336b5765c43f6c
+hash:75a4afd97213abb7
+hash:75ade34eaae92a0d
+hash:761b215dc2cde7c1
+hash:76603a08fa0edb0c
+hash:76884f57260efab7
+hash:77536739674b6d15
+hash:7804512e6be07e17
+hash:783665bd38856a2f
+hash:785f47cea5d0d0cd
+hash:7a4d68191838f157
+hash:7ae6282f5f15e2fe
+hash:7bbeea55c8b6955a
+hash:7d0f7933d754eb9e
+hash:7daef9dffd218340
+hash:7e80afd0daa974d1
+hash:7fc1bfca8ce1702f
+hash:80c1e968976515f6
+hash:811633393824ffa8
+hash:8191df580e55eb93
+hash:81f7f51dd2d5797c
+hash:825716931b65d587
+hash:82fb9c1a263487b2
+hash:831d6e34563d377d
+hash:832b647251e43447
+hash:836d599dfcff03df
+hash:83db7dc89cef050e
+hash:844631eb55f28548
+hash:846cbf59e97e4180
+hash:846e74496a644c28
+hash:851da4fe07c416b2
+hash:859ba380c0cfc92f
+hash:863203319155105c
+hash:87667216f9208b9b
+hash:87cd775bcdb4bfcb
+hash:87ec29bced208e53
+hash:884b821e4872f685
+hash:8a946215753149c7
+hash:8b86d0088d4eb727
+hash:8ba644514e5d6937
+hash:8c4f11f232797735
+hash:8c9efb6627897a3d
+hash:8d110fc9860e7089
+hash:8dbc99f4991384d0
+hash:8e9b05903cbdd1a6
+hash:8ecae9d57793985b
+hash:8ee5eb2206c6743f
+hash:8f50217a609b01fc
+hash:9017648d28a576de
+hash:90801a5f3c01c35f
+hash:910d85c320fe759e
+hash:91594ede47caf888
+hash:915ea23a408b163f
+hash:918a77e096f9c6c5
+hash:926da77cedc9a100
+hash:926fb2eb9a72b08b
+hash:93bfc11115f1514c
+hash:94a70d85bde4099f
+hash:94d4e88b3e6f1f72
+hash:950debcf2890e260
+hash:96c961f04760074a
+hash:972bc32022d5a87c
+hash:983a56ee4b42f046
+hash:98e0a4f20a5da5e3
+hash:9918bd8b8746bdcc
+hash:99965aaee6884e41
+hash:9a49654be982af55
+hash:9a770fbd5adc5ba4
+hash:9ca81dc3bcf80e93
+hash:9d20c5bd36178819
+hash:9f42b84627594f59
+hash:9fbd238a0668f3a4
+hash:a03015b05e95a72e
+hash:a1168563e81cabdf
+hash:a24af072f8e2c4b7
+hash:a25242fef4be31ba
+hash:a2b9911e89656a16
+hash:a32e95b6a115aa3c
+hash:a33caf16c5b93ed3
+hash:a342d1df5c8c162c
+hash:a48255934ce716db
+hash:a4ed1e1a480ae783
+hash:a51e4f7f0fe2a47f
+hash:a680c16c5c8f5a06
+hash:a7830862905306ca
+hash:a7dee67897a39ca0
+hash:a822d9943c75c82e
+hash:a85631b6ccade893
+hash:a87910e83c8a6481
+hash:a8919a934f2c6d03
+hash:a893377af387317e
+hash:a8c8ba5ea9520963
+hash:a93f5f67912aca6d
+hash:a97310fe43cfb742
+hash:a9a8dc7198c55ea0
+hash:aa7d3ec6010b47a6
+hash:ab8069c134db9bdb
+hash:abedba2a1f243e9d
+hash:acbfdaaf37ab60da
+hash:ad2a7fccb4d20db5
+hash:ad839919a92f5fd9
+hash:addee3234158e005
+hash:aeb63c33d5952b92
+hash:aef495392e84a501
+hash:af5904cfc8ef3291
+hash:af66386684579d3d
+hash:af75fc3c9c018833
+hash:af78ab8a8af22073
+hash:b00fdc791d8021b5
+hash:b0366f4e4c361592
+hash:b145765d17be9787
+hash:b154b4880804686a
+hash:b1e5f9f9ed55d891
+hash:b20f06a81f48ce00
+hash:b2800ec6536c71cc
+hash:b362b3e9d72fcd33
+hash:b3d3468d727fe8a3
+hash:b4170a238d99bfa1
+hash:b41cc9649a573535
+hash:b449578626fa06a4
+hash:b44e85c16bbb1819
+hash:b46421e70b5298ff
+hash:b4b983006904c01d
+hash:b4f61aa7da5c338a
+hash:b58ec57a72973e7d
+hash:b58fda616474eba1
+hash:b65397775a0186dc
+hash:b6b6b4fa1d69a9c4
+hash:b6ce243f349d3ef3
+hash:b6e1bfe1f15a7028
+hash:b97738af796c120f
+hash:b9ab674507db3129
+hash:b9dae42b4d5fee95
+hash:ba4a77edf0221f48
+hash:ba92885f4d0ec348
+hash:bad3b3d4813a5190
+hash:bbbb54a9dba277b9
+hash:bbd9be5994265f8e
+hash:bbfdb5f0bf3d6977
+hash:be2cfbc189e42153
+hash:be41f1cb4f5dcfd1
+hash:bf57d4875f8d6a09
+hash:bf795275cd332b76
+hash:bfa575b39421b6f4
+hash:c1564a80349f050d
+hash:c17e01f8f7188d87
+hash:c20b4b674799b9a5
+hash:c2be257bea0f48fb
+hash:c2e3d32d37edbbae
+hash:c3569f44ae4a4fef
+hash:c3af14ae87de3089
+hash:c3bf8092391c9b0b
+hash:c3c30f082c80d592
+hash:c518b3377ca52f56
+hash:c57f471f5aacfffe
+hash:c58bb4185474c54c
+hash:c6a28d64ec4505a0
+hash:c6a36d7e36bdea6c
+hash:c70e73dee33b63c0
+hash:c7786d10c8ccecb7
+hash:c7fbb7cce5b75226
+hash:c92a778acd566704
+hash:ca752b83fdf448a5
+hash:ca98512a5c3b42cc
+hash:caab0e111539394d
+hash:cb3cc250f93fbee9
+hash:cc0ec49a1f905ac6
+hash:cc7ce20a463ac93f
+hash:cca91aca6dd4b538
+hash:cd961d1012f8f9fd
+hash:ce14bd2c10ecf320
+hash:ce3284ebe8260cab
+hash:ce39c3d261d8ad86
+hash:ce75e6a46191ec18
+hash:ce8b646949cdc2e9
+hash:cf219898e568d2d8
+hash:cf5fdd0082680cd8
+hash:d04ba1a46a7fc53d
+hash:d098451038f1813b
+hash:d108bd6ffe8c338e
+hash:d14564b6f5313311
+hash:d25bbd4a78bd9ce3
+hash:d27a8322b95c7e6b
+hash:d31ed1018cabdd3f
+hash:d39576794b1cd4fa
+hash:d39cd00fdbdf7ea5
+hash:d4f0d6a9a3e89484
+hash:d65d089ba48b51d9
+hash:d65f015e5589b45a
+hash:d679b7de533106f8
+hash:d682cb629d77d9d6
+hash:d6f770558efa093d
+hash:d7ea770fe317438f
+hash:d7ffb11b404e80e9
+hash:d852cddcd1f7a8fa
+hash:d862feda0487d7c8
+hash:d896ed0e0ddea3e6
+hash:d95c1423463f4c04
+hash:da4394c163cd67ef
+hash:da6eb66eb9e314db
+hash:dab9a985ffa024ee
+hash:db2c3562ab6a2524
+hash:db8ac5f06ea37cb5
+hash:dbddca6d7af6f4c0
+hash:dbe161e796a051b8
+hash:dbfe5f872dec1035
+hash:dc262bc9c22e11b5
+hash:dc8742062b2c308f
+hash:dc9d14769eb9470d
+hash:dccf65f9c48b91a7
+hash:de0bad57c663dff8
+hash:de27387c928bc4da
+hash:de524b06be2af1e0
+hash:de6a97bc46e3d3af
+hash:debc4db2da7a1cd6
+hash:dfe3dedd4608e176
+hash:e072fd755602069a
+hash:e1d82f8f876789e6
+hash:e221574c46208b71
+hash:e243ccb26e65247c
+hash:e316749678a6fb89
+hash:e34a1138e737e312
+hash:e35fdfe17c0ff919
+hash:e55e9bccaf6149af
+hash:e561801473f63825
+hash:e5b1a1b0b83ccfbf
+hash:e5f73fca192d85f0
+hash:e63f0eaa8dfe4c86
+hash:e65d0bc0a48eca13
+hash:e669fe1f8b601c45
+hash:e7424327179e7ad5
+hash:e7545f0a20a5adca
+hash:e75970a0dd60f040
+hash:e7859bbad830652f
+hash:e78d094ad3abea17
+hash:e7c99c535328e279
+hash:e81e5e72e9196e34
+hash:e87db6b52fb8d999
+hash:e99409c2d1d7ef27
+hash:ea1721fe759871de
+hash:ea489add3408239e
+hash:ea507ae2e7d00720
+hash:eaa992e86438c546
+hash:eaded9c9cc87952a
+hash:ebe8042a9bac3762
+hash:ec6e0950458abebf
+hash:eca58b6d87a0d563
+hash:ed4c3f059b7ca93a
+hash:edba5e13c8fd2a89
+hash:ee2ab5bd30c3b8fc
+hash:ee39d05084aff7b5
+hash:eea9f7db72b75246
+hash:ef119c4d74ed48ea
+hash:efd72b4679a73a57
+hash:f0378676794555ed
+hash:f04cd51b43fc4be4
+hash:f0ebe38de2d293bd
+hash:f14d15c5e4c855e7
+hash:f17cee66e4cc8fc4
+hash:f25056da4b1067a5
+hash:f2a5d1d29dce2b6b
+hash:f2ceb254fe921283
+hash:f2d104c867f9a9c0
+hash:f323c62a2d574333
+hash:f69d290cf6ea9c2b
+hash:f6e496ac6467913b
+hash:f860867834f75ace
+hash:f8ae3c52e228f995
+hash:f9289873b17b6eeb
+hash:f95e6146797d20eb
+hash:f9cef5250c9a946b
+hash:f9cfa48f3dda5685
+hash:f9f05abebc99d6c1
+hash:fb6be074780b117b
+hash:fb7aa181293ecbf4
+hash:fc007013ff73524e
+hash:fc520c9692e8235e
+hash:fcf0cbb88675edcc
+hash:fe23aa7c89e69bff
+hash:fe5f0875a563431a
+hash:fe8439e34a53db2f
+hash:ff5bcd58f7cf751c
+hash:9e0cee8da79c41f5
+hash:c6fafb736b5f6677
+Commune/C9 [Oratio]
+Sancti/02-11 [Postcommunio]
+Sancti/10-16 [Oratio]
+Sancti/11-02m1 [Postcommunio]
+Sancti/11-03secm1 [Postcommunio]

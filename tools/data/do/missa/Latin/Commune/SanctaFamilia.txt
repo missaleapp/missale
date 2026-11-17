@@ -1,0 +1,58 @@
+[Officium]
+Missa votiva de Sancta Familia Jesu, Mariae, Joseph
+
+[Rule]
+no Gloria
+no Credo
+Prefatio=Epi
+
+[Introitus]
+!Prov 23:24; 23:25
+v. Exsúltat gáudio pater Justi, gáudeat Pater tuus et Mater tua, et exsúltet quæ génuit te. (Allelúja, allelúja.)
+!Ps 83:2-3
+Quam dilécta tabernácula tua, Dómine virtútum! Concupíscit, et déficit ánima mea in átria Dómini.
+&Gloria
+v. Exsúltat gáudio pater Justi, gáudeat Pater tuus et Mater tua, et exsúltet quæ génuit te. (Allelúja, allelúja.)
+
+[Oratio]
+@Tempora/Epi1-0:Oratio
+
+[Lectio]
+@Tempora/Epi1-0:Lectio
+
+[Graduale]
+@Tempora/Epi1-0:Graduale
+
+[Tractus]
+!Ps 26:4
+Unam pétii a Dómino, hanc requíram: ut inhábitem in domo Dómini ómnibus diébus vitæ meæ.
+!Ps 83:5
+Beáti, qui hábitant in domo tua, Dómine: in sǽcula sæculórum laudábunt te.
+_
+!Tractus
+!Heb 10:5
+Hóstiam et oblatiónem noluísti, corpus autem aptásti mihi.
+!Ps 39:7-8
+Holocáustum et pro peccáto non postulásti: tunc dixi: Ecce, vénio.
+!Heb 10:7
+V. In cápite libri scriptum est de me: Ut fáciam, Deus, voluntátem tuam.
+
+[GradualeP]
+@Tempora/Epi1-0:GradualeP
+
+[Evangelium]
+@Tempora/Epi1-0:Evangelium
+
+[Offertorium]
+!Luc 2:22
+Tulérunt Jesum paréntes ejus in Jerúsalem, ut sísterent eum Dómino. (Allelúja.)
+
+[Secreta]
+@Tempora/Epi1-0:Secreta
+
+[Communio]
+!Luc 2:51
+Descéndit Jesus cum eis, et venit Názareth, et erat súbditus illis. (Allelúja.)
+
+[Postcommunio]
+@Tempora/Epi1-0:Postcommunio

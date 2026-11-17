@@ -1,0 +1,16 @@
+[Secreta 1 loco]
+!In the dedicated church itself
+v. Look with favor upon our prayers, we beseech You, O Lord, that we who are gathered together within the confines of this temple to keep the anniversary day of its dedication, may please You with full and perfect devotion, may please You with full and perfect devotion of body and soul, that as we now offer these prayers, we may, by Your assistance, be found worthy to attain everlasting rewards.
+$Per Dominum
+
+[Secreta 2 loco]
+!On the day of the dedication of the church and throughout the Octave
+v. O God, the creator of things fitting for sacrifice unto You, pour forth Your blessing upon this house of prayer, so that all who herein call upon Your name may enjoy the support of Your protection.
+$Per Dominum
+
+[Postcommunio]
+
+[Postcommunio 2 loco]
+!On the day of the dedication of the church and throughout the Octave
+v. We beseech You, almighty God, that in this place which we, all unworthy, have dedicated to Your name, You will give a favorable hearing to all who petition You.
+$Per Dominum

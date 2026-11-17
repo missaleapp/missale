@@ -1,0 +1,375 @@
+import 'dart:math';
+
+import 'package:flutter/material.dart';
+import 'package:flutter/rendering.dart';
+import 'package:flutter/services.dart';
+
+import '../../core/pagination.dart';
+import '../../data/page_keys.dart';
+import '../screen_metrics.dart';
+import '../theme.dart';
+
+/// Wraps one unit of text (a sentence with its translation, a heading...)
+/// so page breaks fall around it. [keepWithNext] marks headings, rubrics
+/// and explanations: a page never ends on one.
+typedef ReaderUnit = Widget Function(Widget child, {bool keepWithNext});
+
+/// Keyboard keys that turn pages in page mode (hardware buttons on Android
+/// arrive through [PageKeys] instead).
+final _nextKeys = {
+  LogicalKeyboardKey.audioVolumeDown,
+  LogicalKeyboardKey.pageDown,
+  LogicalKeyboardKey.arrowDown,
+  LogicalKeyboardKey.arrowRight,
+  LogicalKeyboardKey.space,
+};
+final _previousKeys = {
+  LogicalKeyboardKey.audioVolumeUp,
+  LogicalKeyboardKey.pageUp,
+  LogicalKeyboardKey.arrowUp,
+  LogicalKeyboardKey.arrowLeft,
+};
+
+/// A column of text read by scrolling or, in [pageMode], page by page:
+/// tap the left third to go back and anywhere else to go forward, or use
+/// the volume / page keys. Page breaks follow `core/pagination.dart`.
+class PagedReader extends StatefulWidget {
+  const PagedReader({
+    super.key,
+    required this.pageMode,
+    required this.maxWidth,
+    required this.builder,
+    this.pageBreaks = const [],
+  });
+
+  final bool pageMode;
+
+  /// Width of the text column on wide screens.
+  final double maxWidth;
+
+  /// Builds the content, wrapping each unit of text with the given
+  /// [ReaderUnit].
+  final List<Widget> Function(ReaderUnit unit) builder;
+
+  /// Widgets that start a new page in page mode (e.g. section headings).
+  final List<GlobalKey> pageBreaks;
+
+  @override
+  State<PagedReader> createState() => PagedReaderState();
+}
+
+class PagedReaderState extends State<PagedReader> {
+  final _scroll = ScrollController();
+
+  /// The content column, and one key per unit so pages can break between
+  /// units.
+  final _contentKey = GlobalKey();
+  final _unitKeys = <GlobalKey>[];
+  final _unitGlue = <bool>[];
+  var _unitCount = 0;
+
+  /// Blank space after the text: a full screen in page mode, so the last
+  /// page can start at the top like the others.
+  double _tailSpace = 48;
+
+  List<ReaderPage> _pages = const [];
+  var _page = 0;
+
+  /// The hardware page buttons, while this reader is the latest open.
+  late final PageKeyClaim _pageKeys;
+
+  @override
+  void initState() {
+    super.initState();
+    HardwareKeyboard.instance.addHandler(_onKey);
+    _pageKeys = PageKeys.claim(_onHardwareButton, enabled: widget.pageMode);
+  }
+
+  @override
+  void didUpdateWidget(PagedReader oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    _pageKeys.enabled = widget.pageMode;
+  }
+
+  @override
+  void dispose() {
+    HardwareKeyboard.instance.removeHandler(_onKey);
+    _pageKeys.release();
+    _scroll.dispose();
+    super.dispose();
+  }
+
+  /// Runs [action] (e.g. opening another screen) with the hardware page
+  /// keys released, so they work normally there. A reader opened meanwhile
+  /// (a chant's score) claims them for itself, and gives them back when it
+  /// closes.
+  Future<T?> withoutPageKeys<T>(Future<T?> Function() action) async {
+    _pageKeys.enabled = false;
+    try {
+      return await action();
+    } finally {
+      if (mounted) _pageKeys.enabled = widget.pageMode;
+    }
+  }
+
+  /// Shows the widget with [key]: its page in page mode, otherwise scrolls
+  /// to it.
+  void showKey(GlobalKey key) {
+    final box = key.currentContext?.findRenderObject() as RenderBox?;
+    if (box == null) return;
+    if (widget.pageMode) {
+      final content = _contentBox;
+      if (content == null || _pages.isEmpty) return;
+      final top = box.localToGlobal(Offset.zero, ancestor: content).dy;
+      setState(() => _page = pageAt(_pages, top));
+      _scroll.jumpTo(_pages[_page].offset);
+      return;
+    }
+    final animate = MissalPalette.of(context).animations;
+    Scrollable.ensureVisible(
+      key.currentContext!,
+      duration: animate ? const Duration(milliseconds: 300) : Duration.zero,
+    );
+  }
+
+  void turnPage(int dir) {
+    if (_pages.isEmpty || !_scroll.hasClients) return;
+    final next = (_page + dir).clamp(0, _pages.length - 1);
+    if (next == _page) return;
+    setState(() => _page = next);
+    _scroll.jumpTo(_pages[next].offset);
+  }
+
+  bool get _isCurrent => mounted && ModalRoute.of(context)?.isCurrent == true;
+
+  void _onHardwareButton(int direction) {
+    if (_isCurrent && widget.pageMode) turnPage(direction);
+  }
+
+  /// Handled keys are not passed on to the system.
+  bool _onKey(KeyEvent event) {
+    if (!widget.pageMode || !_isCurrent) return false;
+    final key = event.logicalKey;
+    final dir = _nextKeys.contains(key)
+        ? 1
+        : (_previousKeys.contains(key) ? -1 : 0);
+    if (dir == 0) return false;
+    if (event is! KeyUpEvent) turnPage(dir);
+    return true;
+  }
+
+  Widget _unit(Widget child, {bool keepWithNext = false}) {
+    if (_unitCount == _unitKeys.length) {
+      _unitKeys.add(GlobalKey());
+      _unitGlue.add(false);
+    }
+    _unitGlue[_unitCount] = keepWithNext;
+    // Each unit painted once and kept as a layer: scrolling moves layers
+    // instead of repainting the whole Mass every frame.
+    return KeyedSubtree(
+      key: _unitKeys[_unitCount++],
+      child: RepaintBoundary(child: child),
+    );
+  }
+
+  RenderBox? get _contentBox {
+    final box = _contentKey.currentContext?.findRenderObject() as RenderBox?;
+    return box != null && box.hasSize ? box : null;
+  }
+
+  /// Recomputes page breaks after layout; keeps the reader on the page
+  /// showing the same text.
+  void _repaginate() {
+    final content = _contentBox;
+    if (!mounted ||
+        !widget.pageMode ||
+        !_scroll.hasClients ||
+        content == null) {
+      return;
+    }
+    double topOf(RenderBox box) =>
+        box.localToGlobal(Offset.zero, ancestor: content).dy;
+    final units = <Span>[];
+    final glued = <Span>[];
+    final lines = <Span>[];
+    for (var i = 0; i < _unitCount; i++) {
+      final box = _unitKeys[i].currentContext?.findRenderObject() as RenderBox?;
+      if (box == null || !box.hasSize || box.size.height == 0) continue;
+      final top = topOf(box);
+      units.add((top, top + box.size.height));
+      if (_unitGlue[i]) glued.add(units.last);
+      _collectLines(box, content, lines);
+    }
+    final breaks = <double>[];
+    for (final key in widget.pageBreaks) {
+      final box = key.currentContext?.findRenderObject() as RenderBox?;
+      if (box != null && box.hasSize && box.size.height > 0) {
+        breaks.add(topOf(box));
+      }
+    }
+    final pages = paginate(
+      units: units,
+      lines: lines,
+      keepWithNext: glued,
+      sectionStarts: breaks,
+      viewport: _scroll.position.viewportDimension,
+      contentHeight: content.size.height - _tailSpace,
+      maxOffset: _scroll.position.maxScrollExtent,
+    );
+    final position = _pages.isEmpty ? 0.0 : _pages[_page].start;
+    final page = pageAt(pages, position);
+    if (_samePages(pages, _pages) && page == _page) return;
+    setState(() {
+      _pages = pages;
+      _page = page;
+    });
+    _scroll.jumpTo(pages[page].offset);
+  }
+
+  /// Adds the extent of every text line under [root] (both columns when
+  /// side by side), so tall passages can be broken between lines.
+  static void _collectLines(
+    RenderObject root,
+    RenderBox content,
+    List<Span> out,
+  ) {
+    void visit(RenderObject o) {
+      if (o is RenderParagraph && o.hasSize) {
+        final length = o.text.toPlainText().length;
+        final boxes = o.getBoxesForSelection(
+          TextSelection(baseOffset: 0, extentOffset: length),
+        )..sort((a, b) => a.top.compareTo(b.top));
+        // Runs of different sizes on one line overlap: merge them into one
+        // extent per visual line.
+        final merged = <(double, double)>[];
+        for (final b in boxes) {
+          if (merged.isNotEmpty && b.top < merged.last.$2 - 0.5) {
+            merged.last = (merged.last.$1, max(merged.last.$2, b.bottom));
+          } else {
+            merged.add((b.top, b.bottom));
+          }
+        }
+        final dy = o.localToGlobal(Offset.zero, ancestor: content).dy;
+        for (final (top, bottom) in merged) {
+          out.add((dy + top, dy + bottom));
+        }
+        return;
+      }
+      o.visitChildren(visit);
+    }
+
+    visit(root);
+  }
+
+  static bool _samePages(List<ReaderPage> a, List<ReaderPage> b) =>
+      a.length == b.length &&
+      Iterable.generate(a.length).every(
+        (i) =>
+            (a[i].start - b[i].start).abs() < 0.5 &&
+            (a[i].end - b[i].end).abs() < 0.5,
+      );
+
+  @override
+  Widget build(BuildContext context) => LayoutBuilder(builder: _build);
+
+  Widget _build(BuildContext context, BoxConstraints box) {
+    _unitCount = 0;
+    final pageMode = widget.pageMode;
+    // The reader's text keeps its own size (Settings › Text size), not the
+    // interface's ([ScreenMetrics.uiScale]).
+    final metrics = ScreenMetrics.maybeOf(context);
+    final content = MediaQuery(
+      data: metrics == null
+          ? MediaQuery.of(context)
+          : MediaQuery.of(context).copyWith(textScaler: metrics.readingScaler),
+      child: _scrollView(pageMode, box),
+    );
+    if (!pageMode) return content;
+    return _paged(context, box, content);
+  }
+
+  Widget _scrollView(bool pageMode, BoxConstraints box) {
+    return SingleChildScrollView(
+      controller: _scroll,
+      physics: pageMode ? const NeverScrollableScrollPhysics() : null,
+      child: Padding(
+        key: _contentKey,
+        padding: EdgeInsets.symmetric(
+          horizontal: box.maxWidth < 500 ? 18 : 32,
+          vertical: 16,
+        ),
+        child: Center(
+          child: ConstrainedBox(
+            constraints: BoxConstraints(maxWidth: widget.maxWidth),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                ...widget.builder(_unit),
+                SizedBox(height: _tailSpace = pageMode ? box.maxHeight : 48),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+
+  Widget _paged(BuildContext context, BoxConstraints box, Widget content) {
+    WidgetsBinding.instance.addPostFrameCallback((_) => _repaginate());
+    final page = _pages.isEmpty
+        ? null
+        : _pages[_page.clamp(0, _pages.length - 1)];
+    final p = MissalPalette.of(context);
+    return Column(
+      children: [
+        Expanded(
+          child: GestureDetector(
+            behavior: HitTestBehavior.opaque,
+            onTapUp: (d) =>
+                turnPage(d.localPosition.dx < box.maxWidth / 3 ? -1 : 1),
+            child: Stack(
+              children: [
+                content,
+                // Hide what belongs to the previous page (the top margin, or
+                // more on the last pages) and what starts the next one.
+                if (page != null) ...[
+                  Positioned(
+                    left: 0,
+                    right: 0,
+                    top: 0,
+                    height: page.start - page.offset,
+                    child: ColoredBox(
+                      key: const Key('page-mask-top'),
+                      color: p.page,
+                    ),
+                  ),
+                  Positioned(
+                    left: 0,
+                    right: 0,
+                    top: page.end - page.offset,
+                    bottom: 0,
+                    child: ColoredBox(
+                      key: const Key('page-mask'),
+                      color: p.page,
+                    ),
+                  ),
+                ],
+              ],
+            ),
+          ),
+        ),
+        // Fixed height: the page size must not change between turns.
+        SizedBox(
+          height: 22,
+          child: Center(
+            child: Text(
+              _pages.isEmpty ? '' : '${_page + 1} / ${_pages.length}',
+              style: Theme.of(context).textTheme.bodySmall
+                  ?.copyWith(color: p.muted),
+            ),
+          ),
+        ),
+      ],
+    );
+  }
+}

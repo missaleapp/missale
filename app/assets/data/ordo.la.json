@@ -1,0 +1,1802 @@
+{
+ "source": "Divinum Officium (MIT) — missa/Latin/Ordo/Ordo.txt",
+ "lang": "la",
+ "sections": [
+  {
+   "title": "",
+   "blocks": [
+    {
+     "when": "S",
+     "lines": [
+      {
+       "k": "include",
+       "t": "Vidiaquam"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Incipit",
+   "blocks": [
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Sacerdos paratus cum ingreditur ad Altare, facta illi debita reverentia, signat se signo crucis a fronte ad pectus, et clara voce dicit:"
+      },
+      {
+       "k": "text",
+       "t": "In nómine Patris, ✠ et Fílii, et Spíritus Sancti. Amen."
+      }
+     ]
+    },
+    {
+     "when": "D",
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "In Missis Defunctorum, et in Missis de Tempore a Dominica Passionis usque ad Sabbatum sanctum exclusive, omittitur Psalmus Júdica me, Deus, cum Glória Patri, et repetitione Antiphonæ, sed dicto In nómine Patris, Introíbo, et Adjutórium, fit conféssio, ut sequitur:"
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Deinde, junctis manibus ante pectus, incipit Antiphonam:"
+      },
+      {
+       "k": "priest",
+       "t": "Introíbo ad altáre Dei."
+      },
+      {
+       "k": "server",
+       "t": "Ad Deum, qui lætíficat juventútem meam."
+      }
+     ]
+    },
+    {
+     "when": "&Introibo",
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Postea alternatim cum Ministris dicit sequentem:"
+      },
+      {
+       "k": "rubric",
+       "t": "Ps. 42, 1-5"
+      },
+      {
+       "k": "priest",
+       "t": "Júdica me, Deus, et discérne causam meam de gente non sancta: ab hómine iníquo et dolóso érue me."
+      },
+      {
+       "k": "server",
+       "t": "Quia tu es, Deus, fortitúdo mea: quare me repulísti, et quare tristis incédo, dum afflígit me inimícus?"
+      },
+      {
+       "k": "priest",
+       "t": "Emítte lucem tuam et veritátem tuam: ipsa me deduxérunt, et adduxérunt in montem sanctum tuum et in tabernácula tua."
+      },
+      {
+       "k": "server",
+       "t": "Et introíbo ad altáre Dei: ad Deum, qui lætíficat juventútem meam."
+      },
+      {
+       "k": "priest",
+       "t": "Confitébor tibi in cíthara, Deus, Deus meus: quare tristis es, ánima mea, et quare contúrbas me?"
+      },
+      {
+       "k": "server",
+       "t": "Spera in Deo, quóniam adhuc confitébor illi: salutáre vultus mei, et Deus meus."
+      },
+      {
+       "k": "priest",
+       "t": "Glória Patri, et Fílio, et Spirítui Sancto."
+      },
+      {
+       "k": "server",
+       "t": "Sicut erat in princípio, et nunc, et semper: et in sǽcula sæculórum. Amen."
+      },
+      {
+       "k": "rubric",
+       "t": "Sacerdos repetit Antiphonam:"
+      },
+      {
+       "k": "priest",
+       "t": "Introíbo ad altáre Dei."
+      },
+      {
+       "k": "server",
+       "t": "Ad Deum, qui lætíficat juventútem meam."
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Signat se, dicens:"
+      },
+      {
+       "k": "versicle",
+       "t": "Adjutórium nostrum ✠ in nómine Dómini."
+      },
+      {
+       "k": "response",
+       "t": "Qui fecit cælum et terram."
+      },
+      {
+       "k": "rubric",
+       "t": "Deinde junctis manibus profunde inclinatus facit Confessionem."
+      },
+      {
+       "k": "text",
+       "t": "Confíteor Deo omnipoténti, beátæ Maríæ semper Vírgini, beáto Michaéli Archángelo, beáto Joánni Baptístæ, sanctis Apóstolis Petro et Paulo, ómnibus Sanctis, et vobis, fratres: quia peccávi nimis cogitatióne, verbo et ópere: ⟦Percutit sibi pectus ter, dicens:⟧ mea culpa, mea culpa, mea máxima culpa. Ideo precor beátam Maríam semper Vírginem, beátum Michaélem Archángelum, beátum Joánnem Baptístam, sanctos Apóstolos Petrum et Paulum, omnes Sanctos, et vos, fratres, oráre pro me ad Dóminum, Deum nostrum."
+      },
+      {
+       "k": "server",
+       "t": "Misereátur tui omnípotens Deus, et, dimíssis peccátis tuis, perdúcat te ad vitam ætérnam."
+      },
+      {
+       "k": "rubric",
+       "t": "Sacerdos dicit:"
+      },
+      {
+       "k": "priest",
+       "t": "Amen."
+      },
+      {
+       "k": "rubric",
+       "t": "et erigit se. Deinde Ministri repetunt Confessionem: et ubi a Sacerdote dicebatur vobis, fratres, et vos, fratres, a Ministris dicitur tibi, pater, et te, pater."
+      },
+      {
+       "k": "server",
+       "t": "Confíteor Deo omnipoténti, beátæ Maríæ semper Vírgini, beáto Michaéli Archángelo, beáto Joánni Baptístæ, sanctis Apóstolis Petro et Paulo, ómnibus Sanctis, et tibi, pater: quia peccávi nimis cogitatióne, verbo et ópere: mea culpa, mea culpa, mea máxima culpa. Ideo precor beátam Maríam semper Vírginem, beátum Michaélem Archángelum, beátum Joánnem Baptístam, sanctos Apóstolos Petrum et Paulum, omnes Sanctos, et te, pater, oráre pro me ad Dóminum, Deum nostrum."
+      },
+      {
+       "k": "rubric",
+       "t": "Postea Sacerdos, junctis manibus, facit absolutionem, dicens:"
+      },
+      {
+       "k": "priest",
+       "t": "Misereátur vestri omnípotens Deus, et, dimíssis peccátis vestris, perdúcat vos ad vitam ætérnam."
+      },
+      {
+       "k": "response",
+       "t": "Amen."
+      },
+      {
+       "k": "rubric",
+       "t": "Signat se signo crucis, dicens:"
+      },
+      {
+       "k": "priest",
+       "t": "Indulgéntiam, ✠ absolutiónem et remissiónem peccatórum nostrórum tríbuat nobis omnípotens et miséricors Dóminus."
+      },
+      {
+       "k": "response",
+       "t": "Amen."
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Et inclinatus prosequitur:"
+      },
+      {
+       "k": "versicle",
+       "t": "Deus, tu convérsus vivificábis nos."
+      },
+      {
+       "k": "response",
+       "t": "Et plebs tua lætábitur in te."
+      },
+      {
+       "k": "versicle",
+       "t": "Osténde nobis, Dómine, misericórdiam tuam."
+      },
+      {
+       "k": "response",
+       "t": "Et salutáre tuum da nobis."
+      },
+      {
+       "k": "versicle",
+       "t": "Dómine, exáudi oratiónem meam."
+      },
+      {
+       "k": "response",
+       "t": "Et clamor meus ad te véniat."
+      },
+      {
+       "k": "versicle",
+       "t": "Dóminus vobíscum."
+      },
+      {
+       "k": "response",
+       "t": "Et cum spíritu tuo."
+      },
+      {
+       "k": "rubric",
+       "t": "Et extendens ac jungens manus, clara voce dicit:"
+      },
+      {
+       "k": "text",
+       "t": "Orémus, ⟦ei ascendens ad Altare, dicit secreto:⟧"
+      },
+      {
+       "k": "text",
+       "t": "Aufer a nobis, quǽsumus, Dómine, iniquitátes nostras: ut ad Sancta sanctórum puris mereámur méntibus introíre. Per Christum, Dóminum nostrum. Amen."
+      },
+      {
+       "k": "rubric",
+       "t": "Deinde, manibus junctis super Altare, inclinatus dicit:"
+      },
+      {
+       "k": "text",
+       "t": "Orámus te, Dómine, per mérita Sanctórum tuórum, ⟦Osculatur Altare in medio⟧ quorum relíquiæ hic sunt, et ómnium Sanctórum: ut indulgére dignéris ómnia peccáta mea. Amen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Incensatio",
+   "when": "S",
+   "blocks": [
+    {
+     "when": "S",
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "In Missa sollemni, Celebrans, antequam legat Introitum, antequam incipiat antiphonam ad Introitum, incensat altare."
+      },
+      {
+       "k": "rubric",
+       "t": "Diaconus, parum inclinatus versum sacerdotem, dicit:"
+      },
+      {
+       "k": "text",
+       "t": "Benedícite, pater reverénde"
+      },
+      {
+       "k": "rubric",
+       "t": "Sacerdos benedicit incensum, dicens:"
+      },
+      {
+       "k": "text",
+       "t": "Ab illo bene ✠ dicáris, in cujus honóre cremáberis. Amen."
+      },
+      {
+       "k": "rubric",
+       "t": "Et, accepto thuribulo a Diacono, incensat Altare, nihil dicens."
+      },
+      {
+       "k": "rubric",
+       "t": "Postea Diaconus, recepto thuribulo a Celebrante, incensat illum tantum."
+      },
+      {
+       "k": "rubric",
+       "t": "Sacerdos, accedit ad cornu Epistolæ et, signans se signo crucis, intelligibili voce incipit antiphonam ad Introitum:"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Introitus",
+   "blocks": [
+    {
+     "lines": [
+      {
+       "k": "proper",
+       "t": "introitus"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kyrie",
+   "blocks": [
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Qua finita, junctis manibus, et alternatim cum Ministris, dicit:"
+      },
+      {
+       "k": "priest",
+       "t": "Kýrie, eléison."
+      },
+      {
+       "k": "server",
+       "t": "Kýrie, eléison."
+      },
+      {
+       "k": "priest",
+       "t": "Kýrie, eléison."
+      },
+      {
+       "k": "server",
+       "t": "Christe, eléison."
+      },
+      {
+       "k": "priest",
+       "t": "Christe, eléison."
+      },
+      {
+       "k": "server",
+       "t": "Christe, eléison."
+      },
+      {
+       "k": "priest",
+       "t": "Kýrie, eléison."
+      },
+      {
+       "k": "server",
+       "t": "Kýrie, eléison."
+      },
+      {
+       "k": "priest",
+       "t": "Kýrie, eléison."
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "heading",
+       "t": "Gloria"
+      }
+     ]
+    },
+    {
+     "when": "&GloriaM",
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Postea in medio Altaris extendens et jungens manus, caputque aliquantulum inclínans, dicit, si dicendum est, Glória in excélsis Deo, et prosequitur junctis manibus. Cum dicit Adorámus te, Grátias agimus tibi, et Jesu Christe, et Suscipe deprecatiónem, inclinat caput; et in fine dicens: Cum Sancto Spíritu, signat se a fronte ad pectus."
+      },
+      {
+       "k": "text",
+       "t": "Glória in excélsis Deo. Et in terra pax homínibus bonæ voluntátis. Laudámus te. Benedícimus te. Adorámus te. Glorificámus te. Grátias ágimus tibi propter magnam glóriam tuam. Dómine Deus, Rex cæléstis, Deus Pater omnípotens. Dómine Fili unigénite, Jesu Christe. Dómine Deus, Agnus Dei, Fílius Patris. Qui tollis peccáta mundi, miserére nobis. Qui tollis peccáta mundi, súscipe deprecatiónem nostram. Qui sedes ad déxteram Patris, miserére nobis. Quóniam tu solus Sanctus. Tu solus Dóminus. Tu solus Altíssimus, Jesu Christe. Cum Sancto Spíritu ✠ in glória Dei Patris. Amen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Oratio",
+   "blocks": [
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Deinde osculatur Altare in medio, et versus ad populum dicit:"
+      },
+      {
+       "k": "versicle",
+       "t": "Dóminus vobíscum."
+      },
+      {
+       "k": "response",
+       "t": "Et cum spíritu tuo."
+      },
+      {
+       "k": "rubric",
+       "t": "Postea dicit: Orémus, et Orationes, unam aut plures, ut ordo Officii postulat. Sequitur Epistola, Graduale, Tractus, vel Allelúja cum Versu, aut Sequentia, prout Tempus aut qualitas Missæ postulat."
+      },
+      {
+       "k": "proper",
+       "t": "collect"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Lectio",
+   "blocks": [
+    {
+     "lines": [
+      {
+       "k": "proper",
+       "t": "lectio"
+      },
+      {
+       "k": "response",
+       "t": "Deo grátias."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Graduale",
+   "blocks": [
+    {
+     "lines": [
+      {
+       "k": "proper",
+       "t": "graduale"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Evangelium",
+   "when": "SnD",
+   "blocks": [
+    {
+     "when": "SnD",
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "His finitis, si est Missa sollemnis, Diaconus deponit librum Evangeliorum super medium Altaris, et Celebrans benedicit incensum, ut supra: deinde Diaconus genuflexus ante Altare, manibus junctis, dicit:"
+      },
+      {
+       "k": "text",
+       "t": "Munda cor meum ac lábia mea, omnípotens Deus, qui lábia Isaíæ Prophétæ cálculo mundásti igníto: ita me tua grata miseratióne dignáre mundáre, ut sanctum Evangélium tuum digne váleam nuntiáre. Per Christum, Dóminum nostrum. Amen."
+      },
+      {
+       "k": "rubric",
+       "t": "Postea accipit librum de Altari, et rursus genuflexus petit benedictionem a Sacerdote, dicens:"
+      },
+      {
+       "k": "deacon",
+       "t": "Jube, domne, benedícere."
+      },
+      {
+       "k": "rubric",
+       "t": "Sacerdos respondet:"
+      },
+      {
+       "k": "priest",
+       "t": "Dóminus sit in corde tuo et in lábiis tuis: ut digne et competénter annúnties Evangélium suum: In nómine Patris, et Fílii, ✠ et Spíritus Sancti. Amen."
+      },
+      {
+       "k": "rubric",
+       "t": "Et, accepta benedictione, osculatur manum Celebrantis: et cum aliis Ministris, incenso et luminaribus accedens ad locum Evangelii, stans junctis manibus, dicit:"
+      },
+      {
+       "k": "versicle",
+       "t": "Dóminus vobíscum."
+      },
+      {
+       "k": "response",
+       "t": "Et cum spíritu tuo."
+      },
+      {
+       "k": "rubric",
+       "t": "Et pronuntians: Sequéntia sancti Evangélii secúndum N., sive Inítium, pollice dexteræ manus signat librum in principio Evangelii, quod est lecturus, deinde seipsum in fronte, ore et pectore: et dum Ministri respondent Glória tibi, Dómine, incensat ter librum, postea prosequitur Evangelium junctis manibus. Quo finito, Subdiaconus defert librum Sacerdoti, qui osculatur Evangelium, dicens:"
+      },
+      {
+       "k": "versicle",
+       "t": "Sequéntia ✠ sancti Evangélii secúndum N."
+      },
+      {
+       "k": "response",
+       "t": "Glória tibi, Dómine."
+      },
+      {
+       "k": "proper",
+       "t": "evangelium"
+      },
+      {
+       "k": "response",
+       "t": "Laus tibi, Christe."
+      },
+      {
+       "k": "priest",
+       "t": "Per Evangélica dicta, deleántur nostra delícta."
+      },
+      {
+       "k": "rubric",
+       "t": "Deinde Sacerdos incensatur a Diacono."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Evangelium",
+   "when": "RnD",
+   "blocks": [
+    {
+     "when": "RnD",
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Si vero Sacerdos sine Diacono et Subdiacono celebrat, delato libro ad aliud cornu Altaris, inclinatus in medio, junctis manibus dicit:"
+      },
+      {
+       "k": "text",
+       "t": "Munda cor meum ac lábia mea, omnípotens Deus, qui lábia Isaíæ Prophétæ cálculo mundásti igníto: ita me tua grata miseratióne dignáre mundáre, ut sanctum Evangélium tuum digne váleam nuntiáre. Per Christum, Dóminum nostrum. Amen."
+      },
+      {
+       "k": "text",
+       "t": "Jube, Dómine, benedícere. Dóminus sit in corde meo et in lábiis meis: ut digne et competénter annúntiem Evangélium suum. Amen."
+      },
+      {
+       "k": "rubric",
+       "t": "Deinde, conversus ad librum, junctis manibus, dicit:"
+      },
+      {
+       "k": "versicle",
+       "t": "Dóminus vobíscum."
+      },
+      {
+       "k": "response",
+       "t": "Et cum spíritu tuo."
+      },
+      {
+       "k": "rubric",
+       "t": "Et pronuntians: Inítium, sive Sequéntia sancti Evangélii, signat librum, et se in fronte, ore et pectore, et legit Evangelium, ut dictum est. Quo finito, respondet Minister: Laus tibi, Christe, et Sacerdos osculatur Evangelium, dicens: per evangelica dicta, ut supra."
+      },
+      {
+       "k": "versicle",
+       "t": "Sequéntia ✠ sancti Evangélii secúndum N."
+      },
+      {
+       "k": "response",
+       "t": "Glória tibi, Dómine."
+      },
+      {
+       "k": "proper",
+       "t": "evangelium"
+      },
+      {
+       "k": "response",
+       "t": "Laus tibi, Christe."
+      },
+      {
+       "k": "priest",
+       "t": "Per Evangélica dicta, deleántur nostra delícta."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Evangelium",
+   "when": "D",
+   "blocks": [
+    {
+     "when": "D",
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "In Missis Defunctorum dicitur Munda cor meum, sed non petitur benedictio, non deferuntur luminaria, nec Celebrans osculatur librum."
+      },
+      {
+       "k": "text",
+       "t": "Munda cor meum ac lábia mea, omnípotens Deus, qui lábia Isaíæ Prophétæ cálculo mundásti igníto: ita me tua grata miseratióne dignáre mundáre, ut sanctum Evangélium tuum digne váleam nuntiáre. Per Christum, Dóminum nostrum. Amen."
+      },
+      {
+       "k": "rubric",
+       "t": "Deinde, conversus ad librum, junctis manibus, dicit:"
+      },
+      {
+       "k": "versicle",
+       "t": "Dóminus vobíscum."
+      },
+      {
+       "k": "response",
+       "t": "Et cum spíritu tuo."
+      },
+      {
+       "k": "rubric",
+       "t": "Et pronuntians: Inítium, sive Sequéntia sancti Evangélii, signat librum, et se in fronte, ore et pectore, et legit Evangelium, ut dictum est. Quo finito, respondet Minister: Laus tibi, Christe."
+      },
+      {
+       "k": "versicle",
+       "t": "Sequéntia ✠ sancti Evangélii secúndum N."
+      },
+      {
+       "k": "response",
+       "t": "Glória tibi, Dómine."
+      },
+      {
+       "k": "proper",
+       "t": "evangelium"
+      },
+      {
+       "k": "response",
+       "t": "Laus tibi, Christe."
+      },
+      {
+       "k": "priest",
+       "t": "Per Evangélica dicta, deleántur nostra delícta."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Credo",
+   "blocks": [
+    {
+     "when": "&Credo",
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Deinde ad medium Altaris extendens, elevans et jungens manus, dicit, si dicendum est, Credo in unum Deum, et prosequitur junctis manibus. Cum dicit Deum, caput Cruci inclinat: quod similiter facit, cum dicit Jesum Christum, et simul adorátur. Ad illa autem verba Et incarnátus est, genuflectit usque dum dicatur Et homo factus est. In fine ad Et vitam ventúri sæculi, signat se signo crucis a fronte ad pectus."
+      },
+      {
+       "k": "text",
+       "t": "Credo in unum Deum, Patrem omnipoténtem, factórem cæli et terræ, visibílium ómnium et invisibílium. Et in unum Dóminum Jesum Christum, Fílium Dei unigénitum. Et ex Patre natum ante ómnia sǽcula. Deum de Deo, Lumen de Lúmine, Deum verum de Deo vero. Génitum, non factum, consubstantiálem Patri: per quem ómnia facta sunt. Qui propter nos hómines et propter nostram salútem descéndit de cælis. ⟦Hic genuflectitur⟧ Et incarnátus est de Spíritu Sancto ex María Vírgine: Et homo factus est. Crucifíxus étiam pro nobis: sub Póntio Piláto passus, et sepúltus est. Et resurréxit tértia die, secúndum Scriptúras. Et ascéndit in cælum: sedet ad déxteram Patris. Et íterum ventúrus est cum glória judicáre vivos et mórtuos: cujus regni non erit finis. Et in Spíritum Sanctum, Dóminum et vivificántem: qui ex Patre Filióque procédit. Qui cum Patre et Fílio simul adorátur et conglorificátur: qui locútus est per Prophétas. Et unam sanctam cathólicam et apostólicam Ecclésiam. Confíteor unum baptísma in remissiónem peccatórum. Et exspécto resurrectiónem mortuórum. Et vitam ✠ ventúri sæculi. Amen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Offertorium",
+   "blocks": [
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Deinde osculatur Altare, et versus ad populum, dicit:"
+      },
+      {
+       "k": "versicle",
+       "t": "Dóminus vobíscum."
+      },
+      {
+       "k": "response",
+       "t": "Et cum spíritu tuo."
+      },
+      {
+       "k": "rubric",
+       "t": "Postea dicit: Orémus, et Offertorium."
+      },
+      {
+       "k": "text",
+       "t": "Orémus."
+      },
+      {
+       "k": "proper",
+       "t": "offertorium"
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Quo dicto, si est Missa sollemnis, Diaconus porrigit Celebranti Patenam cum Hostia: si privata, Sacerdos ipse accipit Patenam cum Hostia, quam offerens, dicit:"
+      },
+      {
+       "k": "text",
+       "t": "Súscipe, sancte Pater, omnípotens ætérne Deus, hanc immaculátam hóstiam, quam ego indígnus fámulus tuus óffero tibi Deo meo vivo et vero, pro innumerabílibus peccátis, et offensiónibus, et neglegéntiis meis, et pro ómnibus circumstántibus, sed et pro ómnibus fidélibus christiánis vivis atque defúnctis: ut mihi, et illis profíciat ad salútem in vitam ætérnam. Amen."
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Deinde faciens crucem cum eadem Patena, deponit Hostiam super Corporale. Diaconus ministrat vinum, Subdiaconus aquam in Calice: vel si privata est Missa, utrumque infundit Sacerdos, et aquam miscendam in Calice benedicit signo crucis, dicens:"
+      },
+      {
+       "k": "text",
+       "t": "Deus, ✠ qui humánæ substántiæ dignitátem mirabíliter condidísti, et mirabílius reformásti: da nobis per hujus aquæ et vini mystérium, ejus divinitátis esse consórtes, qui humanitátis nostræ fíeri dignátus est párticeps, Jesus Christus, Fílius tuus, Dóminus noster: Qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum. Amen."
+      }
+     ]
+    },
+    {
+     "when": "D",
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "In Missis Defunctorum dicitur prædicta Oratio: sed aqua non benedicitur."
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Postea accipit Calicem, et offert dicens:"
+      },
+      {
+       "k": "text",
+       "t": "Offérimus tibi, Dómine, cálicem salutáris, tuam deprecántes cleméntiam: ut in conspéctu divínæ majestátis tuæ, pro nostra et totíus mundi salúte, cum odóre suavitátis ascéndat. Amen."
+      },
+      {
+       "k": "rubric",
+       "t": "Deinde facit signum crucis cum Calice, et illum ponit super Corporale, et Palla cooperit: tum, junctis manibus super Altare, aliquantulum inclinatus, dicit:"
+      },
+      {
+       "k": "text",
+       "t": "In spíritu humilitátis et in ánimo contríto suscipiámur a te, Dómine: et sic fiat sacrifícium nostrum in conspéctu tuo hódie, ut pláceat tibi, Dómine Deus."
+      },
+      {
+       "k": "rubric",
+       "t": "Erectus expandit manus, easque in altum porrectas jungens, elevátis ad cælum oculis et statim demissis, dicit:"
+      },
+      {
+       "k": "text",
+       "t": "Veni, sanctificátor omnípotens ætérne Deus: ⟦Benedicit Oblata, prosequendo:⟧ et béne ✠ dic hoc sacrifícium, tuo sancto nómini præparátum."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Incensatio",
+   "when": "S",
+   "blocks": [
+    {
+     "when": "S",
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Postea, si sollemniter celebrat, benedicit incensum, dicens:"
+      },
+      {
+       "k": "text",
+       "t": "Per intercessiónem beáti Michaélis Archángeli, stantis a dextris altáris incénsi, et ómnium electórum suórum, incénsum istud dignétur Dóminus bene ✠ dícere, et in odórem suavitátis accípere. Per Christum, Dóminum nostrum. Amen."
+      },
+      {
+       "k": "rubric",
+       "t": "Et, accepto thuribulo a Diacono, incensat Oblata, modo in Rubricis generalibus præscripto, dicens:"
+      },
+      {
+       "k": "text",
+       "t": "Incénsum istud a te benedíctum ascéndat ad te, Dómine: et descéndat super nos misericórdia tua."
+      },
+      {
+       "k": "rubric",
+       "t": "Deinde incensat Altare, dicens:"
+      },
+      {
+       "k": "rubric",
+       "t": "Ps. 140, 2-4"
+      },
+      {
+       "k": "text",
+       "t": "Dirigátur, Dómine, orátio mea, sicut incénsum, in conspéctu tuo: elevátio mánuum meárum sacrifícium vespertínum. Pone, Dómine, custódiam ori meo, et óstium circumstántiæ lábiis meis: ut non declínet cor meum in verba malítiæ, ad excusándas excusatiónes in peccátis."
+      },
+      {
+       "k": "rubric",
+       "t": "Dum reddit thuribulum Diacono, dicit:"
+      },
+      {
+       "k": "text",
+       "t": "Accéndat in nobis Dóminus ignem sui amóris, et flammam ætérnæ caritátis. Amen."
+      },
+      {
+       "k": "rubric",
+       "t": "Postea incensatur Sacerdos a Diacono, deinde alii per ordinem."
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Sacerdos lavat manus, dicens:"
+      },
+      {
+       "k": "rubric",
+       "t": "Ps. 25, 6-12"
+      },
+      {
+       "k": "text",
+       "t": "Lavábo inter innocéntes manus meas: et circúmdabo altáre tuum, Dómine: Ut áudiam vocem laudis, et enárrem univérsa mirabília tua. Dómine, diléxi decórem domus tuæ et locum habitatiónis glóriæ tuæ. Ne perdas cum ímpiis, Deus, ánimam meam, et cum viris sánguinum vitam meam: In quorum mánibus iniquitátes sunt: déxtera eórum repléta est munéribus. Ego autem in innocéntia mea ingréssus sum: rédime me et miserére mei. Pes meus stetit in dirécto: in ecclésiis benedícam te, Dómine."
+      }
+     ]
+    },
+    {
+     "when": "nD",
+     "lines": [
+      {
+       "k": "versicle",
+       "t": "Glória Patri, et Fílio, et Spirítui Sancto."
+      },
+      {
+       "k": "response",
+       "t": "Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen."
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Deinde, aliquantulum inclinatus in medio Altaris, junctis manibus super eo, dicit:"
+      },
+      {
+       "k": "text",
+       "t": "Súscipe, sancta Trínitas, hanc oblatiónem, quam tibi offérimus ob memóriam passiónis, resurrectiónis, et ascensiónis Jesu Christi, Dómini nostri: et in honórem beátæ Maríæ semper Vírginis, et beáti Joannis Baptistæ, et sanctórum Apostolórum Petri et Pauli, et istórum et ómnium Sanctórum: ut illis profíciat ad honórem, nobis autem ad salútem: et illi pro nobis intercédere dignéntur in cælis, quorum memóriam ágimus in terris. Per eúndem Christum, Dóminum nostrum. Amen."
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Postea osculatur Altare, et versus ad populum extendens, et jungens manus, voce paululum elevata, dicit:"
+      },
+      {
+       "k": "priest",
+       "t": "Oráte, fratres: ut meum ac vestrum sacrifícium acceptábile fiat apud Deum Patrem omnipoténtem."
+      },
+      {
+       "k": "rubric",
+       "t": "Minister, seu circumstantes respondent: alioquin ipsemet Sacerdos:"
+      },
+      {
+       "k": "server",
+       "t": "Suscípiat Dóminus sacrifícium de mánibus tuis (vel meis) ad laudem et glóriam nominis sui, ad utilitátem quoque nostram, totiúsque Ecclésiæ suæ sanctæ."
+      },
+      {
+       "k": "rubric",
+       "t": "Sacerdos submissa voce dicit:"
+      },
+      {
+       "k": "priest",
+       "t": "Amen."
+      },
+      {
+       "k": "rubric",
+       "t": "Deinde, manibus extensis, absolute sine Orémus subjungit Orationes secretas."
+      },
+      {
+       "k": "separator",
+       "t": ""
+      },
+      {
+       "k": "heading",
+       "t": "Secreta"
+      },
+      {
+       "k": "proper",
+       "t": "secreta"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Præfatio",
+   "blocks": [
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Quibus finitis, cum pervenerit ad conclusionem, clara voce dicit: Per ómnia sǽcula sæculórum, cum Præfatione, ut in sequentibus. Præfationem incipit ambabus manibus positis hinc inde super Altare: quas aliquantulum elevat, cum dicit: Sursum corda. Jungit eas ante pectus, et caput inclinat, cum dicit: Grátias agamus Dómino, Deo nostro. Deinde disjungit manus, et disjunctas tenet usque ad finem Præfationis: qua finita, iterum jungit eas, et inclinatus dicit: Sanctus. Et cum dicit: Benedíctus, qui venit, signum crucis sibi producit a fronte ad pectus."
+      },
+      {
+       "k": "versicle",
+       "t": "Dóminus vobíscum."
+      },
+      {
+       "k": "response",
+       "t": "Et cum spíritu tuo."
+      },
+      {
+       "k": "versicle",
+       "t": "Sursum corda."
+      },
+      {
+       "k": "response",
+       "t": "Habémus ad Dóminum."
+      },
+      {
+       "k": "versicle",
+       "t": "Grátias agámus Dómino, Deo nostro."
+      },
+      {
+       "k": "response",
+       "t": "Dignum et justum est."
+      },
+      {
+       "k": "separator",
+       "t": ""
+      },
+      {
+       "k": "proper",
+       "t": "prefatio"
+      },
+      {
+       "k": "separator",
+       "t": ""
+      },
+      {
+       "k": "text",
+       "t": "Sanctus, Sanctus, Sanctus Dóminus, Deus Sábaoth. Pleni sunt cæli et terra glória tua. Hosánna in excélsis. Benedíctus ✠ qui venit in nómine Dómini. Hosánna in excélsis."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Canon",
+   "blocks": [
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Finita præfatione, sacerdos extendens, elevans aliquantulum et iungens manus, elevansque ad cælum oculos, et statim demittens, profunde inclinatus ante Altare, manibus super eo positis, dicit:"
+      },
+      {
+       "k": "text",
+       "t": "Te ígitur, clementíssime Pater, per Jesum Christum, Fílium tuum, Dóminum nostrum, súpplices rogámus, ac pétimus, ⟦osculatur Altare et, junctis manibus ante pectus, dicit:⟧ uti accépta hábeas et benedícas, ⟦Signat ter super Hostiam et Calicem simul, dicens:⟧ hæc ✠ dona, hæc ✠ múnera, hæc ✠ sancta sacrifícia illibáta, ⟦Extensis manibus prosequitur:⟧ in primis, quæ tibi offérimus pro Ecclésia tua sancta cathólica: quam pacificáre, custodíre, adunáre et régere dignéris toto orbe terrárum: una cum fámulo tuo Papa nostro N. et Antístite nostro N. et ómnibus orthodóxis, atque cathólicæ et apostólicæ fídei cultóribus."
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Commemoratio pro vivis"
+      },
+      {
+       "k": "text",
+       "t": "Meménto, Dómine, famulórum famularúmque tuarum N. et N. ⟦Jungit manus, orat aliquantulum pro quibus orare intendit: deinde manibus extensis prosequitur:⟧ et ómnium circumstántium, quorum tibi fides cógnita est et nota devótio, pro quibus tibi offérimus: vel qui tibi ófferunt hoc sacrifícium laudis, pro se suísque ómnibus: pro redemptióne animárum suárum, pro spe salútis et incolumitátis suæ: tibíque reddunt vota sua ætérno Deo, vivo et vero."
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "proper",
+       "t": "communicantes"
+      },
+      {
+       "k": "text",
+       "t": "et beatórum Apostolórum ac Mártyrum tuórum, Petri et Pauli, Andréæ, Jacóbi, Joánnis, Thomæ, Jacóbi, Philíppi, Bartholomǽi, Matthǽi, Simónis et Thaddǽi: Lini, Cleti, Cleméntis, Xysti, Cornélii, Cypriáni, Lauréntii, Chrysógoni, Joánnis et Pauli, Cosmæ et Damiáni: et ómnium Sanctórum tuórum; quorum méritis precibúsque concédas, ut in ómnibus protectiónis tuæ muniámur auxílio. ⟦Jungit manus⟧ Per eúndem Christum, Dóminum nostrum. Amen."
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Tenens manus expansas super Oblata, dicit:"
+      },
+      {
+       "k": "text",
+       "t": "Hanc ígitur oblatiónem servitútis nostræ, sed et cunctæ famíliæ tuæ,"
+      },
+      {
+       "k": "proper",
+       "t": "hancigitur"
+      },
+      {
+       "k": "text",
+       "t": "quǽsumus, Dómine, ut placátus accípias: diésque nostros in tua pace dispónas, atque ab ætérna damnatióne nos éripi, et in electórum tuórum júbeas grege numerári. ⟦Jungit manus⟧ Per Christum, Dóminum nostrum. Amen."
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "text",
+       "t": "Quam oblatiónem tu, Deus, in ómnibus, quǽsumus, ⟦Signat ter super Oblata,⟧ bene ✠ díctam, adscríp ✠ tam, ra ✠ tam, rationábilem, acceptabilémque fácere dignéris: ⟦Signat semel super Hostiam,⟧ ut nobis Cor ✠ pus, ⟦et semel super Calicem,⟧ et San ✠ guis fiat dilectíssimi Fílii tui, ⟦Jungit manus,⟧ Dómini nostri Jesu Christi."
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "text",
+       "t": "Qui prídie quam paterétur, ⟦Accipit Hostiam,⟧ accépit panem in sanctas ac venerábiles manus suas, ⟦Elevat oculos ad cælum,⟧ et elevátis óculis in cælum ad te Deum, Patrem suum omnipoténtem, ⟦Caput inclinat,⟧ tibi grátias agens, ⟦Signat super Hostiam,⟧ bene ✠ díxit, fregit, dedítque discípulis suis, dicens: Accípite, et manducáte ex hoc omnes."
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Tenens ambabus manibus Hostiam inter indices et pollices, profert verba consecrationis secrete, distincte et attente super Hostiam, et simul super omnes, si plures sint consecrandæ."
+      },
+      {
+       "k": "separator",
+       "t": ""
+      },
+      {
+       "k": "consecration",
+       "t": "HOC EST ENIM CORPUS MEUM."
+      },
+      {
+       "k": "separator",
+       "t": ""
+      },
+      {
+       "k": "rubric",
+       "t": "Quibus verbis prolatis, statim Hostiam consecratam genuflexus adorat: surgit, ostendit populo, reponit super Corporale, et genuflexus iterum adorat: nec amplius pollices et indices disjungit, nisi quando Hostia tractanda est, usque ad ablutionem digitorum."
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Tunc, detecto Calice, dicit:"
+      },
+      {
+       "k": "text",
+       "t": "Símili modo postquam cenátum est, ⟦Ambabus manibus accipit Calicem,⟧ accípiens et hunc præclárum Cálicem in sanctas ac venerábiles manus suas: ⟦item Caput inclinat,⟧ item tibi grátias agens, ⟦Sinistra tenens Calicem, dextera signat super eum,⟧ bene ✠ díxit, dedítque discípulis suis, dicens: Accípite, et bíbite ex eo omnes."
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Profert verba consecrationis super Calicem, attente, continuate, et secrete, tenens illum parum elevatum."
+      },
+      {
+       "k": "separator",
+       "t": ""
+      },
+      {
+       "k": "consecration",
+       "t": "HIC EST ENIM CALIX SANGUINIS MEI, NOVI ET ÆTERNI TESTAMENTI: MYSTERIUM FIDEI: QUI PRO VOBIS ET PRO MULTIS EFFUNDETUR IN REMISSIONEM PECCATORUM."
+      },
+      {
+       "k": "separator",
+       "t": ""
+      },
+      {
+       "k": "rubric",
+       "t": "Quibus verbis prolatis, deponit Calicem super Corporale, et dicens secrete:"
+      },
+      {
+       "k": "text",
+       "t": "Hæc quotiescúmque fecéritis, in mei memóriam faciétis."
+      },
+      {
+       "k": "rubric",
+       "t": "Genuflexus adorat: surgit, ostendit populo, deponit, cooperit, et genuflexus iterum adorat."
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Deinde disjunctis manibus dicit:"
+      },
+      {
+       "k": "text",
+       "t": "Unde et mémores, Dómine, nos servi tui, sed et plebs tua sancta, ejúsdem Christi Fílii tui, Dómini nostri, tam beátæ passiónis, nec non et ab ínferis resurrectiónis, sed et in cælos gloriósæ ascensiónis: offérimus præcláræ majestáti tuæ de tuis donis ac datis, ⟦Jungit manus, et signat ter super Hostiam, et Calicem simul, dicens:⟧ Hóstiam ✠ puram, Hóstiam ✠ sanctam, Hóstiam ✠ immaculátam, ⟦Signat semel super Hostiam, dicens:⟧ Panem ✠ sanctum vitæ ætérnæ, ⟦et semel super Calicem, dicens:⟧ et Cálicem ✠ salútis perpétuæ."
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Extensis manibus prosequitur:"
+      },
+      {
+       "k": "text",
+       "t": "Supra quæ propítio ac seréno vultu respícere dignéris: et accépta habére, sicúti accépta habére dignátus es múnera púeri tui justi Abel, et sacrifícium Patriárchæ nostri Abrahæ: et quod tibi óbtulit summus sacérdos tuus Melchísedech, sanctum sacrifícium, immaculátam hóstiam."
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Profunde inclinatus, junctis manibus et super Altare positis, dicit:"
+      },
+      {
+       "k": "text",
+       "t": "Súpplices te rogámus, omnípotens Deus: jube hæc perférri per manus sancti Angeli tui in sublíme altáre tuum, in conspéctu divínæ majestátis tuæ: ut, quotquot ⟦Osculatur Altare,⟧ ex hac altáris participatióne sacrosánctum Fílii tui ⟦Jungit manus, et signat semel super Hostiam, et semel super Calicem,⟧ Cor ✠ pus, et Sán ✠ guinem sumpsérimus, ⟦Seipsum signat, dicens:⟧ omni benedictióne cælésti et grátia repleámur. ⟦Jungit manus.⟧ Per eúndem Christum, Dóminum nostrum. Amen."
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Commemoratio pro defunctis"
+      },
+      {
+       "k": "text",
+       "t": "Meménto étiam, Dómine, famulórum famularúmque tuárum N. et N., qui nos præcessérunt cum signo fídei, et dórmiunt in somno pacis. ⟦Jungit manus, orat aliquántulum pro iis defunctis, pro quibus orare intendit, deinde extensis manibus prosequitur:⟧ Ipsis, Dómine, et ómnibus in Christo quiescéntibus locum refrigérii, lucis, et pacis, ut indúlgeas, deprecámur. ⟦Jungit manus, et caput inclinat, dicens:⟧ Per eúndem Christum, Dóminum nostrum. Amen."
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Manu dextera percutit sibi pectus, elata aliquantulum voce dicens:"
+      },
+      {
+       "k": "text",
+       "t": "Nobis quoque peccatóribus ⟦Extensis manibus ut prius, secrete prosequitur:⟧ fámulis tuis, de multitúdine miseratiónum tuárum sperántibus, partem áliquam et societátem donáre dignéris, cum tuis sanctis Apóstolis et Martýribus: cum Joánne, Stéphano, Matthía, Bárnaba, Ignátio, Alexándro, Marcellíno, Petro, Felicitáte, Perpétua, Agatha, Lúcia, Agnéte, Cæcília, Anastásia, et ómnibus Sanctis tuis: intra quorum nos consórtium, non æstimátor mériti, sed véniæ, quǽsumus, largítor admítte. ⟦Jungit manus.⟧ Per Christum, Dóminum nostrum."
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "text",
+       "t": "Per quem hæc ómnia, Dómine, semper bona creas, ⟦Signat ter super Hostiam, et Calicem simul, dicens:⟧ sanctí ✠ ficas, viví ✠ ficas, bene ✠ dícis et præstas nobis."
+      },
+      {
+       "k": "rubric",
+       "t": "Discooperit Calicem, genuflectit, accipit Hostiam inter pollicem et indicem manus dexteræ: et tenens sinistra Calicem, cum Hostia signat ter a labio ad labium Calicis, dicens:"
+      },
+      {
+       "k": "text",
+       "t": "Per Ip ✠ sum, et cum Ip ✠ so, et in Ip ✠ so, ⟦Cum ipsa Hostia signat bis inter se et Calicem, dicens:⟧ est tibi Deo Patri ✠ omnipoténti, in unitáte Spíritus ✠ Sancti, ⟦Elevans parum Calicem cum Hostia, dicit:⟧ omnis honor, et glória."
+      },
+      {
+       "k": "rubric",
+       "t": "ponit Hostiam, Calicem Palla cooperit, genuflectit, surgit, et dicit intellegibili voce vel cantat:"
+      },
+      {
+       "k": "text",
+       "t": "Per ómnia sǽcula sæculórum."
+      },
+      {
+       "k": "response",
+       "t": "Amen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Preparatio Communionis",
+   "blocks": [
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Iungit manus."
+      },
+      {
+       "k": "text",
+       "t": "Orémus: Præcéptis salutáribus móniti, et divína institutióne formáti audémus dícere:⟦Extendit manus.⟧"
+      },
+      {
+       "k": "text",
+       "t": "Pater noster, qui es in cælis. Sanctificétur nomen tuum. Advéniat regnum tuum. Fiat volúntas tua, sicut in cælo et in terra. Panem nostrum quotidiánum da nobis hódie. Et dimítte nobis débita nostra, sicut et nos dimíttimus debitóribus nostris. Et ne nos indúcas in tentatiónem:"
+      },
+      {
+       "k": "response",
+       "t": "Sed líbera nos a malo."
+      },
+      {
+       "k": "priest",
+       "t": "⟦Sacerdos secrete dicit:⟧ Amen."
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Deinde manu dextera accipit inter indicem et medium digitos Patenam, quam tenens super Altare erectam, dicit secrete:"
+      },
+      {
+       "k": "text",
+       "t": "Líbera nos, quǽsumus, Dómine, ab ómnibus malis, prætéritis, præséntibus et futúris: et intercedénte beáta et gloriósa semper Vírgine Dei Genetríce María, cum beátis Apóstolis tuis Petro et Paulo, atque Andréa, et ómnibus Sanctis, ⟦Signat se cum Patena a fronte ad pectus,⟧ da propítius pacem in diébus nostris: ⟦Patenam osculatur,⟧ ut, ope misericórdiæ tuæ adjúti, et a peccáto simus semper líberi et ab omni perturbatióne secúri."
+      },
+      {
+       "k": "rubric",
+       "t": "Submittit Patenam Hostiæ, discooperit Calicem, genuflectit, surgit, accipit Hostiam, et eam super Calicem tenens utraque manu, frangit per medium, dicens:"
+      },
+      {
+       "k": "text",
+       "t": "Per eúndem Dóminum nostrum Jesum Christum, Fílium tuum."
+      },
+      {
+       "k": "rubric",
+       "t": "Et mediam partem, quam in dextera manu tenet, ponit super Patenam. Deinde ex parte, quæ in sinistra remanserat, frangit particulam, dicens:"
+      },
+      {
+       "k": "text",
+       "t": "Qui tecum vivit et regnat in unitáte Spíritus Sancti Deus."
+      },
+      {
+       "k": "rubric",
+       "t": "Aliam mediam partem, quam in sinistra manu habet, adjungit mediæ super Patenam positæ, et particulam parvam dextera retinens super Calicem, quem sinistra per nodum infra cuppam tenet, dicit intellegibili voce vel cantat:"
+      },
+      {
+       "k": "versicle",
+       "t": "Per ómnia sǽcula sæculórum."
+      },
+      {
+       "k": "response",
+       "t": "Amen."
+      },
+      {
+       "k": "rubric",
+       "t": "Cum ipsa particula signat ter super Calicem, dicens:"
+      },
+      {
+       "k": "text",
+       "t": "Pax ✠ Dómini sit ✠ semper vobís ✠ cum."
+      },
+      {
+       "k": "response",
+       "t": "Et cum spíritu tuo."
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Particulam ipsam immittit in Calicem, dicens secrete:"
+      },
+      {
+       "k": "text",
+       "t": "Hæc commíxtio, et consecrátio Córporis et Sánguinis Dómini nostri Jesu Christi, fiat accipiéntibus nobis in vitam ætérnam. Amen."
+      },
+      {
+       "k": "rubric",
+       "t": "Cooperit Calicem, genuflectit, surgit, et inclinatus Sacramento, junctis manibus, et ter pectus percutiens, intellegibili voce dicit:"
+      }
+     ]
+    },
+    {
+     "when": "nD",
+     "lines": [
+      {
+       "k": "text",
+       "t": "Agnus Dei, qui tollis peccáta mundi: miserére nobis."
+      },
+      {
+       "k": "text",
+       "t": "Agnus Dei, qui tollis peccáta mundi: miserére nobis."
+      },
+      {
+       "k": "text",
+       "t": "Agnus Dei, qui tollis peccáta mundi: dona nobis pacem."
+      }
+     ]
+    },
+    {
+     "when": "D",
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "In Missis Defunctorum non dicitur miserére nobis, sed ejus loco dona eis requiem, et in tertio additur sempitérnam."
+      },
+      {
+       "k": "text",
+       "t": "Agnus Dei, qui tollis peccáta mundi: dona eis réquiem."
+      },
+      {
+       "k": "text",
+       "t": "Agnus Dei, qui tollis peccáta mundi: dona eis réquiem."
+      },
+      {
+       "k": "text",
+       "t": "Agnus Dei, qui tollis peccáta mundi: dona eis réquiem sempitérnam."
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Deinde, junctis manibus super Altare, inclinatus dicit secrete sequentes Orationes:"
+      }
+     ]
+    },
+    {
+     "when": "&CheckQuiDixisti",
+     "lines": [
+      {
+       "k": "text",
+       "t": "Dómine Jesu Christe, qui dixísti Apóstolis tuis: Pacem relínquo vobis, pacem meam do vobis: ne respícias peccáta mea, sed fidem Ecclésiæ tuæ; eámque secúndum voluntátem tuam pacificáre et coadunáre dignéris: Qui vivis et regnas Deus per ómnia sǽcula sæculórum. Amen."
+      }
+     ]
+    },
+    {
+     "when": "&CheckPax",
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Si danda est pax, osculatur Altare, et dans pacem, dicit:"
+      },
+      {
+       "k": "text",
+       "t": "Pax tecum."
+      },
+      {
+       "k": "response",
+       "t": "Et cum spíritu tuo."
+      }
+     ]
+    },
+    {
+     "when": "D",
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "In Missis Defunctorum non datur pax, neque dicitur oratio Domine Jesu Christe, qui dixisti."
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "text",
+       "t": "Dómine Jesu Christe, Fili Dei vivi, qui ex voluntáte Patris, cooperánte Spíritu Sancto, per mortem tuam mundum vivificásti: líbera me per hoc sacrosánctum Corpus et Sánguinem tuum ab ómnibus iniquitátibus meis, et univérsis malis: et fac me tuis semper inhærére mandátis, et a te numquam separári permíttas: Qui cum eódem Deo Patre et Spíritu Sancto vivis et regnas Deus in sǽcula sæculórum. Amen."
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "text",
+       "t": "Percéptio Córporis tui, Dómine Jesu Christe, quod ego indígnus súmere præsúmo, non mihi provéniat in judícium et condemnatiónem: sed pro tua pietáte prosit mihi ad tutaméntum mentis et córporis, et ad medélam percipiéndam: Qui vivis et regnas cum Deo Patre in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. Amen."
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Genuflectit, surgit, et dicit:"
+      },
+      {
+       "k": "text",
+       "t": "Panem cæléstem accípiam, et nomen Dómini invocábo."
+      },
+      {
+       "k": "rubric",
+       "t": "Deinde parum inclinatus, accipit ambas partes Hostiæ inter pollicem et indicem sinistræ manus, et Patenam inter eundem indicem et medium supponit, et dextera tribus vicibus percutiens pectus, elata aliquantulum voce, ter dicit devote et humiliter:"
+      },
+      {
+       "k": "versicle",
+       "t": "Dómine, non sum dignus, ⟦Et secrete prosequitur:⟧ ut intres sub tectum meum: sed tantum dic verbo, et sanábitur ánima mea."
+      },
+      {
+       "k": "versicle",
+       "t": "Dómine, non sum dignus, ⟦Et secrete prosequitur:⟧ ut intres sub tectum meum: sed tantum dic verbo, et sanábitur ánima mea."
+      },
+      {
+       "k": "versicle",
+       "t": "Dómine, non sum dignus, ⟦Et secrete prosequitur:⟧ ut intres sub tectum meum: sed tantum dic verbo, et sanábitur ánima mea."
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Postea dextera se signans cum Hostia super Patenam, dicit:"
+      },
+      {
+       "k": "text",
+       "t": "Corpus Dómini nostri Jesu Christi custódiat ánimam meam in vitam ætérnam. Amen."
+      },
+      {
+       "k": "rubric",
+       "t": "Et se inclinans, reverenter sumit ambas partes Hostiæ: quibus sumptis, deponit Patenam super Corporale, et erigens se jungit manus, et quiescit aliquantulum in meditatione Sanctissimi Sacramenti."
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Deinde discooperit Calicem, genuflectit, colligit fragmenta, si quæ sint, extergit Patenam super Calicem, interim dicens:"
+      },
+      {
+       "k": "text",
+       "t": "Quid retríbuam Dómino pro ómnibus, quæ retríbuit mihi? Cálicem salutáris accípiam, et nomen Dómini invocábo. Laudans invocábo Dóminum, et ab inimícis meis salvus ero."
+      },
+      {
+       "k": "rubric",
+       "t": "Accipit Calicem manu dextera, et eo se signans, dicit:"
+      },
+      {
+       "k": "text",
+       "t": "Sanguis Dómini nostri Jesu Christi custódiat ánimam meam in vitam ætérnam. Amen."
+      },
+      {
+       "k": "rubric",
+       "t": "Et sinistra supponens Patenam Calici, reverenter sumit totum Sanguinem cum particula. Quo sumpto, si qui sunt communicandi, eos communicet, antequam se purificet"
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Si qui sunt communicandi in Missa, Sacerdos post sumptionem Sanguinis, antequam se purificet, facta genuflexione, ponat particulas consecratas in Pyxide, vel, si pauci sint communicandi, super Patenam, nisi a principio positae fuerint in Pyxide seu alio Calice. Interim minister ante eos extendit linteum seu velum album, et pro eis facit Confessionem dicens:"
+      },
+      {
+       "k": "server",
+       "t": "Confíteor Deo omnipoténti, beátæ Maríæ semper Vírgini, beáto Michaéli Archángelo, beáto Joánni Baptístæ, sanctis Apóstolis Petro et Paulo, ómnibus Sanctis, et tibi, pater: quia peccávi nimis cogitatióne, verbo et ópere: mea culpa, mea culpa, mea máxima culpa. Ideo precor beátam Maríam semper Vírginem, beátum Michaélem Archángelum, beátum Joánnem Baptístam, sanctos Apóstolos Petrum et Paulum, omnes Sanctos, et te, pater, oráre pro me ad Dóminum, Deum nostrum."
+      },
+      {
+       "k": "rubric",
+       "t": "Sacerdos iterum genuflectit, et manibus junctis vertens se ad populum in cornu Evangelii, dicit:"
+      },
+      {
+       "k": "priest",
+       "t": "Misereátur vestri omnípotens Deus, et, dimíssis peccátis vestris, perdúcat vos ad vitam ætérnam."
+      },
+      {
+       "k": "response",
+       "t": "Amen."
+      },
+      {
+       "k": "priest",
+       "t": "Indulgéntiam, ✠ absolutiónem et remissiónem peccatórum vestrórum tríbuat vobis omnípotens et miséricors Dóminus."
+      },
+      {
+       "k": "response",
+       "t": "Amen."
+      },
+      {
+       "k": "rubric",
+       "t": "et manu dextera facit signum crucis super eos. Postea genuflectens, accipit manu sinistra Pyxidem seu Patenam cum Sacramento, dextera vero sumit unam particulam, quam inter pollicem et indicem tenet aliquantulum elevatam super Pyxidem seu Patenam, et conversus adcommunicandos in medio Altaris, dicit:"
+      },
+      {
+       "k": "priest",
+       "t": "Ecce Agnus Dei, ecce, qui tollit peccáta mundi."
+      },
+      {
+       "k": "rubric",
+       "t": "Deinde dicit:"
+      },
+      {
+       "k": "priest",
+       "t": "Dómine, non sum dignus, ut intres sub tectum meum, sed tantum dic verbo, et sanábitur ánima mea."
+      },
+      {
+       "k": "priest",
+       "t": "Dómine, non sum dignus, ut intres sub tectum meum, sed tantum dic verbo, et sanábitur ánima mea."
+      },
+      {
+       "k": "priest",
+       "t": "Dómine, non sum dignus, ut intres sub tectum meum, sed tantum dic verbo, et sanábitur ánima mea."
+      },
+      {
+       "k": "rubric",
+       "t": "Quibus verbis tertio repetitis, accedit ad eorum dexteram, hoc est, ad latus Epistolæ, et unicuique porrigit Sacramentum faciens cum eo signum crucis super Pyxidem vel Patenam, et simul dicens:"
+      },
+      {
+       "k": "priest",
+       "t": "Corpus Dómini nostri Jesu Christi custódiat ánimam tuam in vitam ætérnam. Amen."
+      },
+      {
+       "k": "rubric",
+       "t": "Omnibus communicatis, revertitur ad Altare, nihil dicens: et non dat eis benedictionem, quia illam daturus est in fine Missæ. Si particulæ positae erant super Corporale, extergit illud cum Patena, et si qua in eo fuerint fragmenta, in Calicem immittit."
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Postea dicit:"
+      },
+      {
+       "k": "text",
+       "t": "Quod ore súmpsimus, Dómine, pura mente capiámus: et de múnere temporáli fiat nobis remédium sempitérnum."
+      },
+      {
+       "k": "rubric",
+       "t": "Interim porrigit Calicem ministro, qui infundit in eo parum vini, quo se purificat: deinde prosequitur:"
+      },
+      {
+       "k": "text",
+       "t": "Corpus tuum, Dómine, quod sumpsi, et Sanguis, quem potávi, adhǽreat viscéribus meis: et præsta; ut in me non remáneat scélerum mácula, quem pura et sancta refecérunt sacraménta: Qui vivis et regnas in sǽcula sæculórum. Amen."
+      },
+      {
+       "k": "rubric",
+       "t": "Abluit et extergit digitos, ac sumit ablutionem: extergit os et Calicem, quem, plicato Corporali, operit et collocat in Altari ut prius: deinde prosequitur Missam."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Communio",
+   "blocks": [
+    {
+     "lines": [
+      {
+       "k": "proper",
+       "t": "communio"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Postcommunio",
+   "blocks": [
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Dicta antiphona ad Communionem, osculatur altare, et versus ad populum dicit:"
+      },
+      {
+       "k": "priest",
+       "t": "Dóminus vobíscum."
+      },
+      {
+       "k": "response",
+       "t": "Et cum spíritu tuo."
+      },
+      {
+       "k": "rubric",
+       "t": "Deinde, reversus ad altare, dicit:"
+      },
+      {
+       "k": "proper",
+       "t": "postcommunio"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Conclusio",
+   "blocks": [
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Dicto, post ultimam Orationem,"
+      },
+      {
+       "k": "priest",
+       "t": "Dóminus vobíscum."
+      },
+      {
+       "k": "server",
+       "t": "Et cum spíritu tuo."
+      },
+      {
+       "k": "rubric",
+       "t": "dicit pro Missæ qualitate, vel Ite, Missa est, vel Benedicámus Dómino. Deo grátias."
+      }
+     ]
+    },
+    {
+     "when": "D",
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "In Missis Defunctorum dicit: Requiescant in pace. Amen."
+      }
+     ]
+    },
+    {
+     "when": "nD",
+     "lines": [
+      {
+       "k": "versicle",
+       "t": "Ite, Missa est."
+      },
+      {
+       "k": "response",
+       "t": "Deo grátias."
+      }
+     ]
+    },
+    {
+     "when": "D",
+     "lines": [
+      {
+       "k": "versicle",
+       "t": "Requiéscant in pace."
+      },
+      {
+       "k": "response",
+       "t": "Amen."
+      }
+     ]
+    },
+    {
+     "when": "&placeattibi",
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Tunc celebrans inclinat se ante medium altaris, et manibus junctis super illud, dicit secrete:"
+      },
+      {
+       "k": "text",
+       "t": "Pláceat tibi, sancta Trínitas, obséquium servitútis meæ: et præsta; ut sacrifícium, quod óculis tuæ majestátis indígnus óbtuli, tibi sit acceptábile, mihíque et ómnibus, pro quibus illud óbtuli, sit, te miseránte, propitiábile. Per Christum, Dóminum nostrum. Amen."
+      }
+     ]
+    },
+    {
+     "when": "&CheckBlessing",
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Deinde osculatur Altare: et elevatis oculis, extendens, elevans et jungens manus, caputque Cruci inclínans, dicit:"
+      },
+      {
+       "k": "text",
+       "t": "Benedícat vos omnípotens Deus,"
+      },
+      {
+       "k": "rubric",
+       "t": "et versus ad populum, semel tantum benedícens, etiam in Missis sollemnibus; In Missa Pontificali ter benedicitur, ut in Pontificali habetur. Deinde prosequitur:"
+      },
+      {
+       "k": "text",
+       "t": "Pater, et Fílius, ✠ et Spíritus Sanctus."
+      },
+      {
+       "k": "response",
+       "t": "Amen."
+      }
+     ]
+    },
+    {
+     "when": "D",
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "In Missis Defunctorum non datur benedíctio, sed dicto Requiéscant in pace, dicit: Pláceat tibi, sancta Trinitas; deinde osculato Altari, legit Evangelium sancti Joannis."
+      }
+     ]
+    },
+    {
+     "when": "&CheckUltimaEv",
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Deinde sacerdos in cornu Evangelii, junctis manibus dicit:"
+      },
+      {
+       "k": "versicle",
+       "t": "Dóminus vobíscum."
+      },
+      {
+       "k": "response",
+       "t": "Et cum spíritu tuo."
+      },
+      {
+       "k": "rubric",
+       "t": "Et signans signo crucis primum Altare vel librum, deinde se in fronte, ore et pectore, dicit:"
+      },
+      {
+       "k": "versicle",
+       "t": "Inítium ✠ sancti Evangélii secúndum Joánnem."
+      },
+      {
+       "k": "rubric",
+       "t": "Joann. 1, 1-14"
+      },
+      {
+       "k": "rubric",
+       "t": "Junctis manibus prosequitur:"
+      },
+      {
+       "k": "text",
+       "t": "In princípio erat Verbum, et Verbum erat apud Deum, et Deus erat Verbum. Hoc erat in princípio apud Deum. Omnia per ipsum facta sunt: et sine ipso factum est nihil, quod factum est: in ipso vita erat, et vita erat lux hóminum: et lux in ténebris lucet, et ténebræ eam non comprehendérunt."
+      },
+      {
+       "k": "text",
+       "t": "Fuit homo missus a Deo, cui nomen erat Joánnes. Hic venit in testimónium, ut testimónium perhibéret de lúmine, ut omnes créderent per illum. Non erat ille lux, sed ut testimónium perhibéret de lúmine."
+      },
+      {
+       "k": "text",
+       "t": "Erat lux vera, quæ illúminat omnem hóminem veniéntem in hunc mundum. In mundo erat, et mundus per ipsum factus est, et mundus eum non cognóvit. In própria venit, et sui eum non recepérunt. Quotquot autem recepérunt eum, dedit eis potestátem fílios Dei fíeri, his, qui credunt in nómine ejus: qui non ex sanguínibus, neque ex voluntáte carnis, neque ex voluntáte viri, sed ex Deo nati sunt. ⟦Genuflectit dicens:⟧ Et Verbum caro factum est, ⟦Et surgens prosequitur:⟧ et habitávit in nobis: et vídimus glóriam ejus, glóriam quasi Unigéniti a Patre, plenum grátiæ et veritátis."
+      },
+      {
+       "k": "rubric",
+       "t": "Finito Evangelio sancti Joannis, discedens ab Altari, pro gratiarum actione dicit Ant. Trium puerórum, cum reliquis, ut habetur in principio Missalis."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Orationes Leonis XIII",
+   "when": "R",
+   "blocks": [
+    {
+     "when": "R",
+     "lines": [
+      {
+       "k": "priest",
+       "t": "Ave María, grátia plena, Dóminus tecum, benedícta tu in muliéribus et benedíctus fructus ventris tui, Jesus."
+      },
+      {
+       "k": "all",
+       "t": "Sancta María, Mater Dei, ora pro nobis peccatóribus, nunc et in hora mortis nostræ. Amen."
+      },
+      {
+       "k": "priest",
+       "t": "Ave María, grátia plena, Dóminus tecum, benedícta tu in muliéribus et benedíctus fructus ventris tui, Jesus."
+      },
+      {
+       "k": "all",
+       "t": "Sancta María, Mater Dei, ora pro nobis peccatóribus, nunc et in hora mortis nostræ. Amen."
+      },
+      {
+       "k": "priest",
+       "t": "Ave María, grátia plena, Dóminus tecum, benedícta tu in muliéribus et benedíctus fructus ventris tui, Jesus."
+      },
+      {
+       "k": "all",
+       "t": "Sancta María, Mater Dei, ora pro nobis peccatóribus, nunc et in hora mortis nostræ. Amen."
+      },
+      {
+       "k": "separator",
+       "t": ""
+      },
+      {
+       "k": "all",
+       "t": "Salve Regína, Mater misericórdiæ, vita, dulcédo, et spes nostra, salve. Ad te clamámus, éxsules fílii Evæ. Ad te suspirámus geméntes et flentes in hac lacrymárum valle. Eia ergo, Advocáta nostra, illos tuos misericórdes óculos ad nos convérte. Et Jesum, benedíctum fructum ventris tui, nobis, post hoc exílium, osténde. O clemens, o pia, o dulcis Virgo Mária."
+      },
+      {
+       "k": "priest",
+       "t": "Ora pro nobis, sancta Dei Génitrix."
+      },
+      {
+       "k": "all",
+       "t": "Ut digni efficiámur promissiónibus Christi."
+      },
+      {
+       "k": "separator",
+       "t": ""
+      },
+      {
+       "k": "priest",
+       "t": "Orémus. Deus, refúgium nostrum et virtus, pópulum ad te clamántem propítius réspice; et intercedénte gloriósa, et immaculáta Vírgine Dei Genitríce María, cum beáto Joseph, ejus Sponso, ac beatis Apóstolis tuis Petro et Paulo, et ómnibus Sanctis, quas pro conversióne peccatórum, pro libertáte et exaltatióne sanctæ Matris Ecclésiæ, preces effúndimus, miséricors et benígnus exáudi. Per eúndem Christum Dóminum nostrum. Amen."
+      },
+      {
+       "k": "separator",
+       "t": ""
+      },
+      {
+       "k": "all",
+       "t": "Sancte Míchaël Archángele, defénde nos in prǽlio; contra nequítiam et insídias diáboli esto præsídium. Imperet illi Deus, súpplices deprecámur: tuque, Princeps milítiæ Cæléstis, sátanam aliósque spíritus malígnos, qui ad perditiónem animárum pervagántur in mundo, divína virtúte in inférnum detrúde. Amen."
+      },
+      {
+       "k": "separator",
+       "t": ""
+      },
+      {
+       "k": "priest",
+       "t": "Cor Jesu sacratíssimum."
+      },
+      {
+       "k": "all",
+       "t": "Miserére nobis."
+      },
+      {
+       "k": "priest",
+       "t": "Cor Jesu sacratíssimum."
+      },
+      {
+       "k": "all",
+       "t": "Miserére nobis."
+      },
+      {
+       "k": "priest",
+       "t": "Cor Jesu sacratíssimum."
+      },
+      {
+       "k": "all",
+       "t": "Miserére nobis."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

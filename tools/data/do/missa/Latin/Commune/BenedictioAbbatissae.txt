@@ -1,0 +1,14 @@
+[Officium]
+In benedictione Abbatissae
+
+[Oratio]
+Da, quǽsumus, Dómine, huic fámulæ tuæ, quam virginitátis honóre dignátus es decoráre, inchoáti óperis consummátum efféctum: et, ut perféctam tibi ófferat plenitúdinem, inítia sua perdúcere mereátur ad finem.
+$Per Dominum
+
+[Secreta]
+Oblátis hóstiis, quǽsumus, Dómine, præsénti fámulæ tuæ perseverántiam perpétuæ virginitátis accómmoda: ut, apértis jánuis, summi Regis advéntu, regnum cæléste cum lætítia mereátur intráre.
+$Per eundem
+
+[Postcommunio]
+Réspice, Dómine, fámulæ tuæ tibi débitam servitútem: ut, inter humánæ fragilitátis incérta, nullis adversitátibus opprimátur, quæ de tua protectióne confídit.
+$Per Dominum

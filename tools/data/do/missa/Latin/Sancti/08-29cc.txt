@@ -1,0 +1,2 @@
+[Postcommunio]
+@Commune/C6-1::s/Vírgine et // s/N\./N./

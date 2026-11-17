@@ -1,0 +1,61 @@
+[Officium]
+Missa votiva de Immaculata Conceptione B. Mariae Virginis
+
+[Rule]
+no Gloria
+no Credo
+Prefatio=Maria=Conceptióne immaculáta
+
+[Introitus]
+!Is 61:10
+v. Gaudens gaudébo in Dómino, et exsultábit ánima mea in Deo meo: quia índuit me vestiméntis salútis: et induménto justítiæ circúmdedit me, quasi sponsam ornátam monílibus suis. (Allelúja, allelúja.)
+!Ps 29:2
+Exaltábo te, Dómine, quóniam suscepísti me: nec delectásti inimícos meos super me.
+&Gloria
+v. Gaudens gaudébo in Dómino, et exsultábit ánima mea in Deo meo: quia índuit me vestiméntis salútis: et induménto justítiæ circúmdedit me, quasi sponsam ornátam monílibus suis. (Allelúja, allelúja.)
+
+[Oratio]
+@Sancti/12-08:Oratio
+
+[Lectio]
+@Sancti/12-08:Lectio
+
+[Graduale]
+@Sancti/12-08:Graduale
+
+[Tractus]
+!Judith 13:23
+Benedícta es tu, Virgo María, a Dómino, Deo excélso, præ ómnibus muliéribus super terram.
+!Judith 15:10
+Tu glória Jerúsalem, tu lætítia Israël, tu honorificéntia pópuli nostri.
+_
+!Tractus
+!Ps 86:1-2
+Fundaménta ejus in móntibus sanctis: díligit Dóminus portas Sion super ómnia tabernácula Jacob.
+!Ps 86:3
+V. Gloriósa dicta sunt de te, cívitas Dei.
+!Ps 86:5
+V. Homo natus est in ea, et ipse fundávit eam Altíssimus.
+
+[GradualeP]
+@Sancti/12-08:GradualeP
+
+[Evangelium]
+@Sancti/12-08:Evangelium
+
+[Offertorium]
+@Sancti/12-08:Offertorium
+
+[OffertoriumS]
+!Luc 1:28
+Ave, María, grátia plena; Dóminus tecum: benedícta tu in muliéribus.
+
+[Secreta]
+@Sancti/12-08:Secreta
+
+[Communio]
+!Ps 86:3; Luc 1:49
+Gloriósa dicta sunt de te, María: quia fecit tibi magna qui potens est. (Allelúja.)
+
+[Postcommunio]
+@Sancti/12-08:Postcommunio

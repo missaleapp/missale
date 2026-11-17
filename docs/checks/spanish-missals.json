@@ -1,0 +1,6055 @@
+{
+ "Tempora/Epi1-0 [GradualeP]": {
+  "status": "unconfirmed",
+  "score": 0.57,
+  "books": [
+   "Pérez de Urbel",
+   "Ribera"
+  ]
+ },
+ "Commune/SanctaFamilia [GradualeP]": {
+  "status": "unconfirmed",
+  "score": 0.57,
+  "books": [
+   "Pérez de Urbel",
+   "Ribera"
+  ]
+ },
+ "Tempora/Nat2-0 [GradualeP]": {
+  "status": "unconfirmed",
+  "score": 0.57,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Sancti/01-00 [GradualeP]": {
+  "status": "unconfirmed",
+  "score": 0.57,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Sancti/01-03n [GradualeP]": {
+  "status": "unconfirmed",
+  "score": 0.57,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/NomenJesu [GradualeP]": {
+  "status": "unconfirmed",
+  "score": 0.57,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc6-6 [Oratio]": {
+  "status": "confirmed",
+  "score": 0.73,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc6-6r [Oratio]": {
+  "status": "confirmed",
+  "score": 0.73,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc6-6 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.84,
+  "books": [
+   "Pérez de Urbel",
+   "Lefebvre",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc6-6r [Introitus]": {
+  "status": "confirmed",
+  "score": 0.84,
+  "books": [
+   "Pérez de Urbel",
+   "Lefebvre",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc6-6 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.94,
+  "books": [
+   "Pérez de Urbel",
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc6-6r [Graduale]": {
+  "status": "confirmed",
+  "score": 0.94,
+  "books": [
+   "Pérez de Urbel",
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc6-6 [Offertorium]": {
+  "status": "confirmed",
+  "score": 0.63,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc6-6r [Offertorium]": {
+  "status": "confirmed",
+  "score": 0.63,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc6-6 [Communio]": {
+  "status": "confirmed",
+  "score": 0.89,
+  "books": [
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc6-6r [Communio]": {
+  "status": "confirmed",
+  "score": 0.89,
+  "books": [
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc7-0 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.87,
+  "books": [
+   "Eucologio",
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc7-4 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.87,
+  "books": [
+   "Eucologio",
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc7-3 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.78,
+  "books": [
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc7-3 [Oratio]": {
+  "status": "confirmed",
+  "score": 0.86,
+  "books": [
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc7-3 [OratioL1]": {
+  "status": "confirmed",
+  "score": 0.78,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc7-3 [Offertorium]": {
+  "status": "confirmed",
+  "score": 0.71,
+  "books": [
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc7-3 [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.44,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc7-3 [Communio]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc7-3 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.9,
+  "books": [
+   "Lefebvre",
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc7-6 [Introitus]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Pérez de Urbel",
+   "Lefebvre",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc7-6t [Introitus]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Pérez de Urbel",
+   "Lefebvre",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc7-6 [Oratio]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc7-6t [Oratio]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc7-6 [GradualeL1]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc7-6t [GradualeL1]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc7-6 [OratioL1]": {
+  "status": "confirmed",
+  "score": 0.89,
+  "books": [
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc7-6t [OratioL1]": {
+  "status": "confirmed",
+  "score": 0.89,
+  "books": [
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc7-6 [GradualeL2]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc7-6t [GradualeL2]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc7-6 [OratioL2]": {
+  "status": "unconfirmed",
+  "score": 0.5,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc7-6t [OratioL2]": {
+  "status": "unconfirmed",
+  "score": 0.5,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc7-6 [GradualeL3]": {
+  "status": "confirmed",
+  "score": 0.6,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc7-6t [GradualeL3]": {
+  "status": "confirmed",
+  "score": 0.6,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc7-6 [OratioL3]": {
+  "status": "confirmed",
+  "score": 0.78,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc7-6t [OratioL3]": {
+  "status": "confirmed",
+  "score": 0.78,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc7-6 [GradualeL4]": {
+  "status": "confirmed",
+  "score": 0.78,
+  "books": [
+   "Eucologio",
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc7-6t [GradualeL4]": {
+  "status": "confirmed",
+  "score": 0.78,
+  "books": [
+   "Eucologio",
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc7-6 [OratioL4]": {
+  "status": "unconfirmed",
+  "score": 0.57,
+  "books": [
+   "Lefebvre",
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc7-6t [OratioL4]": {
+  "status": "unconfirmed",
+  "score": 0.57,
+  "books": [
+   "Lefebvre",
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc7-6 [Offertorium]": {
+  "status": "confirmed",
+  "score": 0.86,
+  "books": [
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc7-6t [Offertorium]": {
+  "status": "confirmed",
+  "score": 0.86,
+  "books": [
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc7-6 [Secreta]": {
+  "status": "confirmed",
+  "score": 0.83,
+  "books": [
+   "Lefebvre",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc7-6t [Secreta]": {
+  "status": "confirmed",
+  "score": 0.83,
+  "books": [
+   "Lefebvre",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc7-6 [Communio]": {
+  "status": "confirmed",
+  "score": 0.88,
+  "books": [
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc7-6t [Communio]": {
+  "status": "confirmed",
+  "score": 0.88,
+  "books": [
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Sancti/01-18 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.96,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/C2a [Introitus]": {
+  "status": "confirmed",
+  "score": 0.96,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel"
+  ]
+ },
+ "Sancti/01-18r [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.71,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel"
+  ]
+ },
+ "Sancti/01-19 [Oratio]": {
+  "status": "confirmed",
+  "score": 0.88,
+  "books": [
+   "Pérez de Urbel",
+   "Ribera"
+  ]
+ },
+ "Sancti/01-19 [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.5,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Sancti/03-10 [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.5,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Sancti/01-19 [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.44,
+  "books": [
+   "Lefebvre"
+  ]
+ },
+ "Sancti/03-10 [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.44,
+  "books": [
+   "Lefebvre"
+  ]
+ },
+ "Sancti/01-19 [Communio]": {
+  "status": "unconfirmed",
+  "score": 0.5,
+  "books": [
+   "Lefebvre"
+  ]
+ },
+ "Commune/C3a [Communio]": {
+  "status": "unconfirmed",
+  "score": 0.5,
+  "books": [
+   "Lefebvre"
+  ]
+ },
+ "Sancti/01-22 [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.46,
+  "books": [
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Sancti/01-25 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.87,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Lefebvre",
+   "Ribera"
+  ]
+ },
+ "Sancti/01-25r [Introitus]": {
+  "status": "confirmed",
+  "score": 0.87,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Lefebvre",
+   "Ribera"
+  ]
+ },
+ "Sancti/06-30 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.87,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Lefebvre",
+   "Ribera"
+  ]
+ },
+ "Sancti/01-25 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.81,
+  "books": [
+   "Misal de los fieles",
+   "Lefebvre",
+   "Ribera"
+  ]
+ },
+ "Sancti/01-25r [Graduale]": {
+  "status": "confirmed",
+  "score": 0.81,
+  "books": [
+   "Misal de los fieles",
+   "Lefebvre",
+   "Ribera"
+  ]
+ },
+ "Sancti/01-25 [Tractus]": {
+  "status": "confirmed",
+  "score": 0.71,
+  "books": [
+   "Misal de los fieles",
+   "Lefebvre"
+  ]
+ },
+ "Sancti/01-25r [Tractus]": {
+  "status": "confirmed",
+  "score": 0.71,
+  "books": [
+   "Misal de los fieles",
+   "Lefebvre"
+  ]
+ },
+ "Sancti/01-25r [Oratio]": {
+  "status": "confirmed",
+  "score": 0.9,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Sancti/01-27 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.79,
+  "books": [
+   "Pérez de Urbel",
+   "Lefebvre"
+  ]
+ },
+ "Sancti/01-28t [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.18,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Sancti/01-31 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.83,
+  "books": [
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Sancti/01-31 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Pérez de Urbel",
+   "Ribera"
+  ]
+ },
+ "Sancti/02-06 [Tractus]": {
+  "status": "unconfirmed",
+  "score": 0.58,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/C4 [Tractus]": {
+  "status": "unconfirmed",
+  "score": 0.58,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Sancti/09-05 [Tractus]": {
+  "status": "unconfirmed",
+  "score": 0.58,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/C4c [Tractus]": {
+  "status": "unconfirmed",
+  "score": 0.58,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Sancti/02-09 [Secreta]": {
+  "status": "confirmed",
+  "score": 0.62,
+  "books": [
+   "Ribera"
+  ]
+ },
+ "Sancti/02-14 [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.55,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Sancti/02-14 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.91,
+  "books": [
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Sancti/03-12 [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.45,
+  "books": [
+   "Misal de los fieles"
+  ]
+ },
+ "Sancti/04-14 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.7,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Sancti/04-14 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.78,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Sancti/04-14 [Communio]": {
+  "status": "confirmed",
+  "score": 0.75,
+  "books": [
+   "Ribera"
+  ]
+ },
+ "Sancti/04-14 [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.21,
+  "books": [
+   "Ribera"
+  ]
+ },
+ "Sancti/04-23 [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.55,
+  "books": [
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Sancti/04-23 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.75,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Sancti/04-23pl [Introitus]": {
+  "status": "confirmed",
+  "score": 0.89,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Lefebvre"
+  ]
+ },
+ "Sancti/04-25 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.89,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Lefebvre"
+  ]
+ },
+ "Sancti/05-06 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.89,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Lefebvre"
+  ]
+ },
+ "Sancti/05-08pl [Introitus]": {
+  "status": "confirmed",
+  "score": 0.89,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Lefebvre"
+  ]
+ },
+ "Sancti/05-16pl [Introitus]": {
+  "status": "confirmed",
+  "score": 0.89,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Lefebvre"
+  ]
+ },
+ "Commune/C2-1p [Introitus]": {
+  "status": "confirmed",
+  "score": 0.89,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Lefebvre"
+  ]
+ },
+ "Commune/C2a-1p [Introitus]": {
+  "status": "confirmed",
+  "score": 0.89,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Lefebvre"
+  ]
+ },
+ "Commune/C2ap [Introitus]": {
+  "status": "confirmed",
+  "score": 0.89,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Lefebvre"
+  ]
+ },
+ "Commune/C2p [Introitus]": {
+  "status": "confirmed",
+  "score": 0.89,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Lefebvre"
+  ]
+ },
+ "Sancti/04-25 [Secreta]": {
+  "status": "confirmed",
+  "score": 0.69,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Sancti/04-25 [Commemoratio Oratio]": {
+  "status": "unconfirmed",
+  "score": 0.5,
+  "books": [
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Sancti/04-28 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.92,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Sancti/04-28 [Secreta]": {
+  "status": "confirmed",
+  "score": 0.92,
+  "books": [
+   "Ribera"
+  ]
+ },
+ "Sancti/04-28 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.81,
+  "books": [
+   "Lefebvre",
+   "Ribera"
+  ]
+ },
+ "Sancti/04-29 [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.22,
+  "books": [
+   "Lefebvre"
+  ]
+ },
+ "Sancti/04-29 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.77,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Sancti/04-30 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.78,
+  "books": [
+   "Pérez de Urbel",
+   "Ribera"
+  ]
+ },
+ "Sancti/05-01 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.71,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Ribera"
+  ]
+ },
+ "Sancti/05-11r [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.71,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Ribera"
+  ]
+ },
+ "Commune/C3 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.71,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Ribera"
+  ]
+ },
+ "Sancti/05-01cist [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.71,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Ribera"
+  ]
+ },
+ "Commune/C3p [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.71,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Ribera"
+  ]
+ },
+ "Sancti/02-15 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.71,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Ribera"
+  ]
+ },
+ "Sancti/05-01 [Secreta]": {
+  "status": "confirmed",
+  "score": 0.91,
+  "books": [
+   "Misal de los fieles"
+  ]
+ },
+ "Sancti/05-11r [Secreta]": {
+  "status": "confirmed",
+  "score": 0.91,
+  "books": [
+   "Misal de los fieles"
+  ]
+ },
+ "Sancti/05-01cist [Secreta]": {
+  "status": "confirmed",
+  "score": 0.91,
+  "books": [
+   "Misal de los fieles"
+  ]
+ },
+ "Sancti/05-01 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.94,
+  "books": [
+   "Eucologio",
+   "Ribera"
+  ]
+ },
+ "Sancti/05-11r [Introitus]": {
+  "status": "confirmed",
+  "score": 0.94,
+  "books": [
+   "Eucologio",
+   "Ribera"
+  ]
+ },
+ "Sancti/05-01cist [Introitus]": {
+  "status": "confirmed",
+  "score": 0.94,
+  "books": [
+   "Eucologio",
+   "Ribera"
+  ]
+ },
+ "Sancti/05-01 [Communio]": {
+  "status": "confirmed",
+  "score": 0.85,
+  "books": [
+   "Misal de los fieles"
+  ]
+ },
+ "Sancti/05-11r [Communio]": {
+  "status": "confirmed",
+  "score": 0.85,
+  "books": [
+   "Misal de los fieles"
+  ]
+ },
+ "Sancti/05-01cist [Communio]": {
+  "status": "confirmed",
+  "score": 0.85,
+  "books": [
+   "Misal de los fieles"
+  ]
+ },
+ "Sancti/05-02 [Introitus]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Eucologio",
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Ribera"
+  ]
+ },
+ "Sancti/05-02 [Graduale]": {
+  "status": "unconfirmed",
+  "score": 0.08,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel"
+  ]
+ },
+ "Sancti/05-02 [Offertorium]": {
+  "status": "confirmed",
+  "score": 0.86,
+  "books": [
+   "Pérez de Urbel",
+   "Lefebvre",
+   "Ribera"
+  ]
+ },
+ "Sancti/05-02 [Communio]": {
+  "status": "unconfirmed",
+  "score": 0.2,
+  "books": [
+   "Ribera"
+  ]
+ },
+ "Sancti/05-03r [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.27,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Sancti/05-03r [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.92,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel"
+  ]
+ },
+ "Sancti/05-08 [Offertorium]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Sancti/09-29 [Offertorium]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Sancti/05-08 [Secreta]": {
+  "status": "confirmed",
+  "score": 0.92,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Sancti/10-24 [Secreta]": {
+  "status": "confirmed",
+  "score": 0.92,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Sancti/09-29 [Secreta]": {
+  "status": "confirmed",
+  "score": 0.92,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/Angeli [Secreta]": {
+  "status": "confirmed",
+  "score": 0.92,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Sancti/05-08 [Communio]": {
+  "status": "confirmed",
+  "score": 0.71,
+  "books": [
+   "Pérez de Urbel",
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Sancti/09-29 [Communio]": {
+  "status": "confirmed",
+  "score": 0.71,
+  "books": [
+   "Pérez de Urbel",
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Sancti/05-08 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Sancti/09-29 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Sancti/05-10o [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.58,
+  "books": [
+   "Pérez de Urbel",
+   "Ribera"
+  ]
+ },
+ "Sancti/05-10o [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.69,
+  "books": [
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Sancti/05-18 [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.42,
+  "books": [
+   "Ribera"
+  ]
+ },
+ "Sancti/05-18 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.82,
+  "books": [
+   "Pérez de Urbel",
+   "Lefebvre",
+   "Ribera"
+  ]
+ },
+ "Sancti/05-25o [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.75,
+  "books": [
+   "Pérez de Urbel",
+   "Ribera"
+  ]
+ },
+ "Commune/C2b [Postcommunio pro commemoratio]": {
+  "status": "confirmed",
+  "score": 0.75,
+  "books": [
+   "Pérez de Urbel",
+   "Ribera"
+  ]
+ },
+ "Commune/C2b-1 [Postcommunio pro commemoratio]": {
+  "status": "confirmed",
+  "score": 0.75,
+  "books": [
+   "Pérez de Urbel",
+   "Ribera"
+  ]
+ },
+ "Commune/C2b-1p [Postcommunio pro commemoratio]": {
+  "status": "confirmed",
+  "score": 0.75,
+  "books": [
+   "Pérez de Urbel",
+   "Ribera"
+  ]
+ },
+ "Commune/C2bp [Postcommunio pro commemoratio]": {
+  "status": "confirmed",
+  "score": 0.75,
+  "books": [
+   "Pérez de Urbel",
+   "Ribera"
+  ]
+ },
+ "Sancti/05-31 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.94,
+  "books": [
+   "Eucologio",
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Lefebvre",
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Sancti/06-12o [Communio]": {
+  "status": "unconfirmed",
+  "score": 0.38,
+  "books": [
+   "Ribera"
+  ]
+ },
+ "Sancti/07-30 [Communio]": {
+  "status": "unconfirmed",
+  "score": 0.38,
+  "books": [
+   "Ribera"
+  ]
+ },
+ "Sancti/09-27 [Communio]": {
+  "status": "unconfirmed",
+  "score": 0.38,
+  "books": [
+   "Ribera"
+  ]
+ },
+ "Sancti/10-27 [Communio]": {
+  "status": "unconfirmed",
+  "score": 0.38,
+  "books": [
+   "Ribera"
+  ]
+ },
+ "Sancti/06-19o [Communio]": {
+  "status": "unconfirmed",
+  "score": 0.38,
+  "books": [
+   "Ribera"
+  ]
+ },
+ "Sancti/06-30 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.89,
+  "books": [
+   "Pérez de Urbel",
+   "Lefebvre"
+  ]
+ },
+ "Sancti/07-07 [Communio]": {
+  "status": "unconfirmed",
+  "score": 0.2,
+  "books": [
+   "Ribera"
+  ]
+ },
+ "Sancti/08-30o [Communio]": {
+  "status": "unconfirmed",
+  "score": 0.2,
+  "books": [
+   "Ribera"
+  ]
+ },
+ "Commune/C3a-1 [Communio]": {
+  "status": "unconfirmed",
+  "score": 0.2,
+  "books": [
+   "Ribera"
+  ]
+ },
+ "Sancti/07-16 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.89,
+  "books": [
+   "Misal de los fieles",
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Sancti/07-18pl [GradualeP]": {
+  "status": "unconfirmed",
+  "score": 0.3,
+  "books": [
+   "Misal de los fieles",
+   "Lefebvre"
+  ]
+ },
+ "Sancti/09-25pl [GradualeP]": {
+  "status": "unconfirmed",
+  "score": 0.3,
+  "books": [
+   "Misal de los fieles",
+   "Lefebvre"
+  ]
+ },
+ "Sancti/10-01pl [GradualeP]": {
+  "status": "unconfirmed",
+  "score": 0.3,
+  "books": [
+   "Misal de los fieles",
+   "Lefebvre"
+  ]
+ },
+ "Commune/C5-1 [GradualeP]": {
+  "status": "unconfirmed",
+  "score": 0.3,
+  "books": [
+   "Misal de los fieles",
+   "Lefebvre"
+  ]
+ },
+ "Commune/C5c-1 [GradualeP]": {
+  "status": "unconfirmed",
+  "score": 0.3,
+  "books": [
+   "Misal de los fieles",
+   "Lefebvre"
+  ]
+ },
+ "Sancti/07-23 [Introitus]": {
+  "status": "unconfirmed",
+  "score": 0.22,
+  "books": [
+   "Misal de los fieles",
+   "Ribera"
+  ]
+ },
+ "Sancti/08-07o [Introitus]": {
+  "status": "unconfirmed",
+  "score": 0.22,
+  "books": [
+   "Misal de los fieles",
+   "Ribera"
+  ]
+ },
+ "Commune/C2-1 [Introitus]": {
+  "status": "unconfirmed",
+  "score": 0.22,
+  "books": [
+   "Misal de los fieles",
+   "Ribera"
+  ]
+ },
+ "Sancti/01-26 [Introitus]": {
+  "status": "unconfirmed",
+  "score": 0.22,
+  "books": [
+   "Misal de los fieles",
+   "Ribera"
+  ]
+ },
+ "Sancti/07-24pl [GradualeP]": {
+  "status": "unconfirmed",
+  "score": 0.46,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Sancti/07-29 [GradualeP]": {
+  "status": "unconfirmed",
+  "score": 0.46,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Sancti/09-01pl [GradualeP]": {
+  "status": "unconfirmed",
+  "score": 0.46,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/C6 [GradualeP]": {
+  "status": "unconfirmed",
+  "score": 0.46,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/C6a [GradualeP]": {
+  "status": "unconfirmed",
+  "score": 0.46,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Sancti/07-24pl [Graduale]": {
+  "status": "unconfirmed",
+  "score": 0.5,
+  "books": [
+   "Lefebvre"
+  ]
+ },
+ "Sancti/09-01pl [Graduale]": {
+  "status": "unconfirmed",
+  "score": 0.5,
+  "books": [
+   "Lefebvre"
+  ]
+ },
+ "Commune/C6-1 [Graduale]": {
+  "status": "unconfirmed",
+  "score": 0.5,
+  "books": [
+   "Lefebvre"
+  ]
+ },
+ "Commune/C6b [Graduale]": {
+  "status": "unconfirmed",
+  "score": 0.5,
+  "books": [
+   "Lefebvre"
+  ]
+ },
+ "Sancti/03-06 [Graduale]": {
+  "status": "unconfirmed",
+  "score": 0.5,
+  "books": [
+   "Lefebvre"
+  ]
+ },
+ "Sancti/07-24pl [Tractus]": {
+  "status": "unconfirmed",
+  "score": 0.58,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Sancti/09-01pl [Tractus]": {
+  "status": "unconfirmed",
+  "score": 0.58,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/C6-1 [Tractus]": {
+  "status": "unconfirmed",
+  "score": 0.58,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/C6b [Tractus]": {
+  "status": "unconfirmed",
+  "score": 0.58,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Sancti/03-06 [Tractus]": {
+  "status": "unconfirmed",
+  "score": 0.58,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Sancti/07-28 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.6,
+  "books": [
+   "Ribera"
+  ]
+ },
+ "Sancti/11-08r [Graduale]": {
+  "status": "confirmed",
+  "score": 0.6,
+  "books": [
+   "Ribera"
+  ]
+ },
+ "Commune/C3 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.6,
+  "books": [
+   "Ribera"
+  ]
+ },
+ "Sancti/08-03 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.88,
+  "books": [
+   "Eucologio",
+   "Misal de los fieles",
+   "Pérez de Urbel"
+  ]
+ },
+ "Sancti/12-26 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.88,
+  "books": [
+   "Eucologio",
+   "Misal de los fieles",
+   "Pérez de Urbel"
+  ]
+ },
+ "Sancti/08-03 [Graduale]": {
+  "status": "unconfirmed",
+  "score": 0.5,
+  "books": [
+   "Eucologio"
+  ]
+ },
+ "Sancti/12-26 [Graduale]": {
+  "status": "unconfirmed",
+  "score": 0.5,
+  "books": [
+   "Eucologio"
+  ]
+ },
+ "Sancti/08-03 [Offertorium]": {
+  "status": "confirmed",
+  "score": 0.94,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel"
+  ]
+ },
+ "Sancti/12-26 [Offertorium]": {
+  "status": "confirmed",
+  "score": 0.94,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel"
+  ]
+ },
+ "Sancti/08-04 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.81,
+  "books": [
+   "Eucologio",
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Lefebvre",
+   "Ribera"
+  ]
+ },
+ "Sancti/08-08 [Secreta]": {
+  "status": "confirmed",
+  "score": 0.83,
+  "books": [
+   "Misal de los fieles"
+  ]
+ },
+ "Sancti/08-08 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Ribera"
+  ]
+ },
+ "Sancti/08-09t [Communio]": {
+  "status": "confirmed",
+  "score": 0.6,
+  "books": [
+   "Ribera"
+  ]
+ },
+ "Sancti/08-17t [Communio]": {
+  "status": "confirmed",
+  "score": 0.6,
+  "books": [
+   "Ribera"
+  ]
+ },
+ "Commune/C2a [Communio]": {
+  "status": "confirmed",
+  "score": 0.6,
+  "books": [
+   "Ribera"
+  ]
+ },
+ "Sancti/08-18r [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.57,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Sancti/12-27 [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.57,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Sancti/12-27o [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.57,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Sancti/09-07pl [Introitus]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Ribera"
+  ]
+ },
+ "Commune/C2a-1 [Introitus]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Ribera"
+  ]
+ },
+ "Sancti/09-07pl [Graduale]": {
+  "status": "confirmed",
+  "score": 0.85,
+  "books": [
+   "Pérez de Urbel",
+   "Ribera"
+  ]
+ },
+ "Commune/C2a-1 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.85,
+  "books": [
+   "Pérez de Urbel",
+   "Ribera"
+  ]
+ },
+ "Sancti/09-07pl [Tractus]": {
+  "status": "unconfirmed",
+  "score": 0.5,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/C2a-1 [Tractus]": {
+  "status": "unconfirmed",
+  "score": 0.5,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Sancti/10-09 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.75,
+  "books": [
+   "Pérez de Urbel",
+   "Lefebvre"
+  ]
+ },
+ "Sancti/10-09 [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.55,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Sancti/10-09 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.93,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Sancti/10-09t [Secreta]": {
+  "status": "confirmed",
+  "score": 0.89,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Sancti/10-09t [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.73,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Sancti/10-10 [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.38,
+  "books": [
+   "Ribera"
+  ]
+ },
+ "Sancti/10-10 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.83,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel"
+  ]
+ },
+ "Sancti/10-14 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.71,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Sancti/10-17 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.91,
+  "books": [
+   "Pérez de Urbel",
+   "Ribera"
+  ]
+ },
+ "Sancti/10-17 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.69,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Sancti/10-17 [Secreta]": {
+  "status": "confirmed",
+  "score": 0.69,
+  "books": [
+   "Ribera"
+  ]
+ },
+ "Sancti/10-17 [Communio]": {
+  "status": "confirmed",
+  "score": 0.6,
+  "books": [
+   "Ribera"
+  ]
+ },
+ "Sancti/10-17 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.6,
+  "books": [
+   "Lefebvre"
+  ]
+ },
+ "Sancti/10-18 [Secreta]": {
+  "status": "confirmed",
+  "score": 0.93,
+  "books": [
+   "Pérez de Urbel",
+   "Lefebvre",
+   "Ribera"
+  ]
+ },
+ "Sancti/10-18 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Pérez de Urbel",
+   "Lefebvre"
+  ]
+ },
+ "Sancti/10-20 [Introitus]": {
+  "status": "unconfirmed",
+  "score": 0.54,
+  "books": [
+   "Ribera"
+  ]
+ },
+ "Sancti/10-20 [Offertorium]": {
+  "status": "confirmed",
+  "score": 0.78,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Sancti/10-20 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.74,
+  "books": [
+   "Lefebvre"
+  ]
+ },
+ "Sancti/10-23r [Introitus]": {
+  "status": "confirmed",
+  "score": 0.87,
+  "books": [
+   "Misal de los fieles",
+   "Ribera"
+  ]
+ },
+ "Sancti/10-24 [Offertorium]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Sancti/10-24 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.77,
+  "books": [
+   "Pérez de Urbel",
+   "Ribera"
+  ]
+ },
+ "Sancti/10-25 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.71,
+  "books": [
+   "Pérez de Urbel",
+   "Ribera"
+  ]
+ },
+ "Sancti/10-27 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.94,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Lefebvre",
+   "Ribera"
+  ]
+ },
+ "Commune/C3 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.94,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Lefebvre",
+   "Ribera"
+  ]
+ },
+ "Sancti/10-28 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.94,
+  "books": [
+   "Eucologio",
+   "Pérez de Urbel",
+   "Lefebvre",
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/Apostoli [Graduale]": {
+  "status": "confirmed",
+  "score": 0.94,
+  "books": [
+   "Eucologio",
+   "Pérez de Urbel",
+   "Lefebvre",
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/PetrusPaulus [Graduale]": {
+  "status": "confirmed",
+  "score": 0.94,
+  "books": [
+   "Eucologio",
+   "Pérez de Urbel",
+   "Lefebvre",
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Sancti/10-28 [Secreta]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Lefebvre"
+  ]
+ },
+ "Sancti/10-28 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.64,
+  "books": [
+   "Pérez de Urbel",
+   "Lefebvre"
+  ]
+ },
+ "Sancti/11-01 [Offertorium]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/C3a-1 [Offertorium]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Sancti/11-01 [Introitus]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Eucologio",
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Sancti/11-01 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.92,
+  "books": [
+   "Eucologio",
+   "Misa Tridentina"
+  ]
+ },
+ "Sancti/11-01 [Communio]": {
+  "status": "confirmed",
+  "score": 0.9,
+  "books": [
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Sancti/11-01 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.89,
+  "books": [
+   "Pérez de Urbel",
+   "Ribera"
+  ]
+ },
+ "Sancti/11-04 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.64,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Sancti/11-04cc [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.89,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Lefebvre",
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/C3a-1 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.89,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Lefebvre",
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/C3a-1p [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.89,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Lefebvre",
+   "Misa Tridentina"
+  ]
+ },
+ "Sancti/11-04cc [Secreta]": {
+  "status": "confirmed",
+  "score": 0.88,
+  "books": [
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/C3a-1 [Secreta]": {
+  "status": "confirmed",
+  "score": 0.88,
+  "books": [
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/C3a-1p [Secreta]": {
+  "status": "confirmed",
+  "score": 0.88,
+  "books": [
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Sancti/11-08r [Secreta]": {
+  "status": "confirmed",
+  "score": 0.8,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Sancti/11-08r [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.91,
+  "books": [
+   "Pérez de Urbel",
+   "Lefebvre"
+  ]
+ },
+ "Sancti/11-09cc [Secreta]": {
+  "status": "confirmed",
+  "score": 0.81,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Sancti/11-09cc [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.83,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel"
+  ]
+ },
+ "Sancti/11-11 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.84,
+  "books": [
+   "Pérez de Urbel",
+   "Ribera"
+  ]
+ },
+ "Sancti/11-11 [Secreta]": {
+  "status": "confirmed",
+  "score": 0.77,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Sancti/11-11 [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.5,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Sancti/11-14 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.86,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Sancti/11-14 [Offertorium]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Sancti/11-14 [Secreta]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Sancti/11-14 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.83,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Sancti/11-14 [Communio]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Misal de los fieles",
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Sancti/11-15 [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.54,
+  "books": [
+   "Lefebvre"
+  ]
+ },
+ "Sancti/11-15 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.73,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Sancti/11-23cc [Secreta]": {
+  "status": "confirmed",
+  "score": 0.71,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Sancti/11-23cc [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.86,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Sancti/11-24o [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.44,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Sancti/11-29r [Secreta]": {
+  "status": "confirmed",
+  "score": 0.7,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Sancti/11-30 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.93,
+  "books": [
+   "Eucologio",
+   "Pérez de Urbel",
+   "Lefebvre",
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Sancti/11-30 [Secreta]": {
+  "status": "confirmed",
+  "score": 0.92,
+  "books": [
+   "Ribera"
+  ]
+ },
+ "Sancti/11-30 [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.57,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Sancti/12-08 [GradualeP]": {
+  "status": "confirmed",
+  "score": 0.8,
+  "books": [
+   "Eucologio",
+   "Misal de los fieles",
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/ConceptioImmaculata [GradualeP]": {
+  "status": "confirmed",
+  "score": 0.8,
+  "books": [
+   "Eucologio",
+   "Misal de los fieles",
+   "Misa Tridentina"
+  ]
+ },
+ "Sancti/12-27 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.89,
+  "books": [
+   "Eucologio",
+   "Ribera"
+  ]
+ },
+ "Sancti/12-28 [Secreta]": {
+  "status": "confirmed",
+  "score": 0.89,
+  "books": [
+   "Pérez de Urbel",
+   "Lefebvre",
+   "Ribera"
+  ]
+ },
+ "Sancti/12-28o [Secreta]": {
+  "status": "confirmed",
+  "score": 0.89,
+  "books": [
+   "Pérez de Urbel",
+   "Lefebvre",
+   "Ribera"
+  ]
+ },
+ "Sancti/12-28r [Secreta]": {
+  "status": "confirmed",
+  "score": 0.89,
+  "books": [
+   "Pérez de Urbel",
+   "Lefebvre",
+   "Ribera"
+  ]
+ },
+ "Sancti/12-28 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.75,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel"
+  ]
+ },
+ "Sancti/12-28o [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.75,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel"
+  ]
+ },
+ "Sancti/12-28r [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.75,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel"
+  ]
+ },
+ "Sancti/12-29 [Communio]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Misal de los fieles",
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Sancti/12-29o [Communio]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Misal de los fieles",
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc2-0 [Communio]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Misal de los fieles",
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/Coronatio [Oratio pro commemoratio]": {
+  "status": "confirmed",
+  "score": 0.76,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/C4b [Oratio pro commemoratio]": {
+  "status": "confirmed",
+  "score": 0.76,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/C4b-1 [Oratio pro commemoratio]": {
+  "status": "confirmed",
+  "score": 0.76,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/C4b-2 [Oratio pro commemoratio]": {
+  "status": "confirmed",
+  "score": 0.76,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/C4b-3 [Oratio pro commemoratio]": {
+  "status": "confirmed",
+  "score": 0.76,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/Propaganda [GradualeP]": {
+  "status": "unconfirmed",
+  "score": 0.56,
+  "books": [
+   "Eucologio",
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Lefebvre",
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/C1v [Introitus]": {
+  "status": "confirmed",
+  "score": 0.86,
+  "books": [
+   "Misal de los fieles"
+  ]
+ },
+ "Commune/C2-1 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.9,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/C2-1p [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.9,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/C2-1 [Graduale]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Misal de los fieles",
+   "Ribera"
+  ]
+ },
+ "Sancti/01-26 [Graduale]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Misal de los fieles",
+   "Ribera"
+  ]
+ },
+ "Commune/C2-1 [Tractus]": {
+  "status": "confirmed",
+  "score": 0.68,
+  "books": [
+   "Eucologio",
+   "Pérez de Urbel"
+  ]
+ },
+ "Sancti/01-26 [Tractus]": {
+  "status": "confirmed",
+  "score": 0.68,
+  "books": [
+   "Eucologio",
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/C2a [Graduale]": {
+  "status": "confirmed",
+  "score": 0.72,
+  "books": [
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/C2b [GradualeP]": {
+  "status": "confirmed",
+  "score": 0.82,
+  "books": [
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/C3b [GradualeP]": {
+  "status": "confirmed",
+  "score": 0.82,
+  "books": [
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/C4b [GradualeP]": {
+  "status": "confirmed",
+  "score": 0.82,
+  "books": [
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/C2b-1 [GradualeP]": {
+  "status": "confirmed",
+  "score": 0.82,
+  "books": [
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/C2b-1p [GradualeP]": {
+  "status": "confirmed",
+  "score": 0.82,
+  "books": [
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/C2bp [GradualeP]": {
+  "status": "confirmed",
+  "score": 0.82,
+  "books": [
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/C3bp [GradualeP]": {
+  "status": "confirmed",
+  "score": 0.82,
+  "books": [
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/C4b-1 [GradualeP]": {
+  "status": "confirmed",
+  "score": 0.82,
+  "books": [
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/C4b-2 [GradualeP]": {
+  "status": "confirmed",
+  "score": 0.82,
+  "books": [
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/C4b-3 [GradualeP]": {
+  "status": "confirmed",
+  "score": 0.82,
+  "books": [
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/C3 [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.5,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/C3p [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.5,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel"
+  ]
+ },
+ "Sancti/02-15 [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.5,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/C3a [Graduale]": {
+  "status": "unconfirmed",
+  "score": 0.56,
+  "books": [
+   "Eucologio",
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/C3a-1 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.72,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/C4a [GradualeP]": {
+  "status": "unconfirmed",
+  "score": 0.33,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Ribera"
+  ]
+ },
+ "Commune/C5a [GradualeP]": {
+  "status": "unconfirmed",
+  "score": 0.33,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Ribera"
+  ]
+ },
+ "Commune/C5b [GradualeP]": {
+  "status": "confirmed",
+  "score": 0.73,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Lefebvre",
+   "Ribera"
+  ]
+ },
+ "Commune/C6 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.92,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/C6 [Tractus]": {
+  "status": "confirmed",
+  "score": 0.96,
+  "books": [
+   "Pérez de Urbel",
+   "Lefebvre",
+   "Ribera"
+  ]
+ },
+ "Commune/C7 [Tractus]": {
+  "status": "confirmed",
+  "score": 0.96,
+  "books": [
+   "Pérez de Urbel",
+   "Lefebvre",
+   "Ribera"
+  ]
+ },
+ "Commune/C7b [Tractus]": {
+  "status": "confirmed",
+  "score": 0.96,
+  "books": [
+   "Pérez de Urbel",
+   "Lefebvre",
+   "Ribera"
+  ]
+ },
+ "Commune/C6-1 [GradualeP]": {
+  "status": "unconfirmed",
+  "score": 0.25,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/C6b [GradualeP]": {
+  "status": "unconfirmed",
+  "score": 0.25,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/C6a-1 [GradualeP]": {
+  "status": "unconfirmed",
+  "score": 0.25,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/C6b [Secreta]": {
+  "status": "confirmed",
+  "score": 0.93,
+  "books": [
+   "Pérez de Urbel",
+   "Ribera"
+  ]
+ },
+ "Commune/C6b [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.83,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Lefebvre",
+   "Ribera"
+  ]
+ },
+ "Commune/C7 [GradualeP]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/C7a [GradualeP]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/C7b [GradualeP]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/C7 [Communio]": {
+  "status": "unconfirmed",
+  "score": 0.58,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/C7b [Communio]": {
+  "status": "unconfirmed",
+  "score": 0.58,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/C7b [Secreta]": {
+  "status": "confirmed",
+  "score": 0.86,
+  "books": [
+   "Pérez de Urbel",
+   "Ribera"
+  ]
+ },
+ "Commune/C8 [GradualeP]": {
+  "status": "unconfirmed",
+  "score": 0.0,
+  "books": [
+   "Lefebvre"
+  ]
+ },
+ "Commune/C9 [Oratio1]": {
+  "status": "confirmed",
+  "score": 0.69,
+  "books": [
+   "Misal de los fieles"
+  ]
+ },
+ "Commune/OrationesDefunctorum [Oratio2]": {
+  "status": "confirmed",
+  "score": 0.69,
+  "books": [
+   "Misal de los fieles"
+  ]
+ },
+ "Commune/C9 [Oratio2]": {
+  "status": "confirmed",
+  "score": 0.77,
+  "books": [
+   "Misal de los fieles",
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/OrationesDefunctorum [Oratio13]": {
+  "status": "confirmed",
+  "score": 0.77,
+  "books": [
+   "Misal de los fieles",
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/C9 [Secreta1]": {
+  "status": "confirmed",
+  "score": 0.89,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/C9 [Secreta2]": {
+  "status": "confirmed",
+  "score": 0.95,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/OrationesDefunctorum [Secreta13]": {
+  "status": "confirmed",
+  "score": 0.95,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/C9 [Postcommunio1]": {
+  "status": "confirmed",
+  "score": 0.87,
+  "books": [
+   "Misal de los fieles"
+  ]
+ },
+ "Commune/OrationesDefunctorum [Postcommunio2]": {
+  "status": "confirmed",
+  "score": 0.87,
+  "books": [
+   "Misal de los fieles"
+  ]
+ },
+ "Commune/C9 [Postcommunio2]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/OrationesDefunctorum [Postcommunio13]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc0-6 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.83,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc7-4 [Communio]": {
+  "status": "confirmed",
+  "score": 0.79,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc7-4t [Communio]": {
+  "status": "confirmed",
+  "score": 0.79,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Sancti/09-29 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.94,
+  "books": [
+   "Eucologio",
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/Apostoli [Oratio]": {
+  "status": "confirmed",
+  "score": 0.91,
+  "books": [
+   "Misal de los fieles"
+  ]
+ },
+ "Commune/Apostoli [Oratio1]": {
+  "status": "confirmed",
+  "score": 0.88,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/Apostoli [Secreta]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Lefebvre"
+  ]
+ },
+ "Commune/Apostoli [Secreta1]": {
+  "status": "confirmed",
+  "score": 0.91,
+  "books": [
+   "Ribera"
+  ]
+ },
+ "Commune/Apostoli [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.64,
+  "books": [
+   "Pérez de Urbel",
+   "Lefebvre"
+  ]
+ },
+ "Commune/Apostoli [Postcommunio1]": {
+  "status": "unconfirmed",
+  "score": 0.58,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/ConceptioImmaculata [Tractus]": {
+  "status": "unconfirmed",
+  "score": 0.47,
+  "books": [
+   "Eucologio"
+  ]
+ },
+ "Commune/PretiosissimusSanguis [Oratio]": {
+  "status": "confirmed",
+  "score": 0.86,
+  "books": [
+   "Misal de los fieles",
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/PretiosissimusSanguis [Communio]": {
+  "status": "confirmed",
+  "score": 0.6,
+  "books": [
+   "Misal de los fieles",
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/SpiritusSanctus [Introitus]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Eucologio",
+   "Misal de los fieles",
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/SpiritusSanctus [Oratio]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Eucologio",
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Lefebvre",
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/SpiritusSanctus [Graduale]": {
+  "status": "confirmed",
+  "score": 0.95,
+  "books": [
+   "Eucologio",
+   "Pérez de Urbel",
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/SpiritusSanctus [GradualeP]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Eucologio",
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/SpiritusSanctus [Communio]": {
+  "status": "confirmed",
+  "score": 0.79,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/C3a-1p [Introitus]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Ribera"
+  ]
+ },
+ "Commune/C3ap [Introitus]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Ribera"
+  ]
+ },
+ "Commune/C3p [Introitus]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Ribera"
+  ]
+ },
+ "Commune/C4c [Oratio]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Lefebvre",
+   "Ribera"
+  ]
+ },
+ "Commune/C5c-1 [Oratio]": {
+  "status": "unconfirmed",
+  "score": 0.08,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/C6a-1 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.78,
+  "books": [
+   "Lefebvre",
+   "Ribera"
+  ]
+ },
+ "Commune/C6a-1 [Tractus]": {
+  "status": "unconfirmed",
+  "score": 0.34,
+  "books": [
+   "Eucologio"
+  ]
+ },
+ "Commune/Angeli [Graduale]": {
+  "status": "confirmed",
+  "score": 0.85,
+  "books": [
+   "Eucologio",
+   "Pérez de Urbel",
+   "Lefebvre",
+   "Ribera"
+  ]
+ },
+ "Commune/Angeli [Tractus]": {
+  "status": "confirmed",
+  "score": 0.77,
+  "books": [
+   "Eucologio",
+   "Pérez de Urbel",
+   "Ribera"
+  ]
+ },
+ "Commune/Angeli [GradualeP]": {
+  "status": "unconfirmed",
+  "score": 0.16,
+  "books": [
+   "Eucologio",
+   "Ribera"
+  ]
+ },
+ "Commune/AnniversariumEpiscopi [Oratio]": {
+  "status": "unconfirmed",
+  "score": 0.56,
+  "books": [
+   "Misal de los fieles"
+  ]
+ },
+ "Commune/OrationesDiversae [Oratio7]": {
+  "status": "unconfirmed",
+  "score": 0.56,
+  "books": [
+   "Misal de los fieles"
+  ]
+ },
+ "Commune/AnniversariumEpiscopi [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.5,
+  "books": [
+   "Misal de los fieles"
+  ]
+ },
+ "Commune/OrationesDiversae [Postcommunio7]": {
+  "status": "unconfirmed",
+  "score": 0.5,
+  "books": [
+   "Misal de los fieles"
+  ]
+ },
+ "Commune/BeneMoriendi [Tractus]": {
+  "status": "confirmed",
+  "score": 0.69,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/BeneMoriendi [GradualeP]": {
+  "status": "unconfirmed",
+  "score": 0.4,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/Crux [Oratio]": {
+  "status": "unconfirmed",
+  "score": 0.53,
+  "books": [
+   "Ribera"
+  ]
+ },
+ "Commune/Crux [Tractus]": {
+  "status": "confirmed",
+  "score": 0.64,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/Crux [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.33,
+  "books": [
+   "Lefebvre"
+  ]
+ },
+ "Commune/DefensioEcclesiae [Introitus]": {
+  "status": "confirmed",
+  "score": 0.83,
+  "books": [
+   "Eucologio",
+   "Misal de los fieles",
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/DefensioEcclesiae [Graduale]": {
+  "status": "unconfirmed",
+  "score": 0.5,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/DefensioEcclesiae [Offertorium]": {
+  "status": "confirmed",
+  "score": 0.75,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/Eucharistia [Introitus]": {
+  "status": "confirmed",
+  "score": 0.82,
+  "books": [
+   "Eucologio",
+   "Misal de los fieles",
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/Eucharistia [GradualeP]": {
+  "status": "confirmed",
+  "score": 0.92,
+  "books": [
+   "Eucologio",
+   "Pérez de Urbel",
+   "Lefebvre",
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/GratiarumActio [Oratio]": {
+  "status": "confirmed",
+  "score": 0.7,
+  "books": [
+   "Pérez de Urbel",
+   "Ribera"
+  ]
+ },
+ "Commune/Necessitas [Graduale]": {
+  "status": "unconfirmed",
+  "score": 0.15,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/Necessitas [Tractus]": {
+  "status": "confirmed",
+  "score": 0.81,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/Necessitas [GradualeP]": {
+  "status": "confirmed",
+  "score": 0.69,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/Necessitas [Secreta]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/OrationesDiversae [Oratio1]": {
+  "status": "confirmed",
+  "score": 0.76,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/OrationesDiversae [Oratio2]": {
+  "status": "confirmed",
+  "score": 0.73,
+  "books": [
+   "Misal de los fieles"
+  ]
+ },
+ "Commune/OrationesDiversae [Postcommunio2]": {
+  "status": "confirmed",
+  "score": 0.95,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/OrationesDiversae [Oratio3]": {
+  "status": "unconfirmed",
+  "score": 0.5,
+  "books": [
+   "Misal de los fieles"
+  ]
+ },
+ "Commune/OrationesDiversae [Secreta3]": {
+  "status": "unconfirmed",
+  "score": 0.0,
+  "books": [
+   "Lefebvre"
+  ]
+ },
+ "Commune/OrationesDiversae [Postcommunio3]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/OrationesDiversae [Oratio4]": {
+  "status": "unconfirmed",
+  "score": 0.0,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/OrationesDiversae [Secreta4]": {
+  "status": "confirmed",
+  "score": 0.91,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/OrationesDiversae [Postcommunio4]": {
+  "status": "confirmed",
+  "score": 0.7,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/OrationesDiversae [Postcommunio6]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Pérez de Urbel",
+   "Lefebvre"
+  ]
+ },
+ "Commune/OrationesDiversae [Oratio9]": {
+  "status": "unconfirmed",
+  "score": 0.47,
+  "books": [
+   "Lefebvre"
+  ]
+ },
+ "Commune/OrationesDiversae [Secreta11]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/OrationesDiversae [Postcommunio11]": {
+  "status": "confirmed",
+  "score": 0.6,
+  "books": [
+   "Lefebvre"
+  ]
+ },
+ "Commune/OrationesDiversae [Secreta12]": {
+  "status": "confirmed",
+  "score": 0.8,
+  "books": [
+   "Pérez de Urbel",
+   "Lefebvre",
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/OrationesDiversae [Postcommunio13]": {
+  "status": "unconfirmed",
+  "score": 0.0,
+  "books": [
+   "Lefebvre"
+  ]
+ },
+ "Commune/OrationesDiversae [Postcommunio15]": {
+  "status": "unconfirmed",
+  "score": 0.05,
+  "books": [
+   "Lefebvre"
+  ]
+ },
+ "Commune/OrationesDiversae [Postcommunio16]": {
+  "status": "unconfirmed",
+  "score": 0.33,
+  "books": [
+   "Ribera"
+  ]
+ },
+ "Commune/OrationesDiversae [Secreta18]": {
+  "status": "unconfirmed",
+  "score": 0.29,
+  "books": [
+   "Lefebvre"
+  ]
+ },
+ "Commune/OrationesDiversae [Postcommunio18]": {
+  "status": "confirmed",
+  "score": 0.82,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/OrationesDiversae [Postcommunio19]": {
+  "status": "confirmed",
+  "score": 0.92,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/OrationesDiversae [Postcommunio21]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/OrationesDiversae [Postcommunio22]": {
+  "status": "confirmed",
+  "score": 0.8,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/OrationesDiversae [Postcommunio23]": {
+  "status": "confirmed",
+  "score": 0.9,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/OrationesDiversae [Postcommunio24]": {
+  "status": "confirmed",
+  "score": 0.81,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/OrationesDiversae [Oratio25]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Pérez de Urbel",
+   "Lefebvre"
+  ]
+ },
+ "Commune/OrationesDiversae [Secreta25]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/OrationesDiversae [Secreta26]": {
+  "status": "confirmed",
+  "score": 0.82,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/OrationesDiversae [Postcommunio26]": {
+  "status": "confirmed",
+  "score": 0.71,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/OrationesDiversae [Postcommunio27]": {
+  "status": "confirmed",
+  "score": 0.8,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/OrationesDiversae [Oratio28]": {
+  "status": "confirmed",
+  "score": 0.64,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/OrationesDiversae [Postcommunio30]": {
+  "status": "confirmed",
+  "score": 0.91,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/OrationesDiversae [Oratio31]": {
+  "status": "unconfirmed",
+  "score": 0.09,
+  "books": [
+   "Lefebvre"
+  ]
+ },
+ "Commune/OrationesDiversae [Secreta31]": {
+  "status": "confirmed",
+  "score": 0.75,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/OrationesDiversae [Oratio33]": {
+  "status": "confirmed",
+  "score": 0.74,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/OrationesDiversae [Secreta33]": {
+  "status": "confirmed",
+  "score": 0.7,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/OrationesDiversae [Postcommunio33]": {
+  "status": "confirmed",
+  "score": 0.94,
+  "books": [
+   "Pérez de Urbel",
+   "Lefebvre"
+  ]
+ },
+ "Commune/OrationesDiversae [Secreta34]": {
+  "status": "unconfirmed",
+  "score": 0.47,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/OrationesDiversae [Oratio35]": {
+  "status": "confirmed",
+  "score": 0.69,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/OrationesDiversae [Postcommunio35]": {
+  "status": "confirmed",
+  "score": 0.96,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/OrationesDiversae [Oratio2a]": {
+  "status": "confirmed",
+  "score": 0.65,
+  "books": [
+   "Misal de los fieles"
+  ]
+ },
+ "Commune/OrationesDiversae [Postcommunio2a]": {
+  "status": "confirmed",
+  "score": 0.94,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/OrationesDiversae [Secreta32a]": {
+  "status": "unconfirmed",
+  "score": 0.17,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/Pax [Oratio]": {
+  "status": "unconfirmed",
+  "score": 0.55,
+  "books": [
+   "Ribera"
+  ]
+ },
+ "Commune/Pax [Graduale]": {
+  "status": "confirmed",
+  "score": 0.6,
+  "books": [
+   "Lefebvre"
+  ]
+ },
+ "Commune/UnitasEcclesiae [Graduale]": {
+  "status": "confirmed",
+  "score": 0.6,
+  "books": [
+   "Lefebvre"
+  ]
+ },
+ "Commune/Pax [Tractus]": {
+  "status": "unconfirmed",
+  "score": 0.48,
+  "books": [
+   "Lefebvre"
+  ]
+ },
+ "Commune/UnitasEcclesiae [Tractus]": {
+  "status": "unconfirmed",
+  "score": 0.48,
+  "books": [
+   "Lefebvre"
+  ]
+ },
+ "Commune/Pax [GradualeP]": {
+  "status": "unconfirmed",
+  "score": 0.0,
+  "books": [
+   "Lefebvre"
+  ]
+ },
+ "Commune/UnitasEcclesiae [GradualeP]": {
+  "status": "unconfirmed",
+  "score": 0.0,
+  "books": [
+   "Lefebvre"
+  ]
+ },
+ "Commune/Pax [Communio]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/Pax [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.64,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/Sponsis [Introitus]": {
+  "status": "confirmed",
+  "score": 0.91,
+  "books": [
+   "Eucologio",
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/Sponsis [Oratio]": {
+  "status": "confirmed",
+  "score": 0.71,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/Sponsis [Graduale]": {
+  "status": "confirmed",
+  "score": 0.85,
+  "books": [
+   "Eucologio",
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/Sponsis [Tractus]": {
+  "status": "unconfirmed",
+  "score": 0.59,
+  "books": [
+   "Eucologio"
+  ]
+ },
+ "Commune/Sponsis [GradualeP]": {
+  "status": "confirmed",
+  "score": 0.8,
+  "books": [
+   "Eucologio",
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/Sponsis [Secreta]": {
+  "status": "confirmed",
+  "score": 0.63,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/Sponsis [Communio]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/Sponsis [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.44,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/Trinitas [Tractus]": {
+  "status": "confirmed",
+  "score": 0.76,
+  "books": [
+   "Pérez de Urbel",
+   "Lefebvre"
+  ]
+ },
+ "Commune/Trinitas [GradualeP]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/VocationesReligiosae [Graduale]": {
+  "status": "unconfirmed",
+  "score": 0.45,
+  "books": [
+   "Pérez de Urbel",
+   "Lefebvre",
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/VocationesReligiosae [GradualeP]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Eucologio",
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/OrationesDefunctorum [Oratio1]": {
+  "status": "confirmed",
+  "score": 0.76,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/OrationesDefunctorum [Secreta1]": {
+  "status": "confirmed",
+  "score": 0.8,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/OrationesDefunctorum [Postcommunio1]": {
+  "status": "confirmed",
+  "score": 0.85,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/OrationesDefunctorum [Secreta3]": {
+  "status": "confirmed",
+  "score": 0.61,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/OrationesDefunctorum [Postcommunio3]": {
+  "status": "confirmed",
+  "score": 0.69,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/OrationesDefunctorum [Oratio4]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Misal de los fieles"
+  ]
+ },
+ "Commune/OrationesDefunctorum [Secreta4]": {
+  "status": "confirmed",
+  "score": 0.73,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/OrationesDefunctorum [Postcommunio4]": {
+  "status": "confirmed",
+  "score": 0.85,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/OrationesDefunctorum [Secreta5]": {
+  "status": "confirmed",
+  "score": 0.78,
+  "books": [
+   "Misal de los fieles"
+  ]
+ },
+ "Commune/OrationesDefunctorum [Postcommunio5]": {
+  "status": "unconfirmed",
+  "score": 0.56,
+  "books": [
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/OrationesDefunctorum [Oratio6]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Misal de los fieles"
+  ]
+ },
+ "Commune/OrationesDefunctorum [Secreta6]": {
+  "status": "confirmed",
+  "score": 0.87,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/OrationesDefunctorum [Postcommunio6]": {
+  "status": "confirmed",
+  "score": 0.92,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/OrationesDefunctorum [Secreta7]": {
+  "status": "confirmed",
+  "score": 0.64,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/OrationesDefunctorum [Postcommunio7]": {
+  "status": "unconfirmed",
+  "score": 0.29,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/OrationesDefunctorum [Oratio8]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Ribera"
+  ]
+ },
+ "Commune/OrationesDefunctorum [Secreta8]": {
+  "status": "confirmed",
+  "score": 0.88,
+  "books": [
+   "Misal de los fieles"
+  ]
+ },
+ "Commune/OrationesDefunctorum [Postcommunio8]": {
+  "status": "confirmed",
+  "score": 0.9,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/OrationesDefunctorum [Oratio10]": {
+  "status": "confirmed",
+  "score": 0.85,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/OrationesDefunctorum [Secreta10]": {
+  "status": "unconfirmed",
+  "score": 0.5,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/OrationesDefunctorum [Postcommunio10]": {
+  "status": "unconfirmed",
+  "score": 0.36,
+  "books": [
+   "Ribera"
+  ]
+ },
+ "Commune/OrationesDefunctorum [Oratio11]": {
+  "status": "confirmed",
+  "score": 0.9,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/OrationesDefunctorum [Oratio12]": {
+  "status": "confirmed",
+  "score": 0.9,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/OrationesDefunctorum [Oratio14]": {
+  "status": "confirmed",
+  "score": 0.8,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/OrationesDefunctorum [Postcommunio14]": {
+  "status": "confirmed",
+  "score": 0.79,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/OrationesDefunctorum [Oratio15]": {
+  "status": "confirmed",
+  "score": 0.94,
+  "books": [
+   "Misal de los fieles"
+  ]
+ },
+ "Commune/OrationesDefunctorum [Secreta15]": {
+  "status": "confirmed",
+  "score": 0.9,
+  "books": [
+   "Misal de los fieles"
+  ]
+ },
+ "Commune/OrationesDefunctorum [Postcommunio15]": {
+  "status": "confirmed",
+  "score": 0.71,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/OrationesDefunctorum [Oratio4p]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Misal de los fieles"
+  ]
+ },
+ "Commune/OrationesDefunctorum [Secreta4p]": {
+  "status": "confirmed",
+  "score": 0.81,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/OrationesDefunctorum [Postcommunio4p]": {
+  "status": "confirmed",
+  "score": 0.79,
+  "books": [
+   "Misal de los fieles"
+  ]
+ },
+ "Commune/OrationesDefunctorum [Secreta5p]": {
+  "status": "confirmed",
+  "score": 0.8,
+  "books": [
+   "Misal de los fieles"
+  ]
+ },
+ "Commune/OrationesDefunctorum [Oratio6p]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Misal de los fieles"
+  ]
+ },
+ "Commune/OrationesDefunctorum [Secreta6p]": {
+  "status": "confirmed",
+  "score": 0.88,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/OrationesDefunctorum [Postcommunio6p]": {
+  "status": "confirmed",
+  "score": 0.86,
+  "books": [
+   "Misal de los fieles"
+  ]
+ },
+ "Commune/OrationesDefunctorum [Secreta7p]": {
+  "status": "confirmed",
+  "score": 0.75,
+  "books": [
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/OrationesDefunctorum [Oratio8p]": {
+  "status": "confirmed",
+  "score": 0.63,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Ribera"
+  ]
+ },
+ "Commune/OrationesDefunctorum [Secreta8p]": {
+  "status": "confirmed",
+  "score": 0.89,
+  "books": [
+   "Misal de los fieles"
+  ]
+ },
+ "Commune/OrationesDefunctorum [Postcommunio8p]": {
+  "status": "confirmed",
+  "score": 0.82,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Sancti/03-27 [Oratio]": {
+  "status": "confirmed",
+  "score": 0.9,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Sancti/03-27 [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.53,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Sancti/03-27 [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.56,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Sancti/03-06 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.64,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Tempora/Pasc2-0 [Oratio]": {
+  "status": "confirmed",
+  "score": 0.86,
+  "books": [
+   "Misal de los fieles",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc2-0 [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.4,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc2-0 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.83,
+  "books": [
+   "Misal de los fieles",
+   "Lefebvre",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc2-0 [Introitus]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Eucologio",
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc2-0 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.88,
+  "books": [
+   "Eucologio",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc2-0 [Offertorium]": {
+  "status": "confirmed",
+  "score": 0.8,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc3-0 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.96,
+  "books": [
+   "Misal de los fieles",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc3-0r [Introitus]": {
+  "status": "confirmed",
+  "score": 0.96,
+  "books": [
+   "Misal de los fieles",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc3-0 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.7,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc3-0r [Graduale]": {
+  "status": "confirmed",
+  "score": 0.7,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc3-0 [Communio]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Misal de los fieles",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc3-0r [Communio]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Misal de los fieles",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc3-0 [Oratio]": {
+  "status": "confirmed",
+  "score": 0.69,
+  "books": [
+   "Lefebvre",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc3-0r [Oratio]": {
+  "status": "confirmed",
+  "score": 0.69,
+  "books": [
+   "Lefebvre",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc3-0 [Secreta]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc3-0r [Secreta]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc3-0 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc3-0r [Postcommunio]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc4-0 [Oratio]": {
+  "status": "confirmed",
+  "score": 0.74,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc4-0t [Oratio]": {
+  "status": "confirmed",
+  "score": 0.74,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc4-0 [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.58,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc4-0t [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.58,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc4-0 [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.3,
+  "books": [
+   "Ribera"
+  ]
+ },
+ "Tempora/Pasc4-0t [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.3,
+  "books": [
+   "Ribera"
+  ]
+ },
+ "Tempora/Pasc4-0 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.83,
+  "books": [
+   "Eucologio",
+   "Misal de los fieles",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc4-0t [Introitus]": {
+  "status": "confirmed",
+  "score": 0.83,
+  "books": [
+   "Eucologio",
+   "Misal de los fieles",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc4-0 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.83,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc4-0 [Communio]": {
+  "status": "confirmed",
+  "score": 0.91,
+  "books": [
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc4-0t [Communio]": {
+  "status": "confirmed",
+  "score": 0.91,
+  "books": [
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc5-0 [Oratio]": {
+  "status": "unconfirmed",
+  "score": 0.43,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc5-0t [Oratio]": {
+  "status": "unconfirmed",
+  "score": 0.43,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc5-3 [Oratio]": {
+  "status": "unconfirmed",
+  "score": 0.43,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc5-3t [Oratio]": {
+  "status": "unconfirmed",
+  "score": 0.43,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc5-0 [Secreta]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc5-0t [Secreta]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc0-2 [Secreta]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc0-2t [Secreta]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc5-3 [Secreta]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc5-3t [Secreta]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc5-0 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.71,
+  "books": [
+   "Misal de los fieles",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc5-0t [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.71,
+  "books": [
+   "Misal de los fieles",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc5-3 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.71,
+  "books": [
+   "Misal de los fieles",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc5-3t [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.71,
+  "books": [
+   "Misal de los fieles",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc5-0 [Introitus]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Eucologio",
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc5-0t [Introitus]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Eucologio",
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc5-3 [Introitus]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Eucologio",
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc5-3t [Introitus]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Eucologio",
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc5-0 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.7,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc5-3 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.7,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc5-3t [Graduale]": {
+  "status": "confirmed",
+  "score": 0.7,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc5-0 [Offertorium]": {
+  "status": "confirmed",
+  "score": 0.8,
+  "books": [
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc5-0t [Offertorium]": {
+  "status": "confirmed",
+  "score": 0.8,
+  "books": [
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc5-3 [Offertorium]": {
+  "status": "confirmed",
+  "score": 0.8,
+  "books": [
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc5-3t [Offertorium]": {
+  "status": "confirmed",
+  "score": 0.8,
+  "books": [
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc5-0 [Communio]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc5-0t [Communio]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc5-3 [Communio]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc5-3t [Communio]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc0-2 [Oratio]": {
+  "status": "confirmed",
+  "score": 0.78,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc0-2t [Oratio]": {
+  "status": "confirmed",
+  "score": 0.78,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc0-2 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Pérez de Urbel",
+   "Lefebvre",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc0-2t [Postcommunio]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Pérez de Urbel",
+   "Lefebvre",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc0-2 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.62,
+  "books": [
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc0-2t [Introitus]": {
+  "status": "confirmed",
+  "score": 0.62,
+  "books": [
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc0-2 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.92,
+  "books": [
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc0-2 [Offertorium]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc0-2t [Offertorium]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc7-1 [Offertorium]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc0-2 [Communio]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc0-2t [Communio]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc5-4 [Oratio]": {
+  "status": "confirmed",
+  "score": 0.9,
+  "books": [
+   "Misal de los fieles",
+   "Lefebvre",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc5-5 [Oratio]": {
+  "status": "confirmed",
+  "score": 0.9,
+  "books": [
+   "Misal de los fieles",
+   "Lefebvre",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc5-6 [Oratio]": {
+  "status": "confirmed",
+  "score": 0.9,
+  "books": [
+   "Misal de los fieles",
+   "Lefebvre",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc6-0 [Commemoratio Oratio]": {
+  "status": "confirmed",
+  "score": 0.9,
+  "books": [
+   "Misal de los fieles",
+   "Lefebvre",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc6-1 [Oratio]": {
+  "status": "confirmed",
+  "score": 0.9,
+  "books": [
+   "Misal de los fieles",
+   "Lefebvre",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc6-2 [Oratio]": {
+  "status": "confirmed",
+  "score": 0.9,
+  "books": [
+   "Misal de los fieles",
+   "Lefebvre",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc6-3 [Oratio]": {
+  "status": "confirmed",
+  "score": 0.9,
+  "books": [
+   "Misal de los fieles",
+   "Lefebvre",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc6-4 [Oratio]": {
+  "status": "confirmed",
+  "score": 0.9,
+  "books": [
+   "Misal de los fieles",
+   "Lefebvre",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc6-4r [Oratio]": {
+  "status": "confirmed",
+  "score": 0.9,
+  "books": [
+   "Misal de los fieles",
+   "Lefebvre",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc5-4 [Secreta]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Pérez de Urbel",
+   "Lefebvre",
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc5-5 [Secreta]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Pérez de Urbel",
+   "Lefebvre",
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc5-6 [Secreta]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Pérez de Urbel",
+   "Lefebvre",
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc6-0 [Commemoratio Secreta]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Pérez de Urbel",
+   "Lefebvre",
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc6-1 [Secreta]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Pérez de Urbel",
+   "Lefebvre",
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc6-2 [Secreta]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Pérez de Urbel",
+   "Lefebvre",
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc6-3 [Secreta]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Pérez de Urbel",
+   "Lefebvre",
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc6-4 [Secreta]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Pérez de Urbel",
+   "Lefebvre",
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc6-4r [Secreta]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Pérez de Urbel",
+   "Lefebvre",
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc5-4 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.63,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc5-5 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.63,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc5-6 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.63,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc6-0 [Commemoratio Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.63,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc6-1 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.63,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc6-2 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.63,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc6-3 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.63,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc6-4 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.63,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc6-4r [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.63,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc5-4 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.93,
+  "books": [
+   "Eucologio",
+   "Misal de los fieles",
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc5-5 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.93,
+  "books": [
+   "Eucologio",
+   "Misal de los fieles",
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc5-6 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.93,
+  "books": [
+   "Eucologio",
+   "Misal de los fieles",
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc6-1 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.93,
+  "books": [
+   "Eucologio",
+   "Misal de los fieles",
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc6-2 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.93,
+  "books": [
+   "Eucologio",
+   "Misal de los fieles",
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc6-3 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.93,
+  "books": [
+   "Eucologio",
+   "Misal de los fieles",
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc6-4 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.93,
+  "books": [
+   "Eucologio",
+   "Misal de los fieles",
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc6-4r [Introitus]": {
+  "status": "confirmed",
+  "score": 0.93,
+  "books": [
+   "Eucologio",
+   "Misal de los fieles",
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc5-4 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.7,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc5-5 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.7,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc5-6 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.7,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc6-1 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.7,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc6-2 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.7,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc6-3 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.7,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc6-4 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.7,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc6-4r [Graduale]": {
+  "status": "confirmed",
+  "score": 0.7,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc5-4 [Offertorium]": {
+  "status": "confirmed",
+  "score": 0.75,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc5-5 [Offertorium]": {
+  "status": "confirmed",
+  "score": 0.75,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc5-6 [Offertorium]": {
+  "status": "confirmed",
+  "score": 0.75,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc6-0 [Offertorium]": {
+  "status": "confirmed",
+  "score": 0.75,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc6-1 [Offertorium]": {
+  "status": "confirmed",
+  "score": 0.75,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc6-2 [Offertorium]": {
+  "status": "confirmed",
+  "score": 0.75,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc6-3 [Offertorium]": {
+  "status": "confirmed",
+  "score": 0.75,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc6-4 [Offertorium]": {
+  "status": "confirmed",
+  "score": 0.75,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc6-4r [Offertorium]": {
+  "status": "confirmed",
+  "score": 0.75,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc5-4 [Communio]": {
+  "status": "confirmed",
+  "score": 0.75,
+  "books": [
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc5-5 [Communio]": {
+  "status": "confirmed",
+  "score": 0.75,
+  "books": [
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc5-6 [Communio]": {
+  "status": "confirmed",
+  "score": 0.75,
+  "books": [
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc6-1 [Communio]": {
+  "status": "confirmed",
+  "score": 0.75,
+  "books": [
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc6-2 [Communio]": {
+  "status": "confirmed",
+  "score": 0.75,
+  "books": [
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc6-3 [Communio]": {
+  "status": "confirmed",
+  "score": 0.75,
+  "books": [
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc6-4 [Communio]": {
+  "status": "confirmed",
+  "score": 0.75,
+  "books": [
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc6-4r [Communio]": {
+  "status": "confirmed",
+  "score": 0.75,
+  "books": [
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc6-0 [Oratio]": {
+  "status": "unconfirmed",
+  "score": 0.22,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc6-0 [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.57,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc6-0 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.86,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc6-0 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.81,
+  "books": [
+   "Eucologio",
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Lefebvre",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc6-0 [Graduale]": {
+  "status": "unconfirmed",
+  "score": 0.38,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc6-0 [Communio]": {
+  "status": "confirmed",
+  "score": 0.9,
+  "books": [
+   "Misal de los fieles",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc0-0 [Oratio]": {
+  "status": "confirmed",
+  "score": 0.8,
+  "books": [
+   "Misal de los fieles",
+   "Lefebvre",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc0-0 [Secreta]": {
+  "status": "confirmed",
+  "score": 0.8,
+  "books": [
+   "Pérez de Urbel",
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc0-1 [Secreta]": {
+  "status": "confirmed",
+  "score": 0.8,
+  "books": [
+   "Pérez de Urbel",
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc0-0 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc0-1 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc0-0 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.76,
+  "books": [
+   "Eucologio",
+   "Misal de los fieles",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc0-0 [Graduale]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Eucologio",
+   "Misal de los fieles",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc0-0 [Offertorium]": {
+  "status": "unconfirmed",
+  "score": 0.43,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc0-0 [Communio]": {
+  "status": "confirmed",
+  "score": 0.71,
+  "books": [
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc0-1 [Oratio]": {
+  "status": "confirmed",
+  "score": 0.64,
+  "books": [
+   "Misal de los fieles",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc0-1 [Introitus]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Eucologio",
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc0-1 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.85,
+  "books": [
+   "Eucologio",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc0-1 [Communio]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc0-3 [Oratio]": {
+  "status": "confirmed",
+  "score": 0.82,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc0-3t [Oratio]": {
+  "status": "confirmed",
+  "score": 0.82,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc0-3 [Secreta]": {
+  "status": "confirmed",
+  "score": 0.88,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc0-3t [Secreta]": {
+  "status": "confirmed",
+  "score": 0.88,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc0-3 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc0-3t [Postcommunio]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc0-3 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.88,
+  "books": [
+   "Pérez de Urbel",
+   "Lefebvre",
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc0-3t [Introitus]": {
+  "status": "confirmed",
+  "score": 0.88,
+  "books": [
+   "Pérez de Urbel",
+   "Lefebvre",
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc0-3 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.7,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc0-3 [Offertorium]": {
+  "status": "confirmed",
+  "score": 0.8,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc0-3t [Offertorium]": {
+  "status": "confirmed",
+  "score": 0.8,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc7-2 [Offertorium]": {
+  "status": "confirmed",
+  "score": 0.8,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc0-3 [Communio]": {
+  "status": "confirmed",
+  "score": 0.88,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc0-3t [Communio]": {
+  "status": "confirmed",
+  "score": 0.88,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc0-4 [Oratio]": {
+  "status": "unconfirmed",
+  "score": 0.57,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc0-4t [Oratio]": {
+  "status": "unconfirmed",
+  "score": 0.57,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc0-4 [Secreta]": {
+  "status": "confirmed",
+  "score": 0.8,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc0-4t [Secreta]": {
+  "status": "confirmed",
+  "score": 0.8,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc0-4 [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.44,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc0-4t [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.44,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc0-4 [Introitus]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Pérez de Urbel",
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc0-4t [Introitus]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Pérez de Urbel",
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc0-4 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.79,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc0-4 [Offertorium]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc0-4t [Offertorium]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc0-4 [Communio]": {
+  "status": "unconfirmed",
+  "score": 0.57,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc0-4t [Communio]": {
+  "status": "unconfirmed",
+  "score": 0.57,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc0-5 [Oratio]": {
+  "status": "unconfirmed",
+  "score": 0.55,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc0-5t [Oratio]": {
+  "status": "unconfirmed",
+  "score": 0.55,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc0-5 [Secreta]": {
+  "status": "confirmed",
+  "score": 0.9,
+  "books": [
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc0-5t [Secreta]": {
+  "status": "confirmed",
+  "score": 0.9,
+  "books": [
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc0-5 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc0-5t [Postcommunio]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc0-5 [Introitus]": {
+  "status": "unconfirmed",
+  "score": 0.58,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc0-5t [Introitus]": {
+  "status": "unconfirmed",
+  "score": 0.58,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc0-5 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.77,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc0-5 [Offertorium]": {
+  "status": "confirmed",
+  "score": 0.75,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc0-5t [Offertorium]": {
+  "status": "confirmed",
+  "score": 0.75,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc0-5 [Communio]": {
+  "status": "confirmed",
+  "score": 0.8,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc0-5t [Communio]": {
+  "status": "confirmed",
+  "score": 0.8,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc7-1 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.79,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc7-1 [Communio]": {
+  "status": "confirmed",
+  "score": 0.75,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc7-1 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.82,
+  "books": [
+   "Eucologio",
+   "Misal de los fieles",
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc7-1 [Oratio]": {
+  "status": "confirmed",
+  "score": 0.91,
+  "books": [
+   "Misal de los fieles",
+   "Lefebvre",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc7-1 [Secreta]": {
+  "status": "confirmed",
+  "score": 0.7,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc7-1 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Pérez de Urbel",
+   "Lefebvre",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc7-2 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.83,
+  "books": [
+   "Eucologio",
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc7-2 [Oratio]": {
+  "status": "confirmed",
+  "score": 0.78,
+  "books": [
+   "Lefebvre",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc7-2 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.77,
+  "books": [
+   "Eucologio",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc7-2 [Secreta]": {
+  "status": "confirmed",
+  "score": 0.83,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc7-2 [Communio]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc7-2 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.8,
+  "books": [
+   "Pérez de Urbel",
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Sancti/05-01r [Introitus]": {
+  "status": "confirmed",
+  "score": 0.93,
+  "books": [
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Sancti/05-01r [Oratio]": {
+  "status": "confirmed",
+  "score": 0.73,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Sancti/05-01r [Graduale]": {
+  "status": "confirmed",
+  "score": 0.82,
+  "books": [
+   "Eucologio",
+   "Lefebvre",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc2-3 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.82,
+  "books": [
+   "Eucologio",
+   "Lefebvre",
+   "Misa Tridentina"
+  ]
+ },
+ "Tempora/Pasc3-0t [Graduale]": {
+  "status": "confirmed",
+  "score": 0.82,
+  "books": [
+   "Eucologio",
+   "Lefebvre",
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/Joseph [GradualeP]": {
+  "status": "confirmed",
+  "score": 0.82,
+  "books": [
+   "Eucologio",
+   "Lefebvre",
+   "Misa Tridentina"
+  ]
+ },
+ "Sancti/05-01r [Offertorium]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Sancti/05-01r [Secreta]": {
+  "status": "confirmed",
+  "score": 0.83,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Sancti/05-01r [Communio]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Sancti/05-01r [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.7,
+  "books": [
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/Joseph [Introitus]": {
+  "status": "confirmed",
+  "score": 0.86,
+  "books": [
+   "Eucologio",
+   "Misal de los fieles"
+  ]
+ },
+ "Commune/Joseph [Oratio]": {
+  "status": "confirmed",
+  "score": 0.73,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/Joseph [Graduale]": {
+  "status": "confirmed",
+  "score": 0.83,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Lefebvre",
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/Joseph [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.77,
+  "books": [
+   "Misal de los fieles"
+  ]
+ },
+ "Sancti/08-14cc [Oratio]": {
+  "status": "unconfirmed",
+  "score": 0.54,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel"
+  ]
+ },
+ "Sancti/02-01 [Introitus]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Pérez de Urbel",
+   "Ribera"
+  ]
+ },
+ "Sancti/02-01 [Graduale]": {
+  "status": "unconfirmed",
+  "score": 0.38,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Sancti/03-18 [Oratio]": {
+  "status": "confirmed",
+  "score": 0.69,
+  "books": [
+   "Pérez de Urbel",
+   "Lefebvre"
+  ]
+ },
+ "Sancti/03-18 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.75,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Sancti/11-24 [Oratio_]": {
+  "status": "unconfirmed",
+  "score": 0.31,
+  "books": [
+   "Lefebvre"
+  ]
+ },
+ "Sancti/11-24 [Oratio]": {
+  "status": "unconfirmed",
+  "score": 0.31,
+  "books": [
+   "Lefebvre"
+  ]
+ },
+ "Sancti/02-12 [Oratio]": {
+  "status": "unconfirmed",
+  "score": 0.38,
+  "books": [
+   "Ribera"
+  ]
+ },
+ "Sancti/02-12 [Secreta]": {
+  "status": "confirmed",
+  "score": 0.73,
+  "books": [
+   "Ribera"
+  ]
+ },
+ "Sancti/02-12 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.88,
+  "books": [
+   "Ribera"
+  ]
+ },
+ "Sancti/02-12 [Introitus]": {
+  "status": "unconfirmed",
+  "score": 0.55,
+  "books": [
+   "Lefebvre"
+  ]
+ },
+ "Sancti/02-05 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.78,
+  "books": [
+   "Eucologio",
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Lefebvre",
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Sancti/02-05 [Offertorium]": {
+  "status": "confirmed",
+  "score": 0.83,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Sancti/02-05 [Graduale]": {
+  "status": "unconfirmed",
+  "score": 0.33,
+  "books": [
+   "Lefebvre"
+  ]
+ },
+ "Sancti/03-17 [Oratio]": {
+  "status": "confirmed",
+  "score": 0.81,
+  "books": [
+   "Pérez de Urbel",
+   "Lefebvre"
+  ]
+ },
+ "Commune/Obitus [Oratio]": {
+  "status": "confirmed",
+  "score": 0.75,
+  "books": [
+   "Lefebvre",
+   "Ribera",
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/Obitus [Oratio1]": {
+  "status": "confirmed",
+  "score": 0.81,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/Obitus [Secreta]": {
+  "status": "confirmed",
+  "score": 0.69,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/Obitus [Secreta1]": {
+  "status": "confirmed",
+  "score": 0.7,
+  "books": [
+   "Misal de los fieles"
+  ]
+ },
+ "Commune/Obitus [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.82,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/Obitus [Postcommunio1]": {
+  "status": "confirmed",
+  "score": 0.91,
+  "books": [
+   "Misal de los fieles",
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/Anniversarium [Secreta1]": {
+  "status": "unconfirmed",
+  "score": 0.47,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/Anniversarium [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.8,
+  "books": [
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/Anniversarium [Postcommunio1]": {
+  "status": "confirmed",
+  "score": 0.73,
+  "books": [
+   "Misal de los fieles",
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/Sacerdos [Introitus]": {
+  "status": "unconfirmed",
+  "score": 0.58,
+  "books": [
+   "Ribera"
+  ]
+ },
+ "Commune/Sacerdos [Graduale]": {
+  "status": "confirmed",
+  "score": 0.63,
+  "books": [
+   "Ribera"
+  ]
+ },
+ "Commune/Sacerdos [Tractus]": {
+  "status": "unconfirmed",
+  "score": 0.43,
+  "books": [
+   "Ribera"
+  ]
+ },
+ "Commune/Sacerdos [GradualeP]": {
+  "status": "confirmed",
+  "score": 0.63,
+  "books": [
+   "Ribera"
+  ]
+ },
+ "Commune/Passio [Introitus]": {
+  "status": "confirmed",
+  "score": 0.83,
+  "books": [
+   "Eucologio",
+   "Lefebvre"
+  ]
+ },
+ "Commune/Passio [Graduale]": {
+  "status": "confirmed",
+  "score": 0.71,
+  "books": [
+   "Eucologio",
+   "Lefebvre",
+   "Ribera"
+  ]
+ },
+ "Commune/Passio [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.5,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/Passio [Communio]": {
+  "status": "confirmed",
+  "score": 0.75,
+  "books": [
+   "Ribera"
+  ]
+ },
+ "Commune/Passio [Postcommunio]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Pérez de Urbel",
+   "Ribera"
+  ]
+ },
+ "Commune/RemissioPeccatorum [Oratio]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/RemissioPeccatorum [Graduale]": {
+  "status": "unconfirmed",
+  "score": 0.53,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/RemissioPeccatorum [GradualeP]": {
+  "status": "unconfirmed",
+  "score": 0.0,
+  "books": [
+   "Lefebvre"
+  ]
+ },
+ "Commune/RemissioPeccatorum [Offertorium]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/RemissioPeccatorum [Secreta]": {
+  "status": "confirmed",
+  "score": 0.6,
+  "books": [
+   "Lefebvre",
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/RemissioPeccatorum [Communio]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/Peregrini [Graduale]": {
+  "status": "unconfirmed",
+  "score": 0.52,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/Peregrini [Offertorium]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/Bellum [Graduale]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/Bellum [Tractus]": {
+  "status": "confirmed",
+  "score": 0.76,
+  "books": [
+   "Eucologio",
+   "Lefebvre"
+  ]
+ },
+ "Commune/Bellum [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.56,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/Bellum [Communio]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Pérez de Urbel",
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/Mortalitas [Graduale]": {
+  "status": "confirmed",
+  "score": 0.6,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/Mortalitas [Tractus]": {
+  "status": "confirmed",
+  "score": 0.81,
+  "books": [
+   "Eucologio",
+   "Lefebvre"
+  ]
+ },
+ "Commune/Infirmi [Oratio1]": {
+  "status": "unconfirmed",
+  "score": 0.13,
+  "books": [
+   "Ribera"
+  ]
+ },
+ "Commune/Infirmi [Graduale]": {
+  "status": "unconfirmed",
+  "score": 0.36,
+  "books": [
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/Infirmi [GradualeP]": {
+  "status": "confirmed",
+  "score": 0.73,
+  "books": [
+   "Pérez de Urbel",
+   "Lefebvre",
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/Infirmi [Secreta]": {
+  "status": "confirmed",
+  "score": 0.79,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/Infirmi [Secreta1]": {
+  "status": "confirmed",
+  "score": 0.8,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/Infirmi [Secreta2]": {
+  "status": "confirmed",
+  "score": 0.71,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/Infirmi [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.83,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/Infirmi [Postcommunio1]": {
+  "status": "confirmed",
+  "score": 0.89,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/ProfessioReligiosorum [Introitus]": {
+  "status": "unconfirmed",
+  "score": 0.47,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/ProfessioReligiosorum [Oratio]": {
+  "status": "confirmed",
+  "score": 0.69,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/ProfessioReligiosorum [GradualeP]": {
+  "status": "unconfirmed",
+  "score": 0.0,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/ProfessioReligiosorum [Offertorium]": {
+  "status": "confirmed",
+  "score": 0.78,
+  "books": [
+   "Misal de los fieles",
+   "Misa Tridentina"
+  ]
+ },
+ "Commune/ProfessioReligiosarum [GradualeP]": {
+  "status": "unconfirmed",
+  "score": 0.0,
+  "books": [
+   "Pérez de Urbel"
+  ]
+ },
+ "Commune/VocationesPetendas [Graduale]": {
+  "status": "confirmed",
+  "score": 0.64,
+  "books": [
+   "Misa Tridentina"
+  ]
+ }
+}

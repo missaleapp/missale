@@ -1,0 +1,14 @@
+[Officium]
+In reconciliatione ecclesiae vel coemeterii
+
+[Oratio]
+Deus, qui dixísti: Domus mea domus oratiónis vocábitur: domum istam infidélium spurcítiis contaminátam mundáre et sanctificáre dignéris; et ómnium preces et vota hoc in loco ad te clamántium cleménter exáudias, et benígnus suscípias.
+$Per Dominum
+
+[Secreta]
+Hæc hóstia, quǽsumus, Dómine, et locum istum ab ómnibus immundítiis expúrget: et supplicatiónes nostras semper et ubíque reddat tibi accéptas.
+$Per Dominum
+
+[Postcommunio]
+Percipiéntes, Dómine, múnera salútis ætérnæ súpplices exorámus: ut templum hoc et cœmetérium, ab infidélium inquinaméntis emundátum, benedictióne tua máneat sanctificátum; et péctora nostra ab omni sorde vitiórum alienáta tibíque devóta semper exsístant.
+$Per Dominum

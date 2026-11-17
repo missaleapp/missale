@@ -1,0 +1,88 @@
+[Officium]
+Missa votiva de Spiritu Sancto
+
+[Rule]
+no Gloria
+no Credo
+Prefatio=Spiritu
+
+[Introitus]
+!Sap 1:7
+v. Spíritus Dómini replévit orbem terrárum: et hoc, quod cóntinet ómnia, sciéntiam habet vocis. (Allelúja, allelúja.)
+!Ps 67:2
+Exsúrgat Deus, et dissipéntur inimíci ejus: et fúgiant, qui odérunt eum, a fácie ejus.
+&Gloria
+v. Spíritus Dómini replévit orbem terrárum: et hoc, quod cóntinet ómnia, sciéntiam habet vocis. (Allelúja, allelúja.)
+
+[Oratio]
+Deus, qui corda fidélium Sancti Spíritus illustratióne docuísti: da nobis in eódem Spíritu recta sápere; et de ejus semper consolatióne gaudére.
+$Per Dominum eiusdem
+
+[Oratio1]
+Deus, cui omne cor patet, et omnis volúntas lóquitur, et quem nullum latet secrétum: purífica per infusiónem Sancti Spíritus cogitatiónes cordis nostri; ut te perfécte dilígere et digne laudáre mereámur.
+$Per Dominum eiusdem
+
+[Lectio]
+Léctio Actuum Apostolórum
+!Act 8:14-17
+In diébus illis: Cum audíssent Apóstoli, qui erant Jerosólymis, quod recepísset Samaría verbum Dei, misérunt ad eos Petrum et Joánnem. Qui cum veníssent, oravérunt pro ipsis ut accíperent Spíritum Sanctum: nondum enim in quemquam illórum vénerat, sed baptizáti tantum erant in nómine Dómini Jesu. Tunc imponébant manus super illos, et accipiébant Spíritum Sanctum.
+
+[Graduale]
+!Ps 32:12; 32:6
+Beáta gens, cujus est Dóminus Deus eórum: pópulus, quem elégit Dóminus in hereditátem sibi.
+V. Verbo Dómini cæli firmáti sunt: et Spíritu oris ejus omnis virtus eórum. Allelúja, allelúja. (Hic genuflectitur)
+V. Veni, Sancte Spíritus, reple tuórum corda fidélium: et tui amóris in eis ignem accénde. Allelúja.
+
+[Tractus]
+!Ps 32:12; 32:6
+Beáta gens, cujus est Dóminus Deus eórum: pópulus, quem elégit Dóminus in hereditátem sibi.
+V. Verbo Dómini cæli firmáti sunt: et Spíritu oris ejus omnis virtus eórum.
+_
+!Tractus
+!Ps 103:30
+Emítte Spíritum tuum, et creabúntur: et renovábis fáciem terræ.
+V. O quam bonus et suávis est, Dómine, Spíritus tuus in nobis! (Hic genuflectitur)
+V. Veni, Sancte Spíritus, reple tuórum corda fidélium: et tui amóris in eis ignem accénde.
+
+[GradualeP]
+Allelúja, allelúja.
+!Ps 103:30
+V. Emítte Spíritum tuum, et creabúntur: et renovábis fáciem terræ. Allelúja. (Hic genuflectitur)
+V. Veni, Sancte Spíritus, reple tuórum corda fidélium: et tui amóris in eis ignem accénde. Allelúja.
+
+[Evangelium]
+Sequéntia ++ sancti Evangélii secúndum Joánnem
+!Joann 14:23-31
+In illo témpore: Dixit Jesus discípulis suis: Si quis díligit me, sermónem meum servábit, et Pater meus díliget eum, et ad eum veniémus, et mansiónem apud eum faciémus; qui non díligit me, sermónes meos non servat. Et sermónem quem audístis, non est meus: sed ejus qui misit me, Patris. Hæc locútus sum vobis, apud vos manens. Paráclitus autem Spíritus Sanctus, quem mittet Pater in nómine meo, ille vos docébit ómnia, et súggeret vobis ómnia quæcúmque díxero vobis. Pacem relínquo vobis, pacem meam do vobis: non quómodo mundus dat, ego do vobis. Non turbétur cor vestrum, neque formídet. Audístis quia ego dixi vobis: Vado, et vénio ad vos. Si diligerétis me, gauderétis útique, quia vado ad Patrem: quia Pater major me est. Et nunc dixi vobis priúsquam fiat: ut, cum factum fúerit, credátis. Jam non multa loquar vobíscum. Venit enim princeps mundi hujus, et in me non habet quidquam. Sed ut cognóscat mundus, quia díligo Patrem, et sicut mandátum dedit mihi Pater, sic fácio.
+
+[Offertorium]
+!Ps 67:29-30
+Confírma hoc, Deus, quod operátus es in nobis: a templo tuo, quod est in Jerúsalem, tibi ófferent reges múnera, allelúja.
+
+[OffertoriumS]
+!Ps 67:29-30
+Confírma hoc, Deus, quod operátus es in nobis: a templo tuo, quod est in Jerúsalem, tibi ófferent reges múnera.
+
+[Secreta]
+Múnera, quǽsumus, Dómine, obláta sanctífica: et corda nostra Sancti Spíritus illustratióne emúnda.
+$Per Dominum eiusdem
+
+[Secreta1]
+Hæc oblátio, quǽsumus, Dómine, cordis nostri máculas emúndet: ut Sancti Spíritus digna efficiátur habitátio.
+$Per Dominum eiusdem
+
+[Communio]
+!Act 2:2; 2:4
+Factus est repénte de cælo sonus, tamquam adveniéntis spíritus veheméntis, ubi erant sedéntes: et repléti sunt omnes Spíritu Sancto, loquéntes magnália Dei, allelúja.
+
+[CommunioS]
+!Act 2:2; 2:4
+Factus est repénte de cælo sonus, tamquam adveniéntis spíritus veheméntis, ubi erant sedéntes: et repléti sunt omnes Spíritu Sancto, loquéntes magnália Dei.
+
+[Postcommunio]
+Sancti Spíritus, Dómine, corda nostra mundet infúsio: et sui roris íntima aspersióne fecúndet.
+$Per Dominum eiusdem
+
+[Postcommunio1]
+Concéde, quǽsumus, omnípotens Deus, Sanctum nos Spíritum votis promeréri sédulis: quátenus, ejus grátia, et ab ómnibus liberémur tentatiónibus, et peccatórum nostrórum indulgéntiam percípere mereámur.
+$Per Dominum eiusdem

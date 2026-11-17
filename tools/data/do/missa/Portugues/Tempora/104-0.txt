@@ -1,0 +1,15 @@
+[Commemoratio Oratio] (rubrica divino aut rubrica 196)
+!Pela propagação da fé
+Ó Deus, que quereis que todos os homens se salvem e cheguem ao conhecimento da verdade, enviai, Vos suplicamos, operários para a vossa messe, e dai-lhes que anunciem a vossa palavra com toda a confiança, para que a vossa palavra se difunda e seja glorificada, e todos os povos Vos conheçam a Vós, único Deus verdadeiro, e Àquele que enviastes, Jesus Cristo, vosso Filho, Nosso Senhor.
+$Qui tecum
+
+[Commemoratio Secreta] (rubrica divino aut rubrica 196)
+!Pela propagação da fé
+Olhai, ó Deus, nosso protetor, e ponde os olhos na face do vosso Cristo, que Se deu a Si mesmo em redenção por todos; e fazei que, do nascer ao pôr do sol, o vosso nome seja engrandecido entre os povos, e em todo lugar se sacrifique e se ofereça ao vosso nome uma oblação pura.
+$Per eundem
+
+[Commemoratio Postcommunio] (rubrica divino aut rubrica 196)
+!Pela propagação da fé
+Estando nós fortalecidos com a graça da nossa redenção, Vos suplicamos, Senhor, que este auxílio da salvação eterna aumente em nós sempre o dom da verdadeira fé.
+$Per Dominum
+

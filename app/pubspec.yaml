@@ -1,0 +1,81 @@
+name: missale
+description: "Missale Romanum 1962 — Traditional Latin Mass missal"
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.13.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  flutter_svg: ^2.3.0
+  intl: any
+  shared_preferences: ^2.5.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+  generate: true
+
+  assets:
+    - assets/data/
+    - assets/guide/
+    - assets/chant/
+    - assets/licenses/
+
+  # All fonts are OFL. Junicode is also the fallback for ℣ ℟ ✠, which the
+  # other families lack (verify with tools/bin/check_glyphs.dart).
+  fonts:
+    - family: EB Garamond
+      fonts:
+        - asset: assets/fonts/EBGaramond.ttf
+        - asset: assets/fonts/EBGaramond-Italic.ttf
+          style: italic
+    - family: Cormorant Garamond
+      fonts:
+        - asset: assets/fonts/CormorantGaramond.ttf
+        - asset: assets/fonts/CormorantGaramond-Italic.ttf
+          style: italic
+    - family: Libertinus Serif
+      fonts:
+        - asset: assets/fonts/LibertinusSerif-Regular.ttf
+        - asset: assets/fonts/LibertinusSerif-Italic.ttf
+          style: italic
+        - asset: assets/fonts/LibertinusSerif-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/LibertinusSerif-BoldItalic.ttf
+          weight: 700
+          style: italic
+    - family: Grenze Gotisch
+      fonts:
+        - asset: assets/fonts/GrenzeGotisch.ttf
+    - family: Junicode
+      fonts:
+        - asset: assets/fonts/Junicode-Regular.ttf
+        - asset: assets/fonts/Junicode-Italic.ttf
+          style: italic
+        - asset: assets/fonts/Junicode-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/Junicode-BoldItalic.ttf
+          weight: 700
+          style: italic
+
+# App icon: sources are rendered by `flutter test tool/render_icon_test.dart`;
+# regenerate the platform icons with `dart run flutter_launcher_icons`.
+flutter_launcher_icons:
+  android: true
+  ios: true
+  remove_alpha_ios: true
+  image_path: assets/icon/icon.png
+  adaptive_icon_background: "#F8F3E8"
+  adaptive_icon_foreground: assets/icon/icon_foreground.png
+  # The artwork already keeps to the safe zone; no extra margin.
+  adaptive_icon_foreground_inset: 0

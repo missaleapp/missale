@@ -1,0 +1,70 @@
+[Officium]
+Missa votiva de sanctissimo Eucharistiae Sacramento
+
+[Rule]
+no Gloria
+no Credo
+
+[Introitus]
+!Ps 80:17
+v. Cibávit eos ex ádipe fruménti: et de petra, melle saturávit eos. (Allelúja, allelúja.)
+!Ps 80:2
+Exsultáte Deo adjutóri nostro: jubiláte Deo Jacob.
+&Gloria
+v. Cibávit eos ex ádipe fruménti: et de petra, melle saturávit eos. (Allelúja, allelúja.)
+
+[Oratio]
+Deus, qui nobis sub Sacraménto mirábili passiónis tuæ memóriam reliquísti: tríbue, quǽsumus, ita nos Córporis et Sánguinis tui sacra mystéria venerári; ut redemptiónis tuæ fructum in nobis júgiter sentiámus:
+$Qui vivis
+
+[Lectio]
+Léctio Epístolæ beáti Pauli Apóstoli ad Corínthios
+!1 Cor 11:23-29
+Fratres: Ego enim accépi a Dómino quod et trádidi vobis, quóniam Dóminus Jesus, in qua nocte tradebátur, accépit panem, et grátias agens fregit, et dixit: Accípite et manducáte: hoc est corpus meum, quod pro vobis tradétur: hoc fácite in meam commemoratiónem. Simíliter et cálicem, postquam cenávit, dicens: Hic calix novum testaméntum est in meo sánguine. Hoc fácite, quotiescúmque bibétis, in meam commemoratiónem. Quotiescúmque enim manducábitis panem hunc, et cálicem bibétis, mortem Dómini annuntiábitis, donec véniat. Itaque quicúmque manducáverit panem hunc, vel bíberit cálicem Dómini indígne, reus erit córporis et sánguinis Dómini. Probet autem seípsum homo: et sic de pane illo edat, et de cálice bibat. Qui enim mandúcat et bibit indígne, judícium sibi mandúcat et bibit: non dijúdicans corpus Dómini.
+
+[Graduale]
+!Ps 144:15-16
+Oculi ómnium in te sperant, Dómine: et tu das illis escam in témpore opportúno.
+V. Aperis tu manum tuam: et imples omne ánimal benedictióne. Allelúja, allelúja.
+!Joann 6:56-57
+V. Caro mea vere est cibus, et sanguis meus vere est potus: qui mandúcat meam carnem, et bibit meum sánguinem, in me manet, et ego in eo. Allelúja.
+
+[Tractus]
+!Ps 144:15-16
+Oculi ómnium in te sperant, Dómine: et tu das illis escam in témpore opportúno.
+V. Aperis tu manum tuam: et imples omne ánimal benedictióne.
+_
+!Tractus
+!Malach 1:11
+Ab ortu solis, usque ad occásum, magnum est nomen meum in géntibus.
+V. Et in omni loco sacrificátur, et offértur nómini meo oblátio munda: quia magnum est nomen meum in géntibus.
+!Prov 9:5
+V. Veníte, comédite panem meum: et bíbite vinum, quod míscui vobis.
+
+[GradualeP]
+Allelúja, allelúja.
+!Luc 24:35
+V. Cognovérunt discípuli Dóminum Jesum in fractióne panis. Allelúja.
+!Joann 6:56-57
+V. Caro mea vere est cibus, et sanguis meus vere est potus: qui mandúcat meam carnem, et bibit meum sánguinem, in me manet, et ego in eo. Allelúja.
+
+[Evangelium]
+Sequéntia ++ sancti Evangélii secúndum Joánnem
+!Joann 6:56-59
+In illo témpore: Dixit Jesus turbis Judæórum: Caro mea vere est cibus, et sanguis meus vere est potus. Qui mandúcat meam carnem, et bibit meum sánguinem, in me manet, et ego in illo. Sicut misit me vivens Pater, et ego vivo propter Patrem: et qui mandúcat me, et ipse vivet propter me. Hic est panis, qui de cælo descéndit. Non sicut manducavérunt patres vestri manna, et mórtui sunt. Qui mandúcat hunc panem, vivet in ætérnum.
+
+[Offertorium]
+!Levit 21:6
+Sacerdótes Dómini incénsum et panes ófferunt Deo: et ídeo sancti erunt Deo suo, et non pólluent nomen ejus. (Allelúja.)
+
+[Secreta]
+Ecclésiæ tuæ, quǽsumus, Dómine, unitátis et pacis propítius dona concéde: quæ sub oblátis munéribus mýstice designántur.
+$Per Dominum
+
+[Communio]
+!1 Cor 11:26-27
+Quotiescúmque manducábitis panem hunc, et cálicem bibétis, mortem Dómini annuntiábitis, donec véniat: itaque quicúmque manducáverit panem, vel bíberit cálicem Dómini indígne, reus erit córporis et sánguinis Dómini. (Allelúja.)
+
+[Postcommunio]
+Fac nos, quǽsumus, Dómine, divinitátis tuæ sempitérna fruitióne repléri: quam pretiósi Córporis et Sánguinis tui temporális percéptio præfigúrat:
+$Qui vivis

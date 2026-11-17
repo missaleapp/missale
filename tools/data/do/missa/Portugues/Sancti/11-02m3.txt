@@ -1,0 +1,11 @@
+[Oratio]
+Ó Deus, que perdoais aos pecadores e desejais a salvação dos homens, imploramos a vossa clemência, por intercessão da bem-aventurada Maria, sempre Virgem, e de todos os Santos, em favor das almas dos vossos servos e servas, que saíram deste mundo, a fim de que alcancem a bem-aventurança eterna.
+$Per Dominum
+
+[Secreta]
+Ó Deus, cuja misericórdia é infinita, ouvi benigno as nossas humildes preces, e concedei, pela virtude deste sacramento da nossa salvação, o perdão dos seus pecados às almas de todos os fiéis defuntos, aos quais permitistes a graça de confessarem o vosso nome.
+$Per Dominum
+
+[Postcommunio]
+Ó Deus omnipotente e misericordioso, Vos pedimos, concedei às almas dos vossos servos e servas, pelos quais oferecemos à vossa majestade este sacrifício de louvor, a graça de alcançarem da vossa misericórdia, pela virtude deste sacramento, a expiação dos pecados e a felicidade da luz eterna.
+$Per Dominum

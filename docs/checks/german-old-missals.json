@@ -1,0 +1,5499 @@
+{
+ "Commune/C11 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.68,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Commune/C10 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.68,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Commune/C10Pasc [Graduale]": {
+  "status": "confirmed",
+  "score": 0.68,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Sancti/05-24pl [Graduale]": {
+  "status": "confirmed",
+  "score": 0.68,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Sancti/09-09dom-oct [Graduale]": {
+  "status": "confirmed",
+  "score": 0.68,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Sancti/09-12 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.68,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Sancti/09-dom-oct [Graduale]": {
+  "status": "confirmed",
+  "score": 0.68,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Commune/C10n [Graduale]": {
+  "status": "confirmed",
+  "score": 0.68,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Commune/C11 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.93,
+  "books": [
+   "Messbuch von P. Schott (1894)"
+  ]
+ },
+ "Commune/C10 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.93,
+  "books": [
+   "Messbuch von P. Schott (1894)"
+  ]
+ },
+ "Commune/C10Pasc [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.93,
+  "books": [
+   "Messbuch von P. Schott (1894)"
+  ]
+ },
+ "Commune/C10c [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.93,
+  "books": [
+   "Messbuch von P. Schott (1894)"
+  ]
+ },
+ "Sancti/09-09dom-oct [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.93,
+  "books": [
+   "Messbuch von P. Schott (1894)"
+  ]
+ },
+ "Sancti/09-12 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.93,
+  "books": [
+   "Messbuch von P. Schott (1894)"
+  ]
+ },
+ "Sancti/09-dom-oct [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.93,
+  "books": [
+   "Messbuch von P. Schott (1894)"
+  ]
+ },
+ "Commune/C10n [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.93,
+  "books": [
+   "Messbuch von P. Schott (1894)"
+  ]
+ },
+ "Sancti/09-24 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.93,
+  "books": [
+   "Messbuch von P. Schott (1894)"
+  ]
+ },
+ "Sancti/11-21 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.93,
+  "books": [
+   "Messbuch von P. Schott (1894)"
+  ]
+ },
+ "Commune/C2 [Secreta]": {
+  "status": "confirmed",
+  "score": 0.8,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Commune/C2p [Secreta]": {
+  "status": "confirmed",
+  "score": 0.8,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Commune/C2-1 [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.57,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Commune/C2-1p [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.57,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Sancti/05-06 [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.57,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Commune/C2a [Introitus]": {
+  "status": "confirmed",
+  "score": 0.75,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Sancti/01-18 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.75,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Commune/C2b [Introitus]": {
+  "status": "unconfirmed",
+  "score": 0.2,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Commune/C3b [Introitus]": {
+  "status": "unconfirmed",
+  "score": 0.2,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Commune/C4b [Introitus]": {
+  "status": "unconfirmed",
+  "score": 0.2,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Commune/C2b-1 [Introitus]": {
+  "status": "unconfirmed",
+  "score": 0.2,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Commune/C2b-1p [Introitus]": {
+  "status": "unconfirmed",
+  "score": 0.2,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Commune/C2bp [Introitus]": {
+  "status": "unconfirmed",
+  "score": 0.2,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Commune/C3bp [Introitus]": {
+  "status": "unconfirmed",
+  "score": 0.2,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Commune/C4b-1 [Introitus]": {
+  "status": "unconfirmed",
+  "score": 0.2,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Commune/C4b-2 [Introitus]": {
+  "status": "unconfirmed",
+  "score": 0.2,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Commune/C4b-3 [Introitus]": {
+  "status": "unconfirmed",
+  "score": 0.2,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/05-25 [Introitus]": {
+  "status": "unconfirmed",
+  "score": 0.2,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Commune/C3 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/07-28 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/11-08r [Graduale]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Commune/C3 [Secreta]": {
+  "status": "confirmed",
+  "score": 0.62,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/10-05 [Secreta]": {
+  "status": "confirmed",
+  "score": 0.62,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Commune/C3p [Secreta]": {
+  "status": "confirmed",
+  "score": 0.62,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/02-15 [Secreta]": {
+  "status": "confirmed",
+  "score": 0.62,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Commune/C3a-1 [Graduale]": {
+  "status": "unconfirmed",
+  "score": 0.56,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Commune/C3a-1 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.75,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Commune/C3a-1p [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.75,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/11-04cc [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.75,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Commune/C3a-1 [Secreta]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Commune/C3a-1p [Secreta]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/11-04cc [Secreta]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Commune/C4 [GradualeP]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/09-05 [GradualeP]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/12-31 [GradualeP]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/12-31o [GradualeP]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Commune/C4c [GradualeP]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Commune/C4-1 [GradualeP]": {
+  "status": "confirmed",
+  "score": 0.91,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/05-28 [GradualeP]": {
+  "status": "confirmed",
+  "score": 0.91,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Commune/C4a [Graduale]": {
+  "status": "confirmed",
+  "score": 0.79,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Commune/C5a [Graduale]": {
+  "status": "confirmed",
+  "score": 0.79,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Commune/C4a [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.25,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Commune/C4a [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.27,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Commune/C5a [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.5,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Commune/C5a [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.36,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Commune/C5b [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.9,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Commune/C6-1 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.77,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Commune/C6b [Graduale]": {
+  "status": "confirmed",
+  "score": 0.77,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/07-24pl [Graduale]": {
+  "status": "confirmed",
+  "score": 0.77,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/09-01pl [Graduale]": {
+  "status": "confirmed",
+  "score": 0.77,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/03-06 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.77,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Commune/C6b [Secreta]": {
+  "status": "confirmed",
+  "score": 0.64,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Commune/C7b [Secreta]": {
+  "status": "confirmed",
+  "score": 0.6,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Commune/C8 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.76,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Commune/C9 [Communio]": {
+  "status": "confirmed",
+  "score": 0.6,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Commune/C9 [Graduale]": {
+  "status": "unconfirmed",
+  "score": 0.29,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Commune/C9 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.85,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Commune/C9 [Offertorium]": {
+  "status": "confirmed",
+  "score": 0.81,
+  "books": [
+   "Messbuch von P. Schott (1894)"
+  ]
+ },
+ "Commune/C9 [Oratio2]": {
+  "status": "confirmed",
+  "score": 0.74,
+  "books": [
+   "Messbuch von P. Schott (1894)"
+  ]
+ },
+ "Commune/C9 [Postcommunio2]": {
+  "status": "confirmed",
+  "score": 0.71,
+  "books": [
+   "Messbuch von P. Schott (1894)"
+  ]
+ },
+ "Commune/C9 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.64,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Sancti/11-02m1 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.64,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Sancti/11-03secm1 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.64,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Commune/C9 [Sequentia]": {
+  "status": "unconfirmed",
+  "score": 0.43,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Sancti/01-01 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.75,
+  "books": [
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/01-01 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.88,
+  "books": [
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Nat29 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.88,
+  "books": [
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Nat29o [Introitus]": {
+  "status": "confirmed",
+  "score": 0.88,
+  "books": [
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Nat30 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.88,
+  "books": [
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Nat30o [Introitus]": {
+  "status": "confirmed",
+  "score": 0.88,
+  "books": [
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Nat31 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.88,
+  "books": [
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Nat31o [Introitus]": {
+  "status": "confirmed",
+  "score": 0.88,
+  "books": [
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/12-25m3 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.88,
+  "books": [
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/01-06 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.81,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/01-13 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.81,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/01-06 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.9,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/01-13 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.9,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/01-13 [Oratio]": {
+  "status": "confirmed",
+  "score": 0.92,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/01-14cc [Secreta]": {
+  "status": "confirmed",
+  "score": 0.8,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Sancti/01-15 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.71,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/01-19 [Oratio]": {
+  "status": "unconfirmed",
+  "score": 0.09,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/01-20 [Secreta]": {
+  "status": "confirmed",
+  "score": 0.64,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Sancti/01-21 [Graduale]": {
+  "status": "unconfirmed",
+  "score": 0.31,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/02-01 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.6,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/02-02 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.71,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/02-02-quadp [Graduale]": {
+  "status": "confirmed",
+  "score": 0.71,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/02-05 [Communio]": {
+  "status": "confirmed",
+  "score": 0.75,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/02-05 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.78,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/02-14 [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.0,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Sancti/03-19 [GradualeP]": {
+  "status": "unconfirmed",
+  "score": 0.25,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Sancti/03-25 [GradualeP]": {
+  "status": "unconfirmed",
+  "score": 0.37,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/03-27 [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.0,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/03-27 [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.19,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/03-28 [Oratio]": {
+  "status": "unconfirmed",
+  "score": 0.0,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/03-28 [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.15,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/04-02 [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.0,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/04-23 [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.17,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/04-29 [Oratio]": {
+  "status": "unconfirmed",
+  "score": 0.08,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/04-29 [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.09,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/05-07 [Oratio]": {
+  "status": "unconfirmed",
+  "score": 0.45,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Sancti/05-08 [Secreta]": {
+  "status": "confirmed",
+  "score": 0.78,
+  "books": [
+   "Messbuch von P. Schott (1894)"
+  ]
+ },
+ "Sancti/09-29 [Secreta]": {
+  "status": "confirmed",
+  "score": 0.78,
+  "books": [
+   "Messbuch von P. Schott (1894)"
+  ]
+ },
+ "Sancti/10-24 [Secreta]": {
+  "status": "confirmed",
+  "score": 0.78,
+  "books": [
+   "Messbuch von P. Schott (1894)"
+  ]
+ },
+ "Sancti/05-10o [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.3,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/05-10o [Secreta]": {
+  "status": "confirmed",
+  "score": 0.64,
+  "books": [
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/05-31 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.65,
+  "books": [
+   "Messbuch von P. Schott (1894)"
+  ]
+ },
+ "Sancti/06-02 [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.33,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/06-05 [Oratio]": {
+  "status": "confirmed",
+  "score": 0.81,
+  "books": [
+   "Messbuch von P. Schott (1894)"
+  ]
+ },
+ "Sancti/06-09 [Oratio]": {
+  "status": "unconfirmed",
+  "score": 0.11,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/06-09 [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.08,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/06-12o [Oratio]": {
+  "status": "unconfirmed",
+  "score": 0.0,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/06-12o [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.0,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/06-12o [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.07,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/06-15 [Oratio]": {
+  "status": "unconfirmed",
+  "score": 0.56,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/06-15 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.69,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/06-18t [Oratio]": {
+  "status": "confirmed",
+  "score": 0.6,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/06-21 [Oratio]": {
+  "status": "confirmed",
+  "score": 0.87,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/06-21 [Secreta]": {
+  "status": "confirmed",
+  "score": 0.63,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/06-23 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.8,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/06-23 [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.58,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/06-24 [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.41,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/06-30 [Graduale]": {
+  "status": "unconfirmed",
+  "score": 0.0,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/06-30 [Oratio]": {
+  "status": "unconfirmed",
+  "score": 0.03,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/06-30 [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.12,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/07-01 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.93,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/07-DP [Introitus]": {
+  "status": "confirmed",
+  "score": 0.93,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/07-01 [Oratio]": {
+  "status": "confirmed",
+  "score": 0.64,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/07-DP [Oratio]": {
+  "status": "confirmed",
+  "score": 0.64,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/07-02 [Graduale]": {
+  "status": "unconfirmed",
+  "score": 0.17,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/07-02o [Graduale]": {
+  "status": "unconfirmed",
+  "score": 0.17,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/09-08 [Graduale]": {
+  "status": "unconfirmed",
+  "score": 0.17,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/09-sab-oct [Graduale]": {
+  "status": "unconfirmed",
+  "score": 0.17,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/07-02 [Oratio]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/07-02o [Oratio]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/07-05 [Introitus]": {
+  "status": "unconfirmed",
+  "score": 0.06,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/07-07 [Oratio]": {
+  "status": "unconfirmed",
+  "score": 0.0,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/07-07 [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.1,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/07-10 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/07-10 [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.25,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/07-16 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/07-16 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.82,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/07-18 [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.0,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/07-18 [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.14,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/07-19 [Oratio]": {
+  "status": "unconfirmed",
+  "score": 0.06,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/07-22 [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.55,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/07-22 [Secreta]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/07-25 [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.5,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/07-25 [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.58,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/07-26 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.6,
+  "books": [
+   "Messbuch von P. Schott (1894)"
+  ]
+ },
+ "Sancti/07-30 [Communio]": {
+  "status": "unconfirmed",
+  "score": 0.0,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/10-27 [Communio]": {
+  "status": "unconfirmed",
+  "score": 0.0,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/09-27 [Communio]": {
+  "status": "unconfirmed",
+  "score": 0.0,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/06-19o [Communio]": {
+  "status": "unconfirmed",
+  "score": 0.0,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/06-12o [Communio]": {
+  "status": "unconfirmed",
+  "score": 0.0,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/07-30 [Oratio]": {
+  "status": "confirmed",
+  "score": 0.75,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/07-30 [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.33,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/07-31 [Oratio]": {
+  "status": "unconfirmed",
+  "score": 0.0,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/08-08 [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.08,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/08-09cc [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.33,
+  "books": [
+   "Messbuch von P. Schott (1894)"
+  ]
+ },
+ "Sancti/08-10 [Graduale]": {
+  "status": "unconfirmed",
+  "score": 0.53,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/08-10 [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.0,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Sancti/08-14 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.61,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/08-14 [Oratio]": {
+  "status": "unconfirmed",
+  "score": 0.42,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/08-14 [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.22,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/08-14 [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.09,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/08-14cc [Oratio]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Sancti/08-18r [Secreta]": {
+  "status": "confirmed",
+  "score": 0.63,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Sancti/08-22 [Introitus]": {
+  "status": "unconfirmed",
+  "score": 0.25,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/08-22 [Oratio]": {
+  "status": "unconfirmed",
+  "score": 0.24,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/08-22 [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.08,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/08-24 [Graduale]": {
+  "status": "unconfirmed",
+  "score": 0.24,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/08-25 [Oratio]": {
+  "status": "unconfirmed",
+  "score": 0.07,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/08-25 [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.17,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/08-27 [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.13,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/08-27 [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.11,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/08-29 [Oratio]": {
+  "status": "unconfirmed",
+  "score": 0.33,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/09-08 [Oratio]": {
+  "status": "confirmed",
+  "score": 0.73,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/09-sab-oct [Oratio]": {
+  "status": "confirmed",
+  "score": 0.73,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/09-14 [Graduale]": {
+  "status": "unconfirmed",
+  "score": 0.33,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/09-14 [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.0,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/09-15 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.72,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/09-DT [Graduale]": {
+  "status": "confirmed",
+  "score": 0.72,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/09-15 [Sequentia]": {
+  "status": "confirmed",
+  "score": 0.71,
+  "books": [
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/09-DT [Sequentia]": {
+  "status": "confirmed",
+  "score": 0.71,
+  "books": [
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/09-17 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.71,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/10-04 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.71,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/09-17 [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.47,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/09-18 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.68,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/09-18 [Oratio]": {
+  "status": "confirmed",
+  "score": 0.61,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/09-21 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.81,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/09-22o [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.5,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/09-27 [Secreta]": {
+  "status": "confirmed",
+  "score": 0.89,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Sancti/10-02 [Communio]": {
+  "status": "unconfirmed",
+  "score": 0.0,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/10-24 [Communio]": {
+  "status": "unconfirmed",
+  "score": 0.0,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/10-02 [Oratio]": {
+  "status": "confirmed",
+  "score": 0.75,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/10-04 [Oratio]": {
+  "status": "unconfirmed",
+  "score": 0.15,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/10-04 [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.08,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/10-07 [Graduale]": {
+  "status": "unconfirmed",
+  "score": 0.2,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/10-07 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.76,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/10-07 [Offertorium]": {
+  "status": "unconfirmed",
+  "score": 0.09,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/10-07 [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.21,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/10-10 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.73,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Sancti/10-10 [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.57,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Sancti/10-11 [Graduale]": {
+  "status": "unconfirmed",
+  "score": 0.31,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/10-11 [Introitus]": {
+  "status": "unconfirmed",
+  "score": 0.23,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/10-11 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.9,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Commune/C10b [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.9,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/01-01 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.9,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/10-17 [Introitus]": {
+  "status": "unconfirmed",
+  "score": 0.0,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/10-17 [Oratio]": {
+  "status": "unconfirmed",
+  "score": 0.13,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/10-18 [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.5,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/10-23r [Oratio]": {
+  "status": "unconfirmed",
+  "score": 0.2,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/10-24 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.92,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/10-24 [Offertorium]": {
+  "status": "confirmed",
+  "score": 0.79,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/10-24 [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.54,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/10-25 [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.1,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/10-28 [Oratio]": {
+  "status": "confirmed",
+  "score": 0.78,
+  "books": [
+   "Messbuch von P. Schott (1894)"
+  ]
+ },
+ "Sancti/11-01 [Introitus]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/11-02m2 [Oratio]": {
+  "status": "confirmed",
+  "score": 0.78,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Sancti/11-03secm2 [Oratio]": {
+  "status": "confirmed",
+  "score": 0.78,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Sancti/11-02m3 [Oratio]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Messbuch von P. Schott (1894)"
+  ]
+ },
+ "Sancti/11-03secm3 [Oratio]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Messbuch von P. Schott (1894)"
+  ]
+ },
+ "Sancti/11-02m3 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Messbuch von P. Schott (1894)"
+  ]
+ },
+ "Sancti/11-03secm3 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Messbuch von P. Schott (1894)"
+  ]
+ },
+ "Sancti/11-09cc [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.88,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Sancti/11-11 [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.0,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/11-14 [Graduale]": {
+  "status": "unconfirmed",
+  "score": 0.13,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/11-14 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.93,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Sancti/11-14 [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.15,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/11-14 [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.08,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/11-22 [Graduale]": {
+  "status": "unconfirmed",
+  "score": 0.19,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/11-30 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.88,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/12-08 [Communio]": {
+  "status": "unconfirmed",
+  "score": 0.2,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/12-08 [Graduale]": {
+  "status": "unconfirmed",
+  "score": 0.24,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/12-08 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.75,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/12-08 [Secreta]": {
+  "status": "confirmed",
+  "score": 0.72,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/12-21 [Communio]": {
+  "status": "unconfirmed",
+  "score": 0.5,
+  "books": [
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/12-25m1 [Oratio]": {
+  "status": "confirmed",
+  "score": 0.77,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/12-25m2 [Commemoratio Oratio]": {
+  "status": "unconfirmed",
+  "score": 0.0,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Sancti/12-25m2 [Commemoratio Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.0,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Sancti/12-25m2 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.64,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Sancti/12-25m2 [Secreta]": {
+  "status": "confirmed",
+  "score": 0.77,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Sancti/12-26 [Commemoratio Oratio]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Sancti/12-27 [Commemoratio Oratio]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Sancti/12-28 [Commemoratio Oratio]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Sancti/12-27o [Commemoratio Oratio]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Sancti/12-28o [Commemoratio Oratio]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Sancti/12-28r [Commemoratio Oratio]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Nat29 [Oratio]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Nat29o [Oratio]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Nat30 [Oratio]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Nat30o [Oratio]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Nat31 [Oratio]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Nat31o [Oratio]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Sancti/12-25m3 [Oratio]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Sancti/12-26 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.76,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/08-03 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.76,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/12-26 [Introitus]": {
+  "status": "unconfirmed",
+  "score": 0.53,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/08-03 [Introitus]": {
+  "status": "unconfirmed",
+  "score": 0.53,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/12-27 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.9,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Commune/C5 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.9,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/12-27o [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.9,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/07-20pl [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.9,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Commune/C5c [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.9,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/01-21 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.9,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/01-28 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.9,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/12-27 [Secreta]": {
+  "status": "confirmed",
+  "score": 0.63,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Sancti/12-27o [Secreta]": {
+  "status": "confirmed",
+  "score": 0.63,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Sancti/12-28 [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.56,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Sancti/12-28o [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.56,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Sancti/12-28r [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.56,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/093-5 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.86,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/093-6 [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.4,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Adv1-0 [GradualeF]": {
+  "status": "unconfirmed",
+  "score": 0.29,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Adv1-0o [GradualeF]": {
+  "status": "unconfirmed",
+  "score": 0.29,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Adv1-0 [Graduale]": {
+  "status": "unconfirmed",
+  "score": 0.4,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Adv1-0o [Graduale]": {
+  "status": "unconfirmed",
+  "score": 0.4,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Adv2-0 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.92,
+  "books": [
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Adv2-0o [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.92,
+  "books": [
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Adv3-3 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.88,
+  "books": [
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Adv3-3o [Graduale]": {
+  "status": "confirmed",
+  "score": 0.88,
+  "books": [
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Adv3-3 [Offertorium]": {
+  "status": "unconfirmed",
+  "score": 0.0,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Adv3-3o [Offertorium]": {
+  "status": "unconfirmed",
+  "score": 0.0,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Adv3-3 [OratioL1]": {
+  "status": "unconfirmed",
+  "score": 0.09,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Adv3-3o [OratioL1]": {
+  "status": "unconfirmed",
+  "score": 0.09,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Adv3-3 [Oratio]": {
+  "status": "unconfirmed",
+  "score": 0.11,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Adv3-3o [Oratio]": {
+  "status": "unconfirmed",
+  "score": 0.11,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Adv3-3 [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.13,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Adv3-3o [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.13,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Adv3-5 [Oratio]": {
+  "status": "unconfirmed",
+  "score": 0.38,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Adv3-5o [Oratio]": {
+  "status": "unconfirmed",
+  "score": 0.38,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Adv3-6 [OratioL4]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Adv3-6o [OratioL4]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Adv4-0 [GradualeF]": {
+  "status": "confirmed",
+  "score": 0.88,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Adv4-0o [GradualeF]": {
+  "status": "confirmed",
+  "score": 0.88,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Adv4-0 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.79,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Adv4-0o [Graduale]": {
+  "status": "confirmed",
+  "score": 0.79,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Adv4-0 [Oratio]": {
+  "status": "confirmed",
+  "score": 0.85,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Adv4-0o [Oratio]": {
+  "status": "confirmed",
+  "score": 0.85,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Epi1-0 [Commemoratio Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.33,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Epi1-0a [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.33,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Quadp2-0 [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.33,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Sancti/01-08g [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.33,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Sancti/01-12t [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.33,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Epi2-0 [Oratio]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Epi2-0tt [Oratio]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Epi3-0 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.79,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Epi3-0tt [Graduale]": {
+  "status": "confirmed",
+  "score": 0.79,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Epi4-0 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.79,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Epi4-0tt [Graduale]": {
+  "status": "confirmed",
+  "score": 0.79,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Epi5-0 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.79,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Epi5-0tt [Graduale]": {
+  "status": "confirmed",
+  "score": 0.79,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Epi6-0 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.79,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Epi6-0tt [Graduale]": {
+  "status": "confirmed",
+  "score": 0.79,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Nat1-0 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.7,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Nat1-0a [Graduale]": {
+  "status": "confirmed",
+  "score": 0.7,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Sancti/01-05 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.7,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Nat2-0 [Secreta]": {
+  "status": "confirmed",
+  "score": 0.69,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Sancti/01-00 [Secreta]": {
+  "status": "confirmed",
+  "score": 0.69,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Sancti/01-03n [Secreta]": {
+  "status": "confirmed",
+  "score": 0.69,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Nat29 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.78,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Nat29o [Graduale]": {
+  "status": "confirmed",
+  "score": 0.78,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Nat30 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.78,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Nat30o [Graduale]": {
+  "status": "confirmed",
+  "score": 0.78,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Nat31 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.78,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Nat31o [Graduale]": {
+  "status": "confirmed",
+  "score": 0.78,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Sancti/12-25m3 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.78,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Pasc0-0 [Oratio]": {
+  "status": "confirmed",
+  "score": 0.91,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pasc0-1 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.87,
+  "books": [
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pasc0-2 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.71,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pasc0-2 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.75,
+  "books": [
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pasc0-2t [Introitus]": {
+  "status": "confirmed",
+  "score": 0.75,
+  "books": [
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pasc0-2 [Oratio]": {
+  "status": "confirmed",
+  "score": 0.91,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pasc0-2t [Oratio]": {
+  "status": "confirmed",
+  "score": 0.91,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pasc0-2 [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.5,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Pasc0-2t [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.5,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Pasc0-4 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.75,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pasc0-4 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.88,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pasc0-4t [Introitus]": {
+  "status": "confirmed",
+  "score": 0.88,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pasc0-4 [Oratio]": {
+  "status": "unconfirmed",
+  "score": 0.57,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pasc0-4t [Oratio]": {
+  "status": "unconfirmed",
+  "score": 0.57,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pasc0-4 [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.4,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pasc0-4t [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.4,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pasc0-4 [Secreta]": {
+  "status": "confirmed",
+  "score": 0.7,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pasc0-4t [Secreta]": {
+  "status": "confirmed",
+  "score": 0.7,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pasc0-6 [Secreta]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pasc0-6t [Secreta]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pasc0-6 [Sequentia]": {
+  "status": "unconfirmed",
+  "score": 0.0,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pasc0-6t [Sequentia]": {
+  "status": "unconfirmed",
+  "score": 0.0,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pasc0-0 [Sequentia]": {
+  "status": "unconfirmed",
+  "score": 0.0,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pasc0-1 [Sequentia]": {
+  "status": "unconfirmed",
+  "score": 0.0,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pasc0-2 [Sequentia]": {
+  "status": "unconfirmed",
+  "score": 0.0,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pasc0-2t [Sequentia]": {
+  "status": "unconfirmed",
+  "score": 0.0,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pasc0-3 [Sequentia]": {
+  "status": "unconfirmed",
+  "score": 0.0,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pasc0-3t [Sequentia]": {
+  "status": "unconfirmed",
+  "score": 0.0,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pasc0-4 [Sequentia]": {
+  "status": "unconfirmed",
+  "score": 0.0,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pasc0-4t [Sequentia]": {
+  "status": "unconfirmed",
+  "score": 0.0,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pasc0-5 [Sequentia]": {
+  "status": "unconfirmed",
+  "score": 0.0,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pasc0-5t [Sequentia]": {
+  "status": "unconfirmed",
+  "score": 0.0,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pasc1-0 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.9,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pasc2-0 [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.57,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pasc3-0 [Oratio]": {
+  "status": "confirmed",
+  "score": 0.73,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Pasc3-0r [Oratio]": {
+  "status": "confirmed",
+  "score": 0.73,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Pasc4-0 [Secreta]": {
+  "status": "confirmed",
+  "score": 0.64,
+  "books": [
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pasc4-0t [Secreta]": {
+  "status": "confirmed",
+  "score": 0.64,
+  "books": [
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pasc5-4 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Pasc5-5 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Pasc5-6 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Pasc6-1 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Pasc6-2 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Pasc6-3 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Pasc6-4 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Pasc6-4r [Introitus]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Pasc6-0 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.75,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Pasc7-0 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.79,
+  "books": [
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pasc7-4 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.79,
+  "books": [
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pasc7-4t [Introitus]": {
+  "status": "confirmed",
+  "score": 0.79,
+  "books": [
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pasc7-0 [Oratio]": {
+  "status": "confirmed",
+  "score": 0.77,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pasc7-4 [Oratio]": {
+  "status": "confirmed",
+  "score": 0.77,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pasc7-4t [Oratio]": {
+  "status": "confirmed",
+  "score": 0.77,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pasc7-0 [Sequentia]": {
+  "status": "confirmed",
+  "score": 0.78,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pasc7-1 [Sequentia]": {
+  "status": "confirmed",
+  "score": 0.78,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pasc7-2 [Sequentia]": {
+  "status": "confirmed",
+  "score": 0.78,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pasc7-3 [Sequentia]": {
+  "status": "confirmed",
+  "score": 0.78,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pasc7-4 [Sequentia]": {
+  "status": "confirmed",
+  "score": 0.78,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pasc7-4t [Sequentia]": {
+  "status": "confirmed",
+  "score": 0.78,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pasc7-5 [Sequentia]": {
+  "status": "confirmed",
+  "score": 0.78,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pasc7-5t [Sequentia]": {
+  "status": "confirmed",
+  "score": 0.78,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pasc7-6 [Sequentia]": {
+  "status": "confirmed",
+  "score": 0.78,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pasc7-6t [Sequentia]": {
+  "status": "confirmed",
+  "score": 0.78,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pasc7-1 [Oratio]": {
+  "status": "confirmed",
+  "score": 0.9,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Pasc7-1 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.75,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Pasc7-2 [Communio]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pasc7-2 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.86,
+  "books": [
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pasc7-3 [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.25,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pasc7-3 [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.5,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pasc7-5 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.69,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pasc7-5t [Introitus]": {
+  "status": "confirmed",
+  "score": 0.69,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pasc7-5 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.78,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pasc7-5t [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.78,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pasc7-6 [OratioL1]": {
+  "status": "unconfirmed",
+  "score": 0.09,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pasc7-6t [OratioL1]": {
+  "status": "unconfirmed",
+  "score": 0.09,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pasc7-6 [OratioL2]": {
+  "status": "unconfirmed",
+  "score": 0.11,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pasc7-6t [OratioL2]": {
+  "status": "unconfirmed",
+  "score": 0.11,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pasc7-6 [OratioL3]": {
+  "status": "unconfirmed",
+  "score": 0.14,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pasc7-6t [OratioL3]": {
+  "status": "unconfirmed",
+  "score": 0.14,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pasc7-6 [OratioL4]": {
+  "status": "unconfirmed",
+  "score": 0.14,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pasc7-6t [OratioL4]": {
+  "status": "unconfirmed",
+  "score": 0.14,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pasc7-6 [OratioL5]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pasc7-6t [OratioL5]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Adv3-6 [OratioL5]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Adv3-6o [OratioL5]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/093-6 [OratioL5]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad1-6 [OratioL5]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pasc7-6 [Oratio]": {
+  "status": "unconfirmed",
+  "score": 0.0,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pasc7-6t [Oratio]": {
+  "status": "unconfirmed",
+  "score": 0.0,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pasc7-6 [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.2,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pasc7-6t [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.2,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad6-1 [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.2,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad6-1t [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.2,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pent01-0 [Commemoratio Oratio]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Pent01-0a [Oratio]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Pent01-0r [Commemoratio Oratio]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Pent01-0t [Commemoratio Oratio]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Pent01-1 [Oratio]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Pent01-2 [Oratio]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Pent01-3 [Oratio]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Pent01-5 [Oratio]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Pent01-6 [Oratio]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Pent01-0 [Commemoratio Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.14,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Pent01-0a [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.14,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Pent01-0r [Commemoratio Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.14,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Pent01-0t [Commemoratio Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.14,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Pent01-1 [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.14,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Pent01-2 [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.14,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Pent01-3 [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.14,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Pent01-5 [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.14,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Pent01-6 [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.14,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Pent01-0 [Oratio]": {
+  "status": "confirmed",
+  "score": 0.93,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Pent01-0r [Oratio]": {
+  "status": "confirmed",
+  "score": 0.93,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Pent01-0t [Oratio]": {
+  "status": "confirmed",
+  "score": 0.93,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Pent01-0 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.78,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Pent01-0r [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.78,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Pent01-0t [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.78,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Pent01-0 [Secreta]": {
+  "status": "confirmed",
+  "score": 0.71,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Pent01-0r [Secreta]": {
+  "status": "confirmed",
+  "score": 0.71,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Pent01-0t [Secreta]": {
+  "status": "confirmed",
+  "score": 0.71,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Pent01-1 [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.43,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Pent01-2 [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.43,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Pent01-3 [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.43,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Pent01-5 [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.43,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Pent01-6 [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.43,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Pent01-4 [Sequentia]": {
+  "status": "unconfirmed",
+  "score": 0.53,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Pent03-0 [Commemoratio Oratio]": {
+  "status": "unconfirmed",
+  "score": 0.0,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pent02-5 [Oratio]": {
+  "status": "unconfirmed",
+  "score": 0.0,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pent03-0 [Commemoratio Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.0,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pent02-5 [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.0,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pent03-0 [Commemoratio Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.0,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pent02-5 [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.0,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pent03-0 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.73,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pent03-0o [Graduale]": {
+  "status": "confirmed",
+  "score": 0.73,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pent03-0r [Graduale]": {
+  "status": "confirmed",
+  "score": 0.73,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pent03-0 [Offertorium]": {
+  "status": "confirmed",
+  "score": 0.91,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pent03-0o [Offertorium]": {
+  "status": "confirmed",
+  "score": 0.91,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pent03-0r [Offertorium]": {
+  "status": "confirmed",
+  "score": 0.91,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pent03-0 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.6,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pent03-0o [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.6,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pent03-0r [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.6,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pent04-0 [Oratio]": {
+  "status": "confirmed",
+  "score": 0.8,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pent04-0o [Oratio]": {
+  "status": "confirmed",
+  "score": 0.8,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pent04-0 [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.57,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Pent04-0o [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.57,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Quad4-6 [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.57,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Quad4-6t [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.57,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Pent05-0 [Graduale]": {
+  "status": "unconfirmed",
+  "score": 0.45,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pent05-0 [Offertorium]": {
+  "status": "confirmed",
+  "score": 0.86,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Pent05-0o [Offertorium]": {
+  "status": "confirmed",
+  "score": 0.86,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Pent05-0 [Oratio]": {
+  "status": "confirmed",
+  "score": 0.91,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pent05-0o [Oratio]": {
+  "status": "confirmed",
+  "score": 0.91,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pent05-0 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.89,
+  "books": [
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pent05-0o [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.89,
+  "books": [
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pent05-0 [Secreta]": {
+  "status": "confirmed",
+  "score": 0.92,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Pent05-0o [Secreta]": {
+  "status": "confirmed",
+  "score": 0.92,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Pent06-0 [Graduale]": {
+  "status": "unconfirmed",
+  "score": 0.53,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pent06-0 [Oratio]": {
+  "status": "unconfirmed",
+  "score": 0.55,
+  "books": [
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pent07-0 [Oratio]": {
+  "status": "unconfirmed",
+  "score": 0.56,
+  "books": [
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pent07-0 [Secreta]": {
+  "status": "confirmed",
+  "score": 0.89,
+  "books": [
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pent09-0 [Oratio]": {
+  "status": "confirmed",
+  "score": 0.73,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pent09-0 [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.5,
+  "books": [
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pent10-0 [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.57,
+  "books": [
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pent10-0 [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.4,
+  "books": [
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pent11-0 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.64,
+  "books": [
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pent12-0 [Oratio]": {
+  "status": "confirmed",
+  "score": 0.91,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pent12-0 [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.14,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pent12-0 [Secreta]": {
+  "status": "confirmed",
+  "score": 0.6,
+  "books": [
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pent13-0 [Communio]": {
+  "status": "unconfirmed",
+  "score": 0.43,
+  "books": [
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pent13-0 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.75,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pent13-0 [Introitus]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pent13-0 [Oratio]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pent14-0 [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.5,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Pent15-0 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.73,
+  "books": [
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pent16-0 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.79,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pent16-0 [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.42,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Pent17-0 [Offertorium]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Pent17-0 [Secreta]": {
+  "status": "confirmed",
+  "score": 0.71,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Pent18-0 [Communio]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Pent18-0 [Oratio]": {
+  "status": "confirmed",
+  "score": 0.86,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Pent18-0 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.78,
+  "books": [
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pent18-0 [Secreta]": {
+  "status": "confirmed",
+  "score": 0.64,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Pent19-0 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.83,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Pent20-0 [Oratio]": {
+  "status": "unconfirmed",
+  "score": 0.55,
+  "books": [
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pent20-0 [Secreta]": {
+  "status": "confirmed",
+  "score": 0.78,
+  "books": [
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pent21-0 [Communio]": {
+  "status": "confirmed",
+  "score": 0.91,
+  "books": [
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pent21-0 [Introitus]": {
+  "status": "unconfirmed",
+  "score": 0.59,
+  "books": [
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pent21-0 [Offertorium]": {
+  "status": "confirmed",
+  "score": 0.75,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pent22-0 [Oratio]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Messbuch von P. Schott (1894)"
+  ]
+ },
+ "Tempora/Pent22-0 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.89,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pent22-0 [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.38,
+  "books": [
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pent23-0 [Graduale]": {
+  "status": "unconfirmed",
+  "score": 0.5,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Pent23-0tt [Graduale]": {
+  "status": "unconfirmed",
+  "score": 0.5,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Pent24-0 [Graduale]": {
+  "status": "unconfirmed",
+  "score": 0.5,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/PentEpi3-0 [Graduale]": {
+  "status": "unconfirmed",
+  "score": 0.5,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/PentEpi4-0 [Graduale]": {
+  "status": "unconfirmed",
+  "score": 0.5,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/PentEpi5-0 [Graduale]": {
+  "status": "unconfirmed",
+  "score": 0.5,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/PentEpi6-0 [Graduale]": {
+  "status": "unconfirmed",
+  "score": 0.5,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Pent24-0 [Oratio]": {
+  "status": "confirmed",
+  "score": 0.64,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Pent24-0 [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.33,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/PentEpi3-0 [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.43,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Epi3-0 [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.43,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Epi3-0tt [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.43,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/PentEpi5-0 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.86,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Quad1-2 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.86,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Epi5-0 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.86,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Epi5-0tt [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.86,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Quad1-0 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.79,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad1-0 [Introitus]": {
+  "status": "unconfirmed",
+  "score": 0.46,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad1-1 [Graduale]": {
+  "status": "unconfirmed",
+  "score": 0.19,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad1-1 [Super populum]": {
+  "status": "confirmed",
+  "score": 0.9,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad1-2 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.9,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad1-2 [Secreta]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad1-2 [Super populum]": {
+  "status": "confirmed",
+  "score": 0.64,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad1-3 [Introitus]": {
+  "status": "unconfirmed",
+  "score": 0.46,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Quad1-4 [Super populum]": {
+  "status": "confirmed",
+  "score": 0.83,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad1-5 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.73,
+  "books": [
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad1-5 [Introitus]": {
+  "status": "unconfirmed",
+  "score": 0.58,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad1-5 [Secreta]": {
+  "status": "confirmed",
+  "score": 0.6,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad1-5 [Super populum]": {
+  "status": "confirmed",
+  "score": 0.9,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad1-6 [Oratio]": {
+  "status": "confirmed",
+  "score": 0.86,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Quad2-0 [Introitus]": {
+  "status": "unconfirmed",
+  "score": 0.46,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Quad2-0 [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.33,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Quad2-1 [Graduale]": {
+  "status": "unconfirmed",
+  "score": 0.14,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad2-1 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.62,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad2-2 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.88,
+  "books": [
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad2-2 [Oratio]": {
+  "status": "unconfirmed",
+  "score": 0.25,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad2-2 [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.44,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad2-2 [Super populum]": {
+  "status": "confirmed",
+  "score": 0.69,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad2-3 [Oratio]": {
+  "status": "unconfirmed",
+  "score": 0.45,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Quad2-3 [Super populum]": {
+  "status": "confirmed",
+  "score": 0.72,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad2-4 [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.33,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad2-4 [Secreta]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad2-4 [Super populum]": {
+  "status": "unconfirmed",
+  "score": 0.44,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad2-5 [Graduale]": {
+  "status": "unconfirmed",
+  "score": 0.17,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad2-5 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.6,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad2-5 [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.13,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad2-5 [Secreta]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad3-0 [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.43,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad3-1 [Graduale]": {
+  "status": "unconfirmed",
+  "score": 0.26,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad3-1 [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.5,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad3-1 [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.17,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad3-1 [Super populum]": {
+  "status": "confirmed",
+  "score": 0.73,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad3-2 [Super populum]": {
+  "status": "confirmed",
+  "score": 0.75,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad3-3 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.78,
+  "books": [
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad3-3t [Graduale]": {
+  "status": "confirmed",
+  "score": 0.78,
+  "books": [
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad3-3 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.64,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad3-3t [Introitus]": {
+  "status": "confirmed",
+  "score": 0.64,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad3-3 [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.38,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad3-3t [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.38,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad3-3 [Secreta]": {
+  "status": "confirmed",
+  "score": 0.78,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad3-3t [Secreta]": {
+  "status": "confirmed",
+  "score": 0.78,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad3-4 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.83,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad3-4t [Introitus]": {
+  "status": "confirmed",
+  "score": 0.83,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad3-4 [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.13,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad3-4t [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.13,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad3-4 [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.09,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad3-4t [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.09,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad3-6 [Oratio]": {
+  "status": "confirmed",
+  "score": 0.78,
+  "books": [
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad3-6t [Oratio]": {
+  "status": "confirmed",
+  "score": 0.78,
+  "books": [
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad3-6 [Super populum]": {
+  "status": "unconfirmed",
+  "score": 0.47,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad3-6t [Super populum]": {
+  "status": "unconfirmed",
+  "score": 0.47,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad4-0 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.88,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad4-0t [Graduale]": {
+  "status": "confirmed",
+  "score": 0.88,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad4-1 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.63,
+  "books": [
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad4-1 [Super populum]": {
+  "status": "unconfirmed",
+  "score": 0.46,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad4-2 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.64,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad4-2t [Graduale]": {
+  "status": "confirmed",
+  "score": 0.64,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad4-2 [Offertorium]": {
+  "status": "confirmed",
+  "score": 0.9,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad4-2t [Offertorium]": {
+  "status": "confirmed",
+  "score": 0.9,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Pent15-0 [Offertorium]": {
+  "status": "confirmed",
+  "score": 0.9,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad4-2 [Oratio]": {
+  "status": "unconfirmed",
+  "score": 0.22,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad4-2t [Oratio]": {
+  "status": "unconfirmed",
+  "score": 0.22,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad4-2 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.71,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad4-2t [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.71,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad4-2 [Super populum]": {
+  "status": "confirmed",
+  "score": 0.73,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad4-2t [Super populum]": {
+  "status": "confirmed",
+  "score": 0.73,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad4-3 [Oratio]": {
+  "status": "confirmed",
+  "score": 0.73,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Quad4-3t [Oratio]": {
+  "status": "confirmed",
+  "score": 0.73,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Quad4-4 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad4-4t [Graduale]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad4-4 [Offertorium]": {
+  "status": "confirmed",
+  "score": 0.86,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad4-4t [Offertorium]": {
+  "status": "confirmed",
+  "score": 0.86,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad4-4 [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.57,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad4-4t [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.57,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad4-4 [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.55,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad4-4t [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.55,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad4-4 [Super populum]": {
+  "status": "confirmed",
+  "score": 0.79,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad4-4t [Super populum]": {
+  "status": "confirmed",
+  "score": 0.79,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad4-5 [Graduale]": {
+  "status": "unconfirmed",
+  "score": 0.38,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad4-5t [Graduale]": {
+  "status": "unconfirmed",
+  "score": 0.38,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad4-5 [Oratio]": {
+  "status": "unconfirmed",
+  "score": 0.5,
+  "books": [
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad4-5t [Oratio]": {
+  "status": "unconfirmed",
+  "score": 0.5,
+  "books": [
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad4-5 [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.25,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad4-5t [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.25,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad4-5 [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.5,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad4-5t [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.5,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad4-5 [Super populum]": {
+  "status": "confirmed",
+  "score": 0.6,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad4-5t [Super populum]": {
+  "status": "confirmed",
+  "score": 0.6,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad4-6 [Oratio]": {
+  "status": "confirmed",
+  "score": 0.78,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Quad4-6t [Oratio]": {
+  "status": "confirmed",
+  "score": 0.78,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Quad5-0 [Communio]": {
+  "status": "confirmed",
+  "score": 0.7,
+  "books": [
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad5-0t [Communio]": {
+  "status": "confirmed",
+  "score": 0.7,
+  "books": [
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad5-0 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.7,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad5-0t [Graduale]": {
+  "status": "confirmed",
+  "score": 0.7,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad5-1 [Graduale]": {
+  "status": "unconfirmed",
+  "score": 0.21,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad5-1 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.89,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad5-1 [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.25,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad5-1 [Super populum]": {
+  "status": "confirmed",
+  "score": 0.77,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad5-3 [Graduale]": {
+  "status": "unconfirmed",
+  "score": 0.24,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad5-3t [Graduale]": {
+  "status": "unconfirmed",
+  "score": 0.24,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad5-3 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.69,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad5-3t [Introitus]": {
+  "status": "confirmed",
+  "score": 0.69,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad5-3 [Oratio]": {
+  "status": "confirmed",
+  "score": 0.64,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Quad5-3t [Oratio]": {
+  "status": "confirmed",
+  "score": 0.64,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Quad5-4 [Oratio]": {
+  "status": "confirmed",
+  "score": 0.6,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Quad5-4t [Oratio]": {
+  "status": "confirmed",
+  "score": 0.6,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Quad5-5 [Commemoratio Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.14,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad5-5Feria [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.14,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad5-5Feriat [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.14,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad5-5 [Commemoratio Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.13,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad5-5Feria [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.13,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad5-5Feriat [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.13,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad5-5 [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.5,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad5-5Feria [Commemoratio Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.5,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad5-5Feriat [Commemoratio Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.5,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/09-15 [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.5,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/09-DT [Postcommunio]": {
+  "status": "unconfirmed",
+  "score": 0.5,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad5-5 [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.48,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad5-5Feria [Commemoratio Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.48,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad5-5Feriat [Commemoratio Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.48,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/09-15 [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.48,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Sancti/09-DT [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.48,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad5-5Feria [Graduale]": {
+  "status": "confirmed",
+  "score": 0.76,
+  "books": [
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad5-5Feriat [Graduale]": {
+  "status": "confirmed",
+  "score": 0.76,
+  "books": [
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad5-5Feria [Super populum]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad5-5Feriat [Super populum]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad3-3 [Super populum]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad3-3t [Super populum]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad5-6 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.75,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad5-6 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 1.0,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad5-6 [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.43,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad5-6 [Super populum]": {
+  "status": "confirmed",
+  "score": 0.75,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad6-0 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.68,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad6-0t [Graduale]": {
+  "status": "confirmed",
+  "score": 0.68,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad6-0r [Graduale]": {
+  "status": "confirmed",
+  "score": 0.68,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad6-0 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.64,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad6-0t [Introitus]": {
+  "status": "confirmed",
+  "score": 0.64,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad6-0r [Introitus]": {
+  "status": "confirmed",
+  "score": 0.64,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad6-0 [Secreta]": {
+  "status": "confirmed",
+  "score": 0.6,
+  "books": [
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad6-0t [Secreta]": {
+  "status": "confirmed",
+  "score": 0.6,
+  "books": [
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad6-0r [Secreta]": {
+  "status": "confirmed",
+  "score": 0.6,
+  "books": [
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad6-1 [Graduale]": {
+  "status": "unconfirmed",
+  "score": 0.13,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad6-1t [Graduale]": {
+  "status": "unconfirmed",
+  "score": 0.13,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad6-1 [Oratio]": {
+  "status": "confirmed",
+  "score": 0.78,
+  "books": [
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad6-1t [Oratio]": {
+  "status": "confirmed",
+  "score": 0.78,
+  "books": [
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad6-1 [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.43,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Quad6-1t [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.43,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Quad6-1 [Super populum]": {
+  "status": "confirmed",
+  "score": 0.64,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad6-1t [Super populum]": {
+  "status": "confirmed",
+  "score": 0.64,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad6-2 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.95,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad6-2 [Oratio]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad6-2 [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.33,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad6-2 [Super populum]": {
+  "status": "confirmed",
+  "score": 0.69,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad6-3 [Communio]": {
+  "status": "confirmed",
+  "score": 0.69,
+  "books": [
+   "Messbuch von P. Schott (1894)"
+  ]
+ },
+ "Tempora/Quad6-3 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.75,
+  "books": [
+   "Messbuch von P. Schott (1894)"
+  ]
+ },
+ "Tempora/Quad6-3 [Oratio]": {
+  "status": "unconfirmed",
+  "score": 0.43,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Quad6-4m2 [Oratio]": {
+  "status": "confirmed",
+  "score": 0.77,
+  "books": [
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad6-4rm2 [Oratio]": {
+  "status": "confirmed",
+  "score": 0.77,
+  "books": [
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad6-4m2 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad6-4rm2 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad6-4t [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad6-4rm2 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.89,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quadp2-0 [GradualeF]": {
+  "status": "confirmed",
+  "score": 0.8,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quadp2-1 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.8,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quadp2-2 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.8,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quadp2-3 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.8,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quadp2-4 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.8,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quadp2-5 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.8,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quadp2-6 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.8,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quadp2-0 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quadp2-0 [Oratio]": {
+  "status": "confirmed",
+  "score": 0.82,
+  "books": [
+   "Messbuch von P. Schott (1894)",
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quadp3-0 [GradualeF]": {
+  "status": "confirmed",
+  "score": 0.6,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quadp3-1 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.6,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quadp3-2 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.6,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quadp3-0 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.62,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quadp3-0 [Oratio]": {
+  "status": "confirmed",
+  "score": 0.71,
+  "books": [
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quadp3-3 [Introitus]": {
+  "status": "confirmed",
+  "score": 0.86,
+  "books": [
+   "Messbuch von P. Schott (1894)"
+  ]
+ },
+ "Tempora/Quadp3-3 [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.5,
+  "books": [
+   "Messbuch von P. Pachtler (1863)"
+  ]
+ },
+ "Tempora/Quadp3-4 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.75,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad2-2 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.75,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quadp3-4 [Oratio]": {
+  "status": "confirmed",
+  "score": 0.77,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quadp3-4 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad5-3 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quad5-3t [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.67,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quadp3-4 [Super populum]": {
+  "status": "confirmed",
+  "score": 0.64,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quadp3-5 [Graduale]": {
+  "status": "confirmed",
+  "score": 0.68,
+  "books": [
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quadp3-5 [Oratio]": {
+  "status": "confirmed",
+  "score": 0.64,
+  "books": [
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quadp3-5 [Secreta]": {
+  "status": "unconfirmed",
+  "score": 0.55,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quadp3-5 [Super populum]": {
+  "status": "confirmed",
+  "score": 0.69,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quadp3-6 [Graduale]": {
+  "status": "unconfirmed",
+  "score": 0.5,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quadp3-6 [Oratio]": {
+  "status": "confirmed",
+  "score": 0.9,
+  "books": [
+   "Messbuch von P. Pachtler (1863)",
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quadp3-6 [Postcommunio]": {
+  "status": "confirmed",
+  "score": 0.63,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ },
+ "Tempora/Quadp3-6 [Super populum]": {
+  "status": "unconfirmed",
+  "score": 0.58,
+  "books": [
+   "Messbuch von M. A. Wickel (1845)"
+  ]
+ }
+}

@@ -1,0 +1,2682 @@
+{
+ "source": "Divinum Officium (MIT) — missa/Espanol/Ordo/Ordo.txt",
+ "lang": "es",
+ "sections": [
+  {
+   "title": "",
+   "blocks": [
+    {
+     "when": "S",
+     "lines": [
+      {
+       "k": "include",
+       "t": "Vidiaquam"
+      }
+     ],
+     "align": []
+    }
+   ]
+  },
+  {
+   "title": "Incipit",
+   "blocks": [
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "El sacerdote al pie del altar, hecha la debida reverencia, se santigua con la señal de la cruz desde la frente hasta el pecho, y dice en voz clara:"
+      },
+      {
+       "k": "text",
+       "t": "En el nombre del Padre, ✠ y del Hijo, y del Espíritu Santo. Amén."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "when": "D",
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "En las Misas de Difuntos y desde el Domingo de Pasión hasta el Sábado Santo exclusivamente, este salmo se omite."
+      }
+     ],
+     "align": []
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "En seguida, con las manos juntas, inicia la Antífona:"
+      },
+      {
+       "k": "priest",
+       "t": "Entraré al altar de Dios."
+      },
+      {
+       "k": "server",
+       "t": "Al Dios que alegra mi juventud."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "when": "&Introibo",
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "El sacerdote alterna con el ministro recitando el salmo:"
+      },
+      {
+       "k": "rubric",
+       "t": "Ps. 42, 1-5"
+      },
+      {
+       "k": "priest",
+       "t": "Júzgame tú, oh Dios, y toma en tus manos mi causa: líbrame de una gente impía, y del hombre inicuo y engañador."
+      },
+      {
+       "k": "server",
+       "t": "Pues que tú eres, oh Dios, mi fortaleza, ¿por qué me has desechado de tí? ¿y por qué he de andar triste, mientras me aflige mi enemigo?"
+      },
+      {
+       "k": "priest",
+       "t": "Envíame tu luz y tu verdad: me han de guiar y conducir a tu monte santo, hasta tus tabernáculos."
+      },
+      {
+       "k": "server",
+       "t": "Y me acercaré al altar de Dios, al Dios que es la alegría de mi juventud."
+      },
+      {
+       "k": "priest",
+       "t": "Cantaré tus alabanzas con la cítara, oh Dios, oh Dios mío. ¿Por qué estás tú triste, oh alma mia? ¿y por qué me llenas de turbación?"
+      },
+      {
+       "k": "server",
+       "t": "Espera en Dios; porque todavía he de cantarle alabanzas, por ser él el Salvador, que está delante de mí, y el Dios mío."
+      },
+      {
+       "k": "priest",
+       "t": "Gloria al Padre, al Hijo y al Espíritu Santo."
+      },
+      {
+       "k": "server",
+       "t": "Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén."
+      },
+      {
+       "k": "rubric",
+       "t": "El sacerdote repite la Antífona:"
+      },
+      {
+       "k": "priest",
+       "t": "Entraré al altar de Dios."
+      },
+      {
+       "k": "server",
+       "t": "Al Dios que alegra mi juventud."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "El sacerdote, haciendo sobre sí el Signo de la Cruz, dice:"
+      },
+      {
+       "k": "priest",
+       "t": "Nuestro auxilio ✠ es el nombre del Señor."
+      },
+      {
+       "k": "server",
+       "t": "Que ha hecho el cielo y la tierra."
+      },
+      {
+       "k": "rubric",
+       "t": "Seguidamente, uniendo las manos y profundamente inclinado, dice el Yo Confieso:"
+      },
+      {
+       "k": "priest",
+       "t": "Yo pecador me confieso a Dios todopoderoso, a la bienaventurada siempre Virgen María, al bienaventurado San Miguel Arcángel, al bienaventurado San Juan Bautista, a los santos Apóstoles San Pedro y San Pablo, a todos los Santos y a vosotros, hermanos, que pequé mucho con el pensamiento, palabra y obra; ⟦dándose en el pecho tres veces⟧ por mi culpa, por mi culpa, por mi grandísima culpa. Por tanto, ruego a la bienaventurada siempre Virgen María, al bienaventurado San Miguel Arcángel, al bienaventurado San Juan Bautista, a los Santos Apóstoles San Pedro y San Pablo, a todos los Santos y a vosotros, hermanos, que roguéis por mí a Dios Nuestro Señor."
+      },
+      {
+       "k": "server",
+       "t": "Dios todopoderoso tenga misericordia de ti y, perdonados tus pecados, te lleve a la vida eterna."
+      },
+      {
+       "k": "rubric",
+       "t": "El sacerdote contesta:"
+      },
+      {
+       "k": "priest",
+       "t": "Amén."
+      },
+      {
+       "k": "rubric",
+       "t": "El ministro dice el Yo Confieso."
+      },
+      {
+       "k": "server",
+       "t": "Yo pecador me confieso a Dios todopoderoso, a la bienaventurada siempre Virgen María, al bienaventurado San Miguel Arcángel, al bienaventurado San Juan Bautista, a los santos Apóstoles San Pedro y San Pablo, a todos los Santos y a vos, Padre, que pequé mucho con el pensamiento, palabra y obra; ⟦dándose en el pecho tres veces⟧ por mi culpa, por mi culpa, por mi grandísima culpa. Por tanto, ruego a la bienaventurada siempre Virgen María, al bienaventurado San Miguel Arcángel, al bienaventurado San Juan Bautista, a los Santos Apóstoles San Pedro y San Pablo, a todos los Santos y a vos, Padre, que roguéis por mí a Dios Nuestro Señor."
+      },
+      {
+       "k": "rubric",
+       "t": "Ahora el sacerdote, con sus manos unidas, dice:"
+      },
+      {
+       "k": "priest",
+       "t": "Dios Todopoderoso tenga misericordia de vosotros y, perdonados vuestros pecados, os lleve a la vida eterna."
+      },
+      {
+       "k": "server",
+       "t": "Amén."
+      },
+      {
+       "k": "rubric",
+       "t": "Haciendo sobre sí el Signo de la Cruz, el sacerdote dice:"
+      },
+      {
+       "k": "priest",
+       "t": "El Señor omnipotente y misericordioso nos conceda el perdón, ✠ la absolución y remisión de nuestros pecados."
+      },
+      {
+       "k": "server",
+       "t": "Amén."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Inclinado, prosigue:"
+      },
+      {
+       "k": "priest",
+       "t": "Dios mío, volviéndoos a nosotros, nos daréis vida."
+      },
+      {
+       "k": "server",
+       "t": "Y vuestro pueblo se alegrará en Vos."
+      },
+      {
+       "k": "priest",
+       "t": "Mostradnos, Señor, vuestra misericordia."
+      },
+      {
+       "k": "server",
+       "t": "Y dadnos vuestra salvación."
+      },
+      {
+       "k": "priest",
+       "t": "Escuchad, Señor, mi oración."
+      },
+      {
+       "k": "server",
+       "t": "Y mi clamor llegue a Vos."
+      },
+      {
+       "k": "priest",
+       "t": "El Señor esté con vosotros."
+      },
+      {
+       "k": "server",
+       "t": "Y con tu espíritu."
+      },
+      {
+       "k": "rubric",
+       "t": "Extendiendo y uniendo las manos, el sacerdote dice en alto: «Oremos». Ahora, al ascender al altar, dice en voz baja:"
+      },
+      {
+       "k": "text",
+       "t": "Oremos"
+      },
+      {
+       "k": "text",
+       "t": "Os rogamos, Señor, que apartéis de nosotros nuestras iniquidades, para que podamos entrar con pureza en el Santo de los santos. Por Jesucristo Nuestro Señor. Amén."
+      },
+      {
+       "k": "rubric",
+       "t": "Inclinado y con las manos unidas sobre el altar, el sacerdote dice:"
+      },
+      {
+       "k": "text",
+       "t": "Señor, os suplicamos por los méritos de vuestros Santos cuyas reliquias están aquí ⟦besa el altar⟧ y de todos los Santos, que os dignéis perdonarme todos mis pecados. Amén."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Incensación",
+   "when": "S",
+   "blocks": [
+    {
+     "when": "S",
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "En las Misas Solemnes el altar es incensado. El diácono dice:"
+      },
+      {
+       "k": "text",
+       "t": "Bendecid, reverendo padre."
+      },
+      {
+       "k": "rubric",
+       "t": "Al bendecir el incienso, el sacerdote dice:"
+      },
+      {
+       "k": "text",
+       "t": "Que te bendiga ✠ Aquel en cuyo honor eres quemado. Amén."
+      },
+      {
+       "k": "rubric",
+       "t": "El sacerdote acepta el turíbulo del diácono e inciensa el altar. El diácono retoma el turíbulo e inciensa al sacerdote."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Introito",
+   "blocks": [
+    {
+     "lines": [
+      {
+       "k": "proper",
+       "t": "introitus"
+      }
+     ],
+     "align": []
+    }
+   ]
+  },
+  {
+   "title": "Kyrie",
+   "blocks": [
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "El sacerdote, en el centro del altar, dice, alternando con el ministro:"
+      },
+      {
+       "k": "priest",
+       "t": "Señor, ten piedad."
+      },
+      {
+       "k": "server",
+       "t": "Señor, ten piedad."
+      },
+      {
+       "k": "priest",
+       "t": "Señor, ten piedad."
+      },
+      {
+       "k": "server",
+       "t": "Cristo, ten piedad."
+      },
+      {
+       "k": "priest",
+       "t": "Cristo, ten piedad."
+      },
+      {
+       "k": "server",
+       "t": "Cristo, ten piedad."
+      },
+      {
+       "k": "priest",
+       "t": "Señor, ten piedad."
+      },
+      {
+       "k": "server",
+       "t": "Señor, ten piedad."
+      },
+      {
+       "k": "priest",
+       "t": "Señor, ten piedad."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "heading",
+       "t": "Gloria"
+      }
+     ],
+     "align": []
+    },
+    {
+     "when": "&GloriaM",
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Después, en el centro del altar, extendiendo y uniendo las manos e inclinando ligeramente la cabeza, el sacerdote dice -excepto en Cuaresma, Adviento y en las Misas de Difuntos- el Gloria. Cuando dice las palabras: «os adoramos», «os damos gracias», «Jesucristo» y «recibid nuestra súplica» inclina la cabeza, y al final se hace el Signo de la Cruz de la frente al pecho:"
+      },
+      {
+       "k": "text",
+       "t": "Gloria a Dios en las alturas, y en la tierra paz a los hombres de buena voluntad. Os alabamos. Os bendecimos. Os adoramos. Os glorificamos. Os damos gracias por vuestra grande gloria. Señor, Dios, Rey de los cielos, Dios Padre omnipotente. Señor, Hijo Unigénito, Jesucristo. Señor Dios, Cordero de Dios, Hijo del Padre. Vos que quitáis los pecados del mundo, compadeceos de nosotros. Vos que quitáis los pecados del mundo, recibid nuestra súplica. Vos que estáis sentado a la diestra del Padre, compadeceos de nosotros. Porque Vos solo sois Santo. Vos solo sois el Señor. Vos solo sois el Altísimo, Jesucristo. Con el Espíritu Santo, ✠ en la gloria de Dios Padre. Amén."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Colecta",
+   "blocks": [
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Después besa el altar en el medio y, vuelto hacia el pueblo, dice:"
+      },
+      {
+       "k": "versicle",
+       "t": "El Señor esté con vosotros."
+      },
+      {
+       "k": "response",
+       "t": "Y con tu espíritu."
+      },
+      {
+       "k": "rubric",
+       "t": "Las Colectas son las oraciones de todos los fieles que asisten al Santo Sacrificio. Levantando la voz, las manos y sus sentimientos a Dios, el sacerdote anima a los fieles a unir sus oraciones con la suya."
+      },
+      {
+       "k": "proper",
+       "t": "collect"
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Lectura",
+   "blocks": [
+    {
+     "lines": [
+      {
+       "k": "proper",
+       "t": "lectio"
+      },
+      {
+       "k": "response",
+       "t": "Demos gracias a Dios."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Gradual",
+   "blocks": [
+    {
+     "lines": [
+      {
+       "k": "proper",
+       "t": "graduale"
+      }
+     ],
+     "align": []
+    }
+   ]
+  },
+  {
+   "title": "Evangelio",
+   "when": "SnD",
+   "blocks": [
+    {
+     "when": "SnD",
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "En las Misas Solemnes, el sacerdote bendice el incienso, y el diácono, arrodillado ante el altar con sus manos unidas, dice el «Munda cor»."
+      },
+      {
+       "k": "text",
+       "t": "Limpiad mi corazón y mis labios, Dios todopoderoso, que limpiasteis con una brasa encendida los labios del profeta Isaías: dignaos limpiarme con vuestra benigna misericordia de tal modo que pueda anunciar dignamente vuestro santo Evangelio. Por Cristo nuestro Señor. Amén."
+      },
+      {
+       "k": "rubric",
+       "t": "Después toma el libro del altar y, arrodillado de nuevo ante el sacerdote, pide su bendición, dice:"
+      },
+      {
+       "k": "deacon",
+       "t": "Bendecidme, Señor."
+      },
+      {
+       "k": "rubric",
+       "t": "Responde el sacerdote:"
+      },
+      {
+       "k": "priest",
+       "t": "El Señor esté en tu corazón y en tus labios, para que anuncies dignamente y como es debido su santo Evangelio:"
+      },
+      {
+       "k": "text",
+       "t": "en el nombre del Padre, y del Hijo, ✠ y del Espíritu Santo. Amén."
+      },
+      {
+       "k": "rubric",
+       "t": "Ahora, volviéndose al libro, con las manos unidas, el sacerdote -en las Misas Solemnes el diácono- dice:"
+      },
+      {
+       "k": "priest",
+       "t": "El Señor esté con vosotros."
+      },
+      {
+       "k": "server",
+       "t": "Y con tu espíritu."
+      },
+      {
+       "k": "versicle",
+       "t": "Continuación ✠ del Santo Evangelio según N."
+      },
+      {
+       "k": "response",
+       "t": "Gloria a Ti, Señor."
+      },
+      {
+       "k": "proper",
+       "t": "evangelium"
+      },
+      {
+       "k": "response",
+       "t": "Alabanza a Ti, oh Cristo."
+      },
+      {
+       "k": "priest",
+       "t": "Por las palabras de este Evangelio, sean borrados nuestros pecados."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Evangelio",
+   "when": "RnD",
+   "blocks": [
+    {
+     "when": "RnD",
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "El Misal es trasladado al otro lado del altar. En las Misas Ordinarias, el sacerdote, inclinándose en el centro del altar, con las manos unidas, dice:"
+      },
+      {
+       "k": "text",
+       "t": "Limpiad mi corazón y mis labios, Dios todopoderoso, que limpiasteis con una brasa encendida los labios del profeta Isaías: dignaos limpiarme con vuestra benigna misericordia de tal modo que pueda anunciar dignamente vuestro santo Evangelio. Por Cristo nuestro Señor. Amén."
+      },
+      {
+       "k": "text",
+       "t": "Bendecidme, Señor. El Señor esté en mi corazón y en mis labios para anunciar dignamente y como es debido su santo Evangelio. Amén."
+      },
+      {
+       "k": "rubric",
+       "t": ""
+      },
+      {
+       "k": "priest",
+       "t": "El Señor esté con vosotros."
+      },
+      {
+       "k": "server",
+       "t": "Y con tu espíritu."
+      },
+      {
+       "k": "versicle",
+       "t": "Continuación ✠ del Santo Evangelio según N."
+      },
+      {
+       "k": "response",
+       "t": "Gloria a Ti, Señor."
+      },
+      {
+       "k": "proper",
+       "t": "evangelium"
+      },
+      {
+       "k": "response",
+       "t": "Alabanza a Ti, oh Cristo."
+      },
+      {
+       "k": "priest",
+       "t": "Por las palabras de este Evangelio, sean borrados nuestros pecados."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Evangelium",
+   "when": "D",
+   "blocks": [
+    {
+     "when": "D",
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "En las Misas de Difuntos se dice el «Munda cor», pero no se pide la bendición ni el sacerdote besa el Evangelio."
+      },
+      {
+       "k": "text",
+       "t": "Limpiad mi corazón y mis labios, Dios todopoderoso, que limpiasteis con una brasa encendida los labios del profeta Isaías: dignaos limpiarme con vuestra benigna misericordia de tal modo que pueda anunciar dignamente vuestro santo Evangelio. Por Cristo nuestro Señor. Amén."
+      },
+      {
+       "k": "rubric",
+       "t": ""
+      },
+      {
+       "k": "priest",
+       "t": "El Señor esté con vosotros."
+      },
+      {
+       "k": "server",
+       "t": "Y con tu espíritu."
+      },
+      {
+       "k": "versicle",
+       "t": "Continuación ✠ del Santo Evangelio según N."
+      },
+      {
+       "k": "response",
+       "t": "Gloria a Ti, Señor."
+      },
+      {
+       "k": "proper",
+       "t": "evangelium"
+      },
+      {
+       "k": "response",
+       "t": "Alabanza a Ti, oh Cristo."
+      },
+      {
+       "k": "priest",
+       "t": "Por las palabras de este Evangelio, sean borrados nuestros pecados."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Credo",
+   "blocks": [
+    {
+     "when": "&Credo",
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Los Domingos y en ciertas Fiestas el sacerdote recita el Credo, sumario de la Doctrina Católica. Esta profesión de fe fue promulgada en los Concilios Generales de Nicea en el 325 y de Constantinopla en 381 para condenar las herejías que negaban que Jesucristo y el Espíritu Santo fueran Dios."
+      },
+      {
+       "k": "text",
+       "t": "Creo en un solo Dios, Padre todopoderoso, Creador del cielo y de la tierra y de todas las cosas visibles e invisibles. Y en un solo Señor Jesucristo, Hijo Unigénito de Dios. Y nacido del Padre antes de todos los siglos. Dios de Dios, luz de luz, Dios verdadero del verdadero Dios. Engendrado, no hecho, consustancial al Padre, por quien fueron hechas todas las cosas. El cual, por nosotros los hombres y por nuestra salvación, bajó de los cielos. ⟦Aquí se hace genuflexión⟧ Y por obra del Espíritu Santo se encarnó de María Virgen, y se hizo Hombre. ⟦Se levantan⟧ Fue crucificado también por nosotros, padeció bajo el poder de Poncio Pilato y fue sepultado. Y resucitó al tercer día, según las Escrituras. Subió al cielo, donde está sentado a la diestra de Dios Padre. Y ha de venir segunda vez con gloria para juzgar a los vivos y a los muertos y su reino no tendrá fin. Creo en el Espíritu Santo, Señor y vivificador que procede del Padre y del Hijo. Y que con el Padre y el Hijo es juntamente adorado y glorificado; que habló por boca de los profetas. Y creo en la Iglesia, que es una, santa, católica y apostólica. Confieso un solo bautismo para la remisión de los pecados. Y espero la resurrección de los muertos. Y la vida del ✠ siglo venidero. Amén."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ofertorio",
+   "blocks": [
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "El sacerdote besa el altar y saluda al pueblo que estará de pie, y dice:"
+      },
+      {
+       "k": "priest",
+       "t": "El Señor esté con vosotros."
+      },
+      {
+       "k": "server",
+       "t": "Y con tu espíritu."
+      },
+      {
+       "k": "rubric",
+       "t": "Tras saludar al pueblo otra vez, el sacerdote accede al Sacrificio de la Misa y pide a los fieles orar con él."
+      },
+      {
+       "k": "text",
+       "t": "Oremos."
+      },
+      {
+       "k": "proper",
+       "t": "offertorium"
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Ahora el sacerdote lee el verso del Ofertorio, una breve cita de la Sagrada Escritura que varía según la Misa del día. Tras ello, ofrece el pan y el vino que, por la virtud de las palabras de la consagración, será el Cuerpo y la Sangre de Jesucristo. Toma la patena con la hostia y la ofrece, diciendo:"
+      },
+      {
+       "k": "text",
+       "t": "Recibid, oh Padre santo, omnipotente Dios, esta inmaculada Hostia que yo, indigno sacerdote vuestro, os ofrezco a Vos, mi Dios vivo y verdadero, por mis innumerables pecados, ofensas y negligencias, por todos los que están presentes, y también por todos los fieles cristianos, vivos y difuntos, para que a mí y a ellos nos sea causa de salud para la vida eterna. Amén."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Después, haciendo una cruz con la misma patena, deja la Hostia sobre el corporal. El diácono sirve el vino y el subdiácono el agua en el cáliz; o, si la Misa es rezada, el sacerdote echa uno y otra, y bendice con la señal de la cruz el agua que ha de mezclarse en el cáliz (en las Misas de difuntos no la bendice), diciendo:"
+      },
+      {
+       "k": "text",
+       "t": "Oh Dios, que creasteis maravillosamente la dignidad de la naturaleza humana y más maravillosamente aún la habéis reformado por el misterio que representa la mezcla de esta agua y vino, hacednos participar de la divinidad de vuestro Hijo, Señor Nuestro Jesucristo, que se dignó hacerse partícipe de nuestra humanidad: El cual, siendo Dios, vive y reina con Vos en unidad del Espíritu Santo, por todos los siglos de los siglos. Amén."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "when": "D",
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "En las Misas de Difuntos se dice la oración precedente, pero no se bendice el agua."
+      }
+     ],
+     "align": []
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Después toma el cáliz y lo ofrece, diciendo:"
+      },
+      {
+       "k": "text",
+       "t": "Os ofrecemos, Señor, el Cáliz de Salvación, suplicando a vuestra clemencia que en suave olor ascienda a la presencia de vuestra divina Majestad, por nuestra salvación y la de todo el mundo. Amén."
+      },
+      {
+       "k": "rubric",
+       "t": "El sacerdote hace el Signo de la Cruz con el cáliz, lo pone sobre el corporal y lo cubre con el palio. Ahora, con sus manos unidas sobre el altar, e inclinándose un poco, dice:"
+      },
+      {
+       "k": "text",
+       "t": "Con espíritu de humildad y con corazón contrito seamos recibidos por Vos, Señor: y sea hoy nuestro sacrificio en vuestra presencia tal que os agrade, Señor Dios."
+      },
+      {
+       "k": "rubric",
+       "t": "Erguido, extiende las manos y, elevándolas, las junta; alza los ojos al cielo, los baja en seguida y dice:"
+      },
+      {
+       "k": "text",
+       "t": "Venid, Santificador omnipotente, eterno Dios, y bendecid ✠ este Sacrificio, preparado a honra de vuestro santo Nombre."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Incensación",
+   "when": "S",
+   "blocks": [
+    {
+     "when": "S",
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Durante las Misas Solemnes se inciensan las ofrendas de pan y vino, así como el altar y todos los presentes. El celebrante bendice el incienso, diciendo:"
+      },
+      {
+       "k": "text",
+       "t": "Por la intercesión de San Miguel Arcángel, que asiste a la diestra del altar de los perfumes, y de todos sus elegidos, dígnese el Señor bendecir ✠ este incienso y recibirlo en olor de suavidad. Por Jesucristo Nuestro Señor. Amén."
+      },
+      {
+       "k": "rubric",
+       "t": "Al recibir el turíbulo inciensa el pan y el vino:"
+      },
+      {
+       "k": "text",
+       "t": "Suba, oh Señor, hasta Vos este incienso que Vos habéis bendecido, y descienda sobre nosotros vuestra misericordia."
+      },
+      {
+       "k": "rubric",
+       "t": "En seguida, inciensa el altar recitando:"
+      },
+      {
+       "k": "rubric",
+       "t": "Ps. 140, 2-4"
+      },
+      {
+       "k": "text",
+       "t": "Suba mi oración, oh Señor, como sube este incienso; valga la elevación de mis manos como el sacrificio vespertino. Pon, oh Señor, guarda a mi boca y un candado a mis labios, para que mi corazón no se desahogue con expresiones maliciosas, buscando cómo excusar mis pecados."
+      },
+      {
+       "k": "rubric",
+       "t": "Entregándole el turíbulo al diácono, el sacerdote dice:"
+      },
+      {
+       "k": "text",
+       "t": "Encienda el Señor en nosotros el fuego de su amor y la llama de su eterna caridad. Amén."
+      },
+      {
+       "k": "rubric",
+       "t": "Se inciensa, por orden, el celebrante, el clero y los fieles."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "El sacerdote se lava los dedos simbolizando la pureza y limpieza interior de cuantos participan en este gran Sacrificio."
+      },
+      {
+       "k": "rubric",
+       "t": "Salmo 25, 6-12"
+      },
+      {
+       "k": "text",
+       "t": "Entre los inocentes lavaré mis manos, y rodearé vuestro altar, Señor, para oír la voz de alabanza y contar todas vuestras maravillas. Señor, he amado la hermosura de vuestra casa y el lugar donde habita vuestra gloria. No perdáis, oh Dios, mi alma con los impíos, ni mi vida con los hombres sanguinarios, en cuyas manos está la iniquidad, y cuya diestra está llena de dádivas. Mas yo he andado en mi inocencia: rescatadme y tened misericordia de mí. Mi pie se ha mantenido en el camino recto: en las asambleas os bendeciré, Señor."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "when": "nD",
+     "lines": [
+      {
+       "k": "versicle",
+       "t": "Gloria al Padre, al Hijo, y al Espíritu Santo."
+      },
+      {
+       "k": "response",
+       "t": "Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "En el centro del altar, el sacerdote, ligeramente inclinado y con las manos unidas, dice:"
+      },
+      {
+       "k": "text",
+       "t": "Recibid, oh Santa Trinidad, esta oblación que os ofrecemos en memoria de la Pasión, Resurrección y Ascensión de nuestro Señor Jesucristo; y en honor de la Bienaventurada siempre Virgen María y de San Juan Bautista y de los Santos Apóstoles Pedro y Pablo, y de éstos y de todos los Santos, para que a ellos les ceda en honor y a nosotros en salud, y ellos en los cielos se dignen interceder por nosotros que celebramos su memoria en la tierra. Por el mismo Jesucristo nuestro Señor. Amén."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Después besa el altar y, vuelto hacia el pueblo, extendiendo y juntando las manos, dice en voz un poco elevada:"
+      },
+      {
+       "k": "priest",
+       "t": "Orad, hermanos, para que este Sacrificio, mío y vuestro, sea aceptable a Dios Padre Omnipotente."
+      },
+      {
+       "k": "rubric",
+       "t": "El ministro responde:"
+      },
+      {
+       "k": "server",
+       "t": "El Señor reciba de tus manos este Sacrificio, para alabanza y gloria de su Nombre, y también para utilidad nuestra y de toda su santa Iglesia."
+      },
+      {
+       "k": "rubric",
+       "t": "El sacerdote dice en voz baja:"
+      },
+      {
+       "k": "priest",
+       "t": "Amén."
+      },
+      {
+       "k": "rubric",
+       "t": "Con las manos extendidas dice en voz baja las Oraciones Secretas, sin el «Oremos». Las Oraciones Secretas dependen de la Misa y se encuentran en la Misa del Día. Al acabar, el sacerdote dice o canta: S. Por los siglos de los siglos. M. Amén."
+      },
+      {
+       "k": "separator",
+       "t": ""
+      },
+      {
+       "k": "heading",
+       "t": "Secreta"
+      },
+      {
+       "k": "proper",
+       "t": "secreta"
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Prefacio",
+   "blocks": [
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "El sacerdote comienza el prefacio, una llamada de acción de gracias a Dios Padre por Jesucristo, en unión con todos los espíritus celestiales. La oración de acción de gracias difiere para las Fiestas importantes. El sacerdote comienza el prefacio poniendo las manos sobre el altar. Las eleva ligeramente al decir «Arriba los corazones». Une las manos ante el pecho e inclina la cabeza al decir «Demos gracias al Señor, Dios nuestro». Luego separa las manos y las mantiene separadas hasta el final del prefacio. Terminado este, las junta de nuevo e inclinado dice «Santo». Y cuando dice «Bendito el que viene», hace sobre sí el Signo de la Cruz."
+      },
+      {
+       "k": "priest",
+       "t": "El Señor esté con vosotros."
+      },
+      {
+       "k": "server",
+       "t": "Y con tu espíritu."
+      },
+      {
+       "k": "priest",
+       "t": "Arriba los corazones."
+      },
+      {
+       "k": "server",
+       "t": "Los tenemos ya elevados al Señor."
+      },
+      {
+       "k": "priest",
+       "t": "Demos gracias al Señor, Dios nuestro."
+      },
+      {
+       "k": "server",
+       "t": "Es digno y justo."
+      },
+      {
+       "k": "separator",
+       "t": ""
+      },
+      {
+       "k": "proper",
+       "t": "prefatio"
+      },
+      {
+       "k": "separator",
+       "t": ""
+      },
+      {
+       "k": "text",
+       "t": "Santo, Santo, Santo es el Señor Dios de los ejércitos. Llenos están los cielos y la tierra de vuestra gloria. Hosanna en las alturas. Bendito el que viene en el nombre del Señor. Hosanna en las alturas."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Canon",
+   "blocks": [
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "El celebrante extiende, levanta y une sus manos, eleva sus ojos al cielo, se inclina profundamente y dice en voz baja:"
+      },
+      {
+       "k": "text",
+       "t": "Os rogamos, pues, humildemente, clementísimo Padre, por Jesucristo vuestro Hijo, nuestro Señor, que aceptéis y bendigáis ⟦besa el altar y une sus manos⟧ estos ✠ dones, estos ✠ presentes, estos santos ✠ sacrificios, ⟦aquí, extiende las manos y prosigue:⟧ que os ofrecemos en primer lugar, por vuestra santa Iglesia Católica para que os dignéis darle la paz, guardarla, unirla y gobernarla en toda la redondez de la tierra, juntamente con vuestro siervo nuestro Papa N., nuestro Obispo N., y con todos los ortodoxos que profesan la fe católica y apostólica."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Memento de vivos"
+      },
+      {
+       "k": "text",
+       "t": "Acordáos, Señor, de vuestros siervos y siervas N. y N. ⟦Aquí el sacerdote ruega por aquella intención, persona o familiar, etc., por la cual aplica la Misa. Únanse los fieles a la oración rogando por sus particulares intenciones⟧ y de todos los aquí presentes, cuya fe y devota entrega os son bien conocidas; por quienes os ofrezco y también ellos os ofrecen este sacrificio de alabanza por sí y por todos los suyos, por la redención de sus almas, por la esperanza de su salud espiritual y corporal; y os cumplen sus promesas, Dios eterno, vivo y verdadero."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "proper",
+       "t": "communicantes"
+      },
+      {
+       "k": "text",
+       "t": "y la de vuestros santos Apóstoles y Mártires Pedro, Pablo, Andrés, Santiago, Juan, Tomás, Santiago, Felipe, Bartolomé, Mateo, Simón y Tadeo, Lino, Cleto, Clemente, Sixto, Cornelio, Cipriano, Lorenzo, Crisógono, Juan y Pablo, Cosme y Damián y la de todos vuestros Santos, por cuyos méritos y ruegos concedednos en todas las cosas el auxilio de vuestra protección ⟦Une las manos⟧. Por el mismo Cristo nuestro Señor. Amén."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Teniendo las manos extendidas sobre las ofrendas, dice:"
+      },
+      {
+       "k": "text",
+       "t": "Aceptad propicio, Señor, la ofrenda de vuestros sacerdotes y de todo vuestro pueblo;"
+      },
+      {
+       "k": "proper",
+       "t": "hancigitur"
+      },
+      {
+       "k": "text",
+       "t": "disponed en vuestra paz nuestros días; libradnos de la eterna condenación, y haced que seamos contados en el número de vuestros elegidos ⟦Une las manos⟧. Por Cristo nuestro Señor. Amén."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "text",
+       "t": "Rogamos, oh Dios, que esta ofrenda sea en todo ⟦el celebrante hace la señal de la cruz sobre la oblata tres veces:⟧ bendita ✠, reconocida ✠, valedera ✠, espiritual y aceptable a vuestra Majestad,⟦signa la hostia y después el cáliz:⟧ para que se nos convierta en el Cuerpo ✠ y Sangre ✠ de vuestro muy amado Hijo, nuestro Señor Jesucristo."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Ha llegado el momento sublime. El sacerdote toma en sus manos la Hostia que va a consagrar y dice:"
+      },
+      {
+       "k": "text",
+       "t": "El cual, el día antes de su pasión ⟦toma la hostia:⟧ tomó el pan en sus santas y venerables manos ⟦eleva sus ojos al cielo⟧ y, levantando los ojos al Cielo, a Vos, oh Dios, su Padre omnipotente, ⟦inclinando la cabeza:⟧ dándoos gracias, ⟦hace la señal de la cruz sobre la Hostia:⟧ lo ✠ bendijo, lo partió y lo dio a sus discípulos, diciendo: Tomad y comed todos de él:"
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Levantando la hostia con ambas manos, se inclina profundamente y pronuncia las palabras de la Consagración:"
+      },
+      {
+       "k": "separator",
+       "t": ""
+      },
+      {
+       "k": "consecration",
+       "t": "PORQUE ESTO ES MI CUERPO."
+      },
+      {
+       "k": "separator",
+       "t": ""
+      },
+      {
+       "k": "rubric",
+       "t": "El sacerdote se arrodilla para adorar la Sagrada Hostia, que ahora es ya verdaderamente el Cuerpo de Cristo. Eleva aquí la Hostia para que esta sea adorada; en seguida, la deposita en el corporal y se arrodilla de nuevo."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "El cáliz se descubre en este momento:"
+      },
+      {
+       "k": "text",
+       "t": "Igualmente, después de cenar, ⟦toma el cáliz en ambas manos:⟧ tomando este precioso Cáliz en sus venerables y sagradas manos, ⟦inclina la cabeza:⟧ dándoos también gracias, ⟦hace la señal de la cruz sobre el cáliz:⟧ lo bendijo ✠ y lo dio a sus discípulos, diciendo: Tomad y bebed todos de él:"
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Elevando un poco el cáliz, recita las palabras de la Consagración:"
+      },
+      {
+       "k": "separator",
+       "t": ""
+      },
+      {
+       "k": "consecration",
+       "t": "PORQUE ÉSTE ES EL CÁLIZ DE MI SANGRE, DEL NUEVO Y ETERNO TESTAMENTO; MISTERIO DE LA FE; SANGRE QUE SERÁ DERRAMADA POR VOSOTROS Y POR MUCHOS PARA PERDÓN DE LOS PECADOS."
+      },
+      {
+       "k": "separator",
+       "t": ""
+      },
+      {
+       "k": "rubric",
+       "t": "Tras la elevación del Cáliz, el sacerdote dice en voz baja:"
+      },
+      {
+       "k": "text",
+       "t": "Todas las veces que hiciereis esto, lo haréis en memoria mía."
+      },
+      {
+       "k": "rubric",
+       "t": "Adora el sacerdote con genuflexión la Sangre de Jesús, ya presente en el Cáliz, y la levanta para que sea adorada."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Después, con las manos separadas, dice:"
+      },
+      {
+       "k": "text",
+       "t": "Por eso, Señor, nosotros, vuestros sacerdotes, y con nosotros vuestro pueblo santo, renovando la memoria de la bendita Pasión del mismo Jesucristo, Señor nuestro, de su Resurrección del sepulcro, como también de su gloriosa Ascensión a los cielos, a vuestra divina Majestad, ofrecemos de vuestros dones y regalos una hostia ✠ pura, hostia ✠ santa, hostia ✠ inmaculada, el Pan ✠ santo de vida eterna y el Cáliz ✠ de perpetua salud."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Y continúa diciendo, con las manos extendidas:"
+      },
+      {
+       "k": "text",
+       "t": "Sobre ellos dignaos mirar con rostro propicio y sereno, y tenerlos por gratos, así como tuvisteis a bien tener por gratos los dones de vuestro siervo, el justo Abel, y el sacrificio de nuestro patriarca Abrahán, y el que os ofreció vuestro sumo sacerdote Melquisedec: santo sacrificio, hostia inmaculada."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Inclinándose profundamente sobre el altar, y poniendo sus manos sobre el mismo, continúa diciendo:"
+      },
+      {
+       "k": "text",
+       "t": "Os lo pedimos suplicantes, oh Dios omnipotente: hacedlos llevar por manos de vuestro santo ángel hasta vuestro sublime altar, ante vuestra divina Majestad, ⟦besa el altar⟧ para que cuantos recibiéremos el sacrosanto Cuerpo ✠ y Sangre ✠ de vuestro Hijo, participando de este altar, seamos colmados de todas las bendiciones ✠ y gracias celestiales. Por el mismo Cristo nuestro Señor. Amén."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Memento de Difuntos"
+      },
+      {
+       "k": "text",
+       "t": "Acordaos también, Señor, de vuestros siervos y siervas N. y N., que, sellados con el sello de la fe, nos precedieron y duermen el sueño de paz. ⟦Une las manos y ruega por ellos, las extiende y continúa:⟧ A éstos, Señor, y a todos cuantos en Cristo descansan, os rogamos les concedáis el lugar del refrigerio de la luz y de la paz. ⟦Une las manos e inclina la cabeza:⟧ Por el mismo Cristo Nuestro Señor. Amén."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "El sacerdote reza por sí. Se trata a sí mismo de pecador. La oración está en plural porque también se refiere a los demás ministros del altar. Se da en el pecho como acto de contrición:"
+      },
+      {
+       "k": "text",
+       "t": "También a nosotros, pecadores, a vuestros siervos, que confiamos en la muchedumbre de vuestras misericordias, dignaos darnos alguna parte y consorcio con vuestros santos Apóstoles y Mártires Juan, Esteban, Matías, Bernabé, Ignacio, Alejandro, Marcelino, Pedro, Felicidad, Perpetua, Águeda, Lucía, Inés, Cecilia, Anastasia y de todos vuestros Santos: os rogamos nos admitáis en su compañía no por nuestros méritos, sino por vuestra gracia. ⟦Une las manos.⟧ Por Cristo Nuestro Señor."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "text",
+       "t": "Por quien siempre creáis, Señor, estos dones, los ✠ santificáis, los ✠ vivificáis, los ✠ bendecís y nos los dais."
+      },
+      {
+       "k": "rubric",
+       "t": "Descubre el Cáliz y hace una genuflexión: ahora junta las manos, hace tres cruces sobre la Hostia y el Cáliz y dice:"
+      },
+      {
+       "k": "text",
+       "t": "Por ✠ Él, con ✠ Él, y en ✠ Él, a Vos, Dios Padre ✠ todopoderoso en la unidad del Espíritu ✠ Santo,"
+      },
+      {
+       "k": "rubric",
+       "t": "Eleva un poco el Cáliz con la Hostia:"
+      },
+      {
+       "k": "text",
+       "t": "sea toda honra y gloria."
+      },
+      {
+       "k": "rubric",
+       "t": "Deja la Hostia, cubre el cáliz con la palia, hace genuflexión, se levanta y dice en voz inteligible o canta:"
+      },
+      {
+       "k": "priest",
+       "t": "Por todos los siglos de los siglos."
+      },
+      {
+       "k": "server",
+       "t": "Amén."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Preparación para la Comunión",
+   "blocks": [
+    {
+     "lines": [
+      {
+       "k": "text",
+       "t": "Oremos. Aleccionados por los saludables preceptos del Señor y según sus instrucciones, nos atrevemos a decir:"
+      },
+      {
+       "k": "text",
+       "t": "Padre nuestro, que estás en los cielos, santificado sea tu nombre; venga a nosotros tu Reino; hágase tu voluntad, así en la tierra como en el cielo. El pan nuestro de cada día dánosle hoy; perdónanos nuestras deudas, así como nosotros perdonamos a nuestros deudores; y no nos dejes caer en la tentación."
+      },
+      {
+       "k": "server",
+       "t": "Mas líbranos del mal."
+      },
+      {
+       "k": "priest",
+       "t": "Amén."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Toma en sus manos la patena, después de purificarla ligeramente con el purificador, y dice:"
+      },
+      {
+       "k": "text",
+       "t": "Libradnos, Señor, os rogamos, de todos los males pasados, presentes y futuros, y por la intercesión de la santa y gloriosa siempre Virgen María, Madre de Dios, con vuestros santos Apóstoles Pedro y Pablo, Andrés y todos los Santos ⟦se signa con la patena⟧, concedednos propicio la paz en nuestros días; para que ayudados con el auxilio de vuestra misericordia, seamos libres de pecados y seguros de toda perturbación."
+      },
+      {
+       "k": "rubric",
+       "t": "Pone la patena bajo la Hostia, descubre el cáliz, hace genuflexión, se levanta, toma la Hostia y, teniéndola con ambas manos sobre el cáliz, la parte por la mitad, diciendo:"
+      },
+      {
+       "k": "text",
+       "t": "Por el mismo Señor nuestro Jesucristo, vuestro Hijo,"
+      },
+      {
+       "k": "rubric",
+       "t": "Pone sobre la patena la mitad que tiene en la mano derecha. Después, de la parte que le quedó en la izquierda, parte una partícula, diciendo:"
+      },
+      {
+       "k": "text",
+       "t": "que con Vos vive y reina en unidad del Espíritu Santo, Dios."
+      },
+      {
+       "k": "rubric",
+       "t": "Pone la mitad de su izquierda sobre la patena, y con la Partícula que partió en su derecha, y el Cáliz en su izquierda, dice:"
+      },
+      {
+       "k": "priest",
+       "t": "Por todos los siglos de los siglos."
+      },
+      {
+       "k": "server",
+       "t": "Amén."
+      },
+      {
+       "k": "rubric",
+       "t": "Hace tres cruces con la partícula que se quedó de la Hostia, sobre el Cáliz, mientras dice:"
+      },
+      {
+       "k": "priest",
+       "t": "La paz ✠ del Señor sea ✠ siempre con ✠ vosotros."
+      },
+      {
+       "k": "server",
+       "t": "Y con tu espíritu."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Y dejando caer la partícula dentro del Cáliz, dice:"
+      },
+      {
+       "k": "text",
+       "t": "Esta mezcla y santificación del Cuerpo y la Sangre de nuestro Señor Jesucristo nos sirva a los que la tomamos para la vida eterna. Amén."
+      },
+      {
+       "k": "rubric",
+       "t": "Cubierto el Cáliz y hecha genuflexión, se da tres golpes de pecho, diciendo:"
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "when": "nD",
+     "lines": [
+      {
+       "k": "rubric",
+       "t": ""
+      },
+      {
+       "k": "text",
+       "t": "Cordero de Dios, que quitáis los pecados del mundo, tened piedad de nosotros."
+      },
+      {
+       "k": "text",
+       "t": "Cordero de Dios, que quitáis los pecados del mundo, tened piedad de nosotros."
+      },
+      {
+       "k": "text",
+       "t": "Cordero de Dios, que quitáis los pecados del mundo, dadnos la paz."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "when": "D",
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "En las Misas de Difuntos, dice dos veces, en lugar de «Ten piedad de nosotros», «Dales la paz», y después «Dales descanso eterno»:"
+      },
+      {
+       "k": "text",
+       "t": "Cordero de Dios, que quitáis los pecados del mundo, dales descanso."
+      },
+      {
+       "k": "text",
+       "t": "Cordero de Dios, que quitáis los pecados del mundo, dales descanso."
+      },
+      {
+       "k": "text",
+       "t": "Cordero de Dios, que quitáis los pecados del mundo, dales descanso eterno."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Después, con las manos juntas sobre el altar e inclinado, dice en secreto las oraciones siguientes:"
+      }
+     ],
+     "align": []
+    },
+    {
+     "when": "&CheckQuiDixisti",
+     "lines": [
+      {
+       "k": "text",
+       "t": "Señor Jesucristo, que dijisteis a vuestros Apóstoles: La paz os dejo, mi paz os doy; no miréis mis pecados, sino la fe de vuestra Iglesia, y dignaos pacificarla y congregarla en la unidad según vuestra voluntad. Que vivís y reináis, Dios, por todos los siglos de los siglos. Amén."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "when": "&CheckPax",
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "En las Misas Solemnes se da el beso de la paz: el Celebrante besa el altar, saluda al diácono y dice:"
+      },
+      {
+       "k": "priest",
+       "t": "La paz sea contigo."
+      },
+      {
+       "k": "server",
+       "t": "Y con tu espíritu."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "when": "D",
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "En las Misas de Difuntos no se da el beso de la paz."
+      }
+     ],
+     "align": []
+    },
+    {
+     "lines": [
+      {
+       "k": "text",
+       "t": "Señor Jesucristo, Hijo de Dios vivo, que, por voluntad del Padre y la cooperación del Espíritu Santo, disteis, con vuestra muerte, la vida al mundo: libradme por vuestro sacrosanto Cuerpo y Sangre aquí presentes, de todos mis pecados y de todos los demás males, y haced que cumpla yo vuestros preceptos, y no permitáis me separe nunca de Vos, que siendo Dios, vivís y reináis con el mismo Dios Padre y el Espíritu Santo, por los siglos de los siglos. Amén."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "text",
+       "t": "La participación de vuestro cuerpo, Señor mío Jesucristo, que yo, indigno, me atrevo a recibir, no me sea motivo de juicio y condenación, sino que me sirva por vuestra misericordia, de defensa para el alma y el cuerpo y de medicina saludable. Vos que, siendo Dios, vivís y reináis con Dios Padre, en unidad del Espíritu Santo, por todos los siglos de los siglos. Amén."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "El Sacerdote, hecha genuflexión, toma la Hostia en sus manos y dice:"
+      },
+      {
+       "k": "text",
+       "t": "Recibiré el pan celestial e invocaré el nombre del Señor."
+      },
+      {
+       "k": "rubric",
+       "t": "Y enseguida, dándose tres golpes de pecho, dice por tres veces la siguiente oración, sin que se deba tocar la campanilla:"
+      },
+      {
+       "k": "versicle",
+       "t": "Señor, yo no soy digno de que entréis dentro de mi techo; mas decidlo tan sólo de palabra, y mi alma será sana."
+      },
+      {
+       "k": "versicle",
+       "t": "Señor, yo no soy digno de que entréis dentro de mi techo; mas decidlo tan sólo de palabra, y mi alma será sana."
+      },
+      {
+       "k": "versicle",
+       "t": "Señor, yo no soy digno de que entréis dentro de mi techo; mas decidlo tan sólo de palabra, y mi alma será sana."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Después, signándose con la Hostia sobre la patena, dice:"
+      },
+      {
+       "k": "text",
+       "t": "El Cuerpo de nuestro Señor Jesucristo guarde mi alma para la vida eterna. Amén."
+      },
+      {
+       "k": "rubric",
+       "t": "Con reverencia toma las dos mitades de la Hostia, une las manos y medita brevemente."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Después descubre el cáliz, hace genuflexión, recoge los fragmentos, si los hay, y limpia la patena sobre el cáliz, diciendo entretanto:"
+      },
+      {
+       "k": "text",
+       "t": "¿Qué retornaré al Señor por todo lo que me ha dado? Tomaré el Cáliz de la salvación e invocaré el nombre del Señor. Invocaré al Señor con mis alabanzas, y quedaré libre de mis enemigos."
+      },
+      {
+       "k": "rubric",
+       "t": "Toma el cáliz con la mano derecha y, signándose con él, dice:"
+      },
+      {
+       "k": "text",
+       "t": "La Sangre de nuestro Señor Jesucristo guarde mi alma para la vida eterna. Amén."
+      },
+      {
+       "k": "rubric",
+       "t": "Recibe la Preciosa Sangre junto con la Partícula."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Si se va a distribuir la Sagrada Comunión, el que va a comulgar dice el Confiteor. [Esto fue omitido en el Misal de 1962.]"
+      },
+      {
+       "k": "server",
+       "t": "Yo, pecador, me confieso a Dios todopoderoso, a la bienaventurada siempre Virgen María, al bienaventurado San Miguel Arcángel, al bienaventurado San Juan Bautista, a los santos Apóstoles San Pedro y San Pablo, a todos los Santos y a vos, Padre; que pequé gravemente con el pensamiento, palabra, y obra, ⟦dándose tres golpes de pecho⟧ por mi culpa, por mi culpa, por mi grandísima culpa. Por tanto, ruego a la bienaventurada siempre Virgen María, al bienaventurado San Miguel Arcángel, al bienaventurado San Juan Bautista, a los Santos Apóstoles San Pedro y San Pablo, a todos los Santos, y a vos, Padre, que roguéis por mí a Dios Nuestro Señor."
+      },
+      {
+       "k": "rubric",
+       "t": "El sacerdote se arrodilla de nuevo y, volviéndose hacia el pueblo, desde el lado del Evangelio, con las manos juntas, dice:"
+      },
+      {
+       "k": "priest",
+       "t": "Dios todopoderoso tenga misericordia de vosotros y perdonados vuestros pecados, os lleve a la vida eterna."
+      },
+      {
+       "k": "server",
+       "t": "Amen."
+      },
+      {
+       "k": "rubric",
+       "t": "Haciendo la señal de la cruz, el sacerdote dice:"
+      },
+      {
+       "k": "priest",
+       "t": "El Señor todopoderoso y misericordioso os conceda la indulgencia, ✠ la absolución y la remisión de vuestros pecados."
+      },
+      {
+       "k": "server",
+       "t": "Amén."
+      },
+      {
+       "k": "rubric",
+       "t": "El sacerdote toma una Sagrada Hostia del copón y, elevándola un poco, se vuelve hacia los fieles diciendo:"
+      },
+      {
+       "k": "priest",
+       "t": "He aquí el Cordero de Dios, el que quita los pecados del mundo."
+      },
+      {
+       "k": "rubric",
+       "t": "Los fieles responden tres veces, golpeándose el pecho:"
+      },
+      {
+       "k": "server",
+       "t": "Señor, yo no soy digno de que entres en mi pobre morada, mas di una sola palabra y mi alma se salvará."
+      },
+      {
+       "k": "server",
+       "t": "Señor, yo no soy digno de que entres en mi pobre morada, mas di una sola palabra y mi alma se salvará."
+      },
+      {
+       "k": "server",
+       "t": "Señor, yo no soy digno de que entres en mi pobre morada, mas di una sola palabra y mi alma se salvará."
+      },
+      {
+       "k": "rubric",
+       "t": "El celebrante desciende las gradas, se dirige al comulgatorio y da la comunión a los comulgantes diciendo a cada uno:"
+      },
+      {
+       "k": "priest",
+       "t": "El Cuerpo de Nuestro Señor Jesucristo guarde tu alma para la vida eterna. Amén."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "El Sacerdote dice en voz baja:"
+      },
+      {
+       "k": "text",
+       "t": "Recibamos, Señor, con corazón puro lo que acabamos de tomar y conviértasenos este don temporal en remedio sempiterno."
+      },
+      {
+       "k": "rubric",
+       "t": "Entretanto presenta el cáliz al ministro, que echa en él un poco de vino, con el que se purifica; después prosigue:"
+      },
+      {
+       "k": "text",
+       "t": "Vuestro Cuerpo, Señor, que acabo de recibir y vuestra Sangre, que acabo de beber, queden incorporados a mis entrañas; y haced que no quede en mí mancha de pecado, ya que me han alimentado puros y santos Sacramentos. Vos que vivís y reináis por los siglos de los siglos. Amén."
+      },
+      {
+       "k": "rubric",
+       "t": "El Sacerdote se lava los dedos y recibe la segunda ablución. Cubre el cáliz y pliega el corporal, lo pone sobre el Cáliz, como al comienzo de la Misa, y se dirige a la derecha del altar y dice las oraciones del Misal."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Comunión",
+   "blocks": [
+    {
+     "lines": [
+      {
+       "k": "proper",
+       "t": "communio"
+      }
+     ],
+     "align": []
+    }
+   ]
+  },
+  {
+   "title": "Poscomunión",
+   "blocks": [
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Volviendo al centro del altar y al pueblo, el Sacerdote dice:"
+      },
+      {
+       "k": "priest",
+       "t": "El Señor esté con vosotros."
+      },
+      {
+       "k": "server",
+       "t": "Y con tu espíritu."
+      },
+      {
+       "k": "proper",
+       "t": "postcommunio"
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Conclusión",
+   "blocks": [
+    {
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Inclinado el Sacerdote en el centro del altar, dice:"
+      },
+      {
+       "k": "priest",
+       "t": "El Señor esté con vosotros."
+      },
+      {
+       "k": "server",
+       "t": "Y con tu espíritu."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "when": "D",
+     "lines": [],
+     "align": []
+    },
+    {
+     "when": "nD",
+     "lines": [
+      {
+       "k": "versicle",
+       "t": "Idos, la Misa ha terminado."
+      },
+      {
+       "k": "response",
+       "t": "A Dios gracias."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "when": "D",
+     "lines": [
+      {
+       "k": "versicle",
+       "t": "Descansen en paz."
+      },
+      {
+       "k": "response",
+       "t": "Amen."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "when": "&placeattibi",
+     "lines": [
+      {
+       "k": "text",
+       "t": "Séaos grato, Trinidad santa, el homenaje de mi servidumbre, y haced que el sacrificio que yo, indigno, he ofrecido a los ojos de vuestra majestad, os sea aceptable, y que, por vuestra misericordia, sea propiciatorio para mí y para todos aquellos por quienes lo he ofrecido. Por Cristo nuestro Señor. Amén."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "when": "&CheckBlessing",
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Besa el altar, alza los ojos, extiende, alza y une las manos, inclina la cabeza y dice:"
+      },
+      {
+       "k": "priest",
+       "t": "Bendígaos, Dios omnipotente,"
+      },
+      {
+       "k": "text",
+       "t": "Padre, Hijo ✠ y Espíritu Santo."
+      },
+      {
+       "k": "server",
+       "t": "Amén."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "when": "D",
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "En las Misas de Difuntos se omite la Bendición."
+      }
+     ],
+     "align": []
+    },
+    {
+     "when": "&CheckUltimaEv",
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Este Evangelio final se omite cuando a la Misa le sigue alguna procesión, absolución del túmulo y en otras misas:"
+      },
+      {
+       "k": "priest",
+       "t": "El Señor esté con vosotros."
+      },
+      {
+       "k": "server",
+       "t": "Y con tu espíritu."
+      },
+      {
+       "k": "rubric",
+       "t": "Hace el signo de la Cruz sobre el altar, su frente, labios y pecho, y dice:"
+      },
+      {
+       "k": "text",
+       "t": "El comienzo ✠ del santo Evangelio según San Juan."
+      },
+      {
+       "k": "rubric",
+       "t": "Jn 1, 1-14."
+      },
+      {
+       "k": "text",
+       "t": "En el principio era el Verbo, y el Verbo estaba en Dios, y el Verbo era Dios. Él estaba en el principio en Dios. Por Él fueron hechas todas las cosas: y sin Él no se ha hecho cosa alguna de cuantas han sido hechas. En él estaba la vida, y la vida era la luz de los hombres: Y esta luz resplandece en las tinieblas, y las tinieblas no la han recibido."
+      },
+      {
+       "k": "text",
+       "t": "Hubo un hombre enviado de Dios, que se llamaba Juan. Éste vino como testigo, para dar testimonio de la luz, a fin de que por medio de él todos creyesen: No era él la luz, sino enviado para dar testimonio de aquel que era la luz."
+      },
+      {
+       "k": "text",
+       "t": "Era la luz verdadera, que alumbra a todo hombre que viene a este mundo. En el mundo estaba, y el mundo fue por él hecho, y con todo el mundo no le conoció. Vino a su propia casa, y los suyos no le recibieron. Pero a todos los que le recibieron, que son los que creen en su nombre, dióles poder de llegar a ser hijos de Dios: Los cuales no nacen de la sangre, ni de la voluntad de la carne, ni de querer de hombre, sino que nacen de Dios. ⟦Aquí se hace genuflexión⟧ Y el Verbo se hizo carne, y habitó en medio de nosotros: y nosotros hemos visto su gloria, gloria cual el Unigénito debía recibir del Padre, lleno de gracia y de verdad."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Oraciones leoninas",
+   "when": "R",
+   "blocks": [
+    {
+     "when": "R",
+     "lines": [
+      {
+       "k": "rubric",
+       "t": "Dicho de rodillas en las Misas ordinarias:"
+      },
+      {
+       "k": "priest",
+       "t": "Dios te salve, María, llena de gracia; el Señor es contigo; bendita tú eres entre todas las mujeres, y bendito sea el fruto de tu vientre, Jesús."
+      },
+      {
+       "k": "response",
+       "t": "Santa María, Madre de Dios, ruega por nosotros pecadores, ahora y en la hora de nuestra muerte. Amén."
+      },
+      {
+       "k": "priest",
+       "t": "Dios te salve, María, llena de gracia; el Señor es contigo; bendita tú eres entre todas las mujeres, y bendito sea el fruto de tu vientre, Jesús."
+      },
+      {
+       "k": "response",
+       "t": "Santa María, Madre de Dios, ruega por nosotros pecadores, ahora y en la hora de nuestra muerte. Amén."
+      },
+      {
+       "k": "priest",
+       "t": "Dios te salve, María, llena de gracia; el Señor es contigo; bendita tú eres entre todas las mujeres, y bendito sea el fruto de tu vientre, Jesús."
+      },
+      {
+       "k": "response",
+       "t": "Santa María, Madre de Dios, ruega por nosotros pecadores, ahora y en la hora de nuestra muerte. Amén."
+      },
+      {
+       "k": "response",
+       "t": "Salve, Reina y Madre de misericordia, vida, dulzura y esperanza nuestra; Salve. A ti llamamos los desterrados hijos de Eva; a ti suspiramos, gimiendo y llorando, en este valle de lágrimas. Ea, pues, Señora, abogada nuestra, vuelve a nosotros esos tus ojos misericordiosos, y después de este destierro, muéstranos a Jesús, fruto bendito de tu vientre. ¡Oh clementísima, oh piadosa, oh dulce Virgen María!"
+      },
+      {
+       "k": "priest",
+       "t": "Ruega por nosotros, santa Madre de Dios."
+      },
+      {
+       "k": "response",
+       "t": "Para que seamos dignos de alcanzar las promesas de Jesucristo."
+      },
+      {
+       "k": "separator",
+       "t": ""
+      },
+      {
+       "k": "priest",
+       "t": "Oremos. Oh Dios, refugio y fortaleza nuestra, mira propicio al pueblo que clama a Ti: y, por la intercesión de la gloriosa e Inmaculada Virgen María, Madre de Dios, y del Bienaventurado San José, su esposo, y de tus Santos apóstoles Pedro y Pablo, y de todos los santos, escucha misericordioso y benigno las preces que te dirigimos por la conversión de los pecadores y por la libertad y exaltación de nuestra Santa Madre la Iglesia. Por el mismo Jesucristo, nuestro Señor. Amén."
+      },
+      {
+       "k": "separator",
+       "t": ""
+      },
+      {
+       "k": "response",
+       "t": "Arcángel San Miguel, defiéndenos en la batalla, sé nuestro amparo contra la perversidad y las asechanzas del demonio. Reprímalo, Dios, pedimos suplicantes, y tú, Príncipe de las milicias celestiales, lanza al infierno, con el divino poder, a Satanás y a los demás espíritus malignos que vagan dispersos por el mundo para la perdición de las almas. Amén."
+      },
+      {
+       "k": "separator",
+       "t": ""
+      },
+      {
+       "k": "priest",
+       "t": "Corazón Sacratísimo de Jesús,"
+      },
+      {
+       "k": "response",
+       "t": "Ten piedad de nosotros."
+      },
+      {
+       "k": "priest",
+       "t": "Corazón Sacratísimo de Jesús,"
+      },
+      {
+       "k": "response",
+       "t": "Ten piedad de nosotros."
+      },
+      {
+       "k": "priest",
+       "t": "Corazón Sacratísimo de Jesús,"
+      },
+      {
+       "k": "response",
+       "t": "Ten piedad de nosotros."
+      }
+     ],
+     "align": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

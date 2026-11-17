@@ -1,0 +1,266 @@
+[Officium]
+Orationes diversae pro defunctis
+
+[Oratio1]
+Deus, qui inter summos Sacerdótes fámulum tuum N. ineffábili tua dispositióne connumerári voluísti: præsta, quǽsumus; ut, qui unigéniti Fílii tui vices in terris gerébat, sanctórum tuórum Pontíficum consórtio perpétuo aggregétur.
+$Per eundem
+
+[Secreta1]
+Súscipe, Dómine, quǽsumus, pro ánima fámuli tui N., Summi Pontíficis, quas offérimus, hóstias: ut, cui in hoc sǽculo pontificále donásti méritum, in cælésti regno Sanctórum tuórum júbeas jungi consórtio.
+$Per Dominum
+
+[Postcommunio1]
+Prosit, quǽsumus, Dómine, ánimæ fámuli tui N., Summi Pontíficis, misericórdiæ tuæ imploráta cleméntia: ut ejus, in quo sperávit et crédidit, ætérnum cápiat, te miseránte, consórtium.
+$Per Dominum
+
+[Oratio2]
+Deus, qui inter apostólicos Sacerdótes fámulos tuos pontificáli seu sacerdotáli fecísti dignitáte vigére: præsta, quǽsumus; ut eórum quoque perpétuo aggregéntur consórtio.
+$Per Dominum
+
+[Secreta2]
+Súscipe, Dómine, quǽsumus, pro animábus famulórum tuórum Pontíficum seu Sacerdótum, quas offérimus, hóstias: ut, quibus in hoc sǽculo pontificále seu sacerdotále donásti méritum, in cælésti regno Sanctórum tuórum júbeas jungi consórtio.
+$Per Dominum
+
+[Postcommunio2]
+Prosit, quǽsumus, Dómine, animábus famulórum tuórum Pontíficum seu Sacerdótum misericórdiæ tuæ imploráta cleméntia: ut ejus, in quo speravérunt et credidérunt, ætérnum cápiant, te miseránte, consórtium.
+$Per Dominum
+
+[Oratio3]
+Deus, qui inter apostólicos Sacerdótes fámulum tuum N., Epíscopum (vel Presbýterum vel Diáconum) Cardinálem, pontificáli fecísti dignitáte vigére: præsta, quǽsumus; ut eórum quoque perpétuo aggregétur consórtio.
+$Per Dominum
+
+[Secreta3]
+Súscipe, Dómine, quǽsumus, pro ánima fámuli tui N., Epíscopi (vel Presbýteri vel Diáconi) Cardinális, quas offérimus, hóstias: ut, cui in hoc sǽculo pontificále donásti méritum, in cælésti regno Sanctórum tuórum júbeas jungi consórtio.
+$Per Dominum
+
+[Postcommunio3]
+Prosit, quǽsumus, Dómine, ánimæ fámuli tui N., Epíscopi (vel Presbýteri vel Diáconi) Cardinális, misericórdiæ tuæ imploráta cleméntia: ut ejus, in quo sperávit et crédidit, ætérnum cápiat, te miseránte, consórtium.
+$Per Dominum
+
+[Oratio4]
+Deus, qui inter apostólicos Sacerdótes fámulum tuum N. pontificáli fecísti dignitáte vigére: præsta, quǽsumus; ut eórum quoque perpétuo aggregétur consórtio.
+$Per Dominum
+
+[Secreta4]
+Súscipe, Dómine, quǽsumus, pro ánima fámuli tui N. Pontíficis, quas offérimus, hóstias: ut, cui in hoc sǽculo pontificále donásti méritum, in cælésti regno Sanctórum tuórum júbeas jungi consórtio.
+$Per Dominum
+
+[Postcommunio4]
+Prosit, quǽsumus, Dómine, ánimæ fámuli tui N. Pontíficis misericórdiæ tuæ imploráta cleméntia: ut ejus, in quo sperávit et crédidit, ætérnum cápiat, te miseránte, consórtium.
+$Per Dominum
+
+[Oratio4p]
+Deus, qui inter apostólicos Sacerdótes fámulos tuos N. et N. pontificáli fecísti dignitáte vigére: præsta, quǽsumus; ut eórum quoque perpétuo aggregéntur consórtio.
+$Per Dominum
+
+[Secreta4p]
+Súscipe, Dómine, quǽsumus, pro animábus famulórum tuórum N. et N. Pontíficum, quas offérimus, hóstias: ut, quibus in hoc sǽculo pontificále donásti méritum, in cælésti regno Sanctórum tuórum júbeas jungi consórtio.
+$Per Dominum
+
+[Postcommunio4p]
+Prosit, quǽsumus, Dómine, animábus famulórum tuórum N. et N. Pontíficum misericórdiæ tuæ imploráta cleméntia: ut ejus, in quo speravérunt et credidérunt, ætérnum cápiant, te miseránte, consórtium.
+$Per Dominum
+
+[Oratio5]
+Da nobis, Dómine, ut ánimam fámuli tui N. Epíscopi, quam de hujus sǽculi eduxísti laborióso certámine, Sanctórum tuórum tríbuas esse consórtem.
+$Per Dominum
+
+[Secreta5]
+Annue nobis, quǽsumus, Dómine, ut ánimæ fámuli tui N. Epíscopi hæc prosit oblátio: quam immolándo, totíus mundi tribuísti relaxári delícta.
+$Per Dominum
+
+[Postcommunio5]
+His sacrifíciis, quǽsumus, omnípotens Deus, purgáta ánima fámuli tui N. Epíscopi, ad indulgéntiam et refrigérium sempitérnum perveníre mereátur.
+$Per Dominum
+
+[Oratio5p]
+Da nobis, Dómine, ut ánimas famulórum tuórum N. et N. Pontíficum, quas de hujus sǽculi eduxísti laborióso certámine, Sanctórum tuórum tríbuas esse consórtes.
+$Per Dominum
+
+[Secreta5p]
+Annue nobis, quǽsumus, Dómine, ut animábus famulórum tuórum N. et N. Pontíficum hæc prosit oblátio: quam immolándo, totíus mundi tribuísti relaxári delícta.
+$Per Dominum
+
+[Postcommunio5p]
+His sacrifíciis, quǽsumus, omnípotens Deus, purgátæ ánimæ famulórum tuórum N. et N. Pontíficum, ad indulgéntiam et refrigérium sempitérnum perveníre mereántur.
+$Per Dominum
+
+[Oratio6]
+Deus, qui inter apostólicos Sacerdótes fámulum tuum N. sacerdotáli fecísti dignitáte vigére: præsta, quǽsumus; ut eórum quoque perpétuo aggregétur consórtio.
+$Per Dominum
+
+[Secreta6]
+Súscipe, Dómine, quǽsumus, pro ánima fámuli tui N. Sacerdótis, quas offérimus, hóstias: ut, cui in hoc sǽculo sacerdotále donásti méritum, in cælésti regno Sanctórum tuórum júbeas jungi consórtio.
+$Per Dominum
+
+[Postcommunio6]
+Prosit, quǽsumus, Dómine, ánimæ fámuli tui N. Sacerdótis misericórdiæ tuæ imploráta cleméntia: ut ejus, in quo sperávit et crédidit, ætérnum cápiat, te miseránte, consórtium.
+$Per Dominum
+
+[Oratio6p]
+Deus, qui inter apostólicos Sacerdótes fámulos tuos N. et N. sacerdotáli fecísti dignitáte vigére: præsta, quǽsumus; ut eórum quoque perpétuo aggregéntur consórtio.
+$Per Dominum
+
+[Secreta6p]
+Súscipe, Dómine, quǽsumus, pro animábus famulórum tuórum N. et N. Sacerdótum, quas offérimus, hóstias: ut, quibus in hoc sǽculo sacerdotále donásti méritum, in cælésti regno Sanctórum tuórum júbeas jungi consórtio.
+$Per Dominum
+
+[Postcommunio6p]
+Prosit, quǽsumus, Dómine, animábus famulórum tuórum N. et N. Sacerdótum misericórdiæ tuæ imploráta cleméntia: ut ejus, in quo speravérunt et credidérunt, ætérnum cápiant, te miseránte, consórtium.
+$Per Dominum
+
+[Oratio7]
+Præsta, quǽsumus, Dómine: ut ánima fámuli tui N. Sacerdótis, quem, in hoc sǽculo commorántem, sacris munéribus decorásti; in cælésti sede gloriósa semper exsúltet.
+$Per Dominum
+
+[Secreta7]
+Súscipe, Dómine, quǽsumus, pro ánima fámuli tui N. Sacerdótis, quas offérimus, hóstias: ut, cui sacerdotále donásti méritum, dones et prǽmium.
+$Per Dominum
+
+[Postcommunio7]
+Præsta, quǽsumus, omnípotens Deus: ut ánimam fámuli tui N. Sacerdótis in congregatióne justórum ætérnæ beatitúdinis júbeas esse consórtem.
+$Per Dominum
+
+[Oratio7p]
+Præsta, quǽsumus, Dómine: ut ánimæ famulórum tuórum N. et N. Sacerdótum, quos, in hoc sǽculo commorántes, sacris munéribus decorásti; in cælésti sede gloriósæ semper exsúltent.
+$Per Dominum
+
+[Secreta7p]
+Súscipe, Dómine, quǽsumus, pro animábus famulórum tuórum N. et N. Sacerdótum, quas offérimus, hóstias: ut, quibus sacerdotále donásti méritum, dones et prǽmium.
+$Per Dominum
+
+[Postcommunio7p]
+Præsta, quǽsumus, omnípotens Deus: ut ánimas famulórum tuórum N. et N. Sacerdótum in congregatióne justórum ætérnæ beatitúdinis júbeas esse consórtes.
+$Per Dominum
+
+[Oratio8]
+Inclína, Dómine, aurem tuam ad preces nostras, quibus misericórdiam tuam súpplices deprecámur: ut ánimam fámuli tui N., quam de hoc sǽculo migráre jussísti; in pacis ac lucis regióne constítuas, et Sanctórum tuórum júbeas esse consórtem.
+$Per Dominum
+
+[Secreta8]
+Annue nobis, quǽsumus, Dómine, ut ánimæ fámuli tui N. hæc prosit oblátio: quam immolándo, totíus mundi tribuísti relaxári delícta.
+$Per Dominum
+
+[Postcommunio8]
+Absólve, quǽsumus, Dómine, ánimam fámuli tui N. ab omni vínculo delictórum: ut in resurrectiónis glória inter Sanctos et eléctos tuos resuscitátus respíret.
+$Per Dominum
+
+[Oratio8p]
+Inclína, Dómine, aurem tuam ad preces nostras, quibus misericórdiam tuam súpplices deprecámur: ut ánimas famulórum tuórum N. et N., quas de hoc sǽculo migráre jussísti; in pacis ac lucis regióne constítuas, et Sanctórum tuórum júbeas esse consórtes.
+$Per Dominum
+
+[Secreta8p]
+Annue nobis, quǽsumus, Dómine, ut animábus famulórum tuórum N. et N. hæc prosit oblátio: quam immolándo, totíus mundi tribuísti relaxári delícta.
+$Per Dominum
+
+[Postcommunio8p]
+Absólve, quǽsumus, Dómine, ánimas famulórum tuórum N. et N. ab omni vínculo delictórum: ut in resurrectiónis glória inter Sanctos et eléctos tuos resuscitáti respírent.
+$Per Dominum
+
+[Oratio9]
+Quǽsumus, Dómine, pro tua pietáte miserére ánimæ fámulæ tuæ N.: et a contágiis mortalitátis exútam, in ætérnæ salvatiónis partem restítue.
+$Per Dominum
+
+[Secreta9]
+His sacrifíciis, quǽsumus, Dómine, ánima fámulæ tuæ N. a peccátis ómnibus exuátur, sine quibus a culpa nemo liber éxstitit: ut, per hæc piæ placatiónis offícia, perpétuam misericórdiam consequátur.
+$Per Dominum
+
+[Postcommunio9]
+Invéniat, quǽsumus, Dómine, ánima fámulæ tuæ N. lucis ætérnæ consórtium: cujus perpétuæ misericórdiæ consecúta est sacraméntum.
+$Per Dominum
+
+[Oratio9p]
+Quǽsumus, Dómine, pro tua pietáte miserére animábus famulárum tuárum N. et N.: et a contágiis mortalitátis exútas, in ætérnæ salvatiónis partem restítue.
+$Per Dominum
+
+[Secreta9p]
+His sacrifíciis, quǽsumus, Dómine, ánimæ famulárum tuárum N. et N. a peccátis ómnibus exuántur, sine quibus a culpa nemo liber éxstitit: ut, per hæc piæ placatiónis offícia, perpétuam misericórdiam consequántur.
+$Per Dominum
+
+[Postcommunio9p]
+Invéniant, quǽsumus, Dómine, ánimæ famulárum tuárum N. et N. lucis ætérnæ consórtium: cujus perpétuæ misericórdiæ consecútæ sunt sacraméntum.
+$Per Dominum
+
+[Oratio10]
+Deus, qui nos patrem et matrem honoráre præcepísti: miserére cleménter animábus patris et matris meæ (paréntum nostrórum), eorúmque peccáta dimítte; meque (nosque) eos in ætérnæ claritátis gáudio fac vidére.
+$Per Dominum
+
+[Secreta10]
+Súscipe sacrifícium, Dómine, quod tibi pro animábus patris et matris meæ (paréntum nostrórum) óffero: eísque gáudium sempitérnum in regióne vivórum concéde; meque (nosque) cum illis felicitáti Sanctórum conjúnge.
+$Per Dominum
+
+[Postcommunio10]
+Cæléstis participátio sacraménti, quǽsumus, Dómine, animábus patris et matris meæ (paréntum nostrórum) réquiem et lucem obtíneat perpétuam: meque (nosque) cum illis grátia tua corónet ætérna.
+$Per Dominum
+
+[Oratio11]
+Deus, qui nos patrem et matrem honoráre præcepísti: miserére cleménter ánimæ patris mei (nostri), ejúsque peccáta dimítte; meque (nosque) eum in ætérnæ claritátis gáudio fac vidére.
+$Per Dominum
+
+[Secreta11]
+Súscipe sacrifícium, Dómine, quod tibi pro ánima patris mei (nostri) óffero: eíque gáudium sempitérnum in regióne vivórum concéde; meque (nosque) cum illo felicitáti Sanctórum conjúnge.
+$Per Dominum
+
+[Postcommunio11]
+Cæléstis participátio sacraménti, quǽsumus, Dómine, ánimæ patris mei (nostri) réquiem et lucem obtíneat perpétuam: meque (nosque) cum illo grátia tua corónet ætérna.
+$Per Dominum
+
+[Oratio12]
+Deus, qui nos patrem et matrem honoráre præcepísti: miserére cleménter ánimæ matris meæ (nostræ), ejúsque peccáta dimítte; meque (nosque) eam in ætérnæ claritátis gáudio fac vidére.
+$Per Dominum
+
+[Secreta12]
+Súscipe sacrifícium, Dómine, quod tibi pro ánima matris meæ (nostræ) óffero: eíque gáudium sempitérnum in regióne vivórum concéde; meque (nosque) cum illa felicitáti Sanctórum conjúnge.
+$Per Dominum
+
+[Postcommunio12]
+Cæléstis participátio sacraménti, quǽsumus, Dómine, ánimæ matris meæ (nostræ) réquiem et lucem obtíneat perpétuam: meque (nosque) cum illa grátia tua corónet ætérna.
+$Per Dominum
+
+[Oratio13]
+Deus, véniæ largítor et humánæ salútis amátor: quǽsumus cleméntiam tuam; ut nostræ congregatiónis fratres, propínquos et benefactóres, qui ex hoc sǽculo transiérunt, beáta María semper Vírgine intercedénte cum ómnibus Sanctis tuis, ad perpétuæ beatitúdinis consórtium perveníre concédas.
+$Per Dominum
+
+[Secreta13]
+Deus, cujus misericórdiæ non est númerus, súscipe propítius preces humilitátis nostræ: et animábus fratrum, propinquórum et benefactórum nostrórum, quibus tui nóminis dedísti confessiónem, per hæc sacraménta salútis nostræ, cunctórum remissiónem tríbue peccatórum.
+$Per Dominum
+
+[Postcommunio13]
+Præsta, quǽsumus, omnípotens et miséricors Deus: ut ánimæ fratrum, propinquórum et benefactórum nostrórum, pro quibus hoc sacrifícium laudis tuæ obtúlimus majestáti; per hujus virtútem sacraménti a peccátis ómnibus expiátæ, lucis perpétuæ, te miseránte, recípiant beatitúdinem.
+$Per Dominum
+
+[Oratio14]
+Deus, cujus miseratióne ánimæ fidélium requiéscunt: fámulis et famulábus tuis, et ómnibus hic et ubíque in Christo quiescéntibus, da propítius véniam peccatórum; ut, a cunctis reátibus absolúti, tecum sine fine læténtur.
+$Per eundem
+
+[Secreta14]
+Pro animábus famulórum famularúmque tuárum, et ómnium cathólicorum hic et ubíque in Christo dormiéntium, hóstiam, Dómine, súscipe benígnus oblátam: ut hoc sacrifício singulári, vínculis horréndæ mortis exúti, vitam mereántur ætérnam.
+$Per eundem
+
+[Postcommunio14]
+Deus, fidélium lumen animárum, adésto supplicatiónibus nostris: et da fámulis et famulábus tuis, quorum córpora hic et ubíque in Christo requiéscunt, refrigérii sedem, quiétis beatitúdinem et lúminis claritátem.
+$Per eundem
+
+[Oratio15]
+Deus, cui próprium est miseréri semper et párcere: propitiáre animábus famulórum famularúmque tuárum, et ómnia eórum peccáta dimítte; ut, mortalitátis vínculis absolútæ, transíre mereántur ad vitam.
+$Per Dominum
+
+[Secreta15]
+Annue nobis, quǽsumus, Dómine, ut animábus famulórum famularúmque tuárum hæc prosit oblátio: quam immolándo, totíus mundi tribuísti relaxári delícta.
+$Per Dominum
+
+[Postcommunio15]
+Deus, cui soli compétit medicínam præstáre post mortem: præsta, quǽsumus; ut ánimæ famulórum famularúmque tuárum, terrénis exútæ contágiis, in tuæ redemptiónis parte numeréntur:
+$Qui vivis
+
+[Oratio16]
+Animábus, quǽsumus, Dómine, famulórum famularúmque tuárum misericórdiam concéde perpétuam: ut eis profíciat in ætérnum, quod in te speravérunt et credidérunt.
+$Per Dominum
+
+[Secreta16]
+His, Dómine, quǽsumus, placátus inténde munéribus: et, quod ad laudem tui nóminis supplicántes offérimus, ad indulgéntiam profíciat defunctórum.
+$Per Dominum
+
+[Postcommunio16]
+Súpplices, Dómine, pro animábus famulórum famularúmque tuárum preces effúndimus: obsecrántes; ut, quidquid conversatióne contraxérunt humána, cleménter indúlgeas, et eas in tuórum sede lætántium constítuas redemptórum.
+$Per Dominum
