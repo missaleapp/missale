@@ -1,0 +1,294 @@
+{
+ "_note": "This missal's own Spanish, translated from the Latin by Claude (AI), 2026-11-22, the most used gaps first; merged into es.json by tools/ocr/merge_batch.py after overlap_check.py.",
+ "Commune/C9 [Communio]": [
+  "Que la luz eterna resplandezca sobre ellos, Señor,",
+  "* junto a tus Santos por siempre, pues eres compasivo.",
+  "Dales, Señor, el descanso eterno, y brille para ellos la luz perpetua.",
+  "* Junto a tus Santos por siempre, pues eres compasivo."
+ ],
+ "Commune/C9 [Graduale]": [
+  "Dales, Señor, el descanso eterno, y brille para ellos la luz perpetua.",
+  "El justo vivirá en memoria eterna: no temerá oír malas noticias.",
+  "Absuelve, Señor, las almas de todos los fieles difuntos de todo vínculo de pecado.",
+  "Y, socorridas por tu gracia, merezcan escapar del juicio de la venganza.",
+  "Y gozar de la bienaventuranza de la luz eterna."
+ ],
+ "Commune/C9 [Introitus]": [
+  "Dales, Señor, el descanso eterno, y brille para ellos la luz perpetua.",
+  "A ti, oh Dios, se debe el himno en Sion, y a ti se cumplirán los votos en Jerusalén: escucha mi oración; a ti vendrá toda carne.",
+  "Dales, Señor, el descanso eterno, y brille para ellos la luz perpetua."
+ ],
+ "Commune/C9 [Offertorium]": [
+  "Señor Jesucristo, Rey de la gloria, libra las almas de todos los fieles difuntos de las penas del infierno y del lago profundo: líbralas de la boca del león, que no las trague el abismo, que no caigan en la oscuridad; sino que san Miguel, el abanderado, las conduzca a la luz santa,",
+  "* que prometiste en otro tiempo a Abrahán y a su descendencia.",
+  "Te ofrecemos, Señor, sacrificios y oraciones de alabanza: recíbelos en favor de aquellas almas de las que hoy hacemos memoria; hazlas, Señor, pasar de la muerte a la vida,",
+  "* que prometiste en otro tiempo a Abrahán y a su descendencia."
+ ],
+ "Commune/C9 [Sequentia]": [
+  "Día de ira, aquel día",
+  "en que el mundo se deshará en cenizas,",
+  "como lo atestiguan David y la Sibila.",
+  "¡Cuánto temblor habrá",
+  "cuando venga el Juez",
+  "a examinarlo todo con rigor!",
+  "La trompeta, esparciendo su son admirable",
+  "por los sepulcros de todas las regiones,",
+  "reunirá a todos ante el trono.",
+  "La muerte y la naturaleza se pasmarán",
+  "cuando resucite la criatura",
+  "para responder ante el Juez.",
+  "Se presentará el libro escrito",
+  "en que todo está contenido,",
+  "por el cual el mundo será juzgado.",
+  "Cuando el Juez tome asiento,",
+  "todo lo oculto saldrá a la luz;",
+  "nada quedará sin castigo.",
+  "¿Qué diré entonces yo, miserable?",
+  "¿A qué protector acudiré,",
+  "cuando apenas el justo estará seguro?",
+  "Rey de tremenda majestad,",
+  "que salvas por pura gracia a los que se salvan,",
+  "sálvame, fuente de piedad.",
+  "Acuérdate, piadoso Jesús,",
+  "de que soy la causa de tu venida;",
+  "no me pierdas en aquel día.",
+  "Buscándome te sentaste fatigado;",
+  "me redimiste padeciendo en la Cruz:",
+  "que tanto trabajo no sea en vano.",
+  "Justo Juez de la venganza,",
+  "concédeme el don del perdón",
+  "antes del día de la cuenta.",
+  "Gimo como un reo;",
+  "la culpa enrojece mi rostro;",
+  "perdona, oh Dios, al que te suplica.",
+  "Tú, que absolviste a María",
+  "y escuchaste al ladrón,",
+  "también a mí me has dado esperanza.",
+  "Mis súplicas no son dignas,",
+  "pero tú, que eres bueno, haz benigno",
+  "que no arda en el fuego eterno.",
+  "Dame un lugar entre las ovejas,",
+  "y apártame de los cabritos,",
+  "poniéndome a tu derecha.",
+  "Confundidos los malditos,",
+  "entregados a las llamas voraces,",
+  "llámame con los benditos.",
+  "Te ruego suplicante y postrado,",
+  "con el corazón contrito como ceniza:",
+  "cuida de mi hora final.",
+  "Día de lágrimas aquel día",
+  "en que resucitará del polvo",
+  "el hombre culpable para ser juzgado.",
+  "Perdónalo, pues, oh Dios:",
+  "piadoso Señor Jesús,",
+  "dales el descanso eterno.",
+  "Amén."
+ ],
+ "Commune/C5 [Secreta]": [
+  "En memoria de tus Santos te inmolamos, Señor, hostias de alabanza, confiando que por ellos seremos librados de los males de ahora y de los venideros."
+ ],
+ "Commune/C5 [Graduale]": [
+  "Como la palma florecerá el justo; como el cedro del Líbano se multiplicará en la casa del Señor.",
+  "Para proclamar de mañana tu misericordia, y de noche tu verdad. Aleluya, aleluya.",
+  "Feliz el hombre que sufre la tentación, pues, una vez probado, recibirá la corona de la vida. Aleluya."
+ ],
+ "Commune/C5 [Introitus]": [
+  "La boca del justo meditará la sabiduría, y su lengua hablará lo que es recto; la ley de su Dios está en su corazón.",
+  "No envidies a los malvados, ni tengas celos de los que obran la iniquidad.",
+  "La boca del justo meditará la sabiduría, y su lengua hablará lo que es recto; la ley de su Dios está en su corazón."
+ ],
+ "Commune/C5 [Offertorium]": [
+  "Mi fidelidad y mi misericordia estarán con él, y por mi nombre será ensalzado su poder."
+ ],
+ "Commune/C2b [Postcommunio]": [
+  "Gobierna aplacado, Señor, te rogamos, a tu Iglesia, alimentada con el sagrado banquete, para que, dirigida por tu poderosa guía, crezca en libertad y persevere en la integridad de la fe."
+ ],
+ "Commune/C2b [Secreta]": [
+  "Ilumina benigno, Señor, te rogamos, a tu Iglesia por los dones ofrecidos, para que tu rebaño prospere en todo lugar y los pastores, bajo tu gobierno, sean agradables a tu nombre."
+ ],
+ "Commune/C2b [Oratio]": [
+  "Pastor eterno, mira propicio a tu rebaño, y guárdalo con perpetua protección por el bienaventurado N., tu Mártir y Sumo Pontífice, a quien constituiste pastor de toda la Iglesia."
+ ],
+ "Commune/C6a [Secreta]": [
+  "Te sea grata, Señor, la ofrenda del pueblo a ti consagrado en honor de tus Santos, por cuyos méritos sabe que ha sido socorrido en la tribulación."
+ ],
+ "Commune/C4a [Secreta]": [
+  "No nos falte, Señor, la piadosa oración de san N., tu Pontífice y Doctor, que haga aceptables nuestros dones y nos alcance siempre tu perdón."
+ ],
+ "Tempora/Adv1-0 [Oratio]": [
+  "Despierta, Señor, te rogamos, tu poder, y ven, para que merezcamos vernos libres, por tu protección, de los peligros que nos amenazan por nuestros pecados, y ser salvados por tu mano libertadora."
+ ],
+ "Tempora/Adv1-0 [Secreta]": [
+  "Que estos sagrados misterios, Señor, purificándonos con su poderosa virtud, nos hagan llegar más puros a su principio."
+ ],
+ "Tempora/Adv2-0 [Oratio]": [
+  "Mueve, Señor, nuestros corazones a disponer los caminos de tu Hijo unigénito, a fin de que, gracias a su venida, podamos servirte con el alma purificada."
+ ],
+ "Tempora/Adv2-0 [Secreta]": [
+  "Aplácate, Señor, te rogamos, con las súplicas y ofrendas de nuestra humildad, y donde no hay méritos que nos amparen, socórrenos con tu auxilio."
+ ],
+ "Commune/C6a [Offertorium]": [
+  "Hijas de reyes forman tu cortejo de honor; a tu derecha está la reina con vestido de oro, rodeada de variedad."
+ ],
+ "Commune/C4a [Introitus]": [
+  "En medio de la Iglesia le abrió la boca, y el Señor lo llenó del espíritu de sabiduría y de inteligencia; lo revistió con la estola de la gloria.",
+  "Bueno es alabar al Señor, y cantar salmos a tu nombre, oh Altísimo.",
+  "En medio de la Iglesia le abrió la boca, y el Señor lo llenó del espíritu de sabiduría y de inteligencia; lo revistió con la estola de la gloria."
+ ],
+ "Commune/C5-1 [Secreta]": [
+  "Concédenos, te rogamos, Dios omnipotente, que la ofrenda de nuestra humildad te sea agradable en honor de tus Santos, y nos purifique a la vez en el cuerpo y en el alma."
+ ],
+ "Commune/C7a [Introitus]": [
+  "Reconocí, Señor, que tus juicios son equidad, y que con verdad me has humillado; traspasa mi carne con tu temor, pues he temido tus mandamientos.",
+  "Dichosos los de conducta intachable, que caminan en la ley del Señor.",
+  "Reconocí, Señor, que tus juicios son equidad, y que con verdad me has humillado; traspasa mi carne con tu temor, pues he temido tus mandamientos."
+ ],
+ "Commune/C5-1 [Graduale]": [
+  "La boca del justo meditará la sabiduría, y su lengua hablará lo que es recto.",
+  "La ley de su Dios está en su corazón, y no vacilarán sus pasos. Aleluya, aleluya.",
+  "Dichoso el hombre que teme al Señor y se complace mucho en sus mandamientos. Aleluya."
+ ],
+ "Commune/C5b [Postcommunio]": [
+  "Protéjanos, Señor, junto con la recepción de tu sacramento, el bienaventurado abad N., intercediendo por nosotros, para que sigamos los ejemplos de su vida y recibamos el auxilio de su intercesión."
+ ],
+ "Commune/C5b [Secreta]": [
+  "Te rogamos, Señor, que el santo abad N. pida que las hostias puestas sobre tus sagrados altares nos aprovechen para la salvación."
+ ],
+ "Commune/C4 [Introitus]": [
+  "El Señor estableció con él una alianza de paz y lo hizo príncipe, para que tenga para siempre la dignidad del sacerdocio.",
+  "Acuérdate, Señor, de David y de toda su mansedumbre.",
+  "El Señor estableció con él una alianza de paz y lo hizo príncipe, para que tenga para siempre la dignidad del sacerdocio."
+ ],
+ "Commune/C5a [Secreta]": [
+  "No nos falte, Señor, la piadosa oración de san N., tu Confesor y Doctor, que haga aceptables nuestros dones y nos alcance siempre tu perdón."
+ ],
+ "Commune/C10c [Tractus]": [
+  "Bendita y venerable eres, Virgen María, que, sin mengua de tu pureza, fuiste hallada Madre del Salvador.",
+  "Virgen Madre de Dios, aquel a quien no puede contener el mundo entero se encerró en tu seno, hecho hombre.",
+  "Alégrate, Virgen María: tú sola has destruido todas las herejías.",
+  "Tú que creíste las palabras del arcángel Gabriel.",
+  "Siendo virgen diste a luz a Dios y hombre, y después del parto, oh Virgen, permaneciste intacta.",
+  "Madre de Dios, intercede por nosotros."
+ ],
+ "Commune/C5-1 [Offertorium]": [
+  "En tu poder, Señor, se alegrará el justo, y se regocijará en gran manera por tu salvación: le has concedido el deseo de su alma."
+ ],
+ "Commune/C6a [Graduale]": [
+  "Con tu gracia y tu hermosura, avanza, prospera y reina.",
+  "Por la verdad, la mansedumbre y la justicia; y tu diestra te guiará maravillosamente.",
+  "Aleluya, aleluya.",
+  "Detrás de ella serán llevadas al Rey las vírgenes; sus compañeras te serán presentadas con alegría. Aleluya."
+ ],
+ "Commune/C5a [Graduale]": [
+  "La boca del justo meditará la sabiduría, y su lengua hablará lo que es recto.",
+  "La ley de su Dios está en su corazón, y no vacilarán sus pasos.",
+  "Aleluya, aleluya.",
+  "El Señor lo amó y lo adornó; lo revistió con la estola de la gloria. Aleluya."
+ ],
+ "Commune/C5b [Oratio]": [
+  "Te rogamos, Señor, que nos recomiende la intercesión del bienaventurado abad N., para que alcancemos por su patrocinio lo que no podemos por nuestros méritos."
+ ],
+ "Commune/C6 [Postcommunio]": [
+  "Ayúdennos, Señor, los misterios recibidos, y por la intercesión de la bienaventurada N., tu Virgen y Mártir, nos hagan gozar de tu protección eterna."
+ ],
+ "Commune/C4a [Oratio]": [
+  "Oh Dios, que diste a tu pueblo al bienaventurado N. como ministro de la salvación eterna: concédenos, te rogamos, que merezcamos tener por intercesor en el cielo a quien tuvimos en la tierra como maestro de vida."
+ ],
+ "Commune/C6-1 [Postcommunio]": [
+  "Saciados con la largueza del don divino, te rogamos, Señor Dios nuestro, que, por la intercesión de la bienaventurada N., tu Virgen y Mártir, vivamos siempre en su participación."
+ ],
+ "Commune/C5b [Offertorium]": [
+  "Le concediste, Señor, el deseo de su alma, y no le negaste lo que pedían sus labios; pusiste sobre su cabeza una corona de piedras preciosas."
+ ],
+ "Commune/C10c [Graduale]": [
+  "Bendita y venerable eres, Virgen María, que, sin mengua de tu pureza, fuiste hallada Madre del Salvador.",
+  "Virgen Madre de Dios, aquel a quien no puede contener el mundo entero se encerró en tu seno, hecho hombre. Aleluya, aleluya.",
+  "Floreció la vara de Jesé: la Virgen dio a luz a Dios y hombre; Dios devolvió la paz, reconciliando en sí lo más bajo con lo más alto. Aleluya."
+ ],
+ "Tempora/Adv2-0 [Communio]": [
+  "Levántate, Jerusalén, sube a lo alto y contempla la alegría que te viene de tu Dios."
+ ],
+ "Tempora/Adv2-0 [Introitus]": [
+  "Pueblo de Sion, he aquí que el Señor vendrá a salvar a las naciones; y el Señor hará oír la gloria de su voz para alegría de vuestro corazón.",
+  "Pastor de Israel, escucha, tú que guías a José como a un rebaño.",
+  "Pueblo de Sion, he aquí que el Señor vendrá a salvar a las naciones; y el Señor hará oír la gloria de su voz para alegría de vuestro corazón."
+ ],
+ "Tempora/Adv2-0 [Offertorium]": [
+  "Vuélvete, oh Dios, y nos devolverás la vida, y en ti se gozará tu pueblo; haznos ver, Señor, tu misericordia, y concédenos tu salvación."
+ ],
+ "Tempora/Adv3-0 [Oratio]": [
+  "Inclina, Señor, te rogamos, tu oído a nuestras súplicas, e ilumina las tinieblas de nuestra mente con la gracia de tu visita."
+ ],
+ "Tempora/Adv3-0 [Postcommunio]": [
+  "Imploramos, Señor, tu clemencia, para que estos auxilios divinos, purificándonos de los vicios, nos preparen para las fiestas que se acercan."
+ ],
+ "Tempora/Adv3-0 [Secreta]": [
+  "Que la hostia de nuestra devoción, Señor, te sea inmolada sin cesar, para que cumpla lo que instituiste en el sagrado misterio y obre en nosotros admirablemente tu salvación."
+ ],
+ "Commune/C5b [Graduale]": [
+  "Señor, te adelantaste a él con bendiciones de dulzura; pusiste en su cabeza una corona de piedras preciosas.",
+  "Te pidió vida, y le diste largura de días por los siglos de los siglos. Aleluya, aleluya.",
+  "Como la palma florecerá el justo; como el cedro del Líbano se multiplicará. Aleluya."
+ ],
+ "Commune/C6 [Offertorium]": [
+  "Detrás de ella serán llevadas al Rey las vírgenes; sus compañeras te serán presentadas con alegría y regocijo; serán conducidas al templo del Rey, el Señor."
+ ],
+ "Commune/C6-1 [Oratio]": [
+  "Implore para nosotros tu perdón, Señor, te rogamos, la bienaventurada N., Virgen y Mártir, que siempre te fue agradable por el mérito de su castidad y por la confesión de tu poder."
+ ],
+ "Sancti/01-01 [Introitus]": [
+  "Un niño nos ha nacido, y un hijo nos ha sido dado: lleva sobre sus hombros el imperio, y su nombre será: Ángel del gran consejo.",
+  "Cantad al Señor un cántico nuevo, porque ha hecho maravillas.",
+  "Un niño nos ha nacido, y un hijo nos ha sido dado: lleva sobre sus hombros el imperio, y su nombre será: Ángel del gran consejo."
+ ],
+ "Sancti/01-06 [Graduale]": [
+  "Todos vendrán de Sabá trayendo oro e incienso, y anunciando las alabanzas del Señor.",
+  "Levántate y resplandece, Jerusalén, porque la gloria del Señor ha amanecido sobre ti. Aleluya, aleluya.",
+  "Hemos visto su estrella en el Oriente y venimos con presentes a adorar al Señor. Aleluya."
+ ],
+ "Sancti/01-06 [Introitus]": [
+  "He aquí que viene el Señor soberano: en su mano están el reino, el poder y el imperio.",
+  "Oh Dios, da al Rey tu juicio, y tu justicia al Hijo del Rey.",
+  "He aquí que viene el Señor soberano: en su mano están el reino, el poder y el imperio."
+ ],
+ "Sancti/01-06 [Postcommunio]": [
+  "Concédenos, te rogamos, Dios omnipotente, que alcancemos con la inteligencia de un alma purificada lo que celebramos en este solemne oficio."
+ ],
+ "Sancti/01-06 [Secreta]": [
+  "Mira propicio, Señor, te rogamos, los dones de tu Iglesia, en los que ya no se ofrecen oro, incienso y mirra, sino que se inmola y se recibe aquel a quien esos dones significan, Jesucristo, tu Hijo, nuestro Señor:"
+ ],
+ "Tempora/Quadp2-0 [Offertorium]": [
+  "Asegura mis pasos en tus caminos, que no resbalen mis pies; presta oído y atiende a mis palabras; muestra maravillosas tus misericordias, Señor, tú que salvas a los que en ti confían."
+ ],
+ "Tempora/Quadp2-0 [Oratio]": [
+  "Oh Dios, que ves que no confiamos en ninguna obra nuestra: concédenos propicio que seamos protegidos contra toda adversidad por la intercesión del Doctor de las gentes."
+ ],
+ "Tempora/Adv2-0 [GradualeF]": [
+  "De Sion viene el esplendor de su hermosura: Dios vendrá manifiestamente.",
+  "Congregad ante él a sus santos, que sellaron su alianza con sacrificios."
+ ],
+ "Tempora/Adv3-0 [Offertorium]": [
+  "Bendijiste, Señor, tu tierra; hiciste volver a los cautivos de Jacob; perdonaste la iniquidad de tu pueblo."
+ ],
+ "Tempora/Adv4-0 [Postcommunio]": [
+  "Recibidos tus dones, te rogamos, Señor, que con la frecuencia de este misterio crezca el fruto de nuestra salvación."
+ ],
+ "Tempora/Adv4-0 [Secreta]": [
+  "Mira aplacado, Señor, te rogamos, los presentes sacrificios, para que aprovechen a nuestra devoción y a nuestra salvación."
+ ],
+ "Commune/C4 [Graduale]": [
+  "He aquí el gran sacerdote que en sus días agradó a Dios.",
+  "No se halló otro semejante a él en guardar la ley del Altísimo. Aleluya, aleluya.",
+  "Eres sacerdote eternamente, según el orden de Melquisedec. Aleluya."
+ ],
+ "Tempora/Pent24-0 [Graduale]": [
+  "Nos libraste, Señor, de los que nos afligían, y confundiste a los que nos odiaban.",
+  "En Dios nos gloriaremos todo el día, y alabaremos tu nombre por siempre. Aleluya, aleluya.",
+  "Desde lo hondo clamo a ti, Señor: Señor, escucha mi oración. Aleluya."
+ ],
+ "Tempora/Pent24-0 [Introitus]": [
+  "Dice el Señor: Yo tengo pensamientos de paz y no de aflicción; me invocaréis, y yo os escucharé, y haré volver a vuestros cautivos de todos los lugares.",
+  "Bendijiste, Señor, tu tierra; hiciste volver a los cautivos de Jacob.",
+  "Dice el Señor: Yo tengo pensamientos de paz y no de aflicción; me invocaréis, y yo os escucharé, y haré volver a vuestros cautivos de todos los lugares."
+ ]
+}
