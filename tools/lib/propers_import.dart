@@ -133,6 +133,9 @@ class PropersImport {
   /// Language code → the texts filled from a hand missal (missal_fill.dart).
   final Map<String, FillResult> missalFills;
 
+  /// Readings filled by the second Bible ([importPropers]'s `secondBibles`).
+  final secondFills = <String, FillResult>{};
+
   /// Language code → sections filled with the translation's own text of the
   /// same Latin in another file ("file [section] ← file [section]").
   final sameLatin = <String, List<String>>{};
@@ -210,6 +213,9 @@ PropersImport importPropers(
   String wwwDir, {
   List<String>? ids,
   Map<String, Bible> bibles = const {},
+
+  /// A second Bible by language, for the readings [bibles] cannot give.
+  Map<String, Bible> secondBibles = const {},
   Map<String, (String, List<MissalEntry>)> missals = const {},
 
   /// Words a second OCR of an OCR'd missal also read, by language: real
@@ -355,11 +361,17 @@ PropersImport importPropers(
       }
     }
     assemble(files.name, files.texts, files.rubrics, 'own translation');
+    // Then a book's texts (a public-domain missal read by OCR), where the own
+    // translation leaves a section empty.
+    for (final (source, texts) in files.books) {
+      assemble(source, texts, files.rubrics, source);
+    }
     // A heading the own translation takes from the Latin ("De lotione
     // pedum"), in the language where [DoLanguage.fromLatin] knows it.
     for (final file in out[lang]!.values) {
       for (final block in file.sections.values) {
-        if (block.source == files.name) {
+        if (block.source == files.name ||
+            files.books.any((b) => b.$1 == block.source)) {
           _applyFromLatin(block, languageByCode(lang));
         }
       }
@@ -433,6 +445,18 @@ PropersImport importPropers(
           vulgate: bibles.values.map((b) => b.latin).nonNulls.firstOrNull,
         ),
   };
+  // Then the second Bible, for the readings the first could not give.
+  final secondFills = {
+    for (final MapEntry(key: lang, value: bible) in secondBibles.entries)
+      if (translations.containsKey(lang))
+        lang: fillReadings(
+          lang,
+          bible,
+          latin,
+          out[lang]!,
+          vulgate: bibles.values.map((b) => b.latin).nonNulls.firstOrNull,
+        ),
+  };
 
   _keepParentheses(out);
   // The Propers' genuflection ("Hic genuflectitur" at the Word made flesh,
@@ -454,6 +478,7 @@ PropersImport importPropers(
   _headings(out, warnings);
   final paschal = _paschalAlleluias(out);
   return PropersImport(out, warnings, _alignAll(out), fills, missalFills)
+    ..secondFills.addAll(secondFills)
     ..paschal.addAll(paschal)
     ..sameLatin.addAll(sameLatin)
     ..ownTranslations.addAll(ownFills)

@@ -39,6 +39,18 @@ class AboutScreen extends StatelessWidget {
           licence: pd,
         ),
         (
+          name: 'F. Torres Amat, La Sagrada Biblia (1836)',
+          what: l.aboutTorresAmat,
+          licence: pd,
+        ),
+        (
+          name:
+              'J. Pulido y Espinosa, Misal romano (1851); '
+              'A. Romero Molinero, Nuevo Eucologio romano (1846)',
+          what: l.aboutSpanishMissals,
+          licence: pd,
+        ),
+        (
           name: 'J. F. von Allioli, Die Heilige Schrift (1914)',
           what: l.aboutAllioli,
           licence: pd,

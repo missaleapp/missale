@@ -85,6 +85,9 @@ void main() {
     expect(find.text('Sobre'), findsOneWidget);
     expect(find.text('Divinum Officium'), findsOneWidget);
     await tester.scrollUntilVisible(find.text('Licenças'), 200);
+    // Wholly on screen, not at its edge (the list of sources grows).
+    await tester.ensureVisible(find.text('Licenças'));
+    await tester.pumpAndSettle();
     await tester.tap(find.text('Licenças'));
     // The page loads the licences with a spinner: it never settles.
     await tester.pump();

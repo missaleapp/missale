@@ -13,6 +13,11 @@
 /// Keys starting with "_" are notes, but for `_rubrics` (Latin rubric →
 /// this language). A new language needs no code here: its file and its
 /// `DoLanguage.ownTranslation`.
+///
+/// A book's texts, `LANG.NAME.json` with a `_source` (the book as the reader
+/// credits it): its spoken lines by "file [section]" as the own
+/// translations', used only where those leave a section empty. Spanish:
+/// the public-domain missals read by OCR (`tools/ocr/scan_match.py`).
 library;
 
 import 'dart:convert';
@@ -24,6 +29,10 @@ import 'languages.dart';
 
 class OwnTranslations {
   OwnTranslations(this.name, this.texts, this.rubrics, this.compositions);
+
+  /// Books' texts, each credited to its book: (source, "file [section]" →
+  /// spoken lines), in the order they are tried.
+  final books = <(String, Map<String, List<String>>)>[];
 
   /// How the reader names them ("Tradução deste missal").
   final String name;
@@ -64,20 +73,42 @@ class OwnTranslations {
 }
 
 /// The translation files in [dir], by language code (of the languages the
-/// importer knows).
+/// importer knows), each with its books' files (`LANG.NAME.json`, by name).
 Map<String, OwnTranslations> readOwnTranslations(String dir) {
   final d = Directory(dir);
   if (!d.existsSync()) return const {};
-  return {
-    for (final f in d.listSync().whereType<File>())
-      if (f.path.endsWith('.json'))
-        if (doLanguages
-                .where((l) => l.code == p.basenameWithoutExtension(f.path))
-                .firstOrNull
-            case final lang?)
-          lang.code: OwnTranslations.fromJson(
-            lang.ownTranslation,
-            jsonDecode(f.readAsStringSync()) as Map<String, dynamic>,
-          ),
-  };
+  final files =
+      d
+          .listSync()
+          .whereType<File>()
+          .where((f) => f.path.endsWith('.json'))
+          .toList()
+        ..sort((a, b) => a.path.compareTo(b.path));
+  final out = <String, OwnTranslations>{};
+  for (final f in files) {
+    final base = p.basenameWithoutExtension(f.path);
+    if (doLanguages.where((l) => l.code == base).firstOrNull case final lang?) {
+      out[lang.code] = OwnTranslations.fromJson(
+        lang.ownTranslation,
+        jsonDecode(f.readAsStringSync()) as Map<String, dynamic>,
+      );
+    }
+  }
+  for (final f in files) {
+    final base = p.basenameWithoutExtension(f.path);
+    final code = base.split('.').first;
+    if (!base.contains('.') || !out.containsKey(code)) continue;
+    final json = jsonDecode(f.readAsStringSync()) as Map<String, dynamic>;
+    if (json['_source'] case final String source) {
+      out[code]!.books.add((
+        source,
+        {
+          for (final MapEntry(:key, :value) in json.entries)
+            if (!key.startsWith('_') && value is List)
+              key: [for (final l in value) l as String],
+        },
+      ));
+    }
+  }
+  return out;
 }

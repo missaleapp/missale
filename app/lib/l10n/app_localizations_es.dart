@@ -297,6 +297,14 @@ class AppLocalizationsEs extends AppLocalizations {
       'Lecturas en español (Nuevo Testamento) que faltan en Divinum Officium';
 
   @override
+  String get aboutTorresAmat =>
+      'Lecturas en español del Antiguo Testamento que faltan en Divinum Officium';
+
+  @override
+  String get aboutSpanishMissals =>
+      'Oraciones y cantos en español que faltan en Divinum Officium, leídos de facsímiles de los libros';
+
+  @override
   String get aboutAllioli => 'Lecturas en alemán';
 
   @override

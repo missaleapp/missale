@@ -614,6 +614,18 @@ abstract class AppLocalizations {
   /// **'Spanish readings (New Testament) Divinum Officium lacks'**
   String get aboutScio;
 
+  /// No description provided for @aboutTorresAmat.
+  ///
+  /// In en, this message translates to:
+  /// **'Spanish Old Testament readings Divinum Officium lacks'**
+  String get aboutTorresAmat;
+
+  /// No description provided for @aboutSpanishMissals.
+  ///
+  /// In en, this message translates to:
+  /// **'Spanish prayers and chants Divinum Officium lacks, read from scans of the books'**
+  String get aboutSpanishMissals;
+
   /// No description provided for @aboutAllioli.
   ///
   /// In en, this message translates to:

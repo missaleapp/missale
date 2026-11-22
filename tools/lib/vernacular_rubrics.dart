@@ -4,6 +4,8 @@
 /// it; the French ones are in `french_rubrics.dart`.
 library;
 
+import 'latin_titles.dart';
+
 const englishRubrics = <String, String>{
   'Tractus': 'Tract',
   'Antiphona': 'Antiphon',
@@ -101,4 +103,65 @@ String? englishLine(String line) => englishRubrics[line.trim()];
 String? portugueseLine(String line) => portugueseRubrics[line.trim()];
 
 /// The Spanish of [line] when it is one of [spanishRubrics].
-String? spanishLine(String line) => spanishRubrics[line.trim()];
+String? spanishLine(String line) =>
+    spanishRubrics[line.trim()] ?? _spanishTitle(line);
+
+/// A Latin title of an Old Testament reading in Spanish, as DO's Spanish
+/// words them ("Lectura del libro de la Sabiduría", "Lectura del profeta
+/// Jeremías"): for the readings this missal fills from Torres Amat's Bible,
+/// whose Latin DO's Spanish never titled.
+String? _spanishTitle(String line) => switch (parseLatinTitle(line)) {
+  BookTitle(:final book) => switch (_spanishBooks[book]) {
+    final b? => 'Lectura del libro $b.',
+    null => null,
+  },
+  ProphetTitle(:final prophet) => switch (_spanishProphets[prophet]) {
+    final p? => 'Lectura del profeta $p.',
+    null => null,
+  },
+  _ => null,
+};
+
+const _spanishBooks = {
+  'sapientiae': 'de la Sabiduría',
+  'ecclesiastici': 'del Eclesiástico',
+  'proverbiorum': 'de los Proverbios',
+  'canticorum': 'del Cantar de los Cantares',
+  'genesis': 'del Génesis',
+  'exodi': 'del Éxodo',
+  'levitici': 'del Levítico',
+  'numeri': 'de los Números',
+  'numerorum': 'de los Números',
+  'deuteronomii': 'del Deuteronomio',
+  'josue': 'de Josué',
+  'judicum': 'de los Jueces',
+  'ruth': 'de Rut',
+  'regum': 'de los Reyes',
+  'paralipomenon': 'de los Paralipómenos',
+  'esdrae': 'de Esdras',
+  'tobiae': 'de Tobías',
+  'judith': 'de Judit',
+  'esther': 'de Ester',
+  'job': 'de Job',
+  'machabaeorum': 'de los Macabeos',
+};
+
+const _spanishProphets = {
+  'isaiae': 'Isaías',
+  'jeremiae': 'Jeremías',
+  'baruch': 'Baruc',
+  'ezechielis': 'Ezequiel',
+  'danielis': 'Daniel',
+  'osee': 'Oseas',
+  'joelis': 'Joel',
+  'amos': 'Amós',
+  'abdiae': 'Abdías',
+  'jonae': 'Jonás',
+  'michaeae': 'Miqueas',
+  'nahum': 'Nahúm',
+  'habacuc': 'Habacuc',
+  'sophoniae': 'Sofonías',
+  'aggaei': 'Ageo',
+  'zachariae': 'Zacarías',
+  'malachiae': 'Malaquías',
+};

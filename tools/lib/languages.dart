@@ -17,6 +17,7 @@ class DoLanguage {
     required this.gospelAnnouncement,
     this.spelling,
     this.bible,
+    this.secondBible,
     this.missal,
     this.ownTranslation = 'Translation for this missal',
     this.fromLatin,
@@ -44,6 +45,11 @@ class DoLanguage {
   /// How the reader names the public-domain Bible that fills the readings DO
   /// lacks (`import_propers.dart --bible`), if one is known.
   final String? bible;
+
+  /// A second Bible for the readings the first cannot give (`--bible2`): its
+  /// name to the reader. Spanish: Torres Amat's Old Testament, where Scío's
+  /// is only the New.
+  final String? secondBible;
 
   /// How the reader names the public-domain hand missal that fills the
   /// texts DO lacks (`--missal`, `--missal-ocr`), if one is known.
@@ -117,6 +123,7 @@ const doLanguages = [
     },
     gospelAnnouncement: 'Continuación ✠ del Santo Evangelio según N.',
     bible: 'Nuevo Testamento de Scío (1797)',
+    secondBible: 'Sagrada Biblia de Torres Amat (1836)',
     spelling: modernSpanishAccents,
     ownTranslation: 'Traducción de este misal',
     fromLatin: spanishLine,

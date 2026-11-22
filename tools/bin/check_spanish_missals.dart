@@ -3,7 +3,7 @@
 /// (P. Alfonso M. Gubianas, O. S. B., 1917), Misa Tridentina (Patrimonium,
 /// 2014: an EPUB with Germán Prado's Spanish of Lefebvre's missal, 1946), and
 /// Pérez de Urbel's Misal diario (1963), archive.org's OCR of two daily missals, Lefebvre's Misal diario y vesperal
-/// (1962) and P. Ribera's Misal diario (1957). All but the first are
+/// (1962) and P. Ribera's Misal diario (1957). All but the first two are
 /// reference only: nothing of them is copied. Each prints the
 /// Latin and the Spanish under Spanish headings. A text of ours is confirmed when at least [confirmedAt] of its
 /// content words are in what the books print for the same Latin; a control
@@ -483,11 +483,14 @@ void main(List<String> argv) {
     out
       ..writeln('\n### ${t.ref} ($status, ${s.toStringAsFixed(2)})')
       ..writeln('- ours: ${t.ours}');
-    // The books are under copyright but the Eucologio (1877): named and
+    // The books are under copyright but the Eucologio (1877) and Gubianas's
+    // Misal de los fieles (1917; he died in 1941): those two quoted, the rest named and
     // scored, not quoted.
     for (final (book, text) in t.books) {
       out.writeln(
-        book.startsWith('Eucologio') ? '- $book: $text' : '- $book (not quoted)',
+        book.startsWith('Eucologio') || book.startsWith('Misal de los fieles')
+            ? '- $book: $text'
+            : '- $book (not quoted)',
       );
     }
     for (final r in t.refs) {

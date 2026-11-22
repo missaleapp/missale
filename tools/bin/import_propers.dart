@@ -56,6 +56,7 @@ void main(List<String> argv) {
   );
   final args = <String>[];
   final bibles = <String, Bible>{};
+  final secondBibles = <String, Bible>{};
   final missals = <String, (String, List<MissalEntry>)>{};
   final witnesses = <String, Set<String>>{};
   final witnessPages = <String, List<String>>{};
@@ -69,6 +70,12 @@ void main(List<String> argv) {
       bibles[lang] = Bible.fromUsfm(
         dir,
         _language(lang, (l) => l.bible).bible!,
+      );
+    } else if (argv[i] == '--bible2' && i + 1 < argv.length) {
+      final [lang, dir] = argv[++i].split('=');
+      secondBibles[lang] = Bible.fromUsfm(
+        dir,
+        _language(lang, (l) => l.secondBible).secondBible!,
       );
     } else if ((argv[i] == '--missal' || argv[i] == '--missal-ocr') &&
         i + 1 < argv.length) {
@@ -146,6 +153,7 @@ void main(List<String> argv) {
   final result = importPropers(
     args[0],
     bibles: bibles,
+    secondBibles: secondBibles,
     missals: missals,
     witnessWords: witnesses,
     witnessPages: witnessPages,
@@ -185,10 +193,18 @@ void main(List<String> argv) {
       ),
     ),
     excluded: readExcluded(
-      p.join(p.dirname(p.dirname(Platform.script.toFilePath())), 'data', 'excluded'),
+      p.join(
+        p.dirname(p.dirname(Platform.script.toFilePath())),
+        'data',
+        'excluded',
+      ),
     ),
     replaced: readReplaced(
-      p.join(p.dirname(p.dirname(Platform.script.toFilePath())), 'data', 'excluded'),
+      p.join(
+        p.dirname(p.dirname(Platform.script.toFilePath())),
+        'data',
+        'excluded',
+      ),
     ),
   );
   // The German Holy Week lines taken whole from the Bible or the Ordinary,
@@ -268,6 +284,16 @@ void main(List<String> argv) {
       fill.skipped.forEach(report.writeln);
       report.writeln('==== $lang: held-back texts');
       fill.heldText.forEach((k, t) => report.writeln('$k\t$t'));
+    }
+    for (final MapEntry(key: lang, value: fill) in result.secondFills.entries) {
+      report.writeln(
+        '==== $lang: readings filled from ${secondBibles[lang]!.name}',
+      );
+      fill.filled.forEach(report.writeln);
+      report.writeln(
+        '==== $lang: readings ${secondBibles[lang]!.name} could not give',
+      );
+      fill.skipped.forEach(report.writeln);
     }
     for (final MapEntry(key: lang, value: fill) in result.fills.entries) {
       report.writeln('==== $lang: readings filled from ${bibles[lang]!.name}');
@@ -385,6 +411,12 @@ void main(List<String> argv) {
     stdout.writeln(
       '$lang: ${fill.filled.length} readings filled from '
       '${bibles[lang]!.name}, ${fill.skipped.length} could not be.',
+    );
+  }
+  for (final MapEntry(key: lang, value: fill) in result.secondFills.entries) {
+    stdout.writeln(
+      '$lang: ${fill.filled.length} more readings filled from '
+      '${secondBibles[lang]!.name}, ${fill.skipped.length} could not be.',
     );
   }
 }

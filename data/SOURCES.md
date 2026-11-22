@@ -14,6 +14,8 @@ Creative Commons Attribution 4.0 (`LICENSE-TEXTS`). Everything taken from others
 | English Propers DO lacks: prayers, chants and readings (filled into `propers.en.jsonl`, marked `source`) | *The New Roman Missal* in Latin and English (F. X. Lasance and F. A. Walsh, Benziger Bros.): the Sunday and feast texts as reprinted in *Traditional Latin Mass Sunday Missal* (Patrimonium Publishing, 2014; `data/sources/missal-en.pdf`, not in the repository); the rest from the complete 1945 edition scanned at [archive.org](https://archive.org/details/the-new-roman-missal) (OCR texts used only when every word checks out, see `docs/checks/lasance-ocr-review.md`) | Public domain. HathiTrust's copyright review classifies the 1942 edition (OCLC 2725776, [mdp.39015005356921](https://babel.hathitrust.org/cgi/pt?id=mdp.39015005356921)) as public domain; the 1945 edition's copyright was not renewed (as the reprint states); no renewal of *The New Roman Missal* (1937-1945 editions) appears in the Copyright Office's renewal lists 1950-1977 (only Lasance's other book, *The New Missal for Every Day*, was renewed, and it is not used); Lasance died in 1946. A second OCR of the 1942 edition (HathiTrust's, `data/sources/lasance`, not in the repository) is a second reading: its words count as known, it supplies words the 1945 scan misread, and with it some texts are assembled by hand (`tools/lib/missal_texts.dart`). |
 | English readings still missing after that (filled into `propers.en.jsonl`, marked `source`) | Douay-Rheims Bible, 1899 American edition, from [ebible.org](https://ebible.org/find/show.php?id=engDRA) (`engDRA`, USFM), translated from the Vulgate | Public domain |
 | Spanish readings DO lacks, New Testament (filled into `propers.es.jsonl`, marked `source`) | Felipe Scío de San Miguel, *Nuevo Testamento* (2nd ed., 1797, of his Spanish Vulgate), CrossWire SWORD module `SpaScioNT` ([crosswire.org](https://www.crosswire.org/sword/modules/)), converted with `tools/bin/sword_to_usfm.dart` and shown in modern spelling (`modernSpanish` in `tools/lib/orthography.dart`: "Jesu-Christo" → "Jesucristo", "dixo" → "dijo", accents) | Public domain (Scío died in 1796; the module's DistributionLicense says Public Domain) |
+| Spanish readings DO lacks, Old Testament (72 Lessons, filled into `propers.es.jsonl`, marked `source`) | Félix Torres Amat, *La Sagrada Biblia nuevamente traducida al español* (Madrid, 1836; the Princeton Theological Seminary's copy on archive.org, `lasagradabiblianNNtorr`, vols. 3–12), its OCR turned into USFM by `tools/bin/torres_amat_to_usfm.dart` (each chapter's verse count checked against the Clementine Vulgate's), its words checked against Hunspell's Spanish dictionary and mended by `tools/ocr/bible_repair.py` (a verse left with a doubtful word is left out), the verses the readings use read one by one against the OCR and corrected by hand (`tools/data/bibles/torres_amat_verses.json`; read by Claude, an AI, 2026-11-21); in today's spelling | Public domain (Torres Amat died in 1847) |
+| Spanish Propers DO lacks (172 prayers and chants, filled into `propers.es.jsonl`, marked `source`) | José Pulido y Espinosa, *Misal romano* (1851; a later printing, `data/sources/espinosa.pdf`), and Antonio Romero Molinero, *Nuevo Eucologio romano en letra gorda* (Paris: Garnier; its licence to reprint dated Madrid, 1846; a printing of the 1880s, scanned by the University of Cádiz, `data/sources/eucologio.pdf`). Read by OCR (`tools/ocr/scan_ocr.py`: Tesseract, the show-through of the reverse page taken out, the library's watermark image left out, two columns read apart), found by `tools/ocr/scan_match.py`, each text read against its Latin and corrected where the scan misread it (`tools/data/translations/es.scans-review.json`, from `tools/ocr/make_scan_review.py`; read by Claude, an AI, 2026-11-20, to be confirmed by a reader); spelling as today's (Hunspell's Spanish dictionary), each translator's "tú" or "vos" as he wrote it | Public domain (Pulido was born in 1809; Romero Molinero was a royal chaplain by 1846: both died long before 1946, life + 80 in Spain; his death date not yet found) |
 | Calendar (`app/assets/data/calendar.jsonl`) | Computed with Divinum Officium's own code (`web/cgi-bin`) and tables (`web/www/Tabulae`) | MIT, as above |
 | Propers no source translates (`tools/data/translations/LANG.json`, marked `source`: Portuguese "Tradução deste missal", Spanish "Traducción de este misal", French "Traduction de ce missel", German "Übersetzung dieses Messbuchs" (1849 texts: every prayer and chant DO's German lacks, the readings Allioli's digital text lacks, the Prefaces), English "Translation for this missal" (the Chrism Preface)) | Translated from the Latin for this project (side by side with the Latin in `docs/translations/`), reviewed text by text (2026-11) | CC BY 4.0 (`LICENSE-TEXTS`) |
 | German prayers and chants where this missal's translation is replaced (`propers.de.jsonl`, marked `source`: "Messbuch von M. A. Wickel (1845)") | Marcus Adam Wickel, *Das Meßbuch der römisch-katholischen Kirche*, 2nd ed. (Frankfurt am Main: Sauerländer, 1845), plain OCR of the scan UCAL b3471237; its misreadings mended and put in today's spelling (`tools/lib/german_missal_fill.dart`; `docs/checks/german-missals.md`) | Public domain (published 1845) |
@@ -56,7 +58,8 @@ The same comparison for the Propers DO translated (not those this missal filled 
 - English: follows Lasance (public domain); one Offertory found only in the Saint Andrew Missal.
 - Portuguese: nothing in common with Keckeisen 1947 beyond a few texts.
 - French: nothing in common with the 1948 supplement to Lefebvre's *Missel quotidien* (Franciscan Propers)
-  or the public-domain books; a translation of DO's volunteers, as far as these books tell.
+  or the public-domain books. Not DO's volunteers' own, though: DO's credits page says they belong to the
+  Abbaye Sainte-Madeleine du Barroux (below).
 - **Spanish: 555 texts are Lefebvre's Spanish missals word for word** (80% of their runs or more in Germán
   Prado's Spanish of Lefebvre, 1946, or the *Misal diario y vesperal*, 1962, both protected in Spain) and
   found in no public-domain source (Scío, the books of 1877 and 1917): about 180 readings (Lessons, Gospels), 265
@@ -74,8 +77,22 @@ The same comparison for the Propers DO translated (not those this missal filled 
   Short literal lines written here (a psalm verse, the Litany's petitions, the Anima Christi, the Gloria and
   the incense prayers in the Ordinary's wording) still reach half: literal translations of one short Latin
   line agree, and these were translated from the Latin, not taken from a book. Scío's New Testament fills
-  505 of the readings; the rest of the 1,905 sections show in Latin (1,409 texts,
-  `docs/translation-gaps/es.md`) until translated anew. The reports comparing our texts with protected
+  505 of the readings, and the missals of Pulido y Espinosa (1851) and Romero Molinero (1846), read by OCR,
+  206 prayers and chants, and Torres Amat's Old Testament (1836) 72 Lessons; the rest show in Latin (1,141 texts, `docs/translation-gaps/es.md`) until
+  translated anew. This missal's own Spanish (`tools/data/translations/es.json`) is measured against the
+  protected missals too (`tools/ocr/overlap_check.py`, `docs/checks/spanish-overlap.md`): 75 of its
+  texts, composed from DO's renderings of the same Latin elsewhere (Lefebvre's), shared half their wording
+  with them and were translated anew from the Latin (2026-11-20); wording the public-domain books or DO's
+  Spanish as shipped share counts as traditional. No one reads Spanish for this project: these texts are
+  read against the Latin by Claude (AI) only.
+
+DO's credits page (`web/www/horas/Help/credits.html`) says where its translations come from: the French
+Propers are "l'œuvre et la propriété de l'Abbaye Ste. Madeleine du Barroux" (not DO's volunteers'), the
+French Ordinary from the Sancta Missa site and introibo.fr; the Spanish Proper of the Seasons from the
+parish blog "El rincón litúrgico" (Iglesia del Salvador, Toledo), the Spanish Ordinary from Una Voce
+Sevilla's site, DO's Spanish Bible Gubianas's 1935 revision of Petisco–Torres Amat (protected in the US
+until 2030); nothing for the Portuguese or German Mass. Its "to the best of our knowledge, from the public
+domain" is a belief, not a licence: `docs/TODO.md` has what is still to settle. The reports comparing our texts with protected
   books (`docs/checks/spanish-missals`, `spanish-bible`, `portuguese-bible`) name and score them, never
   quote them.
 

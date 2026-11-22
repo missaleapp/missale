@@ -25,11 +25,30 @@ What is left before the first release, and after. Strike an item when it is done
 - [x] Spanish Propers DO took from Lefebvre's Spanish missals left out (2026-11-17,
       `tools/data/excluded/es.txt`): 1,905 sections; Scío fills 505 readings; the 70 such lines in the
       ceremonies translated anew (`es-replace.json`, our own Vigil file), so they keep their Spanish.
-- [ ] Translate them anew: 1,409 Spanish texts show in Latin (`docs/translation-gaps/es.md`), among them
-      prayers that can be added to a Mass (the Pope's, the votive Masses'; `mass_test.dart` exempts Spanish
-      until then). Sources: the 1877 Eucologio romano (public domain, a Latin-Spanish missal: fill as
-      Lasance fills the English, `missal_fill.dart`), a public-domain Spanish Old Testament and Psalter
-      (Scío's or Torres Amat's whole Bible), else this missal's own translations. Then report it to DO.
+- [ ] Translate them anew: 1,141 Spanish texts show in Latin (`docs/translation-gaps/es.md`; 1,409 on
+      2026-11-17), among them prayers that can be added to a Mass (the Pope's, the votive Masses';
+      `mass_test.dart` exempts Spanish until then). Done: 206 prayers and chants from Pulido y Espinosa
+      (1851) and Romero Molinero's Eucologio (1846) by OCR (`tools/ocr/`), the five texts of the Ordinary
+      (the Prefaces of the Trinity, the Dead, the Sacred Heart and Christ the King, the Communicantes).
+      72 Old Testament Lessons from Torres Amat's Bible (1836, OCR; `--bible2`). Left: Genesis to
+      Numbers (the 1836 volumes 1–2 are not on archive.org: another edition's OCR), the chapters the
+      OCR could not give whole, readings that are no Bible's verses; Gubianas's *Misal de los fieles*
+      (1917) if a good scan is found; this missal's own translations for the rest. No one reads Spanish for this project: every new
+      text is read against its Latin by Claude and measured by `tools/ocr/overlap_check.py` (no text may
+      share half its six-word runs with a protected missal). Then report it to DO.
+- [x] This missal's own Spanish measured against the protected missals (2026-11-20,
+      `tools/ocr/overlap_check.py`, `docs/checks/spanish-overlap.md`): 75 texts of `es.json` shared half
+      their wording or more with Lefebvre's, Prado's, Ribera's or Pérez de Urbel's missals (composed from
+      DO's renderings of the same Latin elsewhere, Lefebvre's), translated anew from the Latin; none left.
+- [ ] French Propers: DO's credits (`web/www/horas/Help/credits.html`) say they are "l'œuvre et la
+      propriété de l'Abbaye Ste. Madeleine du Barroux". Ask the abbey for permission to ship them in a free,
+      open-source app (credited to them); until it answers, French is not to be released. Its Ordinary
+      is credited to the Sancta Missa site and introibo.fr: their terms unknown.
+- [ ] Spanish: DO's credits give its Proper of the Seasons from the blog "El rincón litúrgico" (Iglesia
+      del Salvador, Toledo; Lefebvre's texts came through it) and its Ordinary from Una Voce Sevilla's site.
+      What DO's Spanish still has from them is measured against the protected missals only as far as those
+      books reach; the Ordinary's other sources are unknown.
+- [ ] Portuguese and German Mass texts: DO's credits name no source for them.
 - [x] French Ordinary and Propers: nothing in common with the French books found (two public-domain
       Paroissiens of 1901, a missal of 1919, a 1948 supplement to Lefebvre's missal); no protected French
       Ordinary was at hand, so not proven.

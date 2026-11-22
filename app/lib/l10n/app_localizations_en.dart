@@ -293,6 +293,14 @@ class AppLocalizationsEn extends AppLocalizations {
       'Spanish readings (New Testament) Divinum Officium lacks';
 
   @override
+  String get aboutTorresAmat =>
+      'Spanish Old Testament readings Divinum Officium lacks';
+
+  @override
+  String get aboutSpanishMissals =>
+      'Spanish prayers and chants Divinum Officium lacks, read from scans of the books';
+
+  @override
   String get aboutAllioli => 'German readings';
 
   @override

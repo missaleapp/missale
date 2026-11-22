@@ -47,7 +47,10 @@
     "A Sabbato sancto usque ad Sábbatum in Albis dicitur:": "Desde el Sábado Santo hasta el Sábado in Albis se dice:",
     "In Ascensione Domini dicitur:": "En la Ascensión del Señor se dice:",
     "In Epiphania Domini dicitur:": "En la Epifanía del Señor se dice:",
-    "Ab hoc die usque ad Sabbatum Quatuor Temporum Pentecostes inclusive, in omnibus Missis, non dicitur Graduale sed quatuor Allelúja cum duobus Versibus, ordine infrascripto; in Missa tamen Rogationum, in Vigilia Pentecostes et post quamlibet Lectionem in Sabbato Quatuor Temporum ejusdem, unum Allelúja dicitur cum unico Versu.": "Desde este día hasta el Sábado de las Témporas de Pentecostés inclusive, en todas las Misas no se dice el Gradual, sino cuatro Aleluyas con dos versículos, en el orden siguiente; pero en la Misa de las Rogativas, en la Vigilia de Pentecostés y después de cada lección del Sábado de las Témporas, se dice un solo Aleluya con un solo versículo."
+    "Ab hoc die usque ad Sabbatum Quatuor Temporum Pentecostes inclusive, in omnibus Missis, non dicitur Graduale sed quatuor Allelúja cum duobus Versibus, ordine infrascripto; in Missa tamen Rogationum, in Vigilia Pentecostes et post quamlibet Lectionem in Sabbato Quatuor Temporum ejusdem, unum Allelúja dicitur cum unico Versu.": "Desde este día hasta el Sábado de las Témporas de Pentecostés inclusive, en todas las Misas no se dice el Gradual, sino cuatro Aleluyas con dos versículos, en el orden siguiente; pero en la Misa de las Rogativas, en la Vigilia de Pentecostés y después de cada lección del Sábado de las Témporas, se dice un solo Aleluya con un solo versículo.",
+    "Extra Ecclesiam dedicatam": "Fuera de la iglesia dedicada",
+    "Commemoratio Septem Dolorum B. M. V.": "Conmemoración de los Siete Dolores de la B. V. María",
+    "In Anniversario Dedicationis Ecclesiæ": "En el aniversario de la Dedicación de una iglesia"
   },
   "Commune/C9 [Oratio1]": [
     "Oh Dios, que entre los sacerdotes apostólicos hiciste brillar a tus siervos con la dignidad pontifical o sacerdotal: concédenos, te rogamos, que sean también asociados para siempre a su compañía."
@@ -64,7 +67,7 @@
     "Llegue a tu presencia, Señor, el gemido de los cautivos; devuelve a nuestros vecinos siete veces en su seno; venga la sangre de tus Santos, que ha sido derramada."
   ],
   "Commune/C2-1 [Postcommunio]": [
-    "Que esta comunión, Señor, nos limpie de pecado, y, por la intercesión del bienaventurado N., tu Mártir y Pontífice, nos haga partícipes del remedio celestial."
+    "Que esta comunión, Señor, nos limpie de culpa, y por la intercesión del bienaventurado N., tu Mártir y Pontífice, nos haga partícipes del remedio celestial."
   ],
   "Commune/C4b [GradualeP]": [
     "Aleluya, aleluya.",
@@ -78,7 +81,7 @@
     "Que esta comunión, Señor, nos limpie de pecado, y, por la intercesión de tus santos Mártires N. y N., nos haga partícipes del remedio celestial."
   ],
   "Commune/C3a-1 [Secreta]": [
-    "Aplácate, Señor, te suplicamos, con los dones que te ofrecemos, y, por la intercesión de tus santos Mártires N. y N., defiéndenos de todos los peligros."
+    "Señor, te pedimos que, aplacado por los dones que te presentamos, nos defiendas de todo peligro por la intercesión de tus santos mártires N. y N."
   ],
   "Commune/C2ap [Graduale]": [
     "Aleluya, aleluya.",
@@ -104,7 +107,7 @@
     "Amaste la justicia y aborreciste la iniquidad.",
     "Por eso te ungió Dios, tu Dios, con óleo de alegría.",
     "Aleluya, aleluya.",
-    "Serán llevadas al Rey las vírgenes en pos de ella; sus compañeras te serán presentadas con alegría. Aleluya."
+    "Detrás de ella serán llevadas al Rey las vírgenes; sus compañeras te serán presentadas con alegría. Aleluya."
   ],
   "Commune/C6a [GradualeP]": [
     "Aleluya, aleluya.",
@@ -142,7 +145,7 @@
     "Esta es una virgen sabia, una del número de las prudentes. Aleluya."
   ],
   "Commune/C6b [Secreta]": [
-    "Mira, Señor, te suplicamos, los dones puestos sobre tus altares en la fiesta de tus santas Vírgenes y Mártires N. y N., para que, así como por estos benditos misterios les diste a ellas la gloria, así nos concedas a nosotros el perdón."
+    "Vuelve, Señor, tu mirada a los dones que presentamos en tus altares en la fiesta de tus santas Vírgenes y Mártires N. y N.; y así como por estos santos misterios les otorgaste la gloria, concédenos a nosotros tu perdón."
   ],
   "Commune/C7a [GradualeP]": [
     "Aleluya, aleluya.",
@@ -150,7 +153,7 @@
     "Por la verdad, la mansedumbre y la justicia; y tu diestra te guiará maravillosamente. Aleluya."
   ],
   "Commune/C7b [Secreta]": [
-    "Mira, Señor, te suplicamos, los dones puestos sobre tus altares en la fiesta de tus santas Mártires N. y N., para que, así como por estos benditos misterios les diste a ellas la gloria, así nos concedas a nosotros el perdón."
+    "Vuelve, Señor, tu mirada a los dones que presentamos en tus altares en la fiesta de tus santas Mártires N. y N.; y así como por estos santos misterios les otorgaste la gloria, concédenos a nosotros tu perdón."
   ],
   "Commune/C3a-1 [Communio]": [
     "Lo que os digo en la oscuridad, decidlo a la luz, dice el Señor; y lo que oís al oído, predicadlo sobre los tejados."
@@ -165,7 +168,7 @@
   ],
   "Commune/C2-1 [Graduale]": [
     "Lo coronaste de gloria y de honor.",
-    "Y lo constituiste sobre las obras de tus manos, Señor. Aleluya, aleluya.",
+    "Y lo pusiste sobre las obras de tus manos, Señor. Aleluya, aleluya.",
     "Este es el Sacerdote a quien coronó el Señor. Aleluya."
   ],
   "Commune/C6a [Tractus]": [
@@ -225,14 +228,14 @@
   ],
   "Tempora/Pasc2-0 [Graduale]": [
     "Aleluya, aleluya.",
-    "Los discípulos conocieron al Señor Jesús en la fracción del pan. Aleluya.",
-    "Yo soy el buen pastor; y conozco a mis ovejas, y las mías me conocen a mí. Aleluya."
+    "Los discípulos reconocieron al Señor Jesús al partir el pan. Aleluya.",
+    "Yo soy el buen pastor; conozco a mis ovejas, y ellas me conocen a mí. Aleluya."
   ],
   "Tempora/Pasc2-0 [Offertorium]": [
     "Oh Dios, Dios mío, a ti velo desde la aurora; y en tu nombre alzaré mis manos, aleluya."
   ],
   "Tempora/Pasc2-0 [Communio]": [
-    "Yo soy el buen pastor, aleluya; y conozco a mis ovejas, y las mías me conocen a mí, aleluya, aleluya."
+    "Yo soy el buen pastor, aleluya; conozco a mis ovejas, y ellas me conocen a mí, aleluya, aleluya."
   ],
   "Tempora/Pasc3-0 [Introitus]": [
     "Aclamad a Dios, tierra entera, aleluya; cantad un salmo a su nombre, aleluya; dad gloria a su alabanza, aleluya, aleluya, aleluya.",
@@ -276,7 +279,7 @@
     "Concédenos, Señor, por estos misterios, que, mitigando los deseos terrenos, aprendamos a amar los celestiales."
   ],
   "Tempora/Pasc3-0 [Postcommunio]": [
-    "Te suplicamos, Señor, que los sacramentos que hemos recibido nos restauren con alimentos espirituales y nos protejan con auxilios corporales."
+    "Que los sacramentos que hemos recibido, Señor, te rogamos, nos renueven con alimento espiritual y nos protejan con auxilios corporales."
   ],
   "Tempora/Pasc5-0 [Oratio]": [
     "Oh Dios, de quien procede todo bien, concede a los que te suplican que, por tu inspiración, pensemos lo que es recto, y, guiados por ti, lo cumplamos."
@@ -298,7 +301,7 @@
     "Salí del Padre y vine al mundo; ahora dejo el mundo y voy al Padre. Aleluya."
   ],
   "Tempora/Pasc5-0 [Offertorium]": [
-    "Bendecid, naciones, al Señor, nuestro Dios, y haced oír la voz de su alabanza; él dio vida a mi alma y no permitió que vacilaran mis pies. Bendito sea el Señor, que no rechazó mi súplica ni apartó de mí su misericordia, aleluya."
+    "Bendecid, naciones, al Señor nuestro Dios, y haced oír la voz de su alabanza; él ha devuelto la vida a mi alma y no ha dejado que mis pies vacilen; bendito sea el Señor, que no rechazó mi súplica ni me retiró su misericordia, aleluya."
   ],
   "Tempora/Pasc5-0 [Communio]": [
     "Cantad al Señor, aleluya; cantad al Señor y bendecid su nombre; anunciad de día en día su salvación, aleluya, aleluya."
@@ -307,7 +310,7 @@
     "Concédenos, te suplicamos, Dios omnipotente, que los que creemos que tu Unigénito, nuestro Redentor, subió hoy a los cielos, también nosotros habitemos con el espíritu en las cosas celestiales."
   ],
   "Tempora/Pasc5-4 [Secreta]": [
-    "Recibe, Señor, los dones que te ofrecemos por la gloriosa Ascensión de tu Hijo, y concédenos propicio que seamos librados de los peligros presentes y lleguemos a la vida eterna."
+    "Acepta, Señor, los dones que te presentamos en honor de la gloriosa Ascensión de tu Hijo, y concédenos benigno vernos libres de los peligros de ahora y alcanzar la vida eterna."
   ],
   "Tempora/Pasc5-4 [Postcommunio]": [
     "Concédenos, te suplicamos, Dios omnipotente y misericordioso, que alcancemos el efecto invisible de lo que hemos recibido en los misterios visibles."
@@ -398,13 +401,13 @@
     "Resucitó del sepulcro el Señor, que por nosotros pendió del madero."
   ],
   "Tempora/Pasc0-2 [Offertorium]": [
-    "Tronó el Señor desde el cielo, y el Altísimo hizo oír su voz; y aparecieron las fuentes de las aguas, aleluya."
+    "Desde el cielo tronó el Señor, y el Altísimo dejó oír su voz; y surgieron las fuentes de las aguas, aleluya."
   ],
   "Tempora/Pasc0-2 [Communio]": [
-    "Si habéis resucitado con Cristo, buscad las cosas de arriba, donde está Cristo sentado a la diestra de Dios, aleluya; gustad las cosas de arriba, aleluya."
+    "Si habéis resucitado con Cristo, buscad lo de arriba, donde Cristo está sentado a la derecha de Dios, aleluya; poned vuestro pensamiento en las cosas de arriba, aleluya."
   ],
   "Tempora/Pasc0-3 [Oratio]": [
-    "Oh Dios, que nos alegras con la solemnidad anual de la Resurrección del Señor, concédenos propicio que, por las fiestas temporales que celebramos, merezcamos llegar a los goces eternos."
+    "Oh Dios, que nos alegras con la solemnidad anual de la Resurrección del Señor: concédenos propicio que, por las fiestas que celebramos en el tiempo, merezcamos llegar a los gozos eternos."
   ],
   "Tempora/Pasc0-3 [Secreta]": [
     "Te inmolamos, Señor, con alegría pascual, este sacrificio con que tu Iglesia se apacienta y se nutre admirablemente."
@@ -439,9 +442,9 @@
     "Escucha, Señor, nuestras súplicas, para que el sacrosanto intercambio de nuestra redención nos traiga ayuda para la vida presente y nos obtenga los goces eternos."
   ],
   "Tempora/Pasc0-4 [Introitus]": [
-    "Alabaron a una tu mano vencedora, Señor, aleluya; porque la sabiduría abrió la boca de los mudos e hizo elocuentes las lenguas de los niños, aleluya, aleluya.",
+    "Todos a una alabaron, Señor, tu mano vencedora, aleluya; porque la sabiduría abrió la boca de los mudos y dio elocuencia a la lengua de los pequeños, aleluya, aleluya.",
     "Cantad al Señor un cántico nuevo, porque ha hecho maravillas.",
-    "Alabaron a una tu mano vencedora, Señor, aleluya; porque la sabiduría abrió la boca de los mudos e hizo elocuentes las lenguas de los niños, aleluya, aleluya."
+    "Todos a una alabaron, Señor, tu mano vencedora, aleluya; porque la sabiduría abrió la boca de los mudos y dio elocuencia a la lengua de los pequeños, aleluya, aleluya."
   ],
   "Tempora/Pasc0-4 [Graduale]": [
     "Este es el día que hizo el Señor: alegrémonos y regocijémonos en él.",
@@ -479,7 +482,7 @@
     "Este día será para vosotros memorable, aleluya, y lo celebraréis como fiesta solemne al Señor de generación en generación, como día perpetuo, aleluya, aleluya, aleluya."
   ],
   "Tempora/Pasc0-5 [Communio]": [
-    "Se me ha dado todo poder en el cielo y en la tierra, aleluya; id, enseñad a todas las naciones, bautizándolas en el nombre del Padre, y del Hijo, y del Espíritu Santo, aleluya, aleluya."
+    "Se me ha dado todo poder en el cielo y en la tierra, aleluya; id, pues, y enseñad a todas las naciones, bautizándolas en el nombre del Padre, y del Hijo, y del Espíritu Santo, aleluya, aleluya."
   ],
   "Tempora/Pasc0-6 [Graduale]": [
     "Aleluya, aleluya.",
@@ -506,11 +509,11 @@
   "Tempora/Pasc6-6r [Graduale]": [
     "Aleluya.",
     "Alabad al Señor, porque es bueno, porque es eterna su misericordia.",
-    "Alabad al Señor, naciones todas; alabadlo, pueblos todos,",
-    "porque se ha afirmado sobre nosotros su misericordia, y la verdad del Señor permanece para siempre."
+    "Alabad al Señor, todas las naciones; ensalzadlo, todos los pueblos.",
+    "Porque se ha afirmado sobre nosotros su misericordia, y la fidelidad del Señor permanece para siempre."
   ],
   "Tempora/Pasc6-6r [Offertorium]": [
-    "Envía tu Espíritu y serán creados, y renovarás la faz de la tierra; sea la gloria del Señor por los siglos, aleluya."
+    "Manda tu Espíritu y todo será creado, y renovarás la faz de la tierra; que la gloria del Señor dure por siempre, aleluya."
   ],
   "Tempora/Pasc6-6r [Communio]": [
     "En el último día de la fiesta decía Jesús: Del que cree en mí correrán ríos de agua viva de su seno. Esto lo dijo del Espíritu que habían de recibir los que creyeran en él, aleluya, aleluya."
@@ -572,8 +575,8 @@
   ],
   "Tempora/Pasc7-3 [GradualeL1]": [
     "Aleluya.",
-    "Por la palabra del Señor fueron hechos los cielos, y por el aliento de su boca todo su ejército.",
-    "Gloria a Dios en las alturas, y en la tierra paz a los hombres de buena voluntad. Te alabamos, te bendecimos, te adoramos, te glorificamos. Te damos gracias por tu gran gloria, Señor Dios, Rey celestial, Dios Padre omnipotente. Señor Hijo único, Jesucristo. Señor Dios, Cordero de Dios, Hijo del Padre. Tú que quitas los pecados del mundo, ten misericordia de nosotros. Tú que quitas los pecados del mundo, recibe nuestra súplica. Tú que estás sentado a la diestra del Padre, ten misericordia de nosotros. Porque solo tú eres Santo, solo tú Señor, solo tú Altísimo, Jesucristo, con el Espíritu Santo, ✠ en la gloria de Dios Padre. Amén."
+    "Por la palabra del Señor fueron afianzados los cielos, y por el soplo de su boca todo su ejército.",
+    "Gloria a Dios en las alturas, y en la tierra paz a los hombres de buena voluntad. Os alabamos. Os bendecimos. Os adoramos. Os glorificamos. Os damos gracias por vuestra grande gloria. Señor, Dios, Rey de los cielos, Dios Padre omnipotente. Señor, Hijo Unigénito, Jesucristo. Señor Dios, Cordero de Dios, Hijo del Padre. Vos que quitáis los pecados del mundo, compadeceos de nosotros. Vos que quitáis los pecados del mundo, recibid nuestra súplica. Vos que estáis sentado a la diestra del Padre, compadeceos de nosotros. Porque Vos solo sois Santo. Vos solo sois el Señor. Vos solo sois el Altísimo, Jesucristo. Con el Espíritu Santo, ✠ en la gloria de Dios Padre. Amén."
   ],
   "Tempora/Pasc7-3 [OratioL1]": [
     "Concédenos, te suplicamos, Dios omnipotente y misericordioso, que el Espíritu Santo, al venir, nos haga perfectos, dignándose habitar en nosotros como templo de su gloria."
@@ -592,8 +595,8 @@
   ],
   "Tempora/Pasc7-4 [Graduale]": [
     "Aleluya, aleluya.",
-    "Envía tu Espíritu y serán creados, y renovarás la faz de la tierra. Aleluya. ⟦Aquí se arrodilla⟧",
-    "Ven, Espíritu Santo, llena los corazones de tus fieles y enciende en ellos el fuego de tu amor."
+    "Manda tu Espíritu y todo será creado, y renovarás la faz de la tierra. Aleluya.",
+    "Ven, oh Espíritu Santo, llena el corazón de tus fieles y prende en ellos el fuego de tu amor."
   ],
   "Tempora/Pasc7-4 [Communio]": [
     "De repente vino del cielo un ruido como de viento impetuoso, donde estaban sentados, aleluya; y quedaron todos llenos del Espíritu Santo, proclamando las maravillas de Dios, aleluya, aleluya."
@@ -607,8 +610,8 @@
     "Infunde benigno, te suplicamos, Señor, en nuestras almas el Espíritu Santo, por cuya sabiduría fuimos creados y por cuya providencia somos gobernados."
   ],
   "Tempora/Pasc7-6 [LectioL1]": [
-    "Lectura del profeta Joel",
-    "Esto dice el Señor Dios: Derramaré mi Espíritu sobre toda carne, y profetizarán vuestros hijos y vuestras hijas; vuestros ancianos tendrán sueños, y vuestros jóvenes verán visiones. Y también sobre mis siervos y siervas derramaré en aquellos días mi Espíritu. Y haré prodigios en el cielo y en la tierra: sangre, fuego y columnas de humo. El sol se convertirá en tinieblas, y la luna en sangre, antes que venga el día grande y terrible del Señor. Y sucederá que todo el que invoque el nombre del Señor será salvo."
+    "Lectura del Profeta Joel.",
+    "Esto dice el Señor Dios: Derramaré mi Espíritu sobre todo hombre, y vuestros hijos y vuestras hijas hablarán en profecía; vuestros ancianos tendrán sueños, y vuestros jóvenes verán visiones. Y aun sobre mis siervos y mis siervas derramaré mi Espíritu en aquellos días. Y haré prodigios en el cielo y en la tierra: sangre, fuego y nubes de humo. El sol se volverá tinieblas, y la luna sangre, antes que llegue el día grande y terrible del Señor. Y todo el que invoque el nombre del Señor será salvo."
   ],
   "Tempora/Pasc7-6 [GradualeL1]": [
     "Aleluya.",
@@ -656,8 +659,8 @@
   ],
   "Tempora/Pasc7-6 [GradualeL5]": [
     "Aleluya.",
-    "Bendito eres, Señor, Dios de nuestros padres, y digno de alabanza por los siglos.",
-    "Gloria a Dios en las alturas, y en la tierra paz a los hombres de buena voluntad. Te alabamos, te bendecimos, te adoramos, te glorificamos. Te damos gracias por tu gran gloria, Señor Dios, Rey celestial, Dios Padre omnipotente. Señor Hijo único, Jesucristo. Señor Dios, Cordero de Dios, Hijo del Padre. Tú que quitas los pecados del mundo, ten misericordia de nosotros. Tú que quitas los pecados del mundo, recibe nuestra súplica. Tú que estás sentado a la diestra del Padre, ten misericordia de nosotros. Porque solo tú eres Santo, solo tú Señor, solo tú Altísimo, Jesucristo, con el Espíritu Santo, ✠ en la gloria de Dios Padre. Amén."
+    "Bendito seas, Señor, Dios de nuestros padres, y alabado por los siglos.",
+    "Gloria a Dios en las alturas, y en la tierra paz a los hombres de buena voluntad. Os alabamos. Os bendecimos. Os adoramos. Os glorificamos. Os damos gracias por vuestra grande gloria. Señor, Dios, Rey de los cielos, Dios Padre omnipotente. Señor, Hijo Unigénito, Jesucristo. Señor Dios, Cordero de Dios, Hijo del Padre. Vos que quitáis los pecados del mundo, compadeceos de nosotros. Vos que quitáis los pecados del mundo, recibid nuestra súplica. Vos que estáis sentado a la diestra del Padre, compadeceos de nosotros. Porque Vos solo sois Santo. Vos solo sois el Señor. Vos solo sois el Altísimo, Jesucristo. Con el Espíritu Santo, ✠ en la gloria de Dios Padre. Amén."
   ],
   "Tempora/Pasc7-6 [Offertorium]": [
     "Señor, Dios de mi salvación, de día y de noche clamo delante de ti; llegue mi oración a tu presencia, Señor, aleluya."
@@ -666,7 +669,7 @@
     "Para que te sean aceptos, Señor, nuestros ayunos, concédenos, te suplicamos, ofrecerte, por el don de este sacramento, un corazón purificado."
   ],
   "Tempora/Pasc7-6 [Communio]": [
-    "El Espíritu sopla donde quiere, y oyes su voz, aleluya, aleluya; pero no sabes de dónde viene ni adónde va, aleluya, aleluya, aleluya."
+    "El Espíritu sopla donde quiere, y tú oyes su voz, aleluya, aleluya; mas no sabes de dónde viene ni a dónde va, aleluya, aleluya, aleluya."
   ],
   "Tempora/Pasc5-3 [Oratio]": [
     "Oh Dios, de quien procede todo bien, concede a los que te suplican que, por tu inspiración, pensemos lo que es recto, y, guiados por ti, lo cumplamos."
@@ -693,9 +696,9 @@
     "Padre, cuando estaba con ellos, yo guardaba a los que me diste, aleluya; pero ahora voy a ti; no te pido que los saques del mundo, sino que los guardes del mal, aleluya, aleluya."
   ],
   "Sancti/05-01r [Introitus]": [
-    "La sabiduría dio a los justos el premio de sus trabajos, y los guió por un camino admirable, y fue para ellos sombra durante el día y luz de estrellas durante la noche, aleluya, aleluya.",
-    "Si el Señor no edifica la casa, en vano trabajan los que la edifican.",
-    "La sabiduría dio a los justos el premio de sus trabajos, y los guió por un camino admirable, y fue para ellos sombra durante el día y luz de estrellas durante la noche, aleluya, aleluya."
+    "A los justos dio la Sabiduría el pago de sus fatigas, y los condujo por un camino admirable; de día les sirvió de amparo y de noche fue para ellos luz de estrellas, aleluya, aleluya.",
+    "Si el Señor no construye la casa, en vano se afanan los que la levantan.",
+    "A los justos dio la Sabiduría el pago de sus fatigas, y los condujo por un camino admirable; de día les sirvió de amparo y de noche fue para ellos luz de estrellas, aleluya, aleluya."
   ],
   "Sancti/05-01r [Oratio]": [
     "Oh Dios, creador de todas las cosas, que impusiste al género humano la ley del trabajo, concédenos propicio que, por el ejemplo y el patrocinio de San José, realicemos las obras que mandas y alcancemos los premios que prometes."
@@ -742,9 +745,9 @@
     "Concédenos, te suplicamos, Dios omnipotente, que lo que hemos recibido de tu santo altar, por las súplicas de tu bienaventurado Evangelista Lucas, santifique nuestras almas, para que por ello podamos estar seguros."
   ],
   "Sancti/11-01 [Introitus]": [
-    "Alegrémonos todos en el Señor, al celebrar esta fiesta en honor de todos los Santos, de cuya solemnidad se alegran los Ángeles y alaban juntos al Hijo de Dios.",
-    "Alegraos, justos, en el Señor; a los rectos conviene la alabanza.",
-    "Alegrémonos todos en el Señor, al celebrar esta fiesta en honor de todos los Santos, de cuya solemnidad se alegran los Ángeles y alaban juntos al Hijo de Dios."
+    "Alegrémonos todos en el Señor al celebrar esta fiesta en honor de todos los Santos: de su solemnidad se alegran los Ángeles y alaban juntos al Hijo de Dios.",
+    "Justos, regocijaos en el Señor: a los rectos les sienta bien la alabanza.",
+    "Alegrémonos todos en el Señor al celebrar esta fiesta en honor de todos los Santos: de su solemnidad se alegran los Ángeles y alaban juntos al Hijo de Dios."
   ],
   "Sancti/11-01 [Graduale]": [
     "Temed al Señor, todos sus Santos, porque nada falta a los que lo temen.",
@@ -761,13 +764,13 @@
     "Recibe, Señor, los dones que te ofrecemos en la solemnidad de aquel por cuyo patrocinio confiamos ser librados."
   ],
   "Sancti/12-28r [Secreta]": [
-    "Que no nos falte, Señor, la piadosa oración de tus Santos, que haga aceptables nuestros dones y nos obtenga siempre tu perdón."
+    "Que no nos falte, Señor, la piadosa oración de tus Santos, que haga aceptables nuestras ofrendas y nos alcance siempre tu perdón."
   ],
   "Sancti/12-28r [Postcommunio]": [
     "Hemos recibido, Señor, los dones votivos: haz, te suplicamos, que por las súplicas de tus Santos nos aprovechen como ayuda para la vida presente y para la eterna."
   ],
   "Sancti/05-11r [Secreta]": [
-    "Recibe propicio, Señor, los dones que te ofrecemos en la solemnidad de tus Apóstoles Felipe y Santiago, y aparta de nosotros todos los males que merecemos."
+    "Recibe propicio, Señor, los dones que te presentamos en la solemnidad de tus Apóstoles Felipe y Santiago, y aparta de nosotros todos los males que merecemos."
   ],
   "Sancti/01-31 [Introitus]": [
     "Le dio Dios sabiduría y una prudencia muy grande, y un corazón tan dilatado como la arena que está en la orilla del mar.",
@@ -995,10 +998,10 @@
     "Recibidos los sacramentos, Señor, te rogamos humildemente que, por la intercesión de tus bienaventurados Apóstoles Simón y Judas, lo que celebramos en honor de su venerable pasión nos sirva de remedio."
   ],
   "Sancti/11-04 [Graduale]": [
-    "He aquí el gran sacerdote, que en sus días agradó a Dios.",
+    "He aquí el gran sacerdote que en sus días agradó a Dios.",
     "No se halló otro semejante a él en guardar la ley del Altísimo.",
     "Aleluya, aleluya.",
-    "Tú eres sacerdote para siempre según el orden de Melquisedec. Aleluya."
+    "Eres sacerdote eternamente, según el orden de Melquisedec. Aleluya."
   ],
   "Sancti/11-08r [Secreta]": [
     "Descienda, Señor, abundante tu bendición, que, por las súplicas de tus santos Mártires, te haga aceptables nuestros dones y los convierta para nosotros en sacramento de redención."
@@ -1048,7 +1051,7 @@
     "Mira propicio, Señor, los votos de tu pueblo, y haz que nos alegremos con la intercesión de aquel cuya solemnidad nos concedes celebrar."
   ],
   "Sancti/11-23cc [Postcommunio]": [
-    "Te rogamos humildemente, Dios omnipotente, que, por la intercesión de tus Santos, multipliques en nosotros tus dones y dispongas nuestros tiempos."
+    "Humildemente te pedimos, Dios todopoderoso, que, por la intercesión de tus Santos, acrecientes en nosotros tus dones y ordenes nuestros días."
   ],
   "Sancti/11-23 [Introitus]": [
     "Dice el Señor: Mis palabras, que puse en tu boca, no se apartarán de tu boca; y tus ofrendas serán aceptas sobre mi altar.",
@@ -1134,7 +1137,7 @@
     "Señor Jesucristo, que, para renovar la memoria de los dolores de tu santísima Madre, hiciste fecunda a tu Iglesia, por medio de los siete bienaventurados Padres, con la nueva familia de sus Siervos, concédenos propicio que nos asociemos de tal modo a sus lágrimas, que gocemos también de sus alegrías:"
   ],
   "Sancti/02-12 [Secreta]": [
-    "Recibe, te suplicamos, Señor, las hostias que te ofrecemos, y concédenos que, por la intercesión de tus Santos, te sirvamos con alma libre y nos inflamemos en el amor de la dolorosa Virgen, Madre de tu Hijo."
+    "Acepta, Señor, te pedimos, las ofrendas que te presentamos, y haz que por la intercesión de tus Santos te sirvamos con el alma libre y ardamos en amor a la Virgen dolorosa, Madre de tu Hijo."
   ],
   "Sancti/02-12 [Postcommunio]": [
     "Restaurados con los misterios celestiales, te suplicamos, Señor, que, imitando los ejemplos de aquellos cuya fiesta celebramos, permanezcamos fielmente junto a la Cruz de Jesús con María, su Madre, y merezcamos recibir el fruto de su redención."
@@ -1219,7 +1222,7 @@
     "Si somos hijos, también somos herederos: herederos de Dios y coherederos de Cristo, con tal que padezcamos con él, para ser también glorificados con él. Aleluya."
   ],
   "Sancti/04-28 [Offertorium]": [
-    "Caminad en el amor, como también Cristo nos amó y se entregó a sí mismo por nosotros como ofrenda y sacrificio a Dios en olor de suavidad, aleluya."
+    "Vivid en el amor, como Cristo nos amó y se entregó por nosotros a Dios como ofrenda y sacrificio de suave olor, aleluya."
   ],
   "Sancti/04-28 [Secreta]": [
     "Que estos misterios de tu pasión y de tu muerte, Señor, nos den aquel fervor celestial con que San Pablo, al ofrecerlos, presentó su cuerpo como hostia viva, santa y agradable a ti:"
@@ -1237,8 +1240,8 @@
   ],
   "Sancti/05-02 [Graduale]": [
     "Aleluya, aleluya.",
-    "Tú eres sacerdote para siempre según el orden de Melquisedec. Aleluya.",
-    "Bienaventurado el varón que soporta la tentación, porque, una vez probado, recibirá la corona de la vida. Aleluya."
+    "Eres sacerdote eternamente, según el orden de Melquisedec. Aleluya.",
+    "Feliz el hombre que sufre la prueba, pues, cuando haya sido probado, recibirá la corona de la vida. Aleluya."
   ],
   "Sancti/05-02 [Offertorium]": [
     "Encontré a David, mi siervo; lo ungí con mi óleo santo; mi mano lo sostendrá y mi brazo lo fortalecerá, aleluya."
@@ -1283,9 +1286,9 @@
     "Intercede por nosotros ante Dios, que te eligió."
   ],
   "Sancti/05-31 [Introitus]": [
-    "Alegrémonos todos en el Señor, al celebrar esta fiesta en honor de la bienaventurada Virgen María Reina, de cuya solemnidad se alegran los Ángeles y alaban juntos al Hijo de Dios. ⦅Aleluya, aleluya.⦆",
-    "Brota de mi corazón una palabra hermosa; yo dedico mi canto al Rey.",
-    "Alegrémonos todos en el Señor, al celebrar esta fiesta en honor de la bienaventurada Virgen María Reina, de cuya solemnidad se alegran los Ángeles y alaban juntos al Hijo de Dios. ⦅Aleluya, aleluya.⦆"
+    "Alegrémonos todos en el Señor al celebrar esta fiesta en honor de la bienaventurada Virgen María, Reina: de su solemnidad se alegran los Ángeles y alaban juntos al Hijo de Dios.",
+    "Mi corazón rebosa de un hermoso tema; dedico al Rey mi canto.",
+    "Alegrémonos todos en el Señor al celebrar esta fiesta en honor de la bienaventurada Virgen María, Reina: de su solemnidad se alegran los Ángeles y alaban juntos al Hijo de Dios."
   ],
   "Sancti/05-31 [GradualeP]": [
     "Aleluya, aleluya.",
@@ -1365,7 +1368,7 @@
     "Pusiste sobre su cabeza una corona de piedras preciosas."
   ],
   "Sancti/03-28 [Secreta]": [
-    "Mira aplacado, Señor, el sacrificio que te inmolamos, para que, por la intercesión de tu bienaventurado Confesor Juan, nos establezca en la seguridad de tu protección para quebrantar las asechanzas de los enemigos."
+    "Mira aplacado, Señor, el sacrificio que te inmolamos, para que, por la intercesión del bienaventurado Juan, tu Confesor, nos establezca en la seguridad de tu protección, a fin de quebrantar las asechanzas de los enemigos."
   ],
   "Sancti/03-28 [Postcommunio]": [
     "Saciados con el alimento celestial y restaurados con la bebida espiritual, te suplicamos, Dios omnipotente, que, por la intercesión de tu bienaventurado Confesor Juan, nos defiendas del enemigo maligno y guardes a tu Iglesia en paz perpetua."
@@ -1450,19 +1453,19 @@
     "que te ofrecemos también por estos a quienes te dignaste regenerar por el agua y el Espíritu Santo, concediéndoles el perdón de todos los pecados,"
   ],
   "Ordo/Prefationes [C-Nat1962]": [
-    "En comunión y celebrando el día sacratísimo en que la inmaculada virginidad de la bienaventurada María dio a este mundo el Salvador; y honrando en primer lugar la memoria de la gloriosa siempre Virgen María, Madre del mismo Dios y Señor nuestro Jesucristo; y también la del bienaventurado José, Esposo de la misma Virgen,"
+    "Unidos en comunión, y celebrando el día sacratísimo en que la intacta virginidad de la bienaventurada María dio al mundo el Salvador, honramos ante todo la memoria de la gloriosa siempre Virgen María, Madre de nuestro Dios y Señor Jesucristo, así como la del bienaventurado José, esposo de la Virgen,"
   ],
   "Ordo/Prefationes [C-Pent1962]": [
-    "En comunión y celebrando el día sacratísimo de Pentecostés, en que el Espíritu Santo se apareció a los Apóstoles en innumerables lenguas; y honrando en primer lugar la memoria de la gloriosa siempre Virgen María, Madre de Dios y Señor nuestro Jesucristo; y también la del bienaventurado José, Esposo de la misma Virgen,"
+    "Unidos en comunión, y celebrando el día sacratísimo de Pentecostés, en que el Espíritu Santo se apareció a los Apóstoles en innumerables lenguas, honramos ante todo la memoria de la gloriosa siempre Virgen María, Madre de nuestro Dios y Señor Jesucristo, así como la del bienaventurado José, esposo de la Virgen,"
   ],
   "Ordo/Prefationes [C-Pasc1962]": [
-    "En comunión y celebrando el día sacratísimo de la Resurrección de nuestro Señor Jesucristo según la carne; y honrando en primer lugar la memoria de la gloriosa siempre Virgen María, Madre del mismo Dios y Señor nuestro Jesucristo; y también la del bienaventurado José, Esposo de la misma Virgen,"
+    "Unidos en comunión, y celebrando el día sacratísimo en que nuestro Señor Jesucristo resucitó según la carne, honramos ante todo la memoria de la gloriosa siempre Virgen María, Madre de nuestro Dios y Señor Jesucristo, así como la del bienaventurado José, esposo de la Virgen,"
   ],
   "Ordo/Prefationes [C-Asc1962]": [
-    "En comunión y celebrando el día sacratísimo en que nuestro Señor, tu Hijo unigénito, colocó a la diestra de tu gloria la sustancia de nuestra fragilidad unida a sí; y honrando en primer lugar la memoria de la gloriosa siempre Virgen María, Madre del mismo Dios y Señor nuestro Jesucristo; y también la del bienaventurado José, Esposo de la misma Virgen,"
+    "Unidos en comunión, y celebrando el día sacratísimo en que nuestro Señor, vuestro Hijo unigénito, puso a la diestra de vuestra gloria la frágil naturaleza nuestra que había tomado, honramos ante todo la memoria de la gloriosa siempre Virgen María, Madre de nuestro Dios y Señor Jesucristo, así como la del bienaventurado José, esposo de la Virgen,"
   ],
   "Ordo/Prefationes [C-Epi1962]": [
-    "En comunión y celebrando el día sacratísimo en que tu Unigénito, coeterno contigo en tu gloria, apareció visiblemente en la verdad de nuestra carne; y honrando en primer lugar la memoria de la gloriosa siempre Virgen María, Madre del mismo Dios y Señor nuestro Jesucristo; y también la del bienaventurado José, Esposo de la misma Virgen,"
+    "Unidos en comunión, y celebrando el día sacratísimo en que vuestro Unigénito, eterno con Vos en vuestra gloria, se manifestó visiblemente con un cuerpo verdadero, en la realidad de nuestra carne, honramos ante todo la memoria de la gloriosa siempre Virgen María, Madre de nuestro Dios y Señor Jesucristo, así como la del bienaventurado José, esposo de la Virgen,"
   ],
   "Ordo/Prefationes [Chrismatis]": [
     "del Crisma",
@@ -1540,7 +1543,7 @@
     "Muéstrate propicio, Señor, a nuestras súplicas por el alma de tu siervo N. (tu sierva N.), cuyo aniversario hoy se celebra, por la cual te ofrecemos el sacrificio de alabanza, para que te dignes asociarla a la compañía de tus Santos."
   ],
   "Commune/Anniversarium [Secreta1]": [
-    "Muéstrate propicio, Señor, a nuestras súplicas por las almas de tus siervos y siervas, cuyo aniversario hoy se celebra, por las cuales te ofrecemos el sacrificio de alabanza, para que te dignes asociarlas a la compañía de tus Santos."
+    "Muéstrate propicio, Señor, a nuestras súplicas por las almas de tus siervos y siervas, cuyo aniversario hoy celebramos, por las cuales te ofrecemos el sacrificio de alabanza, para que te dignes asociarlas a la compañía de tus Santos."
   ],
   "Commune/Anniversarium [Postcommunio]": [
     "Concede, te suplicamos, Señor, que el alma de tu siervo N. (tu sierva N.), cuyo aniversario de sepultura conmemoramos, purificada con este sacrificio, alcance a la vez el perdón y el descanso eterno."
@@ -1604,7 +1607,7 @@
     "El Ángel del Señor bajó del cielo, y, acercándose, removió la piedra, y estaba sentado sobre ella. Aleluya."
   ],
   "Commune/Angeli [Communio]": [
-    "Ángeles, Arcángeles, Tronos y Dominaciones, Principados y Potestades, Virtudes de los cielos, Querubines y Serafines, bendecid al Señor por siempre. Aleluya."
+    "Ángeles, Arcángeles, Tronos, Dominaciones, Principados, Potestades y Virtudes de los cielos, Querubines y Serafines: bendecid al Señor eternamente."
   ],
   "Commune/Angeli [Postcommunio]": [
     "Colmados, Señor, de la bendición celestial, te suplicamos humildemente: que lo que celebramos con nuestro frágil servicio, sintamos que nos aprovecha por el auxilio de los santos Ángeles y Arcángeles."
@@ -1622,9 +1625,9 @@
     "José es un hijo que crece, un hijo que crece y de hermoso aspecto: las hijas corrieron sobre el muro. Mas le exasperaron, y riñeron con él, y le envidiaron los que tenían saetas. Pero su arco se asentó en el fuerte, y fueron soltadas las ataduras de sus brazos y de sus manos por las manos del poderoso de Jacob: de allí salió el pastor, la piedra de Israel. El Dios de tu padre será tu ayudador, y el Omnipotente te bendecirá con bendiciones del cielo de arriba, con bendiciones del abismo que yace abajo, con bendiciones de los pechos y del seno. Las bendiciones de tu padre se han fortalecido con las bendiciones de los padres de él, hasta que viniese el deseado de los collados eternos: vengan sobre la cabeza de José, y sobre la coronilla del nazareo entre sus hermanos."
   ],
   "Commune/Joseph [Graduale]": [
-    "Señor, le has prevenido de venturosas bendiciones; y has puesto sobre su cabeza una corona de piedras preciosas.",
-    "Te pedía la vida y tú se la has concedido, largos días en los siglos de los siglos. Aleluya, aleluya.",
-    "Haz, oh José, que pasemos una vida inocente: y que esté siempre segura bajo tu patrocinio. Aleluya."
+    "Señor, te adelantaste a él con bendiciones de dulzura; pusiste en su cabeza una corona de piedras preciosas.",
+    "Te pidió vida, y le diste largura de días por los siglos de los siglos. Aleluya, aleluya.",
+    "Haz, oh José, que llevemos una vida inocente, y que esté siempre segura bajo tu patrocinio. Aleluya."
   ],
   "Commune/Joseph [Offertorium]": [
     "Alaba, Jerusalén, al Señor: porque ha reforzado los cerrojos de tus puertas, ha bendecido a tus hijos dentro de ti. Aleluya."
@@ -1663,11 +1666,11 @@
   ],
   "Commune/Apostoli [GradualeP]": [
     "Aleluya, aleluya.",
-    "Los cielos celebrarán tus maravillas, Señor: y tu fidelidad en la asamblea de los santos. Aleluya.",
-    "Yo os elegí del mundo, para que vayáis y deis fruto, y vuestro fruto permanezca. Aleluya."
+    "Los cielos celebran tus maravillas, Señor, y tu fidelidad en la asamblea de los santos. Aleluya.",
+    "Yo os escogí del mundo para que vayáis y deis fruto, y vuestro fruto permanezca. Aleluya."
   ],
   "Commune/Apostoli [OffertoriumP]": [
-    "Los constituirás príncipes sobre toda la tierra: conservarán la memoria de tu nombre, Señor, de generación en generación, aleluya, aleluya."
+    "Los harás príncipes sobre toda la tierra; recordarán tu nombre, Señor, de generación en generación, aleluya, aleluya."
   ],
   "Commune/Apostoli [Secreta]": [
     "Venerando, Señor, la gloria perpetua de tus santos Apóstoles, te rogamos que, purificados por los sagrados misterios, la celebremos más dignamente."
@@ -1696,21 +1699,21 @@
     "Oh Dios, para quien todo corazón está abierto, a quien habla toda voluntad, y a quien ningún secreto se oculta: purifica, por la infusión del Espíritu Santo, los pensamientos de nuestro corazón; para que merezcamos amarte perfectamente y alabarte dignamente."
   ],
   "Commune/SpiritusSanctus [Graduale]": [
-    "Dichoso el pueblo que tiene A Dios por Señor; y feliz la nación escogida por Dios como pueblo suyo.",
-    "La palabra del Señor creó los cielos: y por el espíritu de su boca a todos los astros. Aleluya, aleluya.",
-    "Ven, Espíritu Santo, llena el corazón de tus fieles, enciende en ellos la llama de tu amor. Aleluya."
+    "Dichosa la nación cuyo Dios es el Señor, el pueblo que el Señor escogió como heredad suya.",
+    "Por la palabra del Señor fueron afianzados los cielos, y por el soplo de su boca todo su ejército. Aleluya, aleluya.",
+    "Ven, oh Espíritu Santo, llena el corazón de tus fieles y prende en ellos el fuego de tu amor. Aleluya."
   ],
   "Commune/SpiritusSanctus [Tractus]": [
-    "Dichoso el pueblo que tiene A Dios por Señor; y feliz la nación escogida por Dios como pueblo suyo.",
-    "Con la palabra del Señor fueron creados los cielos; y al soplo de su boca toda la creación.",
-    "Envía tu Espíritu, y serán creados: y renovarás la faz de la tierra.",
-    "¡Oh cuán bueno y suave es, Señor, tu Espíritu en nosotros!",
-    "Ven, Espíritu Santo, llena el corazón de tus fieles, enciende en ellos la llama de tu amor."
+    "Dichosa la nación cuyo Dios es el Señor, el pueblo que el Señor escogió como heredad suya.",
+    "Por la palabra del Señor fueron afianzados los cielos, y por el soplo de su boca todo su ejército.",
+    "Manda tu Espíritu y todo será creado, y renovarás la faz de la tierra.",
+    "¡Oh, qué bueno y suave es, Señor, tu Espíritu en nosotros!",
+    "Ven, oh Espíritu Santo, llena el corazón de tus fieles y prende en ellos el fuego de tu amor."
   ],
   "Commune/SpiritusSanctus [GradualeP]": [
     "Aleluya, aleluya.",
-    "Envía tu Espíritu, y serán creados: y renovarás la faz de la tierra. Aleluya.",
-    "Ven, Espíritu Santo, llena el corazón de tus fieles, enciende en ellos la llama de tu amor. Aleluya."
+    "Manda tu Espíritu y todo será creado, y renovarás la faz de la tierra. Aleluya.",
+    "Ven, oh Espíritu Santo, llena el corazón de tus fieles y prende en ellos el fuego de tu amor. Aleluya."
   ],
   "Commune/SpiritusSanctus [OffertoriumS]": [
     "Confirma, oh Dios, lo que has obrado en nosotros: desde tu templo, que está en Jerusalén, te ofrecerán dones los reyes."
@@ -1792,13 +1795,13 @@
     "Te rogamos, Señor, que esta oblación nos purifique de todas las ofensas: ella que en el ara de la Cruz borró la ofensa de todo el mundo."
   ],
   "Commune/Passio [Introitus]": [
-    "Se humilló a sí mismo el Señor Jesucristo hasta la muerte, y muerte de cruz: por lo cual Dios también le exaltó, y le dio un nombre que está sobre todo nombre. Aleluya, aleluya.",
-    "Las misericordias del Señor cantaré eternamente: de generación en generación.",
-    "Se humilló a sí mismo el Señor Jesucristo hasta la muerte, y muerte de cruz: por lo cual Dios también le exaltó, y le dio un nombre que está sobre todo nombre. Aleluya, aleluya."
+    "El Señor Jesucristo se humilló a sí mismo hasta la muerte, y muerte de cruz; por lo cual Dios lo exaltó y le dio el nombre que está sobre todo nombre.",
+    "Cantaré eternamente las misericordias del Señor, de generación en generación.",
+    "El Señor Jesucristo se humilló a sí mismo hasta la muerte, y muerte de cruz; por lo cual Dios lo exaltó y le dio el nombre que está sobre todo nombre."
   ],
   "Commune/Passio [Oratio]": [
-    "Señor Jesucristo, que bajaste del cielo a la tierra, del seno del Padre, y derramaste tu preciosa sangre para remisión de nuestros pecados: humildemente te suplicamos que en el día del juicio merezcamos oír a tu diestra: Venid, benditos:",
-    "Tú que, con el mismo Dios Padre y el Espíritu Santo, vives y reinas, Dios, por todos los siglos de los siglos."
+    "Señor Jesucristo, que desde el seno del Padre descendiste del cielo a la tierra, y derramaste tu preciosa sangre para el perdón de nuestros pecados: te rogamos humildemente que en el día del juicio merezcamos oír a tu derecha: Venid, benditos:",
+    "Que vives y reinas con el mismo Dios Padre y el Espíritu Santo, Dios, por todos los siglos de los siglos."
   ],
   "Commune/Passio [Lectio]": [
     "Lectura del Profeta Zacarías",
@@ -1841,26 +1844,26 @@
     "Si alguno tiene sed, venga a mí y beba, aleluya, aleluya."
   ],
   "Commune/RemissioPeccatorum [Tractus]": [
-    "Perdónanos, Señor, nuestros pecados por amor de tu nombre; no sea que se diga entre los gentiles: ¿Dónde está el Dios de estos?",
-    "Ayúdanos, oh Dios Salvador nuestro, y por la gloria de tu nombre, líbranos Señor.",
-    "Del fondo del abismo clamo a ti, Señor; Señor, oye mi voz.",
-    "Presta oídos a la oración de tu siervo.",
-    "Si tienes en cuenta nuestras culpas, Señor, ¿quién podrá subsistir delante de Ti?",
-    "Pero en Ti se encuentra el perdón, y confiado en tus palabras espero en Ti, oh Señor."
+    "Perdona, Señor, nuestros pecados, no sea que digan los gentiles: ¿Dónde está su Dios?",
+    "Ayúdanos, oh Dios, salvador nuestro, y por la honra de tu nombre, Señor, líbranos.",
+    "Desde lo hondo clamo a ti, Señor: Señor, escucha mi voz.",
+    "Estén tus oídos atentos a la oración de tu siervo.",
+    "Si tienes en cuenta las culpas, Señor, ¿quién, Señor, podrá resistir?",
+    "Pero en ti está el perdón, y por tu ley he esperado en ti, Señor."
   ],
   "Commune/Peregrini [Tractus]": [
-    "Aunque caminase yo por medio de la sombre de la muerte, no temeré ningún desastre; porque tú estás conmigo, Señor.",
-    "Tu vara y tu báculo han sido mi consuelo.",
-    "Dios mandó a sus ángeles que te guarden en todos tus caminos.",
-    "Te llevarán en sus manos, no sea que tropiece tu pie en alguna piedra.",
-    "Caminarás sobre áspides y víboras, hollarás con tus pies al león y al dragón."
+    "Aunque camine en medio de la sombra de la muerte, no temeré ningún mal, porque tú, Señor, estás conmigo.",
+    "Tu vara y tu cayado me han dado consuelo.",
+    "Dios ha mandado a sus ángeles que te guarden en todos tus caminos.",
+    "Te llevarán en sus manos, para que tu pie no tropiece nunca en la piedra.",
+    "Andarás sobre el áspid y el basilisco, y pisotearás al león y al dragón."
   ],
   "Commune/BeneMoriendi [Tractus]": [
-    "Aunque caminase yo por medio de la sombre de la muerte, no temeré ningún desastre; porque tú estás conmigo, Señor.",
-    "Tu vara y tu báculo han sido mi consuelo.",
-    "Líbrame de mis congojas, Señor: mira mi humillación y mi trabajo, y perdona todos mis pecados.",
-    "A ti, oh Señor, he levantado mi espíritu; en ti, oh Dios mío, tengo puesta mi confianza; no quedare avergonzado; ni se burlaran de mi mis enemigos.",
-    "Porque ninguno que espere en ti quedara confundido; sean confundidos los que obran vanamente."
+    "Aunque camine en medio de la sombra de la muerte, no temeré ningún mal, porque tú, Señor, estás conmigo.",
+    "Tu vara y tu cayado me han dado consuelo.",
+    "Sácame de mis angustias, Señor; mira mi abatimiento y mi fatiga, y perdona todos mis pecados.",
+    "A ti, Señor, elevo mi alma; Dios mío, en ti confío: no quede yo avergonzado, ni se rían de mí mis enemigos.",
+    "Pues ninguno de los que esperan en ti quedará confundido; queden confundidos todos los que obran en vano."
   ],
   "_needs": "Las Misas votivas por diversas necesidades (Misal de 1962, Missae votivae II), archivos de este misal: lo que DO no traduce.",
   "Commune/EligendoPapa [Introitus]": [
@@ -1908,16 +1911,16 @@
     "En aquellos días: Se acercaron todos los jefes de los guerreros, y dijeron al profeta Jeremías: Ruega por nosotros al Señor tu Dios. Y vino la palabra del Señor a Jeremías. Y llamó a todos los jefes de los guerreros y a todo el pueblo, desde el menor hasta el mayor. Y les dijo: Esto dice el Señor Dios de Israel, a quien me enviasteis para presentar vuestras súplicas en su presencia: Si permanecéis tranquilos en esta tierra, os edificaré, y no os destruiré; os plantaré, y no os arrancaré: porque ya estoy aplacado por el mal que os hice. No temáis al rey de Babilonia, a quien vosotros tanto teméis; no le temáis, dice el Señor: porque yo estoy con vosotros para salvaros y libraros de su mano. Y os daré misericordia, y me compadeceré de vosotros, y os haré habitar en vuestra tierra: dice el Señor omnipotente."
   ],
   "Commune/Bellum [Graduale]": [
-    "Tú eres el Dios que obra prodigios; hiciste conocer a los pueblos tu poder.",
+    "Tú eres el Dios que solo obra maravillas; diste a conocer tu poder entre los pueblos.",
     "Con tu brazo libraste a tu pueblo, a los hijos de Israel y de José. Aleluya, aleluya.",
-    "Líbrame de mis enemigos, Dios mío: y defiéndeme de los que se levantan contra mí. Aleluya."
+    "Líbrame de mis enemigos, Dios mío, y defiéndeme de los que se alzan contra mí. Aleluya."
   ],
   "Commune/Bellum [Tractus]": [
-    "Tú eres el Dios que obra prodigios; hiciste conocer a los pueblos tu poder.",
+    "Tú eres el Dios que solo obra maravillas; diste a conocer tu poder entre los pueblos.",
     "Con tu brazo libraste a tu pueblo, a los hijos de Israel y de José.",
-    "Señor, no nos trates según merecen nuestros pecados, ni según nuestras culpas nos castigues.",
-    "Señor, no te acuerdes de nuestras antiguas maldades: anticípense a favor nuestro cuanto antes tus misericordias; pues nos hallamos reducidos a extrema miseria.",
-    "Ayúdanos, oh Dios salvador nuestro: y por la gloria de tu nombre, líbranos, Señor, y perdona nuestros pecados, por amor a tu nombre."
+    "Señor, no nos pagues según los pecados que hemos cometido, ni según nuestras maldades.",
+    "Señor, no recuerdes nuestras culpas antiguas; venga pronto a nuestro encuentro tu misericordia, porque estamos muy abatidos.",
+    "Ayúdanos, oh Dios, salvador nuestro; por la gloria de tu nombre, Señor, líbranos, y perdona nuestros pecados por amor de tu nombre."
   ],
   "Commune/Bellum [GradualeP]": [
     "Aleluya, aleluya.",
@@ -1925,7 +1928,7 @@
     "Yo, en cambio, cantaré tu poder: y por la mañana ensalzaré tu misericordia. Aleluya."
   ],
   "Commune/Bellum [Secreta]": [
-    "Mira propicio, Señor, el sacrificio que te inmolamos: para que nos libre de toda la maldad de las guerras y nos establezca en la seguridad de tu protección."
+    "Mira aplacado, Señor, el sacrificio que te inmolamos, para que nos libre de todos los males de la guerra y nos establezca en la seguridad de tu protección."
   ],
   "Commune/Bellum [Communio]": [
     "Inclina tu oído: apresúrate a librarnos. Aleluya."
@@ -1976,16 +1979,16 @@
     "En aquellos días: Envió el Señor la peste sobre Israel, desde la mañana hasta el tiempo señalado, y murieron del pueblo, desde Dan hasta Bersabé, setenta mil hombres. Y cuando el Ángel del Señor extendió su mano sobre Jerusalén para destruirla, el Señor se compadeció de la aflicción y dijo al Ángel que hería al pueblo: Basta; detén ahora tu mano. Estaba el Ángel del Señor junto a la era de Areúna el jebuseo. Y dijo David al Señor, al ver al Ángel que hería al pueblo: Yo soy el que pequé, yo obré inicuamente; estos, que son las ovejas, ¿qué han hecho? Vuélvase, te ruego, tu mano contra mí y contra la casa de mi padre. Y vino Gad, el profeta, a David aquel día, y le dijo: Sube y levanta un altar al Señor en la era de Areúna el jebuseo. Y subió David según la palabra de Gad, que el Señor le había mandado. Y edificó allí un altar al Señor, y ofreció holocaustos y sacrificios pacíficos: y el Señor se hizo propicio a la tierra, y cesó la plaga en Israel."
   ],
   "Commune/Mortalitas [Graduale]": [
-    "Envió su palabra y los sanó: y los libró de la muerte.",
-    "Alaben al Señor por sus misericordias y sus maravillas en favor de los hijos de los hombres. Aleluya, aleluya.",
-    "Sálvame, oh Dios, porque las aguas han entrado hasta mi alma. Aleluya."
+    "Envió el Señor su palabra y los sanó, y los arrancó de la muerte.",
+    "Den gracias al Señor por su misericordia, y por sus maravillas con los hijos de los hombres. Aleluya, aleluya.",
+    "Sálvame, oh Dios, porque las aguas me han llegado hasta el alma. Aleluya."
   ],
   "Commune/Mortalitas [Tractus]": [
-    "Envió su palabra y los sanó: y los libró de la muerte.",
-    "Alaben al Señor por sus misericordias y sus maravillas en favor de los hijos de los hombres.",
-    "Señor, no nos trates según merecen nuestros pecados, ni según nuestras culpas nos castigues.",
-    "Señor, no te acuerdes de nuestras antiguas maldades: anticípense a favor nuestro cuanto antes tus misericordias; pues nos hallamos reducidos a extrema miseria.",
-    "Ayúdanos, oh Dios salvador nuestro: y por la gloria de tu nombre, líbranos, Señor, y perdona nuestros pecados, por amor a tu nombre."
+    "Envió el Señor su palabra y los sanó, y los arrancó de la muerte.",
+    "Den gracias al Señor por su misericordia, y por sus maravillas con los hijos de los hombres.",
+    "Señor, no nos pagues según los pecados que hemos cometido, ni según nuestras maldades.",
+    "Señor, no recuerdes nuestras culpas antiguas; venga pronto a nuestro encuentro tu misericordia, porque estamos muy abatidos.",
+    "Ayúdanos, oh Dios, salvador nuestro; por la gloria de tu nombre, Señor, líbranos, y perdona nuestros pecados por amor de tu nombre."
   ],
   "Commune/Mortalitas [GradualeP]": [
     "Aleluya, aleluya.",
@@ -2005,9 +2008,9 @@
     "Oye, Señor, te rogamos, las preces de los que te suplican, y perdona los pecados de los que se confiesan a ti: para que benignamente nos concedas a la vez el perdón y la paz."
   ],
   "Commune/RemissioPeccatorum [Graduale]": [
-    "Perdónanos, Señor, nuestros pecados por amor de tu nombre; no sea que se diga entre los gentiles: ¿Dónde está el Dios de estos?",
-    "Ayúdanos, oh Dios salvador nuestro: y por la honra de tu nombre, Señor, líbranos. Aleluya, aleluya.",
-    "Dios es juez justo, fuerte y paciente: ¿acaso se airará todos los días? Aleluya."
+    "Perdona, Señor, nuestros pecados, no sea que digan los gentiles: ¿Dónde está su Dios?",
+    "Ayúdanos, oh Dios, salvador nuestro, y por la honra de tu nombre, Señor, líbranos. Aleluya, aleluya.",
+    "Dios es juez justo, fuerte y paciente: ¿acaso se irritará todos los días? Aleluya."
   ],
   "Commune/RemissioPeccatorum [GradualeP]": [
     "Aleluya, aleluya.",
@@ -2094,7 +2097,7 @@
     "Recibe, Señor, te rogamos, la hostia que te ofrecemos por tus siervos, que se hallan al fin de la vida: y concede que por ella sean purificados todos sus delitos; para que los que en esta vida son probados por los azotes de tu providencia, alcancen en la vida futura el descanso eterno."
   ],
   "Commune/Infirmi [Postcommunio]": [
-    "Oh Dios, singular amparo de la flaqueza humana: muestra el poder de tu auxilio sobre tus siervos enfermos; para que, ayudados por tu misericordia, merezcan presentarse sanos y salvos en tu santa Iglesia."
+    "Oh Dios, amparo singular de la flaqueza humana: muestra el poder de tu auxilio sobre tus siervos enfermos, para que, socorridos por tu misericordia, merezcan presentarse sanos en tu santa Iglesia."
   ],
   "Commune/Infirmi [Postcommunio1]": [
     "Oh Dios, singular amparo de la flaqueza humana: muestra el poder de tu auxilio sobre tu siervo enfermo (tu sierva enferma); para que, ayudado (-a) por tu misericordia, merezca presentarse sano (-a) y salvo (-a) en tu santa Iglesia."
@@ -2137,11 +2140,11 @@
     "Perdónanos, Señor, nuestros pecados: no sea que digan los gentiles: ¿Dónde está su Dios? Aleluya."
   ],
   "Commune/Necessitas [Tractus]": [
-    "Nos libraste, Señor, de los que nos afligían: y confundiste a los que nos odiaban.",
-    "En Dios nos gloriaremos todo el día: y alabaremos tu nombre por los siglos.",
-    "Líbrame de mis congojas, Señor: mira mi humillación y mi trabajo, y perdona todos mis pecados.",
-    "A ti, oh Señor, he levantado mi espíritu; en ti, oh Dios mío, tengo puesta mi confianza; no quedare avergonzado; ni se burlaran de mi mis enemigos.",
-    "Porque ninguno que espere en ti quedara confundido; sean confundidos los que obran vanamente."
+    "Nos libraste, Señor, de los que nos afligían, y confundiste a los que nos odiaban.",
+    "En Dios nos gloriaremos todo el día, y alabaremos tu nombre por siempre.",
+    "Sácame de mis angustias, Señor; mira mi abatimiento y mi fatiga, y perdona todos mis pecados.",
+    "A ti, Señor, elevo mi alma; Dios mío, en ti confío: no quede yo avergonzado, ni se rían de mí mis enemigos.",
+    "Pues ninguno de los que esperan en ti quedará confundido; queden confundidos todos los que obran en vano."
   ],
   "Commune/Necessitas [GradualeP]": [
     "Aleluya, aleluya.",
@@ -2155,9 +2158,9 @@
     "Concédenos, Señor, te rogamos: que, purificados de los afectos terrenos, tendamos a la plenitud del sacramento celestial, cuyas cosas santas hemos gustado."
   ],
   "Commune/DefensioEcclesiae [Introitus]": [
-    "¡Despierta, Señor! ¿Por qué aparentas dormir? Despierta y no nos rechaces para siempre. ¿Por qué escondes tu rostro y olvidas nuestra tribulación? Pegado está nuestro cuerpo a la tierra; despierta, Señor, ayúdanos y líbranos.",
-    "Nuestros oídos, Señor, lo oyeron; nuestros padres nos lo contaron.",
-    "¡Despierta, Señor! ¿Por qué aparentas dormir? Despierta y no nos rechaces para siempre. ¿Por qué escondes tu rostro y olvidas nuestra tribulación? Pegado está nuestro cuerpo a la tierra; despierta, Señor, ayúdanos y líbranos."
+    "Levántate, Señor, ¿por qué duermes? Levántate, y no nos rechaces para siempre. ¿Por qué apartas tu rostro y olvidas nuestra aflicción? Nuestro cuerpo está pegado a la tierra: levántate, Señor, ayúdanos y líbranos.",
+    "Oh Dios, con nuestros oídos lo oímos; nuestros padres nos lo contaron.",
+    "Levántate, Señor, ¿por qué duermes? Levántate, y no nos rechaces para siempre. ¿Por qué apartas tu rostro y olvidas nuestra aflicción? Nuestro cuerpo está pegado a la tierra: levántate, Señor, ayúdanos y líbranos."
   ],
   "Commune/UnitasEcclesiae [Graduale]": [
     "Pedid lo que es para la paz de Jerusalén: y haya abundancia para los que te aman.",
@@ -2175,11 +2178,11 @@
     "Oh Dios, pastor y guía de todos los fieles, mira propicio a tu siervo N., a quien quisiste poner como pastor al frente de la Iglesia de N.: concédele, te rogamos, que con la palabra y el ejemplo aproveche a aquellos a quienes preside; para que, junto con la grey que le ha sido confiada, llegue a la vida eterna."
   ],
   "Commune/AnniversariumEpiscopi [Tractus]": [
-    "Vestiré de salud a sus sacerdotes y sus fieles se estremecerán de alegría.",
-    "Allí haré brotar el poder de David: he preparado una lámpara para mi ungido.",
-    "Dichoso quien teme al Señor y ama de corazón sus mandatos.",
-    "Poderosa será su raza sobre la tierra; la posteridad de los justos será bendecida.",
-    "En su casa habrá riquezas y abundancia, su caridad es constante, sin falta."
+    "Revestiré de salvación a sus sacerdotes, y sus santos saltarán de júbilo.",
+    "Allí haré brotar el poder de David; he preparado una lámpara para mi Ungido.",
+    "Dichoso el hombre que teme al Señor y se complace mucho en sus mandamientos.",
+    "Su descendencia será poderosa en la tierra; la generación de los rectos será bendita.",
+    "Gloria y riquezas habrá en su casa, y su justicia permanece por los siglos de los siglos."
   ],
   "Commune/AnniversariumEpiscopi [Secreta]": [
     "Aplácate, Señor, te rogamos, con los dones ofrecidos: y gobierna con asidua protección a tu siervo N., a quien quisiste poner como pastor al frente de la Iglesia de N."
@@ -2366,9 +2369,9 @@
     "Dios omnipotente y eterno, en cuya mano están los poderes de todos y los derechos de todos los reinos: mira en auxilio de los cristianos; para que los pueblos paganos, que confían en su fiereza, sean quebrantados por el poder de tu diestra."
   ],
   "Commune/DefensioEcclesiae [Graduale]": [
-    "Reconozcan los gentiles que tú, Señor, eres el único excelso en toda la tierra.",
-    "Dios mío, ponlos como una rueda, y como la paja delante del viento. Aleluya, aleluya.",
-    "Despierta, Señor, tu poder, y ven para que nos salves. Aleluya."
+    "Sepan las naciones que tu nombre es Dios: solo tú eres el Altísimo sobre toda la tierra.",
+    "Dios mío, ponlos como una rueda, y como paja ante el viento. Aleluya, aleluya.",
+    "Despierta, Señor, tu poder, y ven a salvarnos. Aleluya."
   ],
   "Commune/DefensioEcclesiae [Tractus]": [
     "Reconozcan los gentiles que tú, Señor, eres el único excelso en toda la tierra.",
@@ -2412,10 +2415,10 @@
     "Esta tu sagrada comunión que hemos recibido, Señor, así como prefigura la unión de los fieles en ti, así obre, te rogamos, en tu Iglesia el efecto de la unidad."
   ],
   "Commune/NomenJesu [Tractus]": [
-    "Sálvanos, Señor Dios nuestro, y recógenos entre las naciones, para que confesemos tu santo nombre y nos gloriemos en tus alabanzas.",
-    "Tú, Señor, eres nuestro Padre y nuestro Redentor; tal es tu nombre desde siempre.",
-    "Señor, Dios de los ejércitos, conviértenos: y muestra tu rostro, y seremos salvos: suene tu voz en mis oídos. Porque tu voz es dulce, y tu rostro muy hermoso.",
-    "Óleo derramado es tu nombre, oh Jesús: por eso las doncellas te amaron."
+    "Sálvanos, Señor, Dios nuestro, y reúnenos de entre las naciones, para que alabemos tu santo nombre y nos gloriemos en tu gloria.",
+    "Tú, Señor, eres nuestro Padre y nuestro Redentor; desde siempre es tu nombre.",
+    "Señor, Dios de los ejércitos, conviértenos, muéstranos tu rostro y seremos salvos; resuene tu voz en mis oídos, porque tu voz es dulce y tu rostro muy hermoso.",
+    "Tu nombre, Jesús, es ungüento derramado; por eso te amaron las doncellas."
   ],
   "Commune/NomenJesu [GradualeP]": [
     "Aleluya, aleluya.",
@@ -2423,13 +2426,13 @@
     "Te ensalzaré, Dios mío, Rey: y bendeciré tu santo nombre, oh Jesús, por los siglos y por los siglos de los siglos. Aleluya."
   ],
   "Commune/NomenJesu [OffertoriumS]": [
-    "Te alabaré Señor Dios mío con todo mi corazón, y glorificaré eternamente tu santo nombre, porque eres Señor suave y clemente, porque eres rico en misericordia, para todos los que te invocan."
+    "Te alabaré, Señor, Dios mío, con todo mi corazón, y daré gloria a tu nombre para siempre; porque tú, Señor, eres bueno y apacible, y rico en misericordia para con todos los que te invocan."
   ],
   "Commune/NomenJesu [CommunioS]": [
-    "Todas las gentes que has creado, vendrán y se postrarán delante de ti, y glorificarán tu nombre Señor; porque eres grande y hacedor de maravillas. Tú eres el único Dios."
+    "Todas las naciones que hiciste vendrán y se postrarán ante ti, Señor, y darán gloria a tu nombre; porque tú eres grande y obras maravillas: solo tú eres Dios."
   ],
   "Commune/PretiosissimusSanguis [Oratio]": [
-    "Omnipotente y sempiterno Dios, que has establecido a tu unigénito Hijo Redentor del mundo y has querido aplacarte con su sangre; haz que de tal modo veneremos el precio de nuestra salvación, y nos veamos por su virtud preservados en la tierra de los males de la vida presente, que gocemos en el cielo del fruto sempiterno."
+    "Dios omnipotente y eterno, que constituiste a tu Hijo unigénito Redentor del mundo y quisiste aplacarte con su Sangre: concédenos, te rogamos, venerar de tal modo el precio de nuestra salvación, y ser defendidos por su virtud aquí en la tierra de los males de la vida presente, que gocemos de su fruto para siempre en el cielo."
   ],
   "Commune/PretiosissimusSanguis [Tractus]": [
     "Este mismo Jesucristo es el que ha venido por agua y sangre; no sólo con el agua, sino con el agua y con la sangre.",
@@ -2445,14 +2448,14 @@
     "La sangre os servirá de señal: veré la sangre y pasaré de largo, y no habrá entre vosotros plaga exterminadora. Aleluya."
   ],
   "Commune/PretiosissimusSanguis [Communio]": [
-    "Cristo se ha ofrecido una sola vez para quitar los pecados de la multitud; y por segunda vez se manifestará, sin intervención de pecado, para salvación de los que le esperan. Aleluya."
+    "Cristo se ofreció una sola vez para cargar con los pecados de muchos; la segunda vez aparecerá, ya sin relación con el pecado, para salvación de los que lo esperan."
   ],
   "Commune/ChristusRex [Tractus]": [
     "Dominará de mar a mar, y desde el río hasta los confines de la tierra.",
-    "Y lo adorarán todos los reyes de la tierra; todas las gentes le servirán.",
+    "Lo adorarán todos los reyes de la tierra; todas las naciones le servirán.",
     "Él me invocará: Tú eres mi Padre, mi Dios y el amparo de mi salvación.",
-    "Y yo lo constituiré primogénito, excelso sobre los reyes de la tierra.",
-    "Y estableceré su descendencia por los siglos, y su trono como los días del cielo."
+    "Y yo lo haré mi primogénito, el más alto entre los reyes de la tierra.",
+    "Mantendré su descendencia por los siglos de los siglos, y su trono como los días del cielo."
   ],
   "Commune/SanctaFamilia [Tractus]": [
     "Una sola cosa pido al Señor y deseo ardientemente: morar en la casa del Señor toda mi vida.",
@@ -2467,16 +2470,16 @@
     "Nuestra vida está escondida con Cristo en Dios. Aleluya."
   ],
   "Commune/ConceptioImmaculata [Tractus]": [
-    "Bendita tú, Virgen María, ante el Dios Altísimo, sobre todas las mujeres de la tierra.",
-    "Tú eres la gloria de Jerusalén, tú la alegría de Israel, tú la honra de nuestro pueblo.",
-    "Sus cimientos están sobre los montes santos: ama el Señor las puertas de Sión más que todas las tiendas de Jacob.",
-    "Cosas gloriosas se han dicho de ti, ciudad de Dios.",
+    "Bendita eres tú, Virgen María, por el Señor, el Dios altísimo, sobre todas las mujeres de la tierra.",
+    "Tú eres la gloria de Jerusalén, tú la alegría de Israel, tú el honor de nuestro pueblo.",
+    "Sus cimientos están sobre los montes santos; el Señor ama las puertas de Sion más que todas las moradas de Jacob.",
+    "Cosas gloriosas se dicen de ti, ciudad de Dios.",
     "Un hombre ha nacido en ella, y el Altísimo mismo la ha fundado."
   ],
   "Commune/ConceptioImmaculata [GradualeP]": [
     "Aleluya, aleluya.",
-    "Tú eres la gloria de Jerusalén, tú la alegría de Israel, tú la honra de nuestro pueblo.",
-    "Toda hermosa eres, María, y no hay en ti mancha original. Aleluya."
+    "Tú, gloria de Jerusalén; tú, alegría de Israel; tú, honra de nuestro pueblo.",
+    "Eres toda hermosa, María, y la mancha original no está en ti. Aleluya."
   ],
   "Commune/ConceptioImmaculata [OffertoriumS]": [
     "Dios te salve, llena de gracia; el Señor es contigo; bendita tú entre todas las mujeres."
@@ -2574,7 +2577,7 @@
     "Aproveche, Señor, te rogamos, a las almas de tus siervos Pontífices o Sacerdotes la clemencia de tu misericordia que hemos implorado: para que, por tu misericordia, alcancen la eterna compañía de aquel en quien esperaron y creyeron."
   ],
   "Commune/C9 [Postcommunio2]": [
-    "Concede, te rogamos, Dios omnipotente y misericordioso: que las almas de nuestros hermanos, parientes y bienhechores, por las cuales hemos ofrecido a tu majestad este sacrificio de alabanza, purificadas de todos los pecados por la virtud de este sacramento, reciban, por tu misericordia, la bienaventuranza de la luz perpetua."
+    "Te rogamos, Dios omnipotente y misericordioso, que las almas de nuestros hermanos, parientes y bienhechores, por quienes hemos ofrecido a tu majestad este sacrificio de alabanza, purificadas de todos sus pecados por la virtud de este sacramento, reciban por tu misericordia la dicha de la luz eterna."
   ],
   "Commune/C10b [Tractus]": [
     "Eres el más hermoso de los hijos de los hombres; la gracia está derramada en tus labios.",
@@ -2759,14 +2762,14 @@
   ],
   "Commune/C6a-1 [Tractus]": [
     "El Rey se ha prendado de tu hermosura, porque él es el Señor, tu Dios.",
-    "Escucha, hija, y mira, e inclina tu oído.",
+    "Escucha, hija, mira, e inclina tu oído.",
     "Porque el Rey se ha prendado de tu belleza.",
-    "Todos los ricos del pueblo implorarán tu rostro: las hijas de los reyes están en tu honor.",
-    "Tras ella serán llevadas al Rey las vírgenes: sus compañeras te serán traídas.",
-    "Serán traídas con alegría y regocijo: serán conducidas al templo del Rey."
+    "Todos los ricos del pueblo implorarán tu favor; hijas de reyes están entre tus damas de honor.",
+    "Detrás de ella serán llevadas al Rey las vírgenes; sus compañeras te serán presentadas.",
+    "Serán conducidas con alegría y regocijo; entrarán en el palacio del Rey."
   ],
   "Commune/C6a-1 [Communio]": [
-    "El reino de los cielos es semejante a un mercader que busca buenas perlas: y, hallada una perla preciosa, dio todo lo que tenía, y la compró."
+    "El reino de los cielos se parece a un mercader que busca perlas finas; y al encontrar una perla de gran valor, dio todo lo que tenía y la compró."
   ],
   "Commune/C6b [Postcommunio]": [
     "Concédenos, Señor, te rogamos, por la intercesión de tus santas Vírgenes y Mártires N. y N.: que lo que tocamos con la boca, lo recibamos con alma pura."
@@ -2801,7 +2804,7 @@
     "Defiéndenos, Señor, te rogamos, de todos los peligros del alma y del cuerpo: y, por la intercesión de la bienaventurada y gloriosa siempre Virgen María, Madre de Dios, con el bienaventurado José, tus bienaventurados Apóstoles Pedro y Pablo, el bienaventurado N. y todos los Santos, concédenos benigno la salud y la paz; para que, destruidas todas las adversidades y errores, tu Iglesia te sirva en segura libertad."
   ],
   "Commune/OrationesDiversae [Secreta2]": [
-    "Escúchanos, oh Dios, salvador nuestro: para que, por la virtud de este sacramento, nos defiendas de todos los enemigos del alma y del cuerpo; dándonos la gracia en el presente y la gloria en el futuro."
+    "Escúchanos, oh Dios, salvador nuestro, y por la virtud de este sacramento protégenos de todos los enemigos del alma y del cuerpo, dándonos tu gracia en esta vida y la gloria en la venidera."
   ],
   "Commune/OrationesDiversae [Postcommunio2]": [
     "Purifíquenos y fortalézcanos, Señor, te rogamos, la ofrenda del divino sacramento: y, por la intercesión de la bienaventurada Virgen María, Madre de Dios, con el bienaventurado José, tus bienaventurados Apóstoles Pedro y Pablo, el bienaventurado N. y todos los Santos, nos haga purificados de toda perversidad y libres de toda adversidad."
@@ -2843,7 +2846,7 @@
     "Por la virtud de este sacramento, Señor, borra las manchas de mis pecados: y concédeme; que tu gracia me haga digno de cumplir el ministerio del oficio que se me ha confiado."
   ],
   "Commune/OrationesDiversae [Postcommunio8]": [
-    "Dios omnipotente y eterno, que quisiste que yo, pecador, asistiera a tus sagrados altares y alabara el poder de tu santo nombre: concédeme propicio, por el misterio de este sacramento, el perdón de mis pecados; para que merezca servir dignamente a tu majestad."
+    "Dios todopoderoso y eterno, que has querido que yo, pecador, sirviera en tus santos altares y alabara el poder de tu santo nombre: por el misterio de este sacramento, concédeme benigno el perdón de mis culpas, para que sea digno de servir a tu majestad."
   ],
   "Commune/OrationesDiversae [Oratio9]": [
     "Dios omnipotente y eterno, en cuya mano están todos los poderes y los derechos de todos los pueblos: mira benigno a los que nos gobiernan; para que en toda la tierra, protegiéndonos tu diestra, permanezcan sin cesar la integridad de la religión y la seguridad de la patria."
@@ -2975,7 +2978,7 @@
     "Purifíquennos, Señor, te rogamos, los sacramentos que hemos recibido: y concede que tus siervos queden libres de toda culpa; para que los que están oprimidos por el remordimiento de la conciencia se gloríen de la plenitud del remedio celestial."
   ],
   "Commune/OrationesDiversae [Oratio25]": [
-    "Dios omnipotente y mansísimo, mira propicio nuestras preces: y libra nuestros corazones de las tentaciones de los malos pensamientos; para que merezcamos hacernos digna morada del Espíritu Santo."
+    "Dios omnipotente y clementísimo, mira propicio nuestras súplicas, y libra nuestros corazones de las tentaciones de los malos pensamientos, para que merezcamos ser digna morada del Espíritu Santo."
   ],
   "Commune/OrationesDiversae [Secreta25]": [
     "Te ofrecemos, Señor, estas oblaciones por nuestra salvación: para que purifiques nuestras almas de los pensamientos impuros, las guardes intactas y te dignes iluminarlas con la gracia del Espíritu Santo."
@@ -3005,7 +3008,7 @@
     "Oh Dios, que por la paciencia de tu Unigénito quebrantaste la soberbia del antiguo enemigo: concédenos, te rogamos, recordar dignamente lo que él piadosamente padeció por nosotros; y así, a ejemplo suyo, soportar con serenidad las adversidades."
   ],
   "Commune/OrationesDiversae [Secreta28]": [
-    "Recibe aplacado, Señor, te rogamos, los dones de nuestra oblación: que ofrecemos a tu majestad con devota acción, para que te dignes concedernos el don de la paciencia."
+    "Recibe aplacado, Señor, te rogamos, los dones de nuestra ofrenda, que con devoción presentamos a tu majestad para que te dignes concedernos el don de la paciencia."
   ],
   "Commune/OrationesDiversae [Postcommunio28]": [
     "Los sacrosantos misterios que hemos recibido, Señor, te rogamos, nos devuelvan la gracia perdida: y, protegiéndonos siempre y en todas partes, nos concedan el don de la paciencia en todas las pruebas."
@@ -3020,10 +3023,10 @@
     "La gracia del Espíritu Santo, Señor, te rogamos, ilumine nuestros corazones: y los restaure abundantemente con la dulzura de la perfecta caridad."
   ],
   "Commune/OrationesDiversae [Oratio30]": [
-    "Oh Dios, que por la gracia del Espíritu Santo derramaste en los corazones de tus fieles los dones de la caridad: da a tus siervos y siervas, por quienes imploramos tu clemencia, la salud del alma y del cuerpo; para que te amen con todas sus fuerzas y cumplan con todo amor lo que te es agradable."
+    "Oh Dios, que por la gracia del Espíritu Santo derramaste los dones de la caridad en el corazón de tus fieles: da a tus siervos y siervas, por los cuales suplicamos a tu clemencia, salud de alma y de cuerpo, a fin de que te amen con todas sus fuerzas y lleven a cabo con todo amor cuanto te es grato."
   ],
   "Commune/OrationesDiversae [Secreta30]": [
-    "Ten misericordia, Señor, te rogamos, de tus siervos y siervas, por quienes ofrecemos a tu majestad este sacrificio de alabanza: para que, por estas cosas santas, obtengan la gracia de la bendición celestial y alcancen la gloria de la eterna bienaventuranza."
+    "Ten piedad, Señor, te rogamos, de tus siervos y siervas por quienes ofrecemos a tu majestad este sacrificio de alabanza, para que por estos santos misterios alcancen la gracia de la bendición celestial y obtengan la gloria de la eterna bienaventuranza."
   ],
   "Commune/OrationesDiversae [Postcommunio30]": [
     "Participando de los divinos misterios, te rogamos, Señor: que estos sacramentos saludables aprovechen para la prosperidad y la paz de aquellos y aquellas por cuyo amor los hemos ofrecido a tu majestad."
@@ -3074,7 +3077,7 @@
     "Defiéndenos, Señor, te rogamos, de todos los peligros del alma y del cuerpo: y, por la intercesión del bienaventurado José, con tus bienaventurados Apóstoles Pedro y Pablo, el bienaventurado N. y todos los Santos, concédenos benigno la salud y la paz; para que, destruidas todas las adversidades y errores, tu Iglesia te sirva en segura libertad."
   ],
   "Commune/OrationesDiversae [Secreta2a]": [
-    "Escúchanos, oh Dios, salvador nuestro: para que, por la virtud de este sacramento, nos defiendas de todos los enemigos del alma y del cuerpo; dándonos la gracia en el presente y la gloria en el futuro."
+    "Escúchanos, oh Dios, salvador nuestro, y por la virtud de este sacramento protégenos de todos los enemigos del alma y del cuerpo, dándonos tu gracia en esta vida y la gloria en la venidera."
   ],
   "Commune/OrationesDiversae [Postcommunio2a]": [
     "Purifíquenos y fortalézcanos, Señor, te rogamos, la ofrenda del divino sacramento: y, por la intercesión del bienaventurado José, con tus bienaventurados Apóstoles Pedro y Pablo, el bienaventurado N. y todos los Santos, nos haga purificados de toda perversidad y libres de toda adversidad."
@@ -3086,7 +3089,7 @@
     "Descienda, Señor, te rogamos, sobre estas hostias una copiosa bendición: que rompa las cadenas de este cautivo y nos alegre pronto con su liberación."
   ],
   "Commune/OrationesDiversae [Postcommunio32a]": [
-    "Escucha clemente, Señor, te rogamos, nuestras preces: y, por estos sacramentos que hemos recibido, libra a tu siervo de las cadenas de su cautiverio."
+    "Atiende con bondad, Señor, nuestras súplicas, y por los sacramentos recibidos rompe las cadenas que tienen cautivo a tu siervo."
   ],
   "Commune/OrationesDefunctorum [Oratio1]": [
     "Oh Dios, que por tu inefable providencia quisiste contar a tu siervo N. entre los Sumos Sacerdotes: concédenos, te rogamos; que el que hacía en la tierra las veces de tu Hijo Unigénito sea asociado para siempre a la compañía de tus santos Pontífices."
@@ -3116,7 +3119,7 @@
     "Aproveche, Señor, te rogamos, al alma de tu siervo N., Obispo, la clemencia de tu misericordia que hemos implorado: para que, por tu misericordia, alcance la eterna compañía de aquel en quien esperó y creyó."
   ],
   "Commune/OrationesDefunctorum [Oratio5]": [
-    "Concédenos, Señor, que hagas partícipe de la compañía de tus Santos al alma de tu siervo N., Obispo, a quien sacaste del laborioso combate de este mundo."
+    "Concédenos, Señor, que hagas partícipe de la compañía de tus Santos el alma de tu siervo N., Obispo, a quien sacaste de los trabajosos combates de este mundo."
   ],
   "Commune/OrationesDefunctorum [Secreta5]": [
     "Concédenos, Señor, te rogamos, que esta oblación aproveche al alma de tu siervo N., Obispo: por cuya inmolación concediste que fueran perdonados los pecados de todo el mundo."
@@ -3188,7 +3191,7 @@
     "La participación del sacramento celestial, Señor, te rogamos, alcance al alma de mi (nuestra) madre el descanso y la luz perpetua: y que tu gracia me (nos) corone con ella en la gloria eterna."
   ],
   "Commune/OrationesDefunctorum [Oratio14]": [
-    "Oh Dios, por cuya misericordia descansan las almas de los fieles: concede propicio el perdón de los pecados a tus siervos y siervas, y a todos los que aquí y en todas partes descansan en Cristo; para que, absueltos de todas las culpas, se alegren contigo sin fin."
+    "Oh Dios, por cuya bondad reposan las almas de los fieles: perdona benigno los pecados de tus siervos y siervas y de todos los que, aquí y en todo lugar, duermen en Cristo, para que, absueltos de toda culpa, gocen contigo eternamente."
   ],
   "Commune/OrationesDefunctorum [Secreta14]": [
     "Recibe benigno, Señor, la hostia ofrecida por las almas de tus siervos y siervas, y de todos los católicos que aquí y en todas partes duermen en Cristo: para que, por este sacrificio singular, libres de los lazos de la muerte horrenda, merezcan la vida eterna."
@@ -3353,5 +3356,24 @@
     "Amén.",
     "Su alma (sus almas) y las almas de todos los fieles difuntos, por la misericordia de Dios, descansen en paz.",
     "Amén."
+  ],
+  "Ordo/Prefationes [Trinitate]": [
+    "De la Santísima Trinidad",
+    "Verdaderamente es digno y justo, equitativo y saludable que en todo tiempo y lugar os demos gracias, Señor santo, Padre todopoderoso, Dios eterno: que con vuestro Hijo unigénito y el Espíritu Santo sois un solo Dios, un solo Señor; no en la singularidad de una sola persona, sino en la Trinidad de una sola sustancia. Porque lo que de vuestra gloria creemos por vuestra revelación, eso mismo sentimos, sin diferencia ni distinción, de vuestro Hijo y del Espíritu Santo. De suerte que, al confesar la verdadera y eterna Divinidad, adoramos la propiedad en las personas, la unidad en la esencia y la igualdad en la majestad. A la cual alaban los Ángeles y los Arcángeles, los Querubines y también los Serafines, que no cesan de clamar cada día, diciendo a una voz:"
+  ],
+  "Ordo/Prefationes [Defunctorum]": [
+    "De Difuntos",
+    "Verdaderamente es digno y justo, equitativo y saludable que en todo tiempo y lugar os demos gracias, Señor santo, Padre todopoderoso, Dios eterno, por Cristo nuestro Señor. En quien brilló para nosotros la esperanza de la feliz resurrección, para que a quienes entristece la certeza de tener que morir, los consuele la promesa de la inmortalidad futura. Porque para vuestros fieles, Señor, la vida se transforma, no se quita; y, deshecha la casa de esta peregrinación terrena, se adquiere en los cielos una morada eterna. Por eso, con los Ángeles y Arcángeles, con los Tronos y Dominaciones y con toda la milicia del ejército celestial, cantamos el himno de vuestra gloria, diciendo sin cesar:"
+  ],
+  "Ordo/Prefationes [Cord]": [
+    "Del Sagrado Corazón de Jesús",
+    "Verdaderamente es digno y justo, equitativo y saludable que en todo tiempo y lugar os demos gracias, Señor santo, Padre todopoderoso, Dios eterno: que quisisteis que vuestro Unigénito, pendiente de la Cruz, fuese traspasado por la lanza del soldado, para que su Corazón abierto, santuario de la divina liberalidad, derramase sobre nosotros torrentes de misericordia y de gracia; y para que, no habiendo cesado nunca de arder en amor por nosotros, fuese descanso para las almas piadosas y refugio de salvación abierto a los penitentes. Por eso, con los Ángeles y Arcángeles, con los Tronos y Dominaciones y con toda la milicia del ejército celestial, cantamos el himno de vuestra gloria, diciendo sin cesar:"
+  ],
+  "Ordo/Prefationes [Regis]": [
+    "De nuestro Señor Jesucristo Rey",
+    "Verdaderamente es digno y justo, equitativo y saludable que en todo tiempo y lugar os demos gracias, Señor santo, Padre todopoderoso, Dios eterno: que ungisteis con el óleo de la alegría a vuestro Hijo unigénito, nuestro Señor Jesucristo, Sacerdote eterno y Rey del universo, para que, ofreciéndose a sí mismo en el altar de la cruz como hostia inmaculada y pacífica, consumase los misterios de la redención humana; y, sometidas a su imperio todas las criaturas, entregase a vuestra inmensa Majestad un reino eterno y universal: reino de verdad y de vida, reino de santidad y de gracia, reino de justicia, de amor y de paz. Por eso, con los Ángeles y Arcángeles, con los Tronos y Dominaciones y con toda la milicia del ejército celestial, cantamos el himno de vuestra gloria, diciendo sin cesar:"
+  ],
+  "Ordo/Prefationes [C-common1962]": [
+    "Unidos en comunión, honramos ante todo la memoria de la gloriosa siempre Virgen María, Madre de nuestro Dios y Señor Jesucristo, así como la del bienaventurado José, esposo de la Virgen,"
   ]
 }
