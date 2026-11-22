@@ -78,7 +78,7 @@ The same comparison for the Propers DO translated (not those this missal filled 
   the incense prayers in the Ordinary's wording) still reach half: literal translations of one short Latin
   line agree, and these were translated from the Latin, not taken from a book. Scío's New Testament fills
   505 of the readings, and the missals of Pulido y Espinosa (1851) and Romero Molinero (1846), read by OCR,
-  206 prayers and chants, and Torres Amat's Old Testament (1836) 72 Lessons; the rest show in Latin (828 texts, `docs/translation-gaps/es.md`) until
+  206 prayers and chants, and Torres Amat's Old Testament (1836) 72 Lessons; the rest show in Latin (746 texts, `docs/translation-gaps/es.md`) until
   translated anew. This missal's own Spanish (`tools/data/translations/es.json`) is measured against the
   protected missals too (`tools/ocr/overlap_check.py`, `docs/checks/spanish-overlap.md`): 75 of its
   texts, composed from DO's renderings of the same Latin elsewhere (Lefebvre's), shared half their wording

@@ -50,7 +50,8 @@
     "Ab hoc die usque ad Sabbatum Quatuor Temporum Pentecostes inclusive, in omnibus Missis, non dicitur Graduale sed quatuor Allelúja cum duobus Versibus, ordine infrascripto; in Missa tamen Rogationum, in Vigilia Pentecostes et post quamlibet Lectionem in Sabbato Quatuor Temporum ejusdem, unum Allelúja dicitur cum unico Versu.": "Desde este día hasta el Sábado de las Témporas de Pentecostés inclusive, en todas las Misas no se dice el Gradual, sino cuatro Aleluyas con dos versículos, en el orden siguiente; pero en la Misa de las Rogativas, en la Vigilia de Pentecostés y después de cada lección del Sábado de las Témporas, se dice un solo Aleluya con un solo versículo.",
     "Extra Ecclesiam dedicatam": "Fuera de la iglesia dedicada",
     "Commemoratio Septem Dolorum B. M. V.": "Conmemoración de los Siete Dolores de la B. V. María",
-    "In Anniversario Dedicationis Ecclesiæ": "En el aniversario de la Dedicación de una iglesia"
+    "In Anniversario Dedicationis Ecclesiæ": "En el aniversario de la Dedicación de una iglesia",
+    "Thomæ de Aquino. (infra octavam ad libitum Celebrantis omitti potest, juxta Rubricas.)": "De santo Tomás de Aquino. (Dentro de la octava puede omitirse a voluntad del celebrante, según las rúbricas.)"
   },
   "Commune/C9 [Oratio1]": [
     "Oh Dios, que entre los sacerdotes apostólicos hiciste brillar a tus siervos con la dignidad pontifical o sacerdotal: concédenos, te rogamos, que sean también asociados para siempre a su compañía."
@@ -4128,5 +4129,334 @@
   ],
   "Tempora/Pent03-0 [Offertorium]": [
     "Esperen en ti, Señor, todos los que conocen tu nombre, porque no abandonas a los que te buscan: cantad salmos al Señor, que habita en Sion, porque no ha olvidado la oración de los pobres."
+  ],
+  "Tempora/Pent03-0 [Oratio]": [
+    "Oh Dios, protector de los que esperan en ti, sin el cual nada es firme, nada es santo: multiplica sobre nosotros tu misericordia, para que, siendo tú nuestro guía y conductor, pasemos de tal modo por los bienes temporales que no perdamos los eternos."
+  ],
+  "Tempora/Pent03-0 [Postcommunio]": [
+    "Que tus santos misterios, Señor, una vez recibidos, nos vivifiquen, y, purificados, nos dispongan para tu eterna misericordia."
+  ],
+  "Tempora/Pent03-0 [Secreta]": [
+    "Mira, Señor, los dones de tu Iglesia suplicante, y concede que los reciban tus fieles para su salvación, con santificación perpetua."
+  ],
+  "Tempora/Pent02-0 [Graduale]": [
+    "Cuando me vi atribulado, levanté mi voz al Señor, y me oyó.",
+    "Señor, pon a salvo mi vida de los labios mentirosos y de la lengua traicionera. Aleluya, aleluya.",
+    "Señor, Dios mío, en ti he puesto mi esperanza: ponme a salvo de cuantos me persiguen, y rescátame. Aleluya."
+  ],
+  "Tempora/Pent02-0 [Introitus]": [
+    "El Señor se hizo mi protector, y me sacó a lugar espacioso; me salvó porque me amaba.",
+    "Te amaré, Señor, fortaleza mía: el Señor es mi firmeza, mi refugio y mi libertador.",
+    "El Señor se hizo mi protector, y me sacó a lugar espacioso; me salvó porque me amaba."
+  ],
+  "Tempora/Pent02-0 [Secreta]": [
+    "Que la ofrenda que ha de consagrarse a tu nombre, Señor, nos purifique, y nos lleve de día en día a vivir la vida del cielo."
+  ],
+  "Commune/C4a [Tractus]": [
+    "La boca del justo meditará la sabiduría, y su lengua hablará lo que es recto.",
+    "La ley de su Dios está en su corazón, y no vacilarán sus pasos.",
+    "Dichoso el hombre que teme al Señor y se complace mucho en sus mandamientos.",
+    "Su descendencia será poderosa en la tierra; la generación de los rectos será bendita.",
+    "Gloria y riquezas habrá en su casa, y su justicia permanece por los siglos de los siglos."
+  ],
+  "Tempora/093-3 [Oratio]": [
+    "Que nuestra fragilidad, Señor, te rogamos, se sostenga con los remedios de tu misericordia, para que lo que se desgasta por su propia condición sea restaurado por tu clemencia."
+  ],
+  "Tempora/093-3 [Postcommunio]": [
+    "Al recibir, Señor, los dones celestiales, te suplicamos humildemente que lo que celebramos con asiduo servicio, por don tuyo, lo recibamos con disposición digna, por tu gracia."
+  ],
+  "Tempora/093-5 [Oratio]": [
+    "Concédenos, te rogamos, Dios omnipotente, que, celebrando con devoción anual estas sagradas observancias, te agrademos en el cuerpo y en el alma."
+  ],
+  "Tempora/093-5 [Postcommunio]": [
+    "Te rogamos, Dios omnipotente, que, dándote gracias por los dones recibidos, obtengamos beneficios aún mayores."
+  ],
+  "Tempora/093-5 [Secreta]": [
+    "Te sean aceptos, Señor, te rogamos, los dones de nuestro ayuno, para que, purificándonos, nos hagan dignos de tu gracia y nos conduzcan a las promesas eternas."
+  ],
+  "Tempora/093-6 [Oratio]": [
+    "Dios omnipotente y eterno, que por medio de una abstinencia saludable curas los cuerpos y las almas: suplicamos humildemente a tu majestad que, aplacado por la piadosa oración de los que ayunan, nos concedas los auxilios presentes y los futuros."
+  ],
+  "Tempora/093-6 [Postcommunio]": [
+    "Que tus sacramentos, Señor, te rogamos, obren en nosotros lo que contienen, para que lo que ahora celebramos en figura lo poseamos en la verdad de la realidad."
+  ],
+  "Tempora/Adv1-0 [Graduale]": [
+    "Ninguno de los que te esperan, Señor, quedará confundido.",
+    "Hazme conocer, Señor, tus caminos, y enséñame tus sendas. Aleluya, aleluya.",
+    "Muéstranos, Señor, tu misericordia, y danos tu salvación. Aleluya."
+  ],
+  "Tempora/Adv3-0 [Graduale]": [
+    "Tú que estás sentado sobre los querubines, Señor, despierta tu poder y ven.",
+    "Pastor de Israel, escucha, tú que guías a José como a un rebaño. Aleluya, aleluya.",
+    "Despierta, Señor, tu poder, y ven a salvarnos. Aleluya."
+  ],
+  "Tempora/Adv3-3 [Graduale]": [
+    "El Señor está junto a todos los que lo llaman, a todos los que lo llaman de verdad.",
+    "Que mi boca pronuncie la alabanza del Señor, y que todo viviente bendiga su santo nombre."
+  ],
+  "Tempora/Adv3-3 [GradualeL1]": [
+    "Alzad, príncipes, vuestras puertas, y elevaos, puertas eternas, y entrará el Rey de la gloria.",
+    "¿Quién subirá al monte del Señor, o quién estará en su lugar santo? El de manos inocentes y corazón limpio."
+  ],
+  "Tempora/Adv3-3 [Offertorium]": [
+    "Cobrad ánimo y no temáis ya: he aquí que nuestro Dios traerá el juicio; él mismo vendrá y nos salvará."
+  ],
+  "Tempora/Adv3-3 [Oratio]": [
+    "Concédenos, te rogamos, Dios omnipotente, que la próxima solemnidad de nuestra redención nos traiga ayuda para la vida presente y nos otorgue los premios de la eterna bienaventuranza."
+  ],
+  "Tempora/Adv3-3 [OratioL1]": [
+    "Apresúrate, Señor, te rogamos, no tardes, y danos el auxilio de tu poder celestial, para que los consuelos de tu venida reanimen a los que confían en tu bondad:"
+  ],
+  "Tempora/Adv3-3 [Postcommunio]": [
+    "Saciados con el don de tu salvación, Señor, te suplicamos humildemente que, así como nos alegramos al gustarlo, seamos renovados por su efecto."
+  ],
+  "Tempora/Adv3-3 [Secreta]": [
+    "Te sean aceptos, Señor, te rogamos, nuestros ayunos, para que, purificándonos, nos hagan dignos de tu gracia y nos conduzcan a las promesas eternas."
+  ],
+  "Tempora/Adv3-5 [Oratio]": [
+    "Despierta, Señor, te rogamos, tu poder, y ven, para que los que confían en tu bondad sean librados cuanto antes de toda adversidad:"
+  ],
+  "Tempora/Adv3-5 [Postcommunio]": [
+    "Que la santa comunión de tu sacramento, Señor, nos restaure, y, purificados de la vieja condición, nos haga pasar a la participación del misterio de salvación."
+  ],
+  "Tempora/Adv3-6 [Oratio]": [
+    "Oh Dios, que ves cómo nos afligimos por nuestra maldad: concédenos propicio que seamos consolados con tu visita:"
+  ],
+  "Tempora/Epi1-0 [Graduale]": [
+    "Esto solo he pedido al Señor, y esto busco: morar en la casa del Señor mientras dure mi vida.",
+    "Felices los que viven en tu casa, Señor: por siempre jamás te alabarán. Aleluya, aleluya.",
+    "En verdad eres un Rey oculto, Dios de Israel, Salvador. Aleluya."
+  ],
+  "Tempora/Epi1-0 [Introitus]": [
+    "Salte de gozo el padre del Justo; alégrense tu padre y tu madre, y salte de gozo la que te dio a luz.",
+    "¡Qué amables son tus moradas, Señor de los ejércitos! Mi alma anhela y desfallece por los atrios del Señor.",
+    "Salte de gozo el padre del Justo; alégrense tu padre y tu madre, y salte de gozo la que te dio a luz."
+  ],
+  "Tempora/Epi1-0 [Oratio]": [
+    "Señor Jesucristo, que, sujeto a María y a José, santificaste la vida del hogar con virtudes inefables: haz que, con la ayuda de ambos, aprendamos de los ejemplos de tu santa Familia y alcancemos su compañía eterna:"
+  ],
+  "Tempora/Epi1-0 [Postcommunio]": [
+    "Haz, Señor Jesús, que aquellos a quienes alimentas con los sacramentos del cielo imiten sin cesar los ejemplos de tu santa Familia, para que en la hora de nuestra muerte, saliéndonos al encuentro tu gloriosa Virgen Madre con san José, merezcamos ser recibidos por ti en las moradas eternas:"
+  ],
+  "Tempora/Epi1-0 [Secreta]": [
+    "Humildemente te presentamos, Señor, esta hostia que nos reconcilia contigo, para que, por la intercesión de la Virgen Madre de Dios junto con san José, establezcas con firmeza nuestras familias en tu paz y tu gracia."
+  ],
+  "Tempora/Nat2-0 [Graduale]": [
+    "Sálvanos, Señor, Dios nuestro, y reúnenos de entre las naciones, para que alabemos tu santo nombre y nos gloriemos en tu gloria.",
+    "Tú, Señor, eres nuestro Padre y nuestro Redentor; desde siempre es tu nombre. Aleluya, aleluya.",
+    "Que mi boca pronuncie la alabanza del Señor, y que todo viviente bendiga su santo nombre. Aleluya."
+  ],
+  "Tempora/Nat2-0 [Introitus]": [
+    "Al nombre de Jesús doble la rodilla todo lo que hay en el cielo, en la tierra y en los abismos, y toda lengua confiese que el Señor Jesucristo está en la gloria de Dios Padre.",
+    "Señor, Señor nuestro, ¡qué admirable es tu nombre en toda la tierra!",
+    "Al nombre de Jesús doble la rodilla todo lo que hay en el cielo, en la tierra y en los abismos, y toda lengua confiese que el Señor Jesucristo está en la gloria de Dios Padre."
+  ],
+  "Tempora/Nat2-0 [Oratio]": [
+    "Oh Dios, que constituiste a tu Hijo unigénito Salvador del género humano y mandaste que se llamara Jesús: concédenos propicio que gocemos en el cielo de la vista de aquel cuyo santo nombre veneramos en la tierra."
+  ],
+  "Tempora/Nat2-0 [Postcommunio]": [
+    "Dios omnipotente y eterno, que nos creaste y nos redimiste: mira propicio nuestros deseos, y dígnate recibir con rostro sereno y benigno el sacrificio de la hostia de salvación que hemos ofrecido a tu majestad en honor del nombre de tu Hijo, nuestro Señor Jesucristo, para que, infundida en nosotros tu gracia, bajo el glorioso nombre de Jesús, nos alegremos de que nuestros nombres estén escritos en el cielo como predestinados a la gloria eterna."
+  ],
+  "Tempora/Nat2-0 [Secreta]": [
+    "Que tu bendición, Dios clementísimo, por la cual vive toda criatura, santifique, te rogamos, este sacrificio nuestro, que te ofrecemos para gloria del nombre de tu Hijo, nuestro Señor Jesucristo, de modo que pueda agradar a tu majestad para tu alabanza y aprovecharnos para nuestra salvación."
+  ],
+  "Tempora/Pasc6-6r [Postcommunio]": [
+    "Señor, que el Espíritu Santo, derramado en nuestros corazones, los limpie, y con el rocío que los penetra íntimamente los haga fecundos."
+  ],
+  "Tempora/Pasc6-6r [Secreta]": [
+    "Santifica, Señor, te rogamos, los dones ofrecidos, y purifica nuestros corazones con la luz del Espíritu Santo."
+  ],
+  "Tempora/Pasc7-0 [Communio]": [
+    "De repente vino del cielo un ruido, como de viento impetuoso, en el lugar donde estaban sentados, aleluya; y todos quedaron llenos del Espíritu Santo, y proclamaban las maravillas de Dios, aleluya, aleluya."
+  ],
+  "Tempora/Pasc7-0 [Introitus]": [
+    "El Espíritu del Señor ha llenado el orbe de la tierra, aleluya; y él, que todo lo mantiene unido, tiene conocimiento de toda voz, aleluya, aleluya, aleluya.",
+    "Levántese Dios, y sean dispersados sus enemigos; y huyan de su presencia los que le odian.",
+    "El Espíritu del Señor ha llenado el orbe de la tierra, aleluya; y él, que todo lo mantiene unido, tiene conocimiento de toda voz, aleluya, aleluya, aleluya."
+  ],
+  "Tempora/Pasc7-0 [Oratio]": [
+    "Oh Dios, que en este día instruiste los corazones de tus fieles con la luz del Espíritu Santo: concédenos, en el mismo Espíritu, saborear lo que es recto y gozar siempre de su consuelo."
+  ],
+  "Tempora/Pasc7-0 [Sequentia]": [
+    "Ven, Espíritu Santo,",
+    "y envía desde el cielo",
+    "un rayo de tu luz.",
+    "Ven, padre de los pobres;",
+    "ven, dador de los dones;",
+    "ven, luz de los corazones.",
+    "Consolador excelente,",
+    "dulce huésped del alma,",
+    "dulce refrigerio.",
+    "Descanso en el trabajo,",
+    "frescura en el ardor,",
+    "consuelo en el llanto.",
+    "Oh luz dichosísima,",
+    "llena lo más íntimo del corazón",
+    "de tus fieles.",
+    "Sin tu divino poder",
+    "nada hay en el hombre,",
+    "nada que sea inocente.",
+    "Lava lo que está manchado,",
+    "riega lo que está seco,",
+    "sana lo que está herido.",
+    "Doblega lo que está rígido,",
+    "calienta lo que está frío,",
+    "endereza lo que está extraviado.",
+    "Da a tus fieles,",
+    "que en ti confían,",
+    "tus siete sagrados dones.",
+    "Da el mérito de la virtud,",
+    "da el término de la salvación,",
+    "da el gozo eterno.",
+    "Amén. Aleluya."
+  ],
+  "Tempora/Pasc7-3 [Graduale]": [
+    "Aleluya, aleluya.",
+    "Ven, oh Espíritu Santo, llena el corazón de tus fieles y prende en ellos el fuego de tu amor."
+  ],
+  "Tempora/Pasc7-4 [Secreta]": [
+    "Santifica, Señor, te rogamos, los dones ofrecidos, y purifica nuestros corazones con la luz del Espíritu Santo."
+  ],
+  "Tempora/Pasc7-5 [Graduale]": [
+    "Aleluya, aleluya.",
+    "¡Oh, qué bueno y suave es, Señor, tu Espíritu en nosotros! Aleluya.",
+    "Ven, oh Espíritu Santo, llena el corazón de tus fieles y prende en ellos el fuego de tu amor."
+  ],
+  "Tempora/Pasc7-5 [Introitus]": [
+    "Llénese mi boca de tu alabanza, aleluya, para que pueda cantar, aleluya; mis labios se alegrarán cuando te cante, aleluya, aleluya.",
+    "En ti, Señor, he esperado; no quede yo confundido para siempre: por tu justicia líbrame y sálvame.",
+    "Llénese mi boca de tu alabanza, aleluya, para que pueda cantar, aleluya; mis labios se alegrarán cuando te cante, aleluya, aleluya."
+  ],
+  "Tempora/Pasc7-5 [Oratio]": [
+    "Concede, te rogamos, Dios misericordioso, a tu Iglesia, que, congregada por el Espíritu Santo, no sea turbada en modo alguno por los asaltos del enemigo."
+  ],
+  "Tempora/Pasc7-5 [Postcommunio]": [
+    "Hemos recibido, Señor, los dones del sagrado misterio, y te suplicamos humildemente que lo que nos mandaste hacer en memoria tuya sirva de ayuda a nuestra flaqueza:"
+  ],
+  "Tempora/Pasc7-6 [Postcommunio]": [
+    "Que tus santos misterios, Señor, nos comuniquen un fervor divino, para que nos deleitemos a la vez en su celebración y en su fruto."
+  ],
+  "Tempora/Pent01-0r [Graduale]": [
+    "Bendito eres, Señor, que sondeas los abismos y estás sentado sobre los querubines.",
+    "Bendito eres, Señor, en el firmamento del cielo, y digno de alabanza por los siglos. Aleluya, aleluya.",
+    "Bendito seas, Señor, Dios de nuestros padres, y alabado por los siglos. Aleluya."
+  ],
+  "Tempora/Pent01-4 [Graduale]": [
+    "Los ojos de todos esperan en ti, Señor, y tú les das su alimento a su tiempo.",
+    "Abres tu mano, y colmas de bendición a todo viviente. Aleluya, aleluya.",
+    "Mi carne es verdadera comida, y mi sangre es verdadera bebida: el que come mi carne y bebe mi sangre, permanece en mí, y yo en él. Aleluya."
+  ],
+  "Tempora/Pent01-4 [Introitus]": [
+    "Los alimentó con la flor del trigo, aleluya; y los sació con miel de la roca, aleluya, aleluya, aleluya.",
+    "Aclamad con júbilo a Dios, nuestro auxilio; cantad con gozo al Dios de Jacob.",
+    "Los alimentó con la flor del trigo, aleluya; y los sació con miel de la roca, aleluya, aleluya, aleluya."
+  ],
+  "Tempora/Pent01-4 [Offertorium]": [
+    "Incienso y panes presentan a Dios los sacerdotes del Señor; por ello serán santos para su Dios, y no mancharán su nombre, aleluya."
+  ],
+  "Tempora/Pent01-4 [Oratio]": [
+    "Oh Dios, que bajo un admirable Sacramento nos dejaste el recuerdo de tu pasión: haz, te rogamos, que de tal modo honremos los sagrados misterios de tu Cuerpo y tu Sangre, que experimentemos sin cesar en nosotros los frutos de tu redención:"
+  ],
+  "Tempora/Pent01-4 [Postcommunio]": [
+    "Haz, Señor, te rogamos, que seamos colmados del goce eterno de tu divinidad, que prefigura la recepción temporal de tu precioso Cuerpo y Sangre:"
+  ],
+  "Tempora/Pent01-4 [Secreta]": [
+    "Concede propicio a tu Iglesia, Señor, te rogamos, los dones de la unidad y de la paz, que están místicamente significados en las ofrendas presentadas."
+  ],
+  "Tempora/Pent01-4 [Sequentia]": [
+    "Alaba, Sion, al Salvador,",
+    "alaba al guía y pastor",
+    "con himnos y cánticos.",
+    "Atrévete cuanto puedas,",
+    "porque él supera toda alabanza,",
+    "y no bastas para alabarlo.",
+    "Tema especial de alabanza,",
+    "el pan vivo y que da vida",
+    "hoy se nos propone.",
+    "El que en la mesa de la santa cena",
+    "fue dado a los doce hermanos,",
+    "sin lugar a duda.",
+    "Sea plena la alabanza, sea sonora,",
+    "sea alegre, sea hermosa",
+    "la exultación del alma.",
+    "Pues se celebra el día solemne",
+    "en que se recuerda la primera",
+    "institución de esta mesa.",
+    "En esta mesa del nuevo Rey,",
+    "la nueva Pascua de la nueva ley",
+    "pone fin a la Pascua antigua.",
+    "Lo nuevo ahuyenta lo viejo,",
+    "la verdad a la sombra,",
+    "la luz disipa la noche.",
+    "Lo que Cristo hizo en la cena,",
+    "mandó que se hiciera",
+    "en memoria suya.",
+    "Instruidos por sus santos mandatos,",
+    "consagramos el pan y el vino",
+    "en hostia de salvación.",
+    "Es dogma dado a los cristianos",
+    "que el pan se convierte en carne",
+    "y el vino en sangre.",
+    "Lo que no comprendes ni ves,",
+    "una fe animosa lo afirma,",
+    "por encima del orden natural.",
+    "Bajo especies diversas,",
+    "que son signos y no realidades,",
+    "se ocultan realidades sublimes.",
+    "La carne es comida, la sangre bebida;",
+    "pero Cristo queda entero",
+    "bajo cada una de las especies.",
+    "Quien lo recibe no lo parte,",
+    "no lo quebranta ni lo divide:",
+    "lo recibe entero.",
+    "Lo recibe uno, lo reciben mil;",
+    "tanto reciben estos como aquel,",
+    "y no se consume al ser comido.",
+    "Lo reciben los buenos, lo reciben los malos,",
+    "pero con suerte desigual:",
+    "de vida o de muerte.",
+    "Es muerte para los malos, vida para los buenos:",
+    "mira cuán distinto es el resultado",
+    "de una misma comunión.",
+    "Cuando se parte el Sacramento,",
+    "no vaciles, sino recuerda",
+    "que hay tanto bajo cada fragmento",
+    "como bajo el todo.",
+    "No se divide la realidad,",
+    "sólo se parte el signo,",
+    "y ni el estado ni la medida",
+    "de lo significado disminuyen.",
+    "He aquí el pan de los Ángeles,",
+    "hecho alimento de los caminantes:",
+    "verdadero pan de los hijos,",
+    "que no ha de echarse a los perros.",
+    "Fue anunciado en figuras:",
+    "cuando Isaac es inmolado,",
+    "cuando se sacrifica el cordero pascual,",
+    "cuando se da el maná a los padres.",
+    "Buen pastor, pan verdadero,",
+    "Jesús, ten piedad de nosotros:",
+    "apaciéntanos, protégenos,",
+    "haz que veamos los bienes",
+    "en la tierra de los vivientes.",
+    "Tú, que todo lo sabes y lo puedes,",
+    "que nos alimentas aquí siendo mortales,",
+    "haznos allí tus comensales,",
+    "coherederos y compañeros",
+    "de los santos ciudadanos del cielo.",
+    "Amén. Aleluya."
+  ],
+  "Tempora/Pent02-5 [Communio]": [
+    "Uno de los soldados le abrió el costado con una lanza, y al punto salió sangre y agua."
+  ],
+  "Tempora/Pent02-5 [Graduale]": [
+    "Bueno y recto es el Señor: por eso enseña el camino a los pecadores.",
+    "Guía a los humildes en la justicia, enseña a los mansos sus caminos.",
+    "Aleluya, aleluya. Tomad mi yugo sobre vosotros, y aprended de mí, que soy manso y humilde de Corazón, y hallaréis descanso para vuestras almas. Aleluya."
+  ],
+  "Tempora/Pent02-5 [Introitus]": [
+    "Los designios de su Corazón subsisten de generación en generación: para librar sus almas de la muerte y alimentarlos en tiempo de hambre.",
+    "Justos, regocijaos en el Señor: a los rectos les sienta bien la alabanza.",
+    "Los designios de su Corazón subsisten de generación en generación: para librar sus almas de la muerte y alimentarlos en tiempo de hambre."
   ]
 }
