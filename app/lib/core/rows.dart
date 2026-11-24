@@ -62,6 +62,7 @@ List<ReaderRow> buildRows(
   OrdoBlock? other,
   String? otherLang, {
   required bool showRubrics,
+  bool translateSpoken = true,
 }) {
   bool keep(OrdoLine l) => showRubrics || l.kind != LineKind.rubric;
 
@@ -91,9 +92,13 @@ List<ReaderRow> buildRows(
     latinStart.add(latinStart.last + a);
     otherStart.add(otherStart.last + t);
   }
+  // With [translateSpoken] off, only the translation's rubrics and headings
+  // are shown: the prayers stay in Latin alone.
   PairRow pair(int b) => PairRow(
     ls.sublist(latinStart[b], latinStart[b + 1]),
-    ts.sublist(otherStart[b], otherStart[b + 1]),
+    translateSpoken
+        ? ts.sublist(otherStart[b], otherStart[b + 1])
+        : const <OrdoLine>[],
   );
 
   // Walk the translation so its rubrics stay where it puts them. Beads

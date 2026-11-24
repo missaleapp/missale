@@ -19,6 +19,7 @@ class ReadingOptions {
     this.hideSilent = false,
     this.compact = false,
     this.propersOnly = false,
+    this.translateSpoken = true,
     this.day,
   });
 
@@ -34,6 +35,10 @@ class ReadingOptions {
 
   /// The day's Mass without the Ordinary: only what the day's Propers fill.
   final bool propersOnly;
+
+  /// Off: of the translation only the rubrics and headings are shown, the
+  /// prayers in Latin alone.
+  final bool translateSpoken;
 }
 
 /// Whether the section's heading is shown for [form].
@@ -127,6 +132,7 @@ List<List<DisplayRow>> sectionDisplay(
         t,
         other?.lang,
         showRubrics: o.showRubrics,
+        translateSpoken: o.translateSpoken,
       );
       for (var k = 0; k < built.length; k++) {
         final row = built[k];
@@ -175,6 +181,28 @@ List<List<DisplayRow>> sectionDisplay(
         display.first.row == null &&
         !sectionHasHeading(la, o.form)) {
       previous.last.cues.addAll(display.removeAt(0).cues);
+    }
+    // The sermon, if there is one, comes after the Gospel.
+    if (guide.sermon case final sermon?
+        when la.title == sermon.section && display.isNotEmpty && !propersOnly) {
+      final lang = other?.lang ?? 'la';
+      display
+        ..add((
+          row: SingleRow(
+            OrdoLine(LineKind.heading, sermon.title(o.guideLang)),
+            lang,
+          ),
+          cues: <Cue>[],
+          blockStart: true,
+        ))
+        ..add((
+          row: SingleRow(
+            OrdoLine(LineKind.rubric, sermon.note(o.guideLang)),
+            lang,
+          ),
+          cues: [if (o.showActions) sermon.cue],
+          blockStart: false,
+        ));
     }
     out.add(display);
     if (display.isNotEmpty || sectionHasHeading(la, o.form)) previous = display;

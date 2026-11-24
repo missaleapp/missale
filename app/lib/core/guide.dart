@@ -47,6 +47,67 @@ class Cue {
   bool appliesTo(MassForm form) => forms.isEmpty || forms.contains(form);
 }
 
+/// A people's action at its place inside a prayer (bow at "Jesu Christe",
+/// strike the breast at "mea culpa"): shown in the Latin text, before each
+/// occurrence of [at] in the lines of [section] that contain [line].
+class Mark {
+  const Mark({
+    required this.section,
+    required this.at,
+    required this.action,
+    this.line,
+    this.forms = const {},
+  });
+
+  final String section, at, action;
+
+  /// Text the line must contain (default: [at]).
+  final String? line;
+  final Set<MassForm> forms;
+
+  factory Mark.fromJson(Map<String, dynamic> j) => Mark(
+    section: j['section'] as String,
+    at: j['at'] as String,
+    action: j['action'] as String,
+    line: j['line'] as String?,
+    forms: {
+      for (final f in (j['forms'] as List?) ?? const [])
+        MassForm.values.byName(f as String),
+    },
+  );
+
+  bool appliesTo(MassForm form) => forms.isEmpty || forms.contains(form);
+}
+
+/// The place for the sermon, after the Gospel: a heading and a note, with
+/// the people's action.
+class Sermon {
+  const Sermon(this.section, this._title, this._note, this.cue);
+
+  /// Latin title of the section it follows.
+  final String section;
+  final Map<String, dynamic> _title, _note;
+
+  /// The people's action (sit).
+  final Cue cue;
+
+  String title(String lang) => _pick(_title, lang);
+  String note(String lang) => _pick(_note, lang);
+
+  factory Sermon.fromJson(Map<String, dynamic> j) => Sermon(
+    j['section'] as String,
+    j['title'] as Map<String, dynamic>,
+    j['note'] as Map<String, dynamic>,
+    Cue(
+      section: j['section'] as String,
+      match: '',
+      forms: const {},
+      actions: [for (final a in j['actions'] as List) a as String],
+      note: null,
+    ),
+  );
+}
+
 /// A row as displayed: a reader row, or the marker standing for a run of
 /// hidden silent prayers. [cues] are the people's actions shown above it.
 typedef DisplayRow = ({ReaderRow? row, List<Cue> cues, bool blockStart});
@@ -60,6 +121,8 @@ class Guide {
     this._silentMarker, [
     this._inlineRubrics = const {},
     this._omitted = const [],
+    this.marks = const [],
+    this.sermon,
   ]);
 
   final Map<String, dynamic> _actions;
@@ -75,6 +138,12 @@ class Guide {
 
   /// Notes shown in place of a block a form leaves out (see guide.json).
   final List<dynamic> _omitted;
+
+  /// The people's actions inside the prayers (see [Mark]).
+  final List<Mark> marks;
+
+  /// Where the sermon may be preached, if the guide says.
+  final Sermon? sermon;
 
   factory Guide.fromJson(Map<String, dynamic> j) {
     final silent = <String, List<String>>{};
@@ -92,11 +161,28 @@ class Guide {
       (j['silentMarker'] as Map<String, dynamic>?) ?? const {},
       (j['inlineRubrics'] as Map<String, dynamic>?) ?? const {},
       (j['omitted'] as List?) ?? const [],
+      [
+        for (final m in (j['marks'] as List?) ?? const [])
+          Mark.fromJson(m as Map<String, dynamic>),
+      ],
+      switch (j['sermon']) {
+        final Map<String, dynamic> m => Sermon.fromJson(m),
+        _ => null,
+      },
     );
   }
 
   String actionLabel(String action, String lang) =>
       _pick(_actions[action] as Map<String, dynamic>?, lang);
+
+  /// The sign that stands for [action] inside the prayers ("↓" bow the
+  /// head), if it has one.
+  String? actionSymbol(String action) =>
+      (_actions[action] as Map<String, dynamic>?)?['symbol'] as String?;
+
+  /// The actions that have a sign, in the guide's order.
+  Iterable<String> get symbolActions =>
+      _actions.keys.where((a) => actionSymbol(a) != null);
 
   String noteText(Cue cue, String lang) => _pick(cue.note, lang);
 
@@ -126,6 +212,24 @@ class Guide {
   String? inlineRubric(String latin, String lang) {
     final t = _inlineRubrics[latin] as Map<String, dynamic>?;
     return t == null ? null : _pick(t, lang);
+  }
+
+  /// The people's actions inside a Latin line of [latinTitle]'s section:
+  /// each place in [text] (its index) with the actions done there, in order.
+  List<(int, List<String>)> marksIn(
+    String latinTitle,
+    String text,
+    MassForm form,
+  ) {
+    final at = <int, List<String>>{};
+    for (final m in marks) {
+      if (m.section != latinTitle || !m.appliesTo(form)) continue;
+      if (!text.contains(m.line ?? m.at)) continue;
+      for (var i = text.indexOf(m.at); i >= 0; i = text.indexOf(m.at, i + 1)) {
+        (at[i] ??= []).add(m.action);
+      }
+    }
+    return [for (final i in at.keys.toList()..sort()) (i, at[i]!)];
   }
 
   /// Explanation of the section with this Latin title, or null.

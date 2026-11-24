@@ -118,6 +118,7 @@ class SectionView extends StatelessWidget {
                     translateRubric: otherLang == null
                         ? null
                         : (r) => guide.inlineRubric(r, otherLang!),
+                    marks: options.showActions ? _marks : null,
                   ),
                   null => SilentMarker(
                     guide.silentMarker(options.guideLang),
@@ -131,6 +132,17 @@ class SectionView extends StatelessWidget {
         ),
     ];
   }
+
+  /// The people's actions inside a Latin line of this section, as their
+  /// signs (explained in the action boxes and in Settings).
+  List<(int, List<String>)> _marks(OrdoLine line) => [
+    for (final (i, actions) in guide.marksIn(
+      latin.title,
+      line.text,
+      options.form,
+    ))
+      (i, [for (final a in actions) ?guide.actionSymbol(a)]),
+  ];
 
   /// Headings and rubrics introduce what follows; they never end a page.
   static bool _introduces(ReaderRow? row) =>

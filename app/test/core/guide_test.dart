@@ -58,6 +58,45 @@ void main() {
     }
   });
 
+  test('every action inside a prayer finds its place', () {
+    final guide = readGuide();
+    final la = readOrdo('la');
+    for (final mark in guide.marks) {
+      final found = MassForm.values
+          .where(mark.appliesTo)
+          .any(
+            (form) => la.sections
+                .where((s) => s.title == mark.section)
+                .expand((s) => s.blocks)
+                .expand((b) => b.lines)
+                .any(
+                  (l) =>
+                      guide.marksIn(mark.section, l.text, form).isNotEmpty &&
+                      l.text.contains(mark.at),
+                ),
+          );
+      expect(found, isTrue, reason: '"${mark.at}" in ${mark.section}');
+      for (final lang in guideLangs) {
+        expect(guide.actionLabel(mark.action, lang), isNotEmpty);
+      }
+    }
+    // Three strokes of the breast in the server's Confiteor.
+    final confiteor = la.sections
+        .firstWhere((s) => s.title == 'Incipit')
+        .blocks
+        .expand((b) => b.lines)
+        .firstWhere((l) => l.text.contains('et tibi, pater'));
+    expect(
+      guide.marksIn('Incipit', confiteor.text, MassForm.low),
+      hasLength(3),
+    );
+    expect(guide.sermon, isNotNull);
+    for (final lang in guideLangs) {
+      expect(guide.sermon!.title(lang), isNotEmpty);
+      expect(guide.sermon!.note(lang), isNotEmpty);
+    }
+  });
+
   test('hiding silent prayers collapses them and keeps their cues', () {
     final guide = readGuide();
     final la = readOrdo('la'), pt = readOrdo('pt');

@@ -62,6 +62,13 @@ class AppLocalizationsFr extends AppLocalizations {
       'Afficher la traduction à côté du latin. Désactivé : latin seul.';
 
   @override
+  String get rubricsOnly => 'Rubriques seules';
+
+  @override
+  String get rubricsOnlyNote =>
+      'Ne traduire que les rubriques, les titres et le guide : les prières en latin seul.';
+
+  @override
   String get appearance => 'Apparence';
 
   @override
@@ -120,6 +127,13 @@ class AppLocalizationsFr extends AppLocalizations {
       'Imprimer en gras ce que répondent le servant et le peuple, en latin et dans la traduction.';
 
   @override
+  String get justifyText => 'Texte justifié';
+
+  @override
+  String get justifyTextNote =>
+      'Bords gauche et droit alignés, comme dans un missel imprimé.';
+
+  @override
   String get compactText => 'Texte compact';
 
   @override
@@ -166,6 +180,10 @@ class AppLocalizationsFr extends AppLocalizations {
   @override
   String get showActionsNote =>
       'Quand s’agenouiller, se lever ou s’asseoir, faire le signe de la croix, se frapper la poitrine… Les attitudes suivent l’usage courant ; la pratique locale varie.';
+
+  @override
+  String get actionSignsNote =>
+      'Dans les prières, ces signes indiquent les gestes des fidèles à l’endroit où ils se font :';
 
   @override
   String get explanations => 'Explications';

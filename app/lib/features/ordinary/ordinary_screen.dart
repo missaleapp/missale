@@ -275,6 +275,7 @@ class _OrdinaryScreenState extends State<OrdinaryScreen> {
             hideSilent: base.hideSilent,
             compact: base.compact,
             propersOnly: day != null && base.propersOnly,
+            translateSpoken: base.translateSpoken,
             day: day,
           );
           final propers = day == null
@@ -285,6 +286,7 @@ class _OrdinaryScreenState extends State<OrdinaryScreen> {
                   other: texts.propersOther,
                   fallback: texts.propersEn,
                   showRubrics: s.showRubrics,
+                  translateSpoken: base.translateSpoken,
                   sung: form == MassForm.solemn,
                   joined:
                       day.fullText ||
@@ -409,6 +411,7 @@ class _OrdinaryScreenState extends State<OrdinaryScreen> {
                 builder: (context, box) {
                   final side =
                       other != null &&
+                      !s.rubricsOnly &&
                       (s.layout == BilingualLayout.sideBySide ||
                           (s.layout == BilingualLayout.auto &&
                               box.maxWidth >= sideBySideMinWidth));
@@ -417,6 +420,7 @@ class _OrdinaryScreenState extends State<OrdinaryScreen> {
                     font: s.font,
                     scale: s.textScale,
                     boldPeople: s.boldResponses,
+                    justify: s.justifyText,
                   );
                   final translatedTitle = propers?.title(other?.lang);
                   // The day's chants, and the column they span.

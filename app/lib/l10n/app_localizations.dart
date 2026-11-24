@@ -194,6 +194,18 @@ abstract class AppLocalizations {
   /// **'Show the translation beside the Latin. Off: Latin only.'**
   String get showTranslationNote;
 
+  /// No description provided for @rubricsOnly.
+  ///
+  /// In en, this message translates to:
+  /// **'Rubrics only'**
+  String get rubricsOnly;
+
+  /// No description provided for @rubricsOnlyNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Translate only the rubrics, headings and guide: the prayers in Latin alone.'**
+  String get rubricsOnlyNote;
+
   /// No description provided for @appearance.
   ///
   /// In en, this message translates to:
@@ -302,6 +314,18 @@ abstract class AppLocalizations {
   /// **'Print what the server and the people answer in bold, in the Latin and in the translation.'**
   String get boldResponsesNote;
 
+  /// No description provided for @justifyText.
+  ///
+  /// In en, this message translates to:
+  /// **'Justified text'**
+  String get justifyText;
+
+  /// No description provided for @justifyTextNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Straight left and right edges, as in a printed missal.'**
+  String get justifyTextNote;
+
   /// No description provided for @compactText.
   ///
   /// In en, this message translates to:
@@ -385,6 +409,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'When to kneel, stand or sit, make the sign of the cross, strike the breast... Postures follow common custom; local practice varies.'**
   String get showActionsNote;
+
+  /// No description provided for @actionSignsNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Inside the prayers, these signs show the people\'s actions where they happen:'**
+  String get actionSignsNote;
 
   /// No description provided for @explanations.
   ///

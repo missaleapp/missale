@@ -199,6 +199,7 @@ class MassPropers {
     this.other,
     this.fallback,
     this.showRubrics = true,
+    this.translateSpoken = true,
     this.onText,
     this.sung = false,
     this.joined,
@@ -228,6 +229,10 @@ class MassPropers {
   final PropersBook? fallback;
   final bool showRubrics;
 
+  /// Off: the translation gives only the rubrics and headings; the texts
+  /// are shown in Latin alone (Settings › rubrics only).
+  final bool translateSpoken;
+
   String get _rubricLang => other?.lang ?? 'la';
 
   static const _ordo = 'Ordo/Prefationes', _prayers = 'Ordo/Prayers';
@@ -250,7 +255,7 @@ class MassPropers {
     final t = _text(ref);
     if (t == null) return null;
     final (a, b) = t.takeFirstSpoken();
-    return a == null ? null : PairRow([a], [?b]);
+    return a == null ? null : PairRow([a], [if (translateSpoken) ?b]);
   }
 
   /// The Ordinary's slots the day's Propers fill.
@@ -525,7 +530,7 @@ class MassPropers {
   /// A note when the translation of [ref] is missing, in English, or taken
   /// from a Bible rather than from Divinum Officium.
   String? _note(ProperRef ref) {
-    if (other == null) return null;
+    if (other == null || !translateSpoken) return null;
     String source(OrdoBlock b) => b.source == null
         ? ''
         : ' ${massLabel('source', other!.lang)} ${b.source}.';
@@ -582,6 +587,7 @@ class MassPropers {
       t.tr == null ? null : OrdoBlock(null, t.tr!, t.beads),
       otherLang,
       showRubrics: showRubrics,
+      translateSpoken: translateSpoken,
     );
     return [
       if (note != null) _heading(note, slot),

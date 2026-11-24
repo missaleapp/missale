@@ -200,4 +200,48 @@ void main() {
       'Nas Missas de defuntos não se diz o Credo.',
     ]);
   });
+
+  test('with rubrics only, the translation gives rubrics and headings, not the prayers', () {
+    final la = readOrdo('la'), pt = readOrdo('pt'), guide = readGuide();
+    final rows = sectionDisplay(
+      la,
+      pt,
+      const ReadingOptions(
+        form: MassForm.low,
+        guideLang: 'pt',
+        translateSpoken: false,
+      ),
+      guide,
+    ).expand((s) => s).map((d) => d.row).nonNulls.toList();
+    expect(rows.whereType<PairRow>().every((r) => r.other.isEmpty), isTrue);
+    expect(
+      rows.whereType<SingleRow>().where(
+        (r) => r.line.kind == LineKind.rubric && r.lang == 'pt',
+      ),
+      isNotEmpty,
+    );
+  });
+
+  test('the sermon follows the Gospel, with its action', () {
+    final la = readOrdo('la'), guide = readGuide();
+    for (final form in MassForm.values) {
+      final displays = sectionDisplay(
+        la,
+        null,
+        ReadingOptions(form: form, guideLang: 'en'),
+        guide,
+      );
+      final shown = [
+        for (var i = 0; i < la.sections.length; i++)
+          if (la.sections[i].title == 'Evangelium' && displays[i].isNotEmpty)
+            displays[i],
+      ];
+      expect(shown, hasLength(1), reason: form.name);
+      final last = shown.single.last;
+      expect((last.row! as SingleRow).line.text, contains('sermon'));
+      expect(last.cues.single.actions, ['sit']);
+      final heading = shown.single[shown.single.length - 2].row! as SingleRow;
+      expect(heading.line.text, 'Sermon');
+    }
+  });
 }

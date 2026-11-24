@@ -62,6 +62,13 @@ class AppLocalizationsEn extends AppLocalizations {
       'Show the translation beside the Latin. Off: Latin only.';
 
   @override
+  String get rubricsOnly => 'Rubrics only';
+
+  @override
+  String get rubricsOnlyNote =>
+      'Translate only the rubrics, headings and guide: the prayers in Latin alone.';
+
+  @override
   String get appearance => 'Appearance';
 
   @override
@@ -120,6 +127,13 @@ class AppLocalizationsEn extends AppLocalizations {
       'Print what the server and the people answer in bold, in the Latin and in the translation.';
 
   @override
+  String get justifyText => 'Justified text';
+
+  @override
+  String get justifyTextNote =>
+      'Straight left and right edges, as in a printed missal.';
+
+  @override
   String get compactText => 'Compact text';
 
   @override
@@ -165,6 +179,10 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get showActionsNote =>
       'When to kneel, stand or sit, make the sign of the cross, strike the breast... Postures follow common custom; local practice varies.';
+
+  @override
+  String get actionSignsNote =>
+      'Inside the prayers, these signs show the people\'s actions where they happen:';
 
   @override
   String get explanations => 'Explanations';

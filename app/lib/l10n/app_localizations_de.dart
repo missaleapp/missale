@@ -62,6 +62,13 @@ class AppLocalizationsDe extends AppLocalizations {
       'Die Übersetzung neben dem Latein zeigen. Aus: nur Latein.';
 
   @override
+  String get rubricsOnly => 'Nur Rubriken';
+
+  @override
+  String get rubricsOnlyNote =>
+      'Nur die Rubriken, Überschriften und Hinweise übersetzen: die Gebete nur lateinisch.';
+
+  @override
   String get appearance => 'Darstellung';
 
   @override
@@ -120,6 +127,13 @@ class AppLocalizationsDe extends AppLocalizations {
       'Was Ministrant und Volk antworten, fett drucken, im Latein und in der Übersetzung.';
 
   @override
+  String get justifyText => 'Blocksatz';
+
+  @override
+  String get justifyTextNote =>
+      'Gerader linker und rechter Rand, wie in einem gedruckten Messbuch.';
+
+  @override
   String get compactText => 'Kompakter Text';
 
   @override
@@ -166,6 +180,10 @@ class AppLocalizationsDe extends AppLocalizations {
   @override
   String get showActionsNote =>
       'Wann man kniet, steht oder sitzt, sich bekreuzigt, an die Brust schlägt… Die Haltungen folgen dem verbreiteten Brauch; die Praxis vor Ort kann abweichen.';
+
+  @override
+  String get actionSignsNote =>
+      'In den Gebeten zeigen diese Zeichen die Gesten des Volkes an der Stelle, wo sie geschehen:';
 
   @override
   String get explanations => 'Erklärungen';

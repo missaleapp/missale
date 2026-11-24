@@ -33,6 +33,33 @@ void main() {
     );
   });
 
+  testWidgets('rubrics only: Latin prayers, translated rubrics', (
+    tester,
+  ) async {
+    await openOrdinary(
+      tester,
+      await testSettings({'appLanguage': 'pt', 'rubricsOnly': true}),
+    );
+    expect(textContaining('Introíbo ad altáre Dei'), findsWidgets);
+    expect(textContaining('Eu irei até ao altar de Deus'), findsNothing);
+    expect(textContaining('Sacerdos paratus cum ingreditur'), findsNothing);
+    expect(
+      textContaining('De pé, diante dos degraus do altar'),
+      findsOneWidget,
+    );
+  });
+
+  testWidgets("the people's actions are marked inside the prayers", (
+    tester,
+  ) async {
+    await openOrdinary(tester, await testSettings({'appLanguage': 'en'}));
+    expect(textContaining('↓ Glória Patri'), findsWidgets);
+    expect(textContaining('● mea culpa'), findsWidgets);
+    // Standing again after the genuflection.
+    expect(textContaining('▽ Et incarnátus est'), findsWidgets);
+    expect(textContaining('▲ Crucifíxus'), findsWidgets);
+  });
+
   testWidgets('Latin only shows the Latin rubrics', (tester) async {
     await openOrdinary(tester, await testSettings({'showTranslation': false}));
     expect(textContaining('Sacerdos paratus cum ingreditur'), findsOneWidget);

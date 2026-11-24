@@ -62,6 +62,13 @@ class AppLocalizationsPt extends AppLocalizations {
       'Mostrar a tradução ao lado do latim. Desligada: só o latim.';
 
   @override
+  String get rubricsOnly => 'Só as rubricas';
+
+  @override
+  String get rubricsOnlyNote =>
+      'Traduzir apenas as rubricas, os títulos e o guia: as orações só em latim.';
+
+  @override
   String get appearance => 'Aparência';
 
   @override
@@ -120,6 +127,13 @@ class AppLocalizationsPt extends AppLocalizations {
       'Imprimir em negrito o que o acólito e o povo respondem, no latim e na tradução.';
 
   @override
+  String get justifyText => 'Texto justificado';
+
+  @override
+  String get justifyTextNote =>
+      'Margens esquerda e direita alinhadas, como num missal impresso.';
+
+  @override
   String get compactText => 'Texto compacto';
 
   @override
@@ -166,6 +180,10 @@ class AppLocalizationsPt extends AppLocalizations {
   @override
   String get showActionsNote =>
       'Quando ajoelhar, ficar de pé ou sentar, fazer o sinal da cruz, bater no peito... As posturas seguem o costume comum; a prática local varia.';
+
+  @override
+  String get actionSignsNote =>
+      'Dentro das orações, estes sinais indicam os gestos do povo no momento em que se fazem:';
 
   @override
   String get explanations => 'Explicações';

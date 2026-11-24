@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 
+import '../../core/guide.dart';
 import '../../core/ordo.dart';
+import '../../data/missal_repository.dart';
 import '../../core/rows.dart';
 import '../../l10n/app_localizations.dart';
 import '../../ui/screen_metrics.dart';
@@ -98,8 +100,15 @@ class SettingsScreen extends StatelessWidget {
                     title: Text(l.showTranslation),
                     subtitle: Text(l.showTranslationNote),
                   ),
+                  if (s.showTranslation)
+                    SwitchListTile(
+                      value: s.rubricsOnly,
+                      onChanged: (v) => s.rubricsOnly = v,
+                      title: Text(l.rubricsOnly),
+                      subtitle: Text(l.rubricsOnlyNote),
+                    ),
                   // Layout only matters when there is a translation to place.
-                  if (s.showTranslation) ...[
+                  if (s.showTranslation && !s.rubricsOnly) ...[
                     header(l.layout),
                     choices(_layoutLabels(l), s.layout, (v) => s.layout = v),
                   ],
@@ -127,6 +136,12 @@ class SettingsScreen extends StatelessWidget {
                     onChanged: (v) => s.boldResponses = v,
                     title: Text(l.boldResponses),
                     subtitle: Text(l.boldResponsesNote),
+                  ),
+                  SwitchListTile(
+                    value: s.justifyText,
+                    onChanged: (v) => s.justifyText = v,
+                    title: Text(l.justifyText),
+                    subtitle: Text(l.justifyTextNote),
                   ),
                   SwitchListTile(
                     value: s.compactText,
@@ -183,6 +198,10 @@ class SettingsScreen extends StatelessWidget {
                     title: Text(l.showActions),
                     subtitle: Text(l.showActionsNote),
                   ),
+                  if (s.showActions) ...[
+                    note(l.actionSignsNote),
+                    _ActionSigns(lang: s.translation, style: t.bodySmall),
+                  ],
                   SwitchListTile(
                     value: s.showExplanations,
                     onChanged: (v) => s.showExplanations = v,
@@ -292,6 +311,54 @@ class _FontAndSizeState extends State<_FontAndSize> {
   }
 }
 
+/// What each sign inside the prayers means (the guide's actions).
+class _ActionSigns extends StatelessWidget {
+  const _ActionSigns({required this.lang, this.style});
+
+  final String lang;
+  final TextStyle? style;
+
+  static final Future<Guide> _guide = MissalRepository().loadGuide();
+
+  @override
+  Widget build(BuildContext context) {
+    final p = MissalPalette.of(context);
+    final base = style ?? const TextStyle(fontSize: 14);
+    return FutureBuilder(
+      future: _guide,
+      builder: (context, snapshot) {
+        final guide = snapshot.data;
+        if (guide == null) return const SizedBox.shrink();
+        return Padding(
+          padding: const EdgeInsets.fromLTRB(20, 6, 20, 0),
+          child: Wrap(
+            spacing: 18,
+            runSpacing: 4,
+            children: [
+              for (final a in guide.symbolActions)
+                Text.rich(
+                  TextSpan(
+                    children: [
+                      TextSpan(
+                        text: '${guide.actionSymbol(a)}  ',
+                        style: actionSignStyle(
+                          base.copyWith(fontSize: (base.fontSize ?? 14) * 1.3),
+                          p,
+                        ),
+                      ),
+                      TextSpan(text: guide.actionLabel(a, lang)),
+                    ],
+                  ),
+                  style: base,
+                ),
+            ],
+          ),
+        );
+      },
+    );
+  }
+}
+
 /// A title and text as the reader draws them, at the reader's own size.
 class _Sample extends StatelessWidget {
   const _Sample({required this.settings, required this.scale});
@@ -307,10 +374,11 @@ class _Sample extends StatelessWidget {
       font: settings.font,
       scale: scale,
       boldPeople: settings.boldResponses,
+      justify: settings.justifyText,
     );
     final media = MediaQuery.of(context);
     final metrics = ScreenMetrics.maybeOf(context);
-    final translated = settings.showTranslation;
+    final translated = settings.showTranslation && !settings.rubricsOnly;
     Widget row(LineKind kind, String latin, String other) => Padding(
       padding: const EdgeInsets.only(bottom: 8),
       child: RowView(

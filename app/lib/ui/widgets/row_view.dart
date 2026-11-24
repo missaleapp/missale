@@ -16,6 +16,7 @@ class RowView extends StatelessWidget {
     required this.sideBySide,
     this.otherLang,
     this.translateRubric,
+    this.marks,
   });
 
   final ReaderRow row;
@@ -25,6 +26,10 @@ class RowView extends StatelessWidget {
 
   /// Translates a Latin inline rubric into [otherLang] (null if unknown).
   final String? Function(String latin)? translateRubric;
+
+  /// The people's actions inside a Latin line: each place in its text with
+  /// the labels of what is done there (`Guide.marksIn`).
+  final List<(int, List<String>)> Function(OrdoLine latin)? marks;
 
   @override
   Widget build(BuildContext context) => switch (row) {
@@ -83,9 +88,10 @@ class RowView extends StatelessWidget {
           times: i == 0 ? times : 1,
           alternate: alternate,
           strut: bilingual && sideBySide ? styles.lineGrid : null,
-          rubricText: bilingual
-              ? (r) => translateRubric?.call(r) ?? r
-              : (r) => r,
+          // In the translation's language whenever there is one, also
+          // when only its rubrics are shown.
+          rubricText: (r) => translateRubric?.call(r) ?? r,
+          marks: marks?.call(l) ?? const [],
         ),
     ], gap: bilingual && sideBySide ? 0 : 4);
     if (!bilingual) return la;
@@ -152,7 +158,7 @@ class RubricText extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final t = Text(text, style: styles.rubric);
+    final t = Text(text, style: styles.rubric, textAlign: styles.align);
     if (!styles.palette.monochrome) return t;
     return Container(
       padding: const EdgeInsets.only(left: 8),
@@ -181,6 +187,7 @@ class SpokenText extends StatelessWidget {
     this.bold = false,
     this.times = 1,
     this.alternate,
+    this.marks = const [],
   });
 
   final OrdoLine line;
@@ -209,6 +216,9 @@ class SpokenText extends StatelessWidget {
 
   /// The second speaker of a line said in turns ("S./M.").
   final LineKind? alternate;
+
+  /// The people's actions at places in the text: index, labels.
+  final List<(int, List<String>)> marks;
 
   @override
   Widget build(BuildContext context) {
@@ -243,8 +253,11 @@ class SpokenText extends StatelessWidget {
       ),
       FontWeight.w400,
     );
+    final p = styles.palette;
+    final mark = actionSignStyle(style, p);
     return Text.rich(
       strutStyle: strut,
+      textAlign: styles.align,
       TextSpan(
         style: bold ? withWeight(style, FontWeight.w700) : style,
         children: [
@@ -260,7 +273,8 @@ class SpokenText extends StatelessWidget {
               ),
             ),
           ...inlineSpans(
-            line.text,
+            _withMarks(line.text, marks),
+            mark: mark,
             rubric: inlineRubric,
             cross: styles.label.copyWith(fontSize: style.fontSize),
             rubricText: hideInlineRubrics ? null : (rubricText ?? (r) => r),
@@ -271,7 +285,32 @@ class SpokenText extends StatelessWidget {
   }
 }
 
-final _inline = RegExp('⟦([^⟧]*)⟧|✠');
+final _inline = RegExp('⟦([^⟧]*)⟧|✠|$_markOpen([^$_markClose]*)$_markClose');
+
+/// Private-use characters around a people's action put into the text.
+const _markOpen = '', _markClose = '';
+
+/// [text] with each mark's signs before its place ("↓ Jesu Christe").
+String _withMarks(String text, List<(int, List<String>)> marks) {
+  for (final (i, signs) in marks.reversed) {
+    if (signs.isEmpty) continue;
+    text =
+        '${text.substring(0, i)}$_markOpen${signs.join(' ')}$_markClose ${text.substring(i)}';
+  }
+  return text;
+}
+
+/// The signs of the people's actions, in one font whatever the reader's
+/// (all of them are Libertinus's), in the accent colour; ink on e-ink.
+TextStyle actionSignStyle(TextStyle style, MissalPalette p) => withWeight(
+  style.copyWith(
+    fontFamily: 'Libertinus Serif',
+    fontStyle: FontStyle.normal,
+    fontSize: style.fontSize! * 0.85,
+    color: p.monochrome ? p.ink : p.ornament,
+  ),
+  FontWeight.w400,
+);
 
 /// Splits spoken text so that inline rubrics and ✠ get rubric styling.
 /// [rubricText] gives the text shown for each inline rubric; when null,
@@ -281,6 +320,7 @@ List<InlineSpan> inlineSpans(
   required TextStyle rubric,
   required TextStyle cross,
   required String Function(String)? rubricText,
+  TextStyle? mark,
 }) {
   if (rubricText == null) text = stripInlineRubrics(text);
   final spans = <InlineSpan>[];
@@ -290,6 +330,8 @@ List<InlineSpan> inlineSpans(
     spans.add(
       m[0] == '✠'
           ? TextSpan(text: '✠', style: cross)
+          : m[2] != null
+          ? TextSpan(text: m[2], style: mark)
           : TextSpan(text: '(${rubricText!(m[1]!)})', style: rubric),
     );
     i = m.end;

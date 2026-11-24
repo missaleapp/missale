@@ -41,12 +41,25 @@ class CueStrip extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
+          // Each action with its sign, as it is marked inside the prayers.
           if (actions.isNotEmpty)
-            Text(
-              actions
-                  .map((a) => guide.actionLabel(a, lang))
-                  .join('  ·  ')
-                  .toUpperCase(),
+            Text.rich(
+              TextSpan(
+                children: [
+                  for (final (i, a) in actions.indexed) ...[
+                    if (i > 0) const TextSpan(text: '  ·  '),
+                    if (guide.actionSymbol(a) case final sign?)
+                      TextSpan(
+                        text: '$sign ',
+                        style: actionSignStyle(
+                          small,
+                          p,
+                        ).copyWith(letterSpacing: 0),
+                      ),
+                    TextSpan(text: guide.actionLabel(a, lang).toUpperCase()),
+                  ],
+                ],
+              ),
               style: withWeight(
                 small.copyWith(
                   color: p.monochrome ? p.ink : p.ornament,

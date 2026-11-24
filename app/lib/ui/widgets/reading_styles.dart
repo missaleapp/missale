@@ -35,6 +35,7 @@ class ReadingStyles {
     required this.font,
     required this.scale,
     this.boldPeople = false,
+    this.justify = false,
   }) : palette = MissalPalette.of(context) {
     final p = palette;
     final size = fontSizeFor(font, scale);
@@ -74,6 +75,11 @@ class ReadingStyles {
 
   /// The server's and the people's answers are printed in bold.
   final bool boldPeople;
+
+  /// The text is justified (both edges straight).
+  final bool justify;
+
+  TextAlign get align => justify ? TextAlign.justify : TextAlign.start;
   final MissalPalette palette;
   late final TextStyle body, translation, rubric, label;
   late final StrutStyle lineGrid;

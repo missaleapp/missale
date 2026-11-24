@@ -93,6 +93,15 @@ class Settings extends ChangeNotifier {
       _prefs.getString('layout') != 'latinOnly';
   set showTranslation(bool v) => _setBool('showTranslation', v);
 
+  /// With the translation on, show of it only the rubrics and headings:
+  /// the prayers in Latin alone.
+  bool get rubricsOnly => _getBool('rubricsOnly', false);
+  set rubricsOnly(bool v) => _setBool('rubricsOnly', v);
+
+  /// Justify the reader's text (both edges straight).
+  bool get justifyText => _getBool('justifyText', false);
+  set justifyText(bool v) => _setBool('justifyText', v);
+
   BilingualLayout get layout =>
       _enum('layout', BilingualLayout.values, BilingualLayout.auto);
   set layout(BilingualLayout v) => _set('layout', v.name);
@@ -157,6 +166,7 @@ class Settings extends ChangeNotifier {
     hideSilent: hideSilent,
     compact: compactText,
     propersOnly: propersOnly,
+    translateSpoken: !rubricsOnly,
   );
 
   void _set(String key, String value) {
