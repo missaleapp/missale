@@ -1,9 +1,18 @@
 {
- "_note": "Writes tools/data/translations/es.scans-review.json: the reading of the texts `scan_match.py` found\n(each against its Latin): texts that are another prayer (left out), and the corrections of the\nothers (the scan's misreadings, conclusions and rubrics left in, \"N.\" where the Latin has it), the\nbook's wording kept wherever it is right. Each translator's form of address (\"tú\", \"vos\", both) kept as he wrote it.\nRead 2026-11-20 by Claude (AI), to be confirmed by a reader. Run once; `scan_match.py` applies the file.",
+ "_note": "Writes tools/data/translations/es.scans-review.json: the reading of the texts `scan_match.py` found\n(each against its Latin): texts that are another prayer (left out), and the corrections of the\nothers (the scan's misreadings, conclusions and rubrics left in, \"N.\" where the Latin has it), the\nbook's wording kept wherever it is right. Each translator's form of address (\"tú\", \"vos\", both) kept as he wrote it.\nRead 2026-11-20 by Claude (AI), to be confirmed by a reader. Run once; `scan_match.py` applies the file. Gubianas's texts (El misal de los fieles, 1917) read 2026-11-26 by Claude (AI) against their Latin, the doubtful ones against the page images.",
  "wrong": {
   "Sancti/06-26 [Secreta]": "another prayer: the Missal of 1851's own Secret for Sts John and Paul",
   "Tempora/Quad3-6 [Postcommunio]": "another prayer: St Mary Magdalene's Postcommunion",
-  "Tempora/Adv3-6 [OratioL4]": "another prayer: Septuagesima's Collect"
+  "Tempora/Adv3-6 [OratioL4]": "another prayer: Septuagesima's Collect",
+  "Tempora/Quad6-3 [Postcommunio]": "garbled by the scan (\"Tudo-poderoso\", \"per muerte\")",
+  "Tempora/Quad4-0 [Communio]": "garbled by the scan (\"cuyas partes cuyos habitantes\")",
+  "Sancti/06-11 [Secreta]": "leaves out St Barnabas's intercession",
+  "Commune/C2 [Graduale]": "the book's Gradual lacks \"Jurávit Dóminus, et non pœnitébit eum\"",
+  "Sancti/11-14 [Graduale]": "its last verse is the Common's (\"Tu es sacérdos\"), not \"Hic est sacérdos\"",
+  "Tempora/Quad2-4 [Offertorium]": "the Bible's text of Exodus 32, not the Offertory",
+  "Sancti/05-12 [Postcommunio]": "another prayer",
+  "Sancti/06-05 [Secreta]": "no Saint named (another Mass's Secret)",
+  "Sancti/06-29 [Secreta]": "leaves out \"per quam nos expiári tríbuas et deféndi\""
  },
  "fixed": {
   "Commune/C10b [Offertorium]": [
@@ -451,43 +460,129 @@
   ],
   "Sancti/07-02 [Oratio]": [
    "Rogamos, Señor, derraméis los dones de vuestra gracia sobre vuestros siervos, para que la solemnidad de la Visitación de la bienaventurada Virgen aumente la paz de aquellos a quienes su virginal parto fue el principio de la salvación."
+  ],
+  "Commune/C2 [Communio]": [
+   "Juré una vez por mi santo nombre: su descendencia durará eternamente; y su trono resplandecerá para siempre como el sol, como la luna en su plenitud, y cual en el cielo un testimonio fiel."
+  ],
+  "Commune/C6b [Oratio]": [
+   "Otorgadnos, Señor y Dios nuestro, que celebremos con no interrumpida devoción las palmas que en el martirio obtuvieron vuestras santas Vírgenes y Mártires N. y N.; para que, ya que no podemos venerarlas dignamente, a lo menos las tributemos humildes obsequios."
+  ],
+  "Tempora/Quad3-0 [Communio]": [
+   "El pajarillo halló un hueco donde guarecerse, y nido la tórtola para poner sus polluelos. Vuestros altares, oh Señor de los ejércitos, oh Rey mío y Dios mío, son mi guarda. Bienaventurados, Señor, los que moran en vuestra casa: os alabarán por los siglos de los siglos."
+  ],
+  "Tempora/Quad2-1 [Offertorium]": [
+   "Bendigo al Señor, que me ha dado buen sentido. Yo contemplo siempre al Señor delante de mí, como quien está a mi diestra para sostenerme."
+  ],
+  "Tempora/Quad1-4 [Offertorium]": [
+   "El Ángel del Señor rodeará a los que le temen, y los arrancará del peligro; gustad y ved cuán suave es el Señor."
+  ],
+  "Tempora/Quad1-6 [GradualeL1]": [
+   "Perdonadnos, Señor, nuestros pecados; no sea que se diga entre los gentiles: ¿Dónde está el Dios de éstos?",
+   "Ayudadnos, oh Dios, salvador nuestro; y por la gloria de vuestro nombre libradnos, Señor."
+  ],
+  "Tempora/Adv4-0 [Graduale]": [
+   "El Señor está cerca de los que le invocan; de todos los que le imploran con sinceridad.",
+   "Cantará mi boca las alabanzas del Señor: bendigan todos los mortales su santo nombre. Aleluya, aleluya.",
+   "Venid, Señor, y no tardéis más, perdonad las iniquidades de Israel, vuestro pueblo. Aleluya."
+  ],
+  "Tempora/Nat1-0 [Oratio]": [
+   "Dios, omnipotente y eterno, dirigid nuestras acciones según vuestro beneplácito: a fin de que en el nombre de vuestro Hijo merezcamos abundar en buenas obras."
+  ],
+  "Tempora/Epi4-0 [Graduale]": [
+   "Señor, las naciones temerán vuestro santo Nombre, y todos los reyes de la tierra vuestra gloria.",
+   "Porque el Señor edificará a Sión, y allí se revelará en su majestad. Aleluya, aleluya.",
+   "El Señor es el que reina: regocíjese la tierra; muestre su júbilo la multitud de islas. Aleluya."
+  ],
+  "Tempora/PentEpi5-0 [Oratio]": [
+   "Os rogamos, Señor, defendáis a vuestra Iglesia con una continua asistencia; para que esté siempre sostenida por vuestra protección aquella que no confía más que en la esperanza de vuestra gracia celestial."
+  ],
+  "Sancti/03-19 [Oratio]": [
+   "Os rogamos, Señor, que seamos ayudados por los méritos del esposo de vuestra santísima Madre; a fin de que alcancemos con su intercesión lo que no podemos con nuestros méritos."
+  ],
+  "Sancti/07-01 [Postcommunio]": [
+   "Admitidos, Señor, a la sagrada mesa, hemos participado con gozo de las aguas de la fuente del Salvador; por lo mismo os rogamos que su sangre sea para nosotros manantial de agua que mane hasta la vida eterna:"
+  ],
+  "Sancti/09-15 [Graduale]": [
+   "Dolorosa y llorosa estáis ¡oh Virgen María! al pie de la cruz del Señor Jesús vuestro Hijo, el Redentor.",
+   "Virgen Madre de Dios, aquel a quien no puede contener todo el mundo, hecho hombre, sufre este suplicio de la cruz, el Autor de la vida. Aleluya, aleluya.",
+   "Estaba santa María, la Reina del cielo y Señora del mundo, dolorosa al pie de la cruz de nuestro Señor Jesucristo."
+  ],
+  "Sancti/10-07 [Offertorium]": [
+   "En mí está toda la gracia para conocer el camino de la verdad, en mí toda esperanza de vida y virtud; yo fructifiqué como rosa plantada sobre los manantiales de las aguas."
+  ],
+  "Sancti/12-08 [Postcommunio]": [
+   "Haced, Señor Dios nuestro, que la recepción de los sacramentos cicatrice en nosotros las llagas de aquella culpa, de que, por privilegio singular, preservasteis a la bienaventurada María en su Inmaculada Concepción."
+  ],
+  "Sancti/12-25m1 [Postcommunio]": [
+   "Os suplicamos, Señor Dios nuestro, nos concedáis que cuantos nos alegramos de frecuentar los misterios de la Natividad de nuestro Señor Jesucristo, mediante una santa vida, merezcamos llegar a su compañía:"
+  ],
+  "Sancti/12-25m2 [Communio]": [
+   "Oh hija de Sión, regocíjate en gran manera, salta de júbilo, oh hija de Jerusalén: he aquí que viene tu Rey, el Santo y el Salvador del mundo."
+  ],
+  "Sancti/07-31 [Oratio]": [
+   "Dios, que para propagar la mayor gloria de vuestro nombre, fortalecisteis la Iglesia militante con un nuevo socorro, por medio del bienaventurado Ignacio: concedednos que cuantos peleamos en la tierra, con su auxilio e imitación, merezcamos ser coronados con él en los cielos."
+  ],
+  "Sancti/05-20 [Graduale]": [
+   "Florecerá como la palma el varón justo y se elevará cual cedro del Líbano en la casa del Señor.",
+   "Celebrando por la mañana vuestra misericordia y por la noche vuestra verdad. Aleluya, aleluya.",
+   "Bienaventurado el varón que sufre la tentación, porque después que fuere así probado, recibirá la corona de la vida. Aleluya."
   ]
  },
  "ok": [
   "Commune/C2a [Offertorium]",
+  "Commune/C3a-1 [Graduale]",
   "Commune/C4 [Secreta]",
   "Commune/C4-1 [Postcommunio]",
   "Commune/C6 [Secreta]",
   "Commune/C8 [Secreta]",
   "Sancti/01-06 [Offertorium]",
   "Sancti/01-13 [Offertorium]",
+  "Sancti/01-20 [Offertorium]",
   "Sancti/01-25r [Offertorium]",
+  "Sancti/01-28 [Secreta]",
+  "Sancti/01-28t [Postcommunio]",
   "Sancti/02-01 [Offertorium]",
   "Sancti/02-02 [Secreta]",
   "Sancti/02-02-quadp [Secreta]",
   "Sancti/02-24 [Secreta]",
   "Sancti/03-19 [Communio]",
+  "Sancti/03-19 [Postcommunio]",
   "Sancti/03-24 [Oratio]",
+  "Sancti/04-25 [Commemoratio Secreta]",
   "Sancti/05-02 [Postcommunio]",
   "Sancti/06-14 [Postcommunio]",
   "Sancti/06-23 [Offertorium]",
   "Sancti/06-24 [Communio]",
+  "Sancti/06-24 [Oratio]",
   "Sancti/06-28r [Offertorium]",
   "Sancti/06-30 [Offertorium]",
+  "Sancti/07-01 [Secreta]",
   "Sancti/07-14 [Postcommunio]",
+  "Sancti/07-16 [Communio]",
   "Sancti/07-16 [Offertorium]",
   "Sancti/07-23cc [Secreta]",
+  "Sancti/07-25 [Offertorium]",
+  "Sancti/07-25 [Oratio]",
+  "Sancti/07-31 [Secreta]",
+  "Sancti/08-06 [Secreta]",
+  "Sancti/08-10 [Postcommunio]",
   "Sancti/08-16 [Offertorium]",
   "Sancti/08-24 [Offertorium]",
+  "Sancti/08-24 [Secreta]",
   "Sancti/09-05 [Secreta]",
+  "Sancti/09-08 [Postcommunio]",
   "Sancti/09-12 [Oratio]",
   "Sancti/09-15 [Offertorium]",
+  "Sancti/09-21 [Oratio]",
   "Sancti/09-22 [Postcommunio]",
   "Sancti/10-18 [Offertorium]",
   "Sancti/11-30 [Offertorium]",
   "Sancti/12-03 [Oratio]",
+  "Sancti/12-08 [Secreta]",
   "Sancti/12-21 [Communio]",
+  "Sancti/12-24 [Communio]",
   "Sancti/12-25m1 [Communio]",
+  "Tempora/093-3 [Graduale]",
   "Tempora/093-3 [Secreta]",
   "Tempora/093-6 [Secreta]",
   "Tempora/Epi1-0a [Secreta]",
@@ -497,6 +592,7 @@
   "Tempora/Epi4-0 [Communio]",
   "Tempora/Epi5-0 [Communio]",
   "Tempora/Epi6-0 [Communio]",
+  "Tempora/Nat2-0 [Communio]",
   "Tempora/Pasc4-0 [Offertorium]",
   "Tempora/Pasc7-0 [Communio]",
   "Tempora/Pent02-0 [Communio]",
@@ -504,16 +600,21 @@
   "Tempora/Pent04-0 [Postcommunio]",
   "Tempora/Pent22-0 [Postcommunio]",
   "Tempora/PentEpi3-0 [Secreta]",
+  "Tempora/Quad1-0 [Oratio]",
+  "Tempora/Quad1-4 [Graduale]",
+  "Tempora/Quad2-2 [Postcommunio]",
+  "Tempora/Quad3-0 [Oratio]",
   "Tempora/Quad3-0 [Secreta]",
   "Tempora/Quad3-2 [Oratio]",
   "Tempora/Quad4-1 [Secreta]",
   "Tempora/Quad4-2 [Secreta]",
+  "Tempora/Quad5-0 [Offertorium]",
+  "Tempora/Quad5-0 [Secreta]",
+  "Tempora/Quad5-5Feria [Commemoratio Postcommunio]",
   "Tempora/Quadp2-0 [Secreta]",
   "Tempora/Quadp3-0 [Postcommunio]",
   "Tempora/Quadp3-3 [Communio]",
-  "Tempora/Quad5-0 [Offertorium]",
-  "Tempora/Nat2-0 [Communio]",
-  "Tempora/Quad1-0 [Oratio]",
-  "Sancti/07-25 [Offertorium]"
+  "Tempora/Quadp3-3 [Oratio]",
+  "Tempora/Quadp3-3 [Secreta]"
  ]
 }

@@ -31,6 +31,10 @@ BOOKS = [
      "Misal romano de Pulido y Espinosa (1851)"),
     ("eucologio1846", ".cache/eucologio", "tools/data/translations/es.eucologio1846.json",
      "Nuevo Eucologio romano de Antonio Romero Molinero (1846)"),
+    # Gubianas's missal (Montserrat, 1917; he died in 1941): the Spanish column of Google Books' text
+    # layer, `pdf_spanish_column.py`.
+    ("gubianas1917", ".cache/gubianas", "tools/data/translations/es.gubianas1917.json",
+     "El misal de los fieles, de Alfonso M. Gubianas, OSB (1917)"),
 ]
 REPORT = "docs/checks/spanish-scans.md"
 
@@ -383,6 +387,8 @@ def main():
     old_block = pm.read_store(pm.OLD_SPANISH)
     rows = gaps_left()
     taken = {key: {} for key, *_ in BOOKS}
+    previous = {key: (json.load(open(out, encoding="utf-8")) if os.path.exists(out) else {})
+                for key, _folder, out, _source in BOOKS}
     held = []
     for _group, f, section, *_ in rows:
         kind = pm.gap_kind(section)
@@ -414,32 +420,47 @@ def main():
                 score = pm.dice(pm.content(raw), ref) + 0.5 * pm.dice(pm.content(raw, latin=True), lat)
                 cands.append((score, key, s.page[start], raw))
         cands.sort(key=lambda x: -x[0])
-        if not cands or cands[0][0] < 0.40:
-            best = f"{cands[0][0]:.2f}" if cands else "-"
-            held.append((f, section, f"not found (best {best})", cands[0][3][:100] if cands else ""))
-            continue
-        top = pm.content(cands[0][3])
+        # Each book on its own, in the order of BOOKS (the texts taken from the earlier books stay):
+        # two books are two translations of the same Latin, never rivals; two places of one book
+        # that read differently are.
+        reasons = []
+        # The book a section's text came from before goes first (a run does not change a text in use).
+        before = next((k for k, *_ in BOOKS if f"{f} [{section}]" in previous[k]), None)
+        for key in sorted(streams, key=lambda k: k != before):
+            own = [c for c in cands if c[1] == key]
+            if not own or own[0][0] < 0.40:
+                reasons.append((f"not found (best {own[0][0]:.2f})" if own else "not found (best -)",
+                                own[0][3][:100] if own else ""))
+                continue
+            top = pm.content(own[0][3])
 
-        def same(c):
-            # The same text, or a piece of it: most of the shorter one's words in the other.
-            o = pm.content(c[3])
-            return len(o & top) / max(min(len(o), len(top)), 1) >= 0.6
+            def same(c):
+                # The same text, or a piece of it: most of the shorter one's words in the other.
+                o = pm.content(c[3])
+                return len(o & top) / max(min(len(o), len(top)), 1) >= 0.6
 
-        rival = next((c for c in cands[1:] if not same(c)), None)
-        if rival and cands[0][0] - rival[0] < 0.08:
-            held.append((f, section, f"two different texts fit (best {cands[0][0]:.2f}, next {rival[0]:.2f})",
-                         cands[0][3][:100]))
-            continue
-        # The copies of the best text (within 0.15 of it): the first that passes every check.
-        copies = [c for c in cands if same(c) and cands[0][0] - c[0] <= 0.15]
-        why = None
-        for score, key, page, raw in copies:
-            lines, why = try_text(raw, kind, la, ref, forms, pm.spoken(old))
-            if lines:
-                taken[key][f"{f} [{section}]"] = {"lines": lines, "page": page, "score": round(score, 2)}
-                break
+            rival = next((c for c in own[1:] if not same(c)), None)
+            if rival and own[0][0] - rival[0] < 0.08:
+                reasons.append((f"two different texts fit (best {own[0][0]:.2f}, next {rival[0]:.2f})",
+                                own[0][3][:100]))
+                continue
+            # The copies of the best text (within 0.15 of it): the first that passes every check.
+            copies = [c for c in own if same(c) and own[0][0] - c[0] <= 0.15]
+            why = None
+            for score, _key, page, raw in copies:
+                lines, why = try_text(raw, kind, la, ref, forms, pm.spoken(old))
+                if lines:
+                    taken[key][f"{f} [{section}]"] = {"lines": lines, "page": page, "score": round(score, 2)}
+                    break
+            else:
+                reasons.append((why, own[0][3][:100]))
+                continue
+            break
         else:
-            held.append((f, section, why, cands[0][3][:100]))
+            # The reason of the book that came nearest (a found text before a text not found).
+            found = [r for r in reasons if not r[0].startswith("not found")]
+            why, sample = (found or reasons)[0]
+            held.append((f, section, why, sample))
     # The reading of the texts found (make_scan_review.py): another prayer left out, the others corrected.
     review_path = "tools/data/translations/es.scans-review.json"
     review = json.load(open(review_path, encoding="utf-8")) if os.path.exists(review_path) else {}
