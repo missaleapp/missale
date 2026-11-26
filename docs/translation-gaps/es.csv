@@ -1,7 +1,5 @@
 group,file,section,do_path,latin_begins,days_a_year,in_english,used_by
-Commons (one text serves many Saints),Commune/C5,Lectio,horas/Espanol/Commune/C5.txt,Léctio libri Sapiéntiæ,14.2,yes,"S. Aloisii Gonzagæ Confessoris (21/6); S. Andreæ Avellini Confessoris (10/11); S. Brunonis Confessoris (6/10); S. Cajetani Confessoris (7/8); S. Casimiri Confessoris (4/3); S. Eduardi Regis Confessoris (13/10); S. Henrici Imperatoris Confessoris (15/7); S. Hyacinthi Confessoris (17/8); S. Joachim Confessoris, Patris B. M. V. (16/8); S. Joannis Eudes Confessoris (19/8); S. Joannis Gualberti Abbatis (12/7); S. Joannis Mariæ Vianney Confessoris (8/8); S. Joannis a S. Facundo Confessoris (12/6); S. Joannis de Deo Confessoris (8/3); S. Joannis de Matha Confessoris (8/2); S. Paschalis Baylon Confessoris (17/5); S. Raymundi Nonnati Confessoris (31/8); S. Raymundi de Peñafort Confessoris (23/1); S. Stephani Hungariæ Regis Confessoris (2/9); S. Vincentii Ferrerii Confessoris (5/4)"
 Commons (one text serves many Saints),Commune/C4,Lectio,horas/Espanol/Commune/C4.txt,Léctio libri Sapiéntiæ,4.8,yes,S. Andreæ Corsini Episcopi et Confessoris (4/2); S. Antonini Episcopi et Confessoris (10/5); S. Gregorii Barbadici Episcopi et Confessoris (17/6); S. Gregorii Thaumaturgi Episcopi et Confessoris (17/11); S. Norberti Episcopi et Confessoris (6/6); S. Thomæ de Villanova Episcopi et Confessoris (22/9); S. Ubaldi Episcopi et Confessoris (16/5)
-Commons (one text serves many Saints),Commune/C6,Lectio,horas/Espanol/Commune/C6.txt,Léctio libri Sapiéntiæ,1.7,yes,S. Catharinæ Virginis et Martyris (25/11); S. Martinæ Virginis et Martyris (30/1)
 Commons (one text serves many Saints),Commune/C2ap,Lectio,horas/Espanol/Commune/C2ap.txt,Léctio libri Sapiéntiæ,1.6,yes,S. Fidelis de Sigmaringa Martyris (24/4); S. Hermenegildi Martyris (13/4); S. Venantii Martyris (18/5)
 Commons (one text serves many Saints),Commune/C2,Communio,horas/Espanol/Commune/C2.txt,Semel jurávi in sancto meo: Semen ejus in ætérnum manébit: et sedes ej…,0.9,yes,S. Timothei Episcopi et Martyris (24/1)
 Commons (one text serves many Saints),Commune/C4-1,Secreta,horas/Espanol/Commune/C4-1.txt,"Sancti N. Confessóris tui atque Pontíficis, quǽsumus, Dómine, ánnua so…",0.9,yes,S. Antonii Mariæ Claret Episcopi et Confessoris (23/10)
@@ -17,13 +15,9 @@ Commons (one text serves many Saints),Commune/C3a-1,Graduale,horas/Espanol/Commu
 Commons (one text serves many Saints),Commune/C5,Tractus,horas/Espanol/Commune/C5.txt,Justus ut palma florébit: sicut cedrus Líbani multiplicábitur in domo…,0.7,yes,S. Casimiri Confessoris (4/3); S. Joannis de Deo Confessoris (8/3); S. Joannis de Matha Confessoris (8/2); S. Raymundi de Peñafort Confessoris (23/1)
 Commons (one text serves many Saints),Commune/C5b,Tractus,horas/Espanol/Commune/C5b.txt,"Dómine, prævenísti eum in benedictiónibus dulcédinis: posuísti in cápi…",0.4,yes,S. Romualdi Abbatis (7/2)
 Commons (one text serves many Saints),Commune/C7b,Introitus,horas/Espanol/Commune/C7b.txt,"Me exspectavérunt peccatóres, ut pérderent me: testimónia tua, Dómine,…",0.1,yes,Ss. Perpetuæ et Felicitatis Martyrum (6/3)
-Commons (one text serves many Saints),Commune/C7b,Lectio,horas/Espanol/Commune/C7b.txt,Léctio libri Sapiéntiæ,0.1,yes,Ss. Perpetuæ et Felicitatis Martyrum (6/3)
 Commons (one text serves many Saints),Commune/Propaganda,Oratio,missa/Espanol/Commune/Propaganda.txt,"Deus, qui omnes hómines vis salvos fíeri, et ad agnitiónem veritátis v…",0.1,yes,commemoration in Dominica XIX Post Pentecosten IV. Octobris; commemoration in Dominica XX Post Pentecosten IV. Octobris; commemoration in Dominica XXI Post Pentecosten IV. Octobris; commemoration in Dominica XXII Post Pentecosten IV. Octobris; commemoration in Dominica XXIII Post Pentecosten IV. Octobris
 Commons (one text serves many Saints),Commune/Propaganda,Secreta,missa/Espanol/Commune/Propaganda.txt,"Protéctor noster, áspice, Deus, et réspice in fáciem Christi tui, qui…",0.1,yes,commemoration in Dominica XIX Post Pentecosten IV. Octobris; commemoration in Dominica XX Post Pentecosten IV. Octobris; commemoration in Dominica XXI Post Pentecosten IV. Octobris; commemoration in Dominica XXII Post Pentecosten IV. Octobris; commemoration in Dominica XXIII Post Pentecosten IV. Octobris
 Commons (one text serves many Saints),Commune/C7a,Tractus,horas/Espanol/Commune/C7a.txt,Diffúsa est grátia in labiis tuis: proptérea benedíxit te Deus in ætér…,0.1,yes,S. Franciscæ Romanæ Viduæ (9/3)
-Proper of the Seasons,Tempora/Pasc4-0,Lectio,missa/Espanol/Tempora/Pasc4-0.txt,Léctio Epístolæ beáti Jacóbi Apóstoli,2.2,yes,Dominica IV Post Pascha; Feria Quarta infra Hebdomadam IV post Octavam Paschæ; Feria Quinta infra Hebdomadam IV post Octavam Paschæ; Feria Secunda infra Hebdomadam IV post Octavam Paschæ; Feria Sexta infra Hebdomadam IV post Octavam Paschæ; Feria Tertia infra Hebdomadam IV post Octavam Paschæ
-Proper of the Seasons,Tempora/Pasc5-0,Lectio,missa/Espanol/Tempora/Pasc5-0.txt,Léctio Epístolæ beáti Jacóbi Apóstoli,1.5,yes,Dominica V Post Pascha; Feria Secunda in Rogationibus; Feria Tertia in Rogationibus
-Proper of the Seasons,Tempora/Pent02-0,Lectio,missa/Espanol/Tempora/Pent02-0.txt,Léctio Epístolæ beáti Joánnis Apóstoli,1.2,yes,Feria II infra Hebdomadam II post Octavam Pentecostes; Feria III infra Hebdomadam II post Octavam Pentecostes; Feria IV infra Hebdomadam II post Octavam Pentecostes; Feria V infra Hebdomadam II post Octavam Pentecostes
 Proper of the Seasons,Tempora/Pent02-5,Offertorium,missa/Espanol/Tempora/Pent02-5.txt,"Impropérium exspectávit Cor meum et misériam: et sustínui, qui simul m…",1.0,yes,Sacratissimi Cordis Domini Nostri Jesu Christi
 Proper of the Seasons,Tempora/Pent02-5,Oratio,missa/Espanol/Tempora/Pent02-5.txt,"Deus, qui nobis in Corde Fílii tui, nostris vulneráto peccátis, infiní…",1.0,yes,Sacratissimi Cordis Domini Nostri Jesu Christi
 Proper of the Seasons,Tempora/Pent02-5,Secreta,missa/Espanol/Tempora/Pent02-5.txt,"Réspice, quǽsumus, Dómine, ad ineffábilem Cordis dilécti Fílii tui car…",1.0,yes,Sacratissimi Cordis Domini Nostri Jesu Christi
@@ -114,7 +108,6 @@ Proper of the Seasons,Tempora/Quad6-0r,Graduale,missa/Espanol/Tempora/Quad6-0r.t
 Proper of the Seasons,Tempora/Quad6-1,Communio,missa/Espanol/Tempora/Quad6-1.txt,"Erubéscant et revereántur simul, qui gratulántur malis meis: induántur…",1.0,yes,Feria Secunda Hebdomadæ Sanctæ
 Proper of the Seasons,Tempora/Quad6-1,Graduale,missa/Espanol/Tempora/Quad6-1.txt,"Exsúrge, Dómine, et inténde judício meo, Deus meus et Dóminus meus, in…",1.0,yes,Feria Secunda Hebdomadæ Sanctæ
 Proper of the Seasons,Tempora/Quad6-1,Introitus,missa/Espanol/Tempora/Quad6-1.txt,"Júdica, Dómine, nocéntes me, expúgna impugnántes me: apprehénde arma e…",1.0,yes,Feria Secunda Hebdomadæ Sanctæ
-Proper of the Seasons,Tempora/Quad6-1,Lectio,missa/Espanol/Tempora/Quad6-1.txt,Léctio Isaíæ Prophétæ,1.0,yes,Feria Secunda Hebdomadæ Sanctæ
 Proper of the Seasons,Tempora/Quad6-1,Offertorium,missa/Espanol/Tempora/Quad6-1.txt,"Eripe me de inimícis meis, Dómine: ad te confúgi, doce me fácere volun…",1.0,yes,Feria Secunda Hebdomadæ Sanctæ
 Proper of the Seasons,Tempora/Quad6-1,Oratio,missa/Espanol/Tempora/Quad6-1.txt,"Da, quǽsumus, omnípotens Deus: ut, qui in tot advérsis ex nostra infir…",1.0,yes,Feria Secunda Hebdomadæ Sanctæ
 Proper of the Seasons,Tempora/Quad6-1,Secreta,missa/Espanol/Tempora/Quad6-1.txt,"Hæc sacrifícia nos, omnípotens Deus, poténti virtúte mundátos, ad suum…",1.0,yes,Feria Secunda Hebdomadæ Sanctæ
@@ -139,7 +132,6 @@ Proper of the Seasons,Tempora/Quad6-3,Secreta,missa/Espanol/Tempora/Quad6-3.txt,
 Proper of the Seasons,Tempora/Quad6-3,Super populum,missa/Espanol/Tempora/Quad6-3.txt,Orémus.,1.0,yes,Feria Quarta Hebdomadæ Sanctæ
 Proper of the Seasons,Tempora/Quad6-4rm1,Graduale,missa/Espanol/Tempora/Quad6-4rm1.txt,"In Deo sperávit cor meum, et adjútus sum. Et reflóruit caro mea: et ex…",1.0,yes,De missa chrismatis
 Proper of the Seasons,Tempora/Quad6-4rm1,Introitus,missa/Espanol/Tempora/Quad6-4rm1.txt,"Fácies unctiónis óleum, et fíliis Israël dices: Hoc óleum unctiónis sa…",1.0,yes,De missa chrismatis
-Proper of the Seasons,Tempora/Quad6-4rm1,Lectio,missa/Espanol/Tempora/Quad6-4rm1.txt,Léctio Epístolæ beáti Jacóbi Apóstoli.,1.0,yes,De missa chrismatis
 Proper of the Seasons,Tempora/Quadp3-3,Graduale,missa/Espanol/Tempora/Quadp3-3.txt,"Miserére mei, Deus, miserére mei: quóniam in te confídit ánima mea.",1.0,yes,Feria IV Cinerum
 Proper of the Seasons,Tempora/Quadp3-3,Introitus,missa/Espanol/Tempora/Quadp3-3.txt,"Miseréris ómnium, Dómine, et nihil odísti eórum quæ fecísti, dissímula…",1.0,yes,Feria IV Cinerum
 Proper of the Seasons,Tempora/Quadp3-3,Oratio,missa/Espanol/Tempora/Quadp3-3.txt,"Præsta, Dómine, fidélibus tuis: ut jejuniórum veneránda sollémnia, et…",1.0,yes,Feria IV Cinerum
@@ -154,10 +146,8 @@ Proper of the Seasons,Tempora/Quadp3-6,Secreta,missa/Espanol/Tempora/Quadp3-6.tx
 Proper of the Seasons,Tempora/Quadp1-0,Graduale,missa/Espanol/Tempora/Quadp1-0.txt,"Adjútor in opportunitátibus, in tribulatióne: sperent in te, qui novér…",1.0,yes,Dominica in Septuagesima
 Proper of the Seasons,Tempora/Quadp2-0,Graduale,missa/Espanol/Tempora/Quadp2-0.txt,"Sciant gentes, quóniam nomen tibi Deus: tu solus Altíssimus super omne…",1.0,yes,Dominica in Sexagesima
 Proper of the Seasons,Tempora/Quadp3-0,Graduale,missa/Espanol/Tempora/Quadp3-0.txt,Tu es Deus qui facis mirabília solus: notam fecísti in géntibus virtút…,1.0,yes,Dominica in Quinquagesima
-Proper of the Seasons,Tempora/Pent02-0r,Lectio,missa/Espanol/Tempora/Pent02-0r.txt,Léctio Epístolæ beáti Joánnis Apóstoli,0.9,yes,Dominica II Post Pentecosten
 Proper of the Seasons,Tempora/Quad1-1,Graduale,missa/Espanol/Tempora/Quad1-1.txt,"Protéctor noster, áspice, Deus, et réspice super servos tuos.",0.9,yes,Feria Secunda infra Hebdomadam I in Quadragesima
 Proper of the Seasons,Tempora/Quad1-1,Introitus,missa/Espanol/Tempora/Quad1-1.txt,Sicut óculi servórum in mánibus dominórum suórum: ita óculi nostri ad…,0.9,yes,Feria Secunda infra Hebdomadam I in Quadragesima
-Proper of the Seasons,Tempora/Quad1-1,Lectio,missa/Espanol/Tempora/Quad1-1.txt,Léctio Ezechiélis Prophétæ,0.9,yes,Feria Secunda infra Hebdomadam I in Quadragesima
 Proper of the Seasons,Tempora/Quad1-1,Offertorium,missa/Espanol/Tempora/Quad1-1.txt,"Levábo óculos meos, et considerábo mirabília tua, Dómine, ut dóceas me…",0.9,yes,Feria Secunda infra Hebdomadam I in Quadragesima
 Proper of the Seasons,Tempora/Quad1-1,Super populum,missa/Espanol/Tempora/Quad1-1.txt,Orémus.,0.9,yes,Feria Secunda infra Hebdomadam I in Quadragesima
 Proper of the Seasons,Tempora/Quad1-4,Graduale,missa/Espanol/Tempora/Quad1-4.txt,"Custódi me, Dómine, ut pupíllam óculi: sub umbra alárum tuárum prótege…",0.9,yes,Feria Quinta infra Hebdomadam I in Quadragesima
@@ -170,30 +160,24 @@ Proper of the Seasons,Tempora/Quad3-3,Offertorium,missa/Espanol/Tempora/Quad3-3.
 Proper of the Seasons,Tempora/Quad3-3,Super populum,missa/Espanol/Tempora/Quad3-3.txt,Orémus.,0.9,yes,Feria Quarta infra Hebdomadam III in Quadragesima
 Proper of the Seasons,Tempora/Quad3-4,Communio,missa/Espanol/Tempora/Quad3-4.txt,"Tu mandásti, mandáta tua custodíri nimis: útinam dirigántur viæ meæ, a…",0.9,yes,Feria Quinta infra Hebdomadam III in Quadragesima
 Proper of the Seasons,Tempora/Quad3-4,Introitus,missa/Espanol/Tempora/Quad3-4.txt,"Salus pópuli ego sum, dicit Dóminus: de quacúmque tribulatióne clamáve…",0.9,yes,Feria Quinta infra Hebdomadam III in Quadragesima
-Proper of the Seasons,Tempora/Quad3-4,Lectio,missa/Espanol/Tempora/Quad3-4.txt,Léctio Jeremíæ Prophétæ.,0.9,yes,Feria Quinta infra Hebdomadam III in Quadragesima
 Proper of the Seasons,Tempora/Quad3-4,Super populum,missa/Espanol/Tempora/Quad3-4.txt,Orémus.,0.9,yes,Feria Quinta infra Hebdomadam III in Quadragesima
 Proper of the Seasons,Tempora/Quad3-5,Graduale,missa/Espanol/Tempora/Quad3-5.txt,"In Deo sperávit cor meum, et adjútus sum: et reflóruit caro mea, et ex…",0.9,yes,Feria Sexta infra Hebdomadam III in Quadragesima
 Proper of the Seasons,Tempora/Quad3-5,Introitus,missa/Espanol/Tempora/Quad3-5.txt,"Fac mecum, Dómine, signum in bonum: ut vídeant, qui me oderunt, et con…",0.9,yes,Feria Sexta infra Hebdomadam III in Quadragesima
-Proper of the Seasons,Tempora/Quad3-5,Lectio,missa/Espanol/Tempora/Quad3-5.txt,Léctio libri Numeri.,0.9,yes,Feria Sexta infra Hebdomadam III in Quadragesima
 Proper of the Seasons,Tempora/Quad3-5,Super populum,missa/Espanol/Tempora/Quad3-5.txt,Orémus.,0.9,yes,Feria Sexta infra Hebdomadam III in Quadragesima
 Proper of the Seasons,Tempora/Quad3-6,Communio,missa/Espanol/Tempora/Quad3-6.txt,"Nemo te condemnávit, mulier? Nemo, Dómine. Nec ego te condemnábo: jam…",0.9,yes,Sabbato infra Hebdomadam III in Quadragesima
 Proper of the Seasons,Tempora/Quad3-6,Graduale,missa/Espanol/Tempora/Quad3-6.txt,"Si ámbulem in médio umbræ mortis, non timébo mala: quóniam tu mecum es…",0.9,yes,Sabbato infra Hebdomadam III in Quadragesima
 Proper of the Seasons,Tempora/Quad3-6,Introitus,missa/Espanol/Tempora/Quad3-6.txt,"Verba mea áuribus pércipe, Dómine, intéllege clamórem meum: inténde vo…",0.9,yes,Sabbato infra Hebdomadam III in Quadragesima
-Proper of the Seasons,Tempora/Quad3-6,Lectio,missa/Espanol/Tempora/Quad3-6.txt,Léctio Daniélis Prophétæ,0.9,yes,Sabbato infra Hebdomadam III in Quadragesima
 Proper of the Seasons,Tempora/Quad3-6,Super populum,missa/Espanol/Tempora/Quad3-6.txt,Orémus.,0.9,yes,Sabbato infra Hebdomadam III in Quadragesima
 Proper of the Seasons,Tempora/Quad4-2,Communio,missa/Espanol/Tempora/Quad4-2.txt,"Lætábimur in salutári tuo: et in nómine Dómini, Dei nostri, magnificáb…",0.9,yes,Feria Tertia infra Hebdomadam IV in Quadragesima
 Proper of the Seasons,Tempora/Quad4-2,Graduale,missa/Espanol/Tempora/Quad4-2.txt,"Exsúrge, Dómine, fer opem nobis: et líbera nos propter nomen tuum.",0.9,yes,Feria Tertia infra Hebdomadam IV in Quadragesima
-Proper of the Seasons,Tempora/Quad4-2,Lectio,missa/Espanol/Tempora/Quad4-2.txt,Léctio libri Exodi.,0.9,yes,Feria Tertia infra Hebdomadam IV in Quadragesima
 Proper of the Seasons,Tempora/Quad4-2,Super populum,missa/Espanol/Tempora/Quad4-2.txt,Orémus.,0.9,yes,Feria Tertia infra Hebdomadam IV in Quadragesima
 Proper of the Seasons,Tempora/Quad4-3,Communio,missa/Espanol/Tempora/Quad4-3.txt,"Lutum fecit ex sputo Dóminus, et linívit óculos meos: et ábii, et lavi…",0.9,yes,Feria Quarta infra Hebdomadam IV in Quadragesima
 Proper of the Seasons,Tempora/Quad4-3,Graduale,missa/Espanol/Tempora/Quad4-3.txt,"Beáta gens, cujus est Dóminus Deus eórum: pópulus, quem elégit Dóminus…",0.9,yes,Feria Quarta infra Hebdomadam IV in Quadragesima
 Proper of the Seasons,Tempora/Quad4-3,Introitus,missa/Espanol/Tempora/Quad4-3.txt,"Cum sanctificátus fúero in vobis, congregábo vos de univérsis terris:…",0.9,yes,Feria Quarta infra Hebdomadam IV in Quadragesima
-Proper of the Seasons,Tempora/Quad4-3,LectioL1,missa/Espanol/Tempora/Quad4-3.txt,Léctio Ezechiélis Prophétæ.,0.9,yes,Feria Quarta infra Hebdomadam IV in Quadragesima
 Proper of the Seasons,Tempora/Quad4-3,OratioL1,missa/Espanol/Tempora/Quad4-3.txt,"Præsta, quǽsumus, omnípotens Deus: ut, quos jejúnia votíva castígant,…",0.9,yes,Feria Quarta infra Hebdomadam IV in Quadragesima
 Proper of the Seasons,Tempora/Quad4-3,Super populum,missa/Espanol/Tempora/Quad4-3.txt,Orémus.,0.9,yes,Feria Quarta infra Hebdomadam IV in Quadragesima
 Proper of the Seasons,Tempora/Quad4-4,Graduale,missa/Espanol/Tempora/Quad4-4.txt,"Réspice, Dómine, in testaméntum tuum: et ánimas páuperum tuórum ne obl…",0.9,yes,Feria Quinta infra Hebdomadam IV in Quadragesima
 Proper of the Seasons,Tempora/Quad4-4,Introitus,missa/Espanol/Tempora/Quad4-4.txt,"Lætétur cor quæréntium Dóminum: quǽrite Dóminum, et confirmámini: quǽr…",0.9,yes,Feria Quinta infra Hebdomadam IV in Quadragesima
-Proper of the Seasons,Tempora/Quad4-4,Lectio,missa/Espanol/Tempora/Quad4-4.txt,Léctio libri Regum,0.9,yes,Feria Quinta infra Hebdomadam IV in Quadragesima
 Proper of the Seasons,Tempora/Quad4-4,Offertorium,missa/Espanol/Tempora/Quad4-4.txt,"Dómine, ad adjuvándum me festína: confundántur omnes, qui cógitant ser…",0.9,yes,Feria Quinta infra Hebdomadam IV in Quadragesima
 Proper of the Seasons,Tempora/Quad4-4,Super populum,missa/Espanol/Tempora/Quad4-4.txt,Orémus.,0.9,yes,Feria Quinta infra Hebdomadam IV in Quadragesima
 Proper of the Seasons,Tempora/Quad4-5,Communio,missa/Espanol/Tempora/Quad4-5.txt,"Videns Dóminus flentes soróres Lázari ad monuméntum, lacrimátus est co…",0.9,yes,Feria Sexta infra Hebdomadam IV in Quadragesima
@@ -212,11 +196,9 @@ Proper of the Seasons,Tempora/Quad5-2,Super populum,missa/Espanol/Tempora/Quad5-
 Proper of the Seasons,Tempora/Quad5-3,Communio,missa/Espanol/Tempora/Quad5-3.txt,"Lavábo inter innocéntes manus meas, et circuíbo altáre tuum, Dómine: u…",0.9,yes,Feria Quarta infra Hebdomadam Passionis
 Proper of the Seasons,Tempora/Quad5-3,Graduale,missa/Espanol/Tempora/Quad5-3.txt,"Exaltábo te, Dómine, quóniam suscepísti me: nec delectásti inimícos me…",0.9,yes,Feria Quarta infra Hebdomadam Passionis
 Proper of the Seasons,Tempora/Quad5-3,Introitus,missa/Espanol/Tempora/Quad5-3.txt,Liberátor meus de géntibus iracúndis: ab insurgéntibus in me exaltábis…,0.9,yes,Feria Quarta infra Hebdomadam Passionis
-Proper of the Seasons,Tempora/Quad5-3,Lectio,missa/Espanol/Tempora/Quad5-3.txt,Léctio libri Levítici.,0.9,yes,Feria Quarta infra Hebdomadam Passionis
 Proper of the Seasons,Tempora/Quad5-3,Super populum,missa/Espanol/Tempora/Quad5-3.txt,Orémus.,0.9,yes,Feria Quarta infra Hebdomadam Passionis
 Proper of the Seasons,Tempora/Quad5-4,Graduale,missa/Espanol/Tempora/Quad5-4.txt,"Tóllite hóstias, et introíte in átria ejus: adoráte Dóminum in aula sa…",0.9,yes,Feria Quinta infra Hebdomadam Passionis
 Proper of the Seasons,Tempora/Quad5-4,Introitus,missa/Espanol/Tempora/Quad5-4.txt,"Omnia, quæ fecísti nobis, Dómine, in vero judício fecísti: quia peccáv…",0.9,yes,Feria Quinta infra Hebdomadam Passionis
-Proper of the Seasons,Tempora/Quad5-4,Lectio,missa/Espanol/Tempora/Quad5-4.txt,Léctio Daniélis Prophétæ,0.9,yes,Feria Quinta infra Hebdomadam Passionis
 Proper of the Seasons,Tempora/Quad5-4,Super populum,missa/Espanol/Tempora/Quad5-4.txt,Orémus.,0.9,yes,Feria Quinta infra Hebdomadam Passionis
 Proper of the Seasons,Tempora/Quad5-5Feria,Commemoratio Postcommunio,missa/Espanol/Tempora/Quad5-5Feria.txt,"Sacrifícia, quæ súmpsimus, Dómine Jesu Christe, Transfixiónem Matris t…",0.9,yes,commemoration in Feria Sexta infra Hebdomadam Passionis
 Proper of the Seasons,Tempora/Quad5-5Feria,Communio,missa/Espanol/Tempora/Quad5-5Feria.txt,"Ne tradíderis me, Dómine, in ánimas persequéntium me: quóniam insurrex…",0.9,yes,Feria Sexta infra Hebdomadam Passionis
@@ -227,7 +209,6 @@ Proper of the Seasons,Tempora/Quad5-5Feria,Super populum,missa/Espanol/Tempora/Q
 Proper of the Seasons,Tempora/Quad5-6,Communio,missa/Espanol/Tempora/Quad5-6.txt,"Ne tradíderis me, Dómine, in ánimas persequéntium me: quóniam insurrex…",0.9,yes,Sabbato infra Hebdomadam Passionis
 Proper of the Seasons,Tempora/Quad5-6,Graduale,missa/Espanol/Tempora/Quad5-6.txt,Pacífice loquebántur mihi inimíci mei: et in ira molésti erant mihi.,0.9,yes,Sabbato infra Hebdomadam Passionis
 Proper of the Seasons,Tempora/Quad5-6,Introitus,missa/Espanol/Tempora/Quad5-6.txt,"Miserére mihi, Dómine, quóniam tríbulor: líbera me, et éripe me de mán…",0.9,yes,Sabbato infra Hebdomadam Passionis
-Proper of the Seasons,Tempora/Quad5-6,Lectio,missa/Espanol/Tempora/Quad5-6.txt,Léctio Jeremíæ Prophétæ,0.9,yes,Sabbato infra Hebdomadam Passionis
 Proper of the Seasons,Tempora/Quad5-6,Offertorium,missa/Espanol/Tempora/Quad5-6.txt,"Benedíctus es, Dómine, doce me justificatiónes tuas: et non tradas cal…",0.9,yes,Sabbato infra Hebdomadam Passionis
 Proper of the Seasons,Tempora/Quad5-6,Super populum,missa/Espanol/Tempora/Quad5-6.txt,Orémus.,0.9,yes,Sabbato infra Hebdomadam Passionis
 Proper of the Seasons,Tempora/Quadp3-4,Introitus,missa/Espanol/Tempora/Quadp3-4.txt,"Dum clamárem ad Dóminum, exaudívit vocem meam ab his, qui appropínquan…",0.9,yes,Feria V post Cineres
@@ -242,7 +223,6 @@ Proper of the Seasons,Tempora/Quadp3-6,Super populum,missa/Espanol/Tempora/Quadp
 Proper of the Seasons,Tempora/Quad1-6,Communio,missa/Espanol/Tempora/Quad1-6.txt,"Dómine, Deus meus, in te sperávi: líbera me ab ómnibus persequéntibus…",0.9,yes,Sabbato Quattuor Temporum Quadrageismæ
 Proper of the Seasons,Tempora/Quad1-6,GradualeL1,missa/Espanol/Tempora/Quad1-6.txt,"Propítius esto, Dómine, peccátis nostris: ne quando dicant gentes: Ubi…",0.9,yes,Sabbato Quattuor Temporum Quadrageismæ
 Proper of the Seasons,Tempora/Quad1-6,Introitus,missa/Espanol/Tempora/Quad1-6.txt,"Intret orátio mea in conspéctu tuo: inclína aurem tuam ad precem meam,…",0.9,yes,Sabbato Quattuor Temporum Quadrageismæ
-Proper of the Seasons,Tempora/Quad1-6,LectioL1,missa/Espanol/Tempora/Quad1-6.txt,Léctio libri Deuteronómii,0.9,yes,Sabbato Quattuor Temporum Quadrageismæ
 Proper of the Seasons,Tempora/Quad1-6,Offertorium,missa/Espanol/Tempora/Quad1-6.txt,"Dómine, Deus salútis meæ, in die clamávi et nocte coram te: intret orá…",0.9,yes,Sabbato Quattuor Temporum Quadrageismæ
 Proper of the Seasons,Tempora/Quad1-6,OratioL1,missa/Espanol/Tempora/Quad1-6.txt,"Protéctor noster, áspice, Deus: ut, qui malórum nostrórum póndere prém…",0.9,yes,Sabbato Quattuor Temporum Quadrageismæ
 Proper of the Seasons,Tempora/Quad1-6,Super populum,missa/Espanol/Tempora/Quad1-6.txt,Orémus.,0.9,yes,Sabbato Quattuor Temporum Quadrageismæ
@@ -261,12 +241,9 @@ Proper of the Seasons,Tempora/Quad3-2,Offertorium,missa/Espanol/Tempora/Quad3-2.
 Proper of the Seasons,Tempora/Quad2-5,Communio,missa/Espanol/Tempora/Quad2-5.txt,"Tu, Dómine, servábis nos, et custódies nos a generatióne hac in ætérnu…",0.9,yes,Feria Sexta infra Hebdomadam II in Quadragesima
 Proper of the Seasons,Tempora/Quad2-5,Graduale,missa/Espanol/Tempora/Quad2-5.txt,"Ad Dóminum, cum tribulárer, clamávi, et exaudívit me.",0.9,yes,Feria Sexta infra Hebdomadam II in Quadragesima
 Proper of the Seasons,Tempora/Quad2-5,Introitus,missa/Espanol/Tempora/Quad2-5.txt,"Ego autem cum justítia apparébo in conspéctu tuo: satiábor, dum manife…",0.9,yes,Feria Sexta infra Hebdomadam II in Quadragesima
-Proper of the Seasons,Tempora/Quad2-5,Lectio,missa/Espanol/Tempora/Quad2-5.txt,Léctio libri Génesis.,0.9,yes,Feria Sexta infra Hebdomadam II in Quadragesima
 Proper of the Seasons,Tempora/Quad2-5,Super populum,missa/Espanol/Tempora/Quad2-5.txt,Orémus.,0.9,yes,Feria Sexta infra Hebdomadam II in Quadragesima
 Proper of the Seasons,Tempora/Quad1-3,Graduale,missa/Espanol/Tempora/Quad1-3.txt,"De necessitátibus meis éripe me, Dómine: vide humilitátem meam et labó…",0.9,yes,Feria Quarta Quatuor Temporum Quadragesimæ
 Proper of the Seasons,Tempora/Quad1-3,Introitus,missa/Espanol/Tempora/Quad1-3.txt,"Reminíscere miseratiónum tuárum, Dómine, et misericórdiæ tuæ, quæ a sǽ…",0.9,yes,Feria Quarta Quatuor Temporum Quadragesimæ
-Proper of the Seasons,Tempora/Quad1-3,Lectio,missa/Espanol/Tempora/Quad1-3.txt,Léctio libri Regum,0.9,yes,Feria Quarta Quatuor Temporum Quadragesimæ
-Proper of the Seasons,Tempora/Quad1-3,LectioL1,missa/Espanol/Tempora/Quad1-3.txt,Léctio libri Exodi,0.9,yes,Feria Quarta Quatuor Temporum Quadragesimæ
 Proper of the Seasons,Tempora/Quad1-3,Super populum,missa/Espanol/Tempora/Quad1-3.txt,Orémus.,0.9,yes,Feria Quarta Quatuor Temporum Quadragesimæ
 Proper of the Seasons,Tempora/Quad2-1,Graduale,missa/Espanol/Tempora/Quad2-1.txt,"Adjútor meus et liberátor meus esto: Dómine, ne tardáveris.",0.9,yes,Feria Secunda infra Hebdomadam II in Quadragesima
 Proper of the Seasons,Tempora/Quad2-1,Introitus,missa/Espanol/Tempora/Quad2-1.txt,"Rédime me, Dómine, et miserére mei: pes enim meus stetit in via recta:…",0.9,yes,Feria Secunda infra Hebdomadam II in Quadragesima
@@ -295,14 +272,12 @@ Proper of the Seasons,Tempora/093-3,Introitus,missa/Espanol/Tempora/093-3.txt,"E
 Proper of the Seasons,Tempora/093-3,OratioL1,missa/Espanol/Tempora/093-3.txt,"Præsta, quǽsumus, Dómine, famíliæ tuæ supplicánti: ut, dum a cibis cor…",0.9,yes,Feria Quarta Quattuor Temporum Septembris
 Proper of the Seasons,Tempora/Quad1-2,Communio,missa/Espanol/Tempora/Quad1-2.txt,"Cum invocárem te, exaudísti me, Deus justítiæ meæ: in tribulatióne dil…",0.9,yes,Feria Tertia infra Hebdomadam I in Quadragesima
 Proper of the Seasons,Tempora/Quad1-2,Introitus,missa/Espanol/Tempora/Quad1-2.txt,"Dómine, refúgium factus es nobis a generatióne et progénie: a sǽculo e…",0.9,yes,Feria Tertia infra Hebdomadam I in Quadragesima
-Proper of the Seasons,Tempora/Quad1-2,Lectio,missa/Espanol/Tempora/Quad1-2.txt,Léctio Isaíæ Prophétæ,0.9,yes,Feria Tertia infra Hebdomadam I in Quadragesima
 Proper of the Seasons,Tempora/Quad1-2,Super populum,missa/Espanol/Tempora/Quad1-2.txt,Orémus.,0.9,yes,Feria Tertia infra Hebdomadam I in Quadragesima
 Proper of the Seasons,Tempora/093-5,Communio,missa/Espanol/Tempora/093-5.txt,"Aufer a me oppróbrium et contémptum, quia mandáta tua exquisívi, Dómin…",0.9,yes,Feria Sexta Quattuor Temporum Septembris
 Proper of the Seasons,Tempora/093-5,Introitus,missa/Espanol/Tempora/093-5.txt,"Lætétur cor quæréntium Dóminum: quǽrite Dóminum, et confirmámini: quǽr…",0.9,yes,Feria Sexta Quattuor Temporum Septembris
 Proper of the Seasons,Tempora/093-6,Communio,missa/Espanol/Tempora/093-6.txt,"Mense séptimo festa celebrábitis, cum in tabernáculis habitáre fécerim…",0.9,yes,Sabbato Quattuor Temporum Septembris
 Proper of the Seasons,Tempora/093-6,GradualeL1,missa/Espanol/Tempora/093-6.txt,"Propítius esto, Dómine, peccátis nostris: ne quando dicant gentes: Ubi…",0.9,yes,Sabbato Quattuor Temporum Septembris
 Proper of the Seasons,Tempora/093-6,Introitus,missa/Espanol/Tempora/093-6.txt,"Veníte, adorémus Deum et procidámus ante Dóminum, plorémus ante eum, q…",0.9,yes,Sabbato Quattuor Temporum Septembris
-Proper of the Seasons,Tempora/093-6,LectioL1,missa/Espanol/Tempora/093-6.txt,Léctio libri Levítici,0.9,yes,Sabbato Quattuor Temporum Septembris
 Proper of the Seasons,Tempora/093-6,Offertorium,missa/Espanol/Tempora/093-6.txt,"Dómine, Deus salútis meæ, in die clamávi et nocte coram te: intret orá…",0.9,yes,Sabbato Quattuor Temporum Septembris
 Proper of the Seasons,Tempora/Adv2-0,Graduale,missa/Espanol/Tempora/Adv2-0.txt,"Ex Sion species decóris ejus: Deus maniféste véniet,",0.9,yes,Dominica II Adventus
 Proper of the Seasons,Tempora/Adv3-5,Communio,missa/Espanol/Tempora/Adv3-5.txt,"Ecce, Dóminus véniet et omnes Sancti ejus cum eo: et erit in die illa…",0.9,yes,Feria VI Quattuor Temporum in Adventu
@@ -315,8 +290,6 @@ Proper of the Seasons,Tempora/Adv3-6,GradualeL2,missa/Espanol/Tempora/Adv3-6.txt
 Proper of the Seasons,Tempora/Adv3-6,GradualeL3,missa/Espanol/Tempora/Adv3-6.txt,"Dómine, Deus virtútum, convérte nos: et osténde fáciem tuam, et salvi…",0.9,yes,Sabbato Quattuor Temporum in Adventu
 Proper of the Seasons,Tempora/Adv3-6,GradualeL4,missa/Espanol/Tempora/Adv3-6.txt,"Excita, Dómine, poténtiam tuam, et veni, ut salvos fácias nos.",0.9,yes,Sabbato Quattuor Temporum in Adventu
 Proper of the Seasons,Tempora/Adv3-6,Introitus,missa/Espanol/Tempora/Adv3-6.txt,"Veni, et osténde nobis fáciem tuam, Dómine, qui sedes super Chérubim:…",0.9,yes,Sabbato Quattuor Temporum in Adventu
-Proper of the Seasons,Tempora/Adv3-6,LectioL2,missa/Espanol/Tempora/Adv3-6.txt,Léctio Isaíæ Prophétæ,0.9,yes,Sabbato Quattuor Temporum in Adventu
-Proper of the Seasons,Tempora/Adv3-6,LectioL4,missa/Espanol/Tempora/Adv3-6.txt,Léctio Isaíæ Prophétæ,0.9,yes,Sabbato Quattuor Temporum in Adventu
 Proper of the Seasons,Tempora/Adv3-6,OratioL1,missa/Espanol/Tempora/Adv3-6.txt,"Concéde, quǽsumus, omnípotens Deus: ut, qui sub peccáti jugo ex vetúst…",0.9,yes,Sabbato Quattuor Temporum in Adventu
 Proper of the Seasons,Tempora/Adv3-6,OratioL2,missa/Espanol/Tempora/Adv3-6.txt,"Indígnos nos, quǽsumus, Dómine, fámulos tuos, quos actiónis própriæ cu…",0.9,yes,Sabbato Quattuor Temporum in Adventu
 Proper of the Seasons,Tempora/Adv3-6,OratioL3,missa/Espanol/Tempora/Adv3-6.txt,"Præsta, quǽsumus, omnípotens Deus: ut Fílii tui ventúra sollémnitas et…",0.9,yes,Sabbato Quattuor Temporum in Adventu
@@ -357,7 +330,6 @@ Proper of the Saints,Sancti/03-19,Oratio,missa/Espanol/Sancti/03-19.txt,"Sanctí
 Proper of the Saints,Sancti/03-19,Postcommunio,missa/Espanol/Sancti/03-19.txt,"Adésto nobis, quǽsumus, miséricors Deus: et, intercedénte pro nobis be…",1.0,yes,S. Joseph Sponsi B.M.V. Confessoris (1/4); S. Joseph Sponsi B.M.V. Confessoris (19/3); S. Joseph Sponsi B.M.V. Confessoris (2/4); S. Joseph Sponsi B.M.V. Confessoris (20/3); S. Joseph Sponsi B.M.V. Confessoris (3/4); S. Joseph Sponsi B.M.V. Confessoris (31/3); S. Joseph Sponsi B.M.V. Confessoris (4/4)
 Proper of the Saints,Sancti/06-24,Graduale,missa/Espanol/Sancti/06-24.txt,"Priusquam te formárem in útero, novi te: et ántequam exíres de ventre,…",1.0,yes,In Nativitate S. Joannis Baptistæ (24/6); In Nativitate S. Joannis Baptistæ (25/6)
 Proper of the Saints,Sancti/06-24,Introitus,missa/Espanol/Sancti/06-24.txt,De ventre matris meæ vocávit me Dóminus in nómine meo: et pósuit os me…,1.0,yes,In Nativitate S. Joannis Baptistæ (24/6); In Nativitate S. Joannis Baptistæ (25/6)
-Proper of the Saints,Sancti/06-24,Lectio,missa/Espanol/Sancti/06-24.txt,Léctio Isaíæ Prophétæ,1.0,yes,In Nativitate S. Joannis Baptistæ (24/6); In Nativitate S. Joannis Baptistæ (25/6)
 Proper of the Saints,Sancti/06-24,Oratio,missa/Espanol/Sancti/06-24.txt,"Deus, qui præséntem diem honorábilem nobis in beáti Joánnis nativitáte…",1.0,yes,In Nativitate S. Joannis Baptistæ (24/6); In Nativitate S. Joannis Baptistæ (25/6)
 Proper of the Saints,Sancti/06-24,Postcommunio,missa/Espanol/Sancti/06-24.txt,"Sumat Ecclésia tua, Deus, beáti Joánnis Baptístæ generatióne lætítiam:…",1.0,yes,In Nativitate S. Joannis Baptistæ (24/6); In Nativitate S. Joannis Baptistæ (25/6)
 Proper of the Saints,Sancti/06-29,Graduale,missa/Espanol/Sancti/06-29.txt,Constítues eos príncipes super omnem terram: mémores erunt nóminis tui…,1.0,yes,SS. Apostolorum Petri et Pauli (29/6); SS. Apostolorum Petri et Pauli (30/6)
@@ -443,7 +415,6 @@ Proper of the Saints,Sancti/08-07,Oratio,missa/Espanol/Sancti/08-07.txt,"Deus, q
 Proper of the Saints,Sancti/08-28cc,Postcommunio,missa/Espanol/Sancti/08-28cc.txt,"Repleti, Dómine, benedictióne cœlésti, quǽsumus cleméntiam tuam: ut, i…",0.9,yes,commemoration in S. Augustini Episcopi et Confessoris et Ecclesiæ Doctoris (28/8)
 Proper of the Saints,Sancti/08-28,Graduale,missa/Espanol/Sancti/08-28.txt,"Os justi meditábitur sapiéntiam, et lingua ejus loquétur judícium.",0.9,yes,S. Augustini Episcopi et Confessoris et Ecclesiæ Doctoris (28/8)
 Proper of the Saints,Sancti/10-02,Introitus,missa/Espanol/Sancti/10-02.txt,"Benedícite Dóminum, omnes Angeli ejus: poténtes virtúte, qui fácitis v…",0.9,yes,Ss. Angelorum Custodum (2/10)
-Proper of the Saints,Sancti/10-02,Lectio,missa/Espanol/Sancti/10-02.txt,Léctio libri Exodi,0.9,yes,Ss. Angelorum Custodum (2/10)
 Proper of the Saints,Sancti/10-16,Oratio,missa/Espanol/Sancti/10-16.txt,"Deus, qui beátam Hedwígem a sǽculi pompa ad húmilem tuæ Crucis sequéla…",0.9,yes,S. Hedwigis Viduæ (16/10)
 Proper of the Saints,Sancti/10-23r,Graduale,missa/Espanol/Sancti/10-23r.txt,"Sacerdótes ejus índuam salutári, et sancti ejus exsultatióne exsultábu…",0.9,yes,S. Antonii Mariæ Claret Episcopi et Confessoris (23/10)
 Proper of the Saints,Sancti/01-13,Oratio,missa/Espanol/Sancti/01-13.txt,"Deus, cujus Unigénitus in substántia nostræ carnis appáruit: præsta, q…",0.9,yes,Commemoratio Baptismatis Domini Nostri Jesu Christi (13/1)
@@ -457,13 +428,11 @@ Proper of the Saints,Sancti/01-20,Oratio,missa/Espanol/Sancti/01-20.txt,"Infirmi
 Proper of the Saints,Sancti/01-20,Postcommunio,missa/Espanol/Sancti/01-20.txt,"Refécti participatióne múneris sacri, quǽsumus, Dómine, Deus noster: u…",0.9,yes,Ss. Fabiani et Sebastiani Martyrum (20/1)
 Proper of the Saints,Sancti/01-20,Secreta,missa/Espanol/Sancti/01-20.txt,"Hóstias tibi, Dómine, beatórum Mártyrum tuórum Fabiáni et Sebastiáni d…",0.9,yes,Ss. Fabiani et Sebastiani Martyrum (20/1)
 Proper of the Saints,Sancti/01-21,Introitus,missa/Espanol/Sancti/01-21.txt,"Me exspectavérunt peccatóres, ut pérderent me: testimónia tua, Dómine,…",0.9,yes,S. Agnetis Virginis et Martyris (21/1)
-Proper of the Saints,Sancti/01-21,Lectio,missa/Espanol/Sancti/01-21.txt,Léctio libri Sapiéntiæ,0.9,yes,S. Agnetis Virginis et Martyris (21/1)
 Proper of the Saints,Sancti/01-21,Oratio,missa/Espanol/Sancti/01-21.txt,"Omnípotens sempitérne Deus, qui infírma mundi éligis, ut fórtia quæque…",0.9,yes,S. Agnetis Virginis et Martyris (21/1)
 Proper of the Saints,Sancti/01-21,Secreta,missa/Espanol/Sancti/01-21.txt,"Hóstias, Dómine, quas tibi offérimus, propítius súscipe: et, intercedé…",0.9,yes,S. Agnetis Virginis et Martyris (21/1)
 Proper of the Saints,Sancti/01-23,Oratio,missa/Espanol/Sancti/01-23.txt,"Deus, qui beátum Raymúndum pœniténtiæ sacraménti insígnem minístrum el…",0.9,yes,S. Raymundi de Peñafort Confessoris (23/1)
 Proper of the Saints,Sancti/01-25r,Postcommunio,missa/Espanol/Sancti/01-25r.txt,"Sanctificáti, Dómine, salutári mystério: quǽsumus; ut nobis ejus non d…",0.9,yes,In Conversione S. Pauli Apostoli (25/1)
 Proper of the Saints,Sancti/01-25r,Secreta,missa/Espanol/Sancti/01-25r.txt,"Apóstoli tui Pauli précibus, Dómine, plebis tuæ dona sanctífica: ut, q…",0.9,yes,In Conversione S. Pauli Apostoli (25/1)
-Proper of the Saints,Sancti/01-26,Lectio,missa/Espanol/Sancti/01-26.txt,Léctio Epístolæ beáti Joánnis Apóstoli,0.9,yes,S. Polycarpi Episcopi et Martyris (26/1)
 Proper of the Saints,Sancti/01-28t,Postcommunio,missa/Espanol/Sancti/01-28t.txt,"Súmpsimus, Dómine, celebritátis ánnuæ votiva sacraménta: præsta, quǽsu…",0.9,yes,commemoration in S. Petri Nolasci Confessoris (28/1)
 Proper of the Saints,Sancti/01-28,Secreta,missa/Espanol/Sancti/01-28.txt,"Laudis tibi, Dómine, hóstias immolámus in tuórum commemoratióne Sanctó…",0.9,yes,S. Petri Nolasci Confessoris (28/1)
 Proper of the Saints,Sancti/03-19,Graduale,missa/Espanol/Sancti/03-19.txt,"Dómine, prævenísti eum in benedictiónibus dulcédinis: posuísti in cápi…",0.9,yes,S. Joseph Sponsi B.M.V. Confessoris (19/3); S. Joseph Sponsi B.M.V. Confessoris (20/3)
@@ -484,7 +453,6 @@ Proper of the Saints,Sancti/07-14,Graduale,missa/Espanol/Sancti/07-14.txt,"Os ju
 Proper of the Saints,Sancti/07-14,Secreta,missa/Espanol/Sancti/07-14.txt,"Sancti N. Confessóris tui atque Pontíficis, quǽsumus, Dómine, ánnua so…",0.9,yes,S. Bonaventuræ Episcopi Confessoris et Ecclesiæ Doctoris (14/7)
 Proper of the Saints,Sancti/07-15,Oratio,missa/Espanol/Sancti/07-15.txt,"Deus, qui hodiérna die beátum Henrícum Confessórem tuum e terréni cúlm…",0.9,yes,S. Henrici Imperatoris Confessoris (15/7)
 Proper of the Saints,Sancti/07-18,Introitus,missa/Espanol/Sancti/07-18.txt,"Majórem hac dilectiónem nemo habet, ut ánimam suam ponat quis pro amíc…",0.9,yes,S. Camilli de Lellis Confessoris (18/7)
-Proper of the Saints,Sancti/07-18,Lectio,missa/Espanol/Sancti/07-18.txt,Léctio Epístolæ beáti Joánnis Apóstoli,0.9,yes,S. Camilli de Lellis Confessoris (18/7)
 Proper of the Saints,Sancti/07-18,Oratio,missa/Espanol/Sancti/07-18.txt,"Deus, qui sanctum Camíllum, ad animárum in extrémo agóne luctántium su…",0.9,yes,S. Camilli de Lellis Confessoris (18/7)
 Proper of the Saints,Sancti/07-18,Secreta,missa/Espanol/Sancti/07-18.txt,"Hóstia immaculáta, qua illud Dómini nostri Jesu Christi imménsæ caritá…",0.9,yes,S. Camilli de Lellis Confessoris (18/7)
 Proper of the Saints,Sancti/07-20,Graduale,missa/Espanol/Sancti/07-20.txt,"Derivéntur fontes tui foras, et in platéis aquas tuas divide.",0.9,yes,S. Hieronymi Æmiliani Confessoris (20/7)
@@ -572,7 +540,6 @@ Proper of the Saints,Sancti/10-10,Oratio,missa/Espanol/Sancti/10-10.txt,"Dómine
 Proper of the Saints,Sancti/10-11,Offertorium,missa/Espanol/Sancti/10-11.txt,"Cum esset desponsáta mater ejus María Joseph, invénta est in útero hab…",0.9,yes,Maternitatis Beatæ Mariæ Virginis (11/10)
 Proper of the Saints,Sancti/10-18,Graduale,missa/Espanol/Sancti/10-18.txt,In omnem terram exívit sonus eórum: et in fines orbis terræ verba eóru…,0.9,yes,S. Lucæ Evangelistæ (18/10)
 Proper of the Saints,Sancti/10-18,Introitus,missa/Espanol/Sancti/10-18.txt,"Mihi autem nimis honoráti sunt amíci tui, Deus: nimis confortátus est…",0.9,yes,S. Lucæ Evangelistæ (18/10)
-Proper of the Saints,Sancti/10-20,Lectio,missa/Espanol/Sancti/10-20.txt,Léctio Epístolæ beáti Jacóbi Apóstoli,0.9,yes,S. Joannis Cantii Confessoris (20/10)
 Proper of the Saints,Sancti/10-24,Introitus,missa/Espanol/Sancti/10-24.txt,"Benedícite Dóminum, omnes Angeli ejus: poténtes virtúte, qui fácitis v…",0.9,yes,S. Raphaëlis Archangeli (24/10)
 Proper of the Saints,Sancti/10-28,Introitus,missa/Espanol/Sancti/10-28.txt,"Mihi autem nimis honoráti sunt amíci tui, Deus: nimis confortátus est…",0.9,yes,Ss. Simonis et Judæ Apostolorum (28/10)
 Proper of the Saints,Sancti/11-04,Lectio,missa/Espanol/Sancti/11-04.txt,Léctio libri Sapiéntiæ,0.9,yes,S. Caroli Episcopi et Confessoris (4/11)
@@ -606,7 +573,6 @@ Proper of the Saints,Sancti/02-27,Postcommunio,missa/Espanol/Sancti/02-27.txt,"Q
 Proper of the Saints,Sancti/02-27,Secreta,missa/Espanol/Sancti/02-27.txt,"Salutárem hóstiam in memóriam sancti Gabriélis tibi, Dómine, offerénte…",0.8,yes,S. Gabrielis a Virgine Perdolente Confessoris (27/2); S. Gabrielis a Virgine Perdolente Confessoris (28/2); commemoration in Feria Quarta Quatuor Temporum Quadragesimæ; commemoration in Feria Quarta infra Hebdomadam II in Quadragesima; commemoration in Feria Quarta infra Hebdomadam III in Quadragesima; commemoration in Feria Quinta infra Hebdomadam I in Quadragesima; commemoration in Feria Quinta infra Hebdomadam II in Quadragesima; commemoration in Feria Quinta infra Hebdomadam III in Quadragesima; commemoration in Feria Secunda infra Hebdomadam I in Quadragesima; commemoration in Feria Secunda infra Hebdomadam II in Quadragesima; commemoration in Feria Secunda infra Hebdomadam III in Quadragesima; commemoration in Feria Sexta Quattuor Temporum; commemoration in Feria Sexta infra Hebdomadam II in Quadragesima; commemoration in Feria Sexta infra Hebdomadam III in Quadragesima; commemoration in Feria Tertia infra Hebdomadam I in Quadragesima; commemoration in Feria Tertia infra Hebdomadam II in Quadragesima; commemoration in Feria Tertia infra Hebdomadam III in Quadragesima; commemoration in Feria V post Cineres; commemoration in Feria VI post Cineres; commemoration in Sabbato Quattuor Temporum Quadrageismæ; commemoration in Sabbato infra Hebdomadam II in Quadragesima; commemoration in Sabbato post Cineres
 Proper of the Saints,Sancti/06-26,Graduale,missa/Espanol/Sancti/06-26.txt,"Ecce, quam bonum et quam jucúndum, habitáre fratres in unum!",0.8,yes,Ss. Joannis et Pauli Martyrum (26/6)
 Proper of the Saints,Sancti/06-26,Introitus,missa/Espanol/Sancti/06-26.txt,"Multæ tribulatiónes justórum, et de his ómnibus liberávit eos Dóminus:…",0.8,yes,Ss. Joannis et Pauli Martyrum (26/6)
-Proper of the Saints,Sancti/06-26,Lectio,missa/Espanol/Sancti/06-26.txt,Léctio libri Sapiéntiæ,0.8,yes,Ss. Joannis et Pauli Martyrum (26/6)
 Proper of the Saints,Sancti/06-26,Offertorium,missa/Espanol/Sancti/06-26.txt,"Gloriabúntur in te omnes, qui díligunt nomen tuum: quóniam tu, Dómine,…",0.8,yes,Ss. Joannis et Pauli Martyrum (26/6)
 Proper of the Saints,Sancti/06-26,Oratio,missa/Espanol/Sancti/06-26.txt,"Quǽsumus, omnípotens Deus: ut nos gemináta lætítia hodiérnæ festivitát…",0.8,yes,Ss. Joannis et Pauli Martyrum (26/6)
 Proper of the Saints,Sancti/06-26,Postcommunio,missa/Espanol/Sancti/06-26.txt,"Súmpsimus, Dómine, sanctórum Martyrum tuórum Joánnis et Pauli sollémni…",0.8,yes,Ss. Joannis et Pauli Martyrum (26/6)
@@ -667,7 +633,6 @@ Proper of the Saints,Sancti/05-13,Oratio,missa/Espanol/Sancti/05-13.txt,"Deus, q
 Proper of the Saints,Sancti/05-13,Postcommunio,missa/Espanol/Sancti/05-13.txt,"Sacraménta, quæ súmpsimus, Dómine Deus noster, in nobis fóveant caritá…",0.7,yes,S. Roberti Bellarmino Episcopi Confessoris et Ecclesiæ Doctoris (13/5); commemoration in In Vigilia Ascensionis
 Proper of the Saints,Sancti/05-13,Secreta,missa/Espanol/Sancti/05-13.txt,"Hóstias tibi, Dómine, in odórem suavitátis offérimus: et præsta; ut, b…",0.7,yes,S. Roberti Bellarmino Episcopi Confessoris et Ecclesiæ Doctoris (13/5); commemoration in In Vigilia Ascensionis
 Proper of the Saints,Sancti/08-09t,Introitus,missa/Espanol/Sancti/08-09t.txt,"Dispérsit, dedit paupéribus: justítia ejus manet in sǽculum sǽculi: co…",0.7,yes,In Vigilia S. Laurentii Mart. (9/8)
-Proper of the Saints,Sancti/08-09t,Lectio,missa/Espanol/Sancti/08-09t.txt,Léctio libri Sapiéntiæ,0.7,yes,In Vigilia S. Laurentii Mart. (9/8)
 Proper of the Saints,Sancti/08-09t,Oratio,missa/Espanol/Sancti/08-09t.txt,"Adésto, Dómine, supplicatiónibus nostris: et intercessióne beáti Lauré…",0.7,yes,In Vigilia S. Laurentii Mart. (9/8)
 Proper of the Saints,Sancti/08-09t,Postcommunio,missa/Espanol/Sancti/08-09t.txt,"Da, quǽsumus, Dómine, Deus noster: ut, sicut beáti Lauréntii Mártyris…",0.7,yes,In Vigilia S. Laurentii Mart. (9/8)
 Proper of the Saints,Sancti/08-09t,Secreta,missa/Espanol/Sancti/08-09t.txt,"Hóstias, Dómine, quas tibi offérimus, propítius súscipe: et, intercedé…",0.7,yes,In Vigilia S. Laurentii Mart. (9/8)
@@ -684,14 +649,11 @@ Proper of the Saints,Sancti/05-31,Offertorium,missa/Espanol/Sancti/05-31.txt,"Re
 Proper of the Saints,Sancti/05-31,Oratio,missa/Espanol/Sancti/05-31.txt,"Concéde nobis, quǽsumus, Dómine: ut, qui solemnitátem beátæ Maríæ Vírg…",0.7,yes,Beatæ Mariæ Virginis Reginæ (31/5)
 Proper of the Saints,Sancti/05-31,Secreta,missa/Espanol/Sancti/05-31.txt,"Accipe, quǽsumus, Dómine, múnera lætántis Ecclésiæ, et, beátæ Vírginis…",0.7,yes,Beatæ Mariæ Virginis Reginæ (31/5)
 Proper of the Saints,Sancti/02-12,Communio,missa/Espanol/Sancti/02-12.txt,"Ego vos elégi de mundo, ut eátis et fructum afferátis: et fructus vest…",0.6,yes,Ss. Septem Fundatorum Ordinis Servorum B. M. V. (12/2)
-Proper of the Saints,Sancti/02-12,Lectio,missa/Espanol/Sancti/02-12.txt,Léctio libri Sapiéntiæ,0.6,yes,Ss. Septem Fundatorum Ordinis Servorum B. M. V. (12/2)
 Proper of the Saints,Sancti/05-15,Graduale,missa/Espanol/Sancti/05-15.txt,"Allelúja, allelúja.",0.6,yes,S. Joannis Baptistæ de la Salle Confessoris (15/5)
-Proper of the Saints,Sancti/05-15,Lectio,missa/Espanol/Sancti/05-15.txt,Léctio libri Sapiéntiæ,0.6,yes,S. Joannis Baptistæ de la Salle Confessoris (15/5)
 Proper of the Saints,Sancti/06-14,Graduale,missa/Espanol/Sancti/06-14.txt,"Os justi meditábitur sapiéntiam, et lingua ejus loquétur judícium.",0.6,yes,S. Basilii Magni Confessoris et Ecclesiæ Doctoris (14/6)
 Proper of the Saints,Sancti/06-14,Secreta,missa/Espanol/Sancti/06-14.txt,"Sancti N. Confessóris tui atque Pontíficis, quǽsumus, Dómine, ánnua so…",0.6,yes,S. Basilii Magni Confessoris et Ecclesiæ Doctoris (14/6)
 Proper of the Saints,Sancti/05-18,Oratio,missa/Espanol/Sancti/05-18.txt,"Deus, qui hunc diem beáti Venántii Mártyris tui triúmpho consecrásti:…",0.6,yes,S. Venantii Martyris (18/5); commemoration in In Vigilia Ascensionis
 Proper of the Saints,Sancti/06-05,Introitus,missa/Espanol/Sancti/06-05.txt,Exsultábo in Jerúsalem et gaudébo in pópulo meo: et non audiétur in eo…,0.6,yes,S. Bonifatii Episcopi et Martyris (5/6)
-Proper of the Saints,Sancti/06-05,Lectio,missa/Espanol/Sancti/06-05.txt,Léctio libri Sapiéntiæ,0.6,yes,S. Bonifatii Episcopi et Martyris (5/6)
 Proper of the Saints,Sancti/06-05,Offertorium,missa/Espanol/Sancti/06-05.txt,"Benedícam Dóminum, qui tríbuit mihi intelléctum: providébam Deum in co…",0.6,yes,S. Bonifatii Episcopi et Martyris (5/6)
 Proper of the Saints,Sancti/06-05,Oratio,missa/Espanol/Sancti/06-05.txt,"Deus, qui multitúdinem populórum, beáti Bonifátii Mártyris tui atque P…",0.6,yes,S. Bonifatii Episcopi et Martyris (5/6)
 Proper of the Saints,Sancti/06-05,Secreta,missa/Espanol/Sancti/06-05.txt,"Super has hóstias, Dómine, quǽsumus, benedíctio copiósa descéndat: quæ…",0.6,yes,S. Bonifatii Episcopi et Martyris (5/6)
@@ -702,7 +664,6 @@ Proper of the Saints,Sancti/06-11,Secreta,missa/Espanol/Sancti/06-11.txt,"Múner
 Proper of the Saints,Sancti/06-12o,Oratio,missa/Espanol/Sancti/06-12o.txt,"Sanctórum Mártyrum tuórum Basílidis, Cyríni, Nabóris atque Nazárii, qu…",0.6,yes,commemoration in S. Joannis a S. Facundo Confessoris (12/6)
 Proper of the Saints,Sancti/06-12o,Postcommunio,missa/Espanol/Sancti/06-12o.txt,"Semper, Dómine, sanctórum Mártyrum tuórum Basílidis, Cyríni, Nabóris a…",0.6,yes,commemoration in S. Joannis a S. Facundo Confessoris (12/6)
 Proper of the Saints,Sancti/06-12o,Secreta,missa/Espanol/Sancti/06-12o.txt,"Pro sanctórum tuórum Basílidis, Cyríni, Nabóris atque Nazárii sánguine…",0.6,yes,commemoration in S. Joannis a S. Facundo Confessoris (12/6)
-Proper of the Saints,Sancti/05-20,Lectio,missa/Espanol/Sancti/05-20.txt,Léctio libri Sapiéntiæ,0.6,yes,S. Bernardini Senensis Confessoris (20/5)
 Proper of the Saints,Sancti/05-25,Oratio,missa/Espanol/Sancti/05-25.txt,"Deus, in te sperántium fortitúdo, qui beátum Gregórium Confessórem tuu…",0.6,yes,S. Gregorii VII Papæ et Confessoris (25/5); commemoration in In Vigilia Ascensionis
 Proper of the Saints,Sancti/05-26,Postcommunio,missa/Espanol/Sancti/05-26.txt,"Cœléstibus, Dómine, pasti delíciis: quǽsumus; ut beáti Philippi Confes…",0.6,yes,S. Philippi Neri Confessoris (26/5); commemoration in In Vigilia Ascensionis
 Proper of the Saints,Sancti/05-26,Secreta,missa/Espanol/Sancti/05-26.txt,"Sacrifíciis præséntibus, quǽsumus, Dómine, inténde placatus: et præsta…",0.6,yes,S. Philippi Neri Confessoris (26/5); commemoration in In Vigilia Ascensionis
@@ -733,7 +694,6 @@ Proper of the Saints,Sancti/03-25,GradualeP,missa/Espanol/Sancti/03-25.txt,"Alle
 Proper of the Saints,Sancti/05-28,GradualeP,missa/Espanol/Sancti/05-28.txt,"Allelúja, allelúja.",0.3,yes,S. Augustini Episcopi et Confessoris (28/5)
 Proper of the Saints,Sancti/02-11,Graduale,missa/Espanol/Sancti/02-11.txt,"Flores apparuérunt in terra nostra, tempus putatiónis advénit, vox túr…",0.3,yes,In Apparitione Beatæ Mariæ Virginis (11/2)
 Proper of the Saints,Sancti/02-27,Introitus,missa/Espanol/Sancti/02-27.txt,"Oculus Dei respéxit illum in bono, et eréxit eum ab humilitáte ipsíus,…",0.3,yes,S. Gabrielis a Virgine Perdolente Confessoris (27/2); S. Gabrielis a Virgine Perdolente Confessoris (28/2)
-Proper of the Saints,Sancti/02-27,Lectio,missa/Espanol/Sancti/02-27.txt,Léctio Epístolæ beáti Joannis Apóstoli,0.3,yes,S. Gabrielis a Virgine Perdolente Confessoris (27/2); S. Gabrielis a Virgine Perdolente Confessoris (28/2)
 Proper of the Saints,Sancti/02-27,Offertorium,missa/Espanol/Sancti/02-27.txt,"O Dómine, quia ego servus tuus, et fílius ancíllæ tuæ: dirupísti víncu…",0.3,yes,S. Gabrielis a Virgine Perdolente Confessoris (27/2); S. Gabrielis a Virgine Perdolente Confessoris (28/2)
 Proper of the Saints,Sancti/02-27,Tractus,missa/Espanol/Sancti/02-27.txt,"Quam magna multitúdo dulcédinis tuæ, Dómine, quam abscondísti timéntib…",0.3,yes,S. Gabrielis a Virgine Perdolente Confessoris (27/2); S. Gabrielis a Virgine Perdolente Confessoris (28/2)
 Proper of the Saints,Sancti/05-28,Graduale,missa/Espanol/Sancti/05-28.txt,Sacerdótes ejus índuam salutári: et sancti ejus exsultatióne exsultábu…,0.3,yes,S. Augustini Episcopi et Confessoris (28/5)

@@ -14,6 +14,7 @@ import 'languages.dart';
 import 'latin_titles.dart';
 import 'model.dart';
 import 'propers_import.dart';
+import 'vernacular_rubrics.dart';
 
 /// Sections that are readings.
 final readingSection = RegExp(r'^(Lectio(L\d)?|Evangelium)$');
@@ -347,7 +348,8 @@ FillResult fillReadings(
       // DO's translation writes them.
       final title =
           languageByCode(lang).fromLatin?.call(parts.title) ??
-          titleOf(la, name);
+          titleOf(la, name) ??
+          (lang == 'es' ? spanishEpistleTitle(parts.title) : null);
       if (title == null) {
         result.skipped.add('$label: no translated title for "${parts.title}"');
         continue;
@@ -375,6 +377,33 @@ FillResult fillReadings(
 /// against the Latin.
 const _openings = <String, List<(String, String)>>{
   'es': [
+    // The Old Testament readings filled from Torres Amat's Bible, and the
+    // Epistles of St James, St John and St Jude from Scío's, where the
+    // Missal opens inside a verse or after the Bible's own address (read
+    // against the Missal's Latin, 2026-11-26).
+    // Ezek 34:11, "Hæc dicit Dóminus Deus: Ecce, ego ipse".
+    ('Porque esto dice el Señor Dios: He aquí', 'He aquí'),
+    // Ecclus 51:1 without the chapter's title, "Confitébor tibi".
+    ('Oración de Jesús hijo de Sirach. Te glorificaré', 'Te glorificaré'),
+    // Dan 3:49, "Angelus Dómini descéndit" (the Missal leaves out 47-48).
+    (
+      'Alzábase la llama sobre el horno cuarenta y nueve codos: Y se extendió, y abrazó a los Caldeos que halló cerca del horno. Y el Ángel del Señor habiendo',
+      'El Ángel del Señor habiendo',
+    ),
+    // 1 John 2:14b, "Scribo vobis, júvenes".
+    (
+      'Os escribo a vosotros, o niños, porque habéis conocido al Padre. Os escribo, o jóvenes,',
+      'Os escribo, oh jóvenes,',
+    ),
+    // 1 John 3:10b, "Omnis qui non est justus".
+    (
+      'En esto son conocidos los hijos de Dios, y los hijos del diablo. Todo aquel',
+      'Todo aquel',
+    ),
+    // After the Missal's "Caríssimi": Jude 1:17, 1 John 3:13, James 1:2.
+    ('Mas vosotros, carísimos, acordaos', 'Acordaos'),
+    ('No extrañéis, hermanos, si', 'No extrañéis si'),
+    ('Hermanos mios, tened por sumo gozo', 'Tened por sumo gozo'),
     // Mk 16:1, "María Magdaléne et María Jacóbi..."
     ('Y como pasó el sábado, María Magdalena', 'María Magdalena'),
     (
@@ -1016,6 +1045,17 @@ const _passages = <String, List<(String, String)>>{
     ),
   ],
   'es': [
+    // Where the Missal ends inside the last verse, too early in it for
+    // _endAsMissal: Exod 23:23, "præcedétque te Angelus meus"; 4 Kings 4:38,
+    // "et Eliséus revérsus est in Gálgala".
+    (
+      'Y mi Ángel irá delante de ti, y te introducirá en el país del Amorreo, y del Heteo, y del Ferezeo, y del Cananeo, y del Heveo, y del Jebuseo, a los cuales yo exterminaré,',
+      'Y mi Ángel irá delante de ti.',
+    ),
+    (
+      'Y Eliseo se volvió a Gálgala. Había por aquel tiempo hambre en el país.',
+      'Y Eliseo se volvió a Gálgala.',
+    ),
     // 1 Peter 3:22 and 2:19, where the Missal ends them (Easter Friday:
     // "qui est in déxtera Dei"; Easter III: "Hæc est enim grátia: in
     // Christo Jesu, Dómino nostro"), checked in the 1962 Missal
@@ -1180,7 +1220,14 @@ String _ruleOpening(String lang, String latin, String? formula, String body) {
     } else if (_innerJoins[lang]?.firstMatch(out) case final j?) {
       // "Es geschah aber, als" → "Es geschah, als".
       final before = j[1]!.trimRight().replaceFirst(RegExp(r',$'), '');
-      out = j[2]!.isEmpty
+      // Spanish sets it between commas, both its own: "Llegaron, pues, los
+      // hijos" → "Llegaron los hijos"; a vocative keeps its comma ("Ahora,
+      // oh Señor").
+      final between =
+          lang == 'es' &&
+          j[1]!.trimRight().endsWith(',') &&
+          !out.substring(j.end).startsWith(RegExp(r'[¡¿]?[Oo]h\b'));
+      out = j[2]!.isEmpty || between
           ? '$before ${out.substring(j.end)}'
           : '$before, ${out.substring(j.end)}';
     }

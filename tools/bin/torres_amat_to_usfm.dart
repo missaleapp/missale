@@ -19,7 +19,7 @@
 /// left out unless they differ by one verse at most and lack two at most (a
 /// reading needing a verse not read cannot be filled from it).
 ///
-///   dart run bin/torres_amat_to_usfm.dart OUT_DIR VULGATE_USFM_DIR OCR...
+///   dart run bin/torres_amat_to_usfm.dart [--keep-all] [--near-headings] OUT_DIR VULGATE_USFM_DIR OCR...
 library;
 
 import 'dart:io';
@@ -29,10 +29,17 @@ import 'package:path/path.dart' as p;
 
 /// The running head's words → USFM book id (the first that matches).
 const _books = [
+  // The single volume of Subirana's 2nd edition (c. 1894) has the whole Old
+  // Testament and spells some names as today ("ECLESIÁSTICO", "MACABEOS").
+  ('GENESIS', 'GEN'),
+  ('EXODO', 'EXO'),
+  ('LEVITICO', 'LEV'),
+  ('NUMEROS', 'NUM'),
   ('DEUTERONOMIO', 'DEU'),
   ('JOSU', 'JOS'),
   ('JUECES', 'JDG'),
   ('RUTH', 'RUT'),
+  ('DE RUT', 'RUT'),
   ('PRIMERO DE LOS REYES', '1SA'),
   ('SEGUNDO DE LOS REYES', '2SA'),
   ('TERCERO DE LOS REYES', '1KI'),
@@ -43,12 +50,14 @@ const _books = [
   ('SEGUNDO DE ESDRAS', 'NEH'),
   ('NEHEM', 'NEH'),
   ('TOB', 'TOB'),
-  ('JUDITH', 'JDT'),
+  ('JUDIT', 'JDT'),
   ('ESTHER', 'EST'),
+  ('DE ESTER', 'EST'),
   ('JOB', 'JOB'),
   ('SALMOS', 'PSA'),
   ('PROVERBIOS', 'PRO'),
   ('ECCLESIASTES', 'ECC'),
+  ('ECLESIASTES', 'ECC'),
   ('ECCLESIASTIC', 'SIR'),
   ('ECCLESUSTIC', 'SIR'),
   ('ECLESIASTIC', 'SIR'),
@@ -57,8 +66,9 @@ const _books = [
   ('ISAIAS', 'ISA'),
   ('LAMENTACIONES', 'LAM'),
   ('JEREMIAS', 'JER'),
-  ('BARUCH', 'BAR'),
+  ('BARUC', 'BAR'),
   ('EZECH', 'EZK'),
+  ('EZEQU', 'EZK'),
   ('DANIEL', 'DAN'),
   ('OSEAS', 'HOS'),
   ('JOEL', 'JOL'),
@@ -70,10 +80,13 @@ const _books = [
   ('HABACUC', 'HAB'),
   ('SOFONIAS', 'ZEP'),
   ('AGGEO', 'HAG'),
+  ('AGEO', 'HAG'),
   ('ZACARIAS', 'ZEC'),
   ('MALAQUIAS', 'MAL'),
   ('PRIMERO DE LOS MACHAB', '1MA'),
   ('SEGUNDO DE LOS MACHAB', '2MA'),
+  ('PRIMERO DE LOS MACAB', '1MA'),
+  ('SEGUNDO DE LOS MACAB', '2MA'),
 ];
 
 String _plain(String s) => s
@@ -147,6 +160,8 @@ String _clean(String verse) {
       // A note's marker read as a stray mark ("profética ^", "pecadora',"),
       // or a lone digit.
       .replaceAll(RegExp(r'[\^*\«»"“”]'), ' ')
+      // Subirana's note markers read as "?" after a space ("pueblo ? va").
+      .replaceAll(RegExp(r'\s\?(?=[\s,.;:]|$)'), ' ')
       .replaceAllMapped(
         RegExp(r"([a-záéíóúñ])['’‘`]+(?=[\s,.;:!?)]|$)"),
         (m) => m[1]!,
@@ -183,7 +198,18 @@ Map<String, Map<int, int>> _vulgateCounts(String dir) {
 }
 
 void main(List<String> args) {
-  final [outDir, vulgateDir, ...ocr] = args;
+  // --keep-all: every chapter written, verses past the Vulgate's count left
+  // out, for a merge that checks each chapter against another Bible
+  // (`tools/ocr/bible_merge.py --check`).
+  final keepAll = args.contains('--keep-all');
+  // --near-headings: a heading believed only within three chapters of the
+  // count (the older rule); a second conversion of the same OCR, which
+  // gives some chapters the other loses (`bible_merge.py` takes both).
+  final nearHeadings = args.contains('--near-headings');
+  final [outDir, vulgateDir, ...ocr] = [
+    for (final a in args)
+      if (a != '--keep-all' && a != '--near-headings') a,
+  ];
   final vulgate = _vulgateCounts(vulgateDir);
   // book → chapter → verse → text
   final books = <String, Map<int, Map<int, String>>>{};
@@ -236,6 +262,7 @@ void main(List<String> args) {
     var chapter = 0, last = 0;
     var armed = false, notes = false;
     int? headed; // the number the last chapter heading printed
+    var lastHeading = 0; // the last heading's number taken as the chapter's
     var headedChapter = false; // the current chapter began at a heading
     for (final (i, tok) in tokens.indexed) {
       if (tok.head != null) {
@@ -273,7 +300,10 @@ void main(List<String> args) {
             last > 0 &&
             RegExp(r'^[a-záéíóúñ¿¡(;,]').hasMatch(text)) {
           final b = books[book]![chapter]!;
-          b[last] = '${b[last]} $text';
+          // A word hyphenated across a column or a page ("Se-" … "ñor").
+          b[last] = b[last]!.endsWith('-')
+              ? '${b[last]!.substring(0, b[last]!.length - 1)}$text'
+              : '${b[last]} $text';
         }
         continue;
       }
@@ -287,6 +317,7 @@ void main(List<String> args) {
         if (b != null && b != book) {
           book = b;
           chapter = 0;
+          lastHeading = 0;
         } else if (armed && chapter > 0 && !headedChapter) {
           // This chapter was started without a heading (by a note's "1" after
           // a complete chapter): the heading shows where it really starts.
@@ -296,13 +327,22 @@ void main(List<String> args) {
         armed = false;
         notes = false;
         if (book == null) continue;
-        // The heading's own number, where it reads as one of the next
-        // chapters; else the next.
+        // The heading's own number, where it reads as a chapter near this
+        // one (also behind it: a chapter started too early, by a stray "1",
+        // would shift all the rest); else the next.
+        // A heading past the last one taken, of a chapter the Vulgate has, is
+        // believed however far the count has drifted (a clean scan's headings).
         final h = headed;
         headed = null;
-        chapter = h != null && h > chapter && h <= chapter + 3
+        final known = vulgate[book]?.containsKey(h) ?? false;
+        chapter =
+            h != null &&
+                h > 0 &&
+                ((h - chapter).abs() <= 3 ||
+                    (!nearHeadings && known && h > lastHeading))
             ? h
             : chapter + 1;
+        if (h != null && h == chapter) lastHeading = h;
         books[book]?.remove(chapter);
         headedChapter = atHeading;
         last = 0;
@@ -332,6 +372,14 @@ void main(List<String> args) {
         for (var v = 1; v <= have; v++)
           if (!verses.containsKey(v)) v,
       ];
+      if (keepAll && want != null) {
+        kept++;
+        out.writeln('\\c $c');
+        for (final MapEntry(key: v, value: t) in verses.entries) {
+          if (v <= want) out.writeln('\\v $v ${_clean(t)}');
+        }
+        continue;
+      }
       if (want == null || (want - have).abs() > 1 || missing.length > 2) {
         report.writeln(
           '$id $c: $have verses (Vulgate ${want ?? '-'})'

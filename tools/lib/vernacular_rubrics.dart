@@ -122,6 +122,54 @@ String? _spanishTitle(String line) => switch (parseLatinTitle(line)) {
   _ => null,
 };
 
+/// An Epistle's title in Spanish as DO's Spanish words them ("Lección de la
+/// primera carta del Apóstol San Pedro"), for a reading filled from Scío
+/// whose Latin title DO's Spanish never translated (St James's, St John's):
+/// only where DO has no title of its own for it (`reading_fill.dart`).
+String? spanishEpistleTitle(String line) => switch (parseLatinTitle(line)) {
+  EpistleTitle(:final apostle, :final to, :final number) => _spanishEpistle(
+    apostle,
+    to,
+    number,
+  ),
+  _ => null,
+};
+
+String? _spanishEpistle(String apostle, String? to, int? number) {
+  final who = _spanishApostles[apostle];
+  final addressee = to == null ? '' : _spanishAddressees[to];
+  if (who == null || addressee == null) return null;
+  final which = switch (number) {
+    1 => 'primera ',
+    2 => 'segunda ',
+    _ => '',
+  };
+  return 'Lección de la ${which}carta del Apóstol $who'
+      '${addressee.isEmpty ? '' : ' $addressee'}.';
+}
+
+const _spanishApostles = {
+  'pauli': 'San Pablo',
+  'petri': 'San Pedro',
+  'jacobi': 'Santiago',
+  'joannis': 'San Juan',
+  'judae': 'San Judas',
+};
+
+const _spanishAddressees = {
+  'romanos': 'a los Romanos',
+  'corinthios': 'a los Corintios',
+  'galatas': 'a los Gálatas',
+  'ephesios': 'a los Efesios',
+  'philippenses': 'a los Filipenses',
+  'colossenses': 'a los Colosenses',
+  'thessalonicenses': 'a los Tesalonicenses',
+  'timotheum': 'a Timoteo',
+  'titum': 'a Tito',
+  'philemonem': 'a Filemón',
+  'hebraeos': 'a los Hebreos',
+};
+
 const _spanishBooks = {
   'sapientiae': 'de la Sabiduría',
   'ecclesiastici': 'del Eclesiástico',

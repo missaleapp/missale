@@ -57,6 +57,8 @@ REWRITES = [
     (r"x(?=[aeiouáéíóú])", "j"), (r"^y(?=[aeiou])", "i"),
     (r"li", "h"), (r"^b(?=[aeiouáéíóú])", "h"), (r"rn", "m"), (r"n", "u"), (r"u", "n"), (r"^i", "l"),
     (r"^i", "t"), (r"ii", "u"), (r"c", "e"), (r"e", "c"), (r"tl", "d"), (r"^l", "t"),
+    # Subirana's edition (c. 1894): "gue" for "que", "for" for "por".
+    (r"^gu(?=e)", "qu"), (r"^for$", "por"),
 ]
 
 
@@ -119,11 +121,19 @@ def main():
                     lines.append(m.group(1) + fixes[key])
                 continue
             m = re.match(r"(\\v \d+ )(.*)", line)
-            text = re.sub(r"[%#&@$¬~=+<>|\/\[\]{}_]", " ", m.group(2))
+            text = re.sub(r"[%#&@$¬~=+<>|\/\[\]{}_°º‘]", " ", m.group(2))
             text = re.sub(r"(?<=\w)['’](?=\w)", " ", text)  # a note's marker between two words: "las'florecientes"
+            # A grave accent alone: "à"/"ò" the preposition and conjunction, "è" a note's marker.
+            text = re.sub(r"(?<!\w)à(?!\w)", "a", re.sub(r"(?<!\w)ò(?!\w)", "o", text))
+            text = re.sub(r"(?<!\w)€(?!\w)", "e", text)  # "é" (and) read as the euro sign
+            text = re.sub(r"(?<!\w)[èìù](?!\w)", " ", text)
             text = re.sub(r"\b(m)ió\b", r"\1ío", text)
             text = re.sub(r"\b([Tt])í\b", r"\1i", text)
             text = sm.modern_accents(text)
+            # A word hyphenated at a line's end that the OCR left apart ("co- mo").
+            text = re.sub(r"\b([A-Za-zÁÉÍÓÚÜÑáéíóúüñ]+)- ([a-záéíóúüñ]+)\b",
+                          lambda mj: mj.group(1) + mj.group(2) if known(mj.group(1) + mj.group(2)) else mj.group(0),
+                          text)
             # A word split at a line's end without its hyphen ("hom bre"): the two pieces joined where
             # one is unknown and together they make a known word.
             def join(mj):
