@@ -49,7 +49,10 @@ def main():
             bad.append((key, "no such Latin section"))
             continue
         body = la["l"][: len(la["l"]) - (la.get("c") or 0)]
-        spoken = [t for k, t in body if k not in ("rubric", "include", "heading", "separator")]
+        # "Orémus." is DO's [Oremus], which the importer finds among the Prayers' lines and leaves out
+        # of a translation (the Lenten Prayer over the People): one line fewer.
+        spoken = [t for k, t in body if k not in ("rubric", "include", "heading", "separator")
+                  and t.strip() != "Orémus."]
         if len(lines) != len(spoken):
             bad.append((key, f"{len(lines)} lines, the Latin {len(spoken)}"))
             continue
