@@ -1,5 +1,5 @@
 {
- "_note": "Writes tools/data/translations/es.scans-review.json: the reading of the texts `scan_match.py` found\n(each against its Latin): texts that are another prayer (left out), and the corrections of the\nothers (the scan's misreadings, conclusions and rubrics left in, \"N.\" where the Latin has it), the\nbook's wording kept wherever it is right. Each translator's form of address (\"tú\", \"vos\", both) kept as he wrote it.\nRead 2026-11-20 by Claude (AI), to be confirmed by a reader. Run once; `scan_match.py` applies the file. Gubianas's texts (El misal de los fieles, 1917) read 2026-11-26 by Claude (AI) against their Latin, the doubtful ones against the page images. Gubianas's texts found by their Latin (parallel_match.py) read 2026-11-27 the same way.",
+ "_note": "Writes tools/data/translations/es.scans-review.json: the reading of the texts `scan_match.py` found\n(each against its Latin): texts that are another prayer (left out), and the corrections of the\nothers (the scan's misreadings, conclusions and rubrics left in, \"N.\" where the Latin has it), the\nbook's wording kept wherever it is right. Each translator's form of address (\"tú\", \"vos\", both) kept as he wrote it.\nRead 2026-11-20 by Claude (AI), to be confirmed by a reader. Run once; `scan_match.py` applies the file. Gubianas's texts (El misal de los fieles, 1917) read 2026-11-26 by Claude (AI) against their Latin, the doubtful ones against the page images. Gubianas's texts found by their Latin (parallel_match.py) read 2026-11-27 the same way. The texts the second reading by Tesseract brought (pairs_ocr.py), read 2026-11-27 likewise.",
  "wrong": {
   "Sancti/06-26 [Secreta]": "another prayer: the Missal of 1851's own Secret for Sts John and Paul",
   "Tempora/Quad3-6 [Postcommunio]": "another prayer: St Mary Magdalene's Postcommunion",
@@ -686,6 +686,78 @@
    "Aleluya, aleluya.",
    "Juró el Señor, y no se arrepentirá: Tú eres sacerdote para siempre según el orden de Melquisedec. Aleluya.",
    "Le amó el Señor y le honró, adornó con vestido de gloria. Aleluya."
+  ],
+  "Tempora/Quad1-0 [Introitus]": [
+   "Clamará a Mí, y le oiré benigno: le salvaré y le llenaré de gloria: le colmaré de dilatados días.",
+   "El que se acoge al asilo del Altísimo, está bajo la tutela del Dios del cielo.",
+   "Clamará a Mí, y le oiré benigno: le salvaré y le llenaré de gloria: le colmaré de dilatados días."
+  ],
+  "Tempora/Quad2-0 [Introitus]": [
+   "Acordaos, Señor, de vuestras piedades y de vuestras misericordias que son eternas: para que nunca nos dominen nuestros enemigos: libradnos, Dios de Israel, de todas nuestras angustias.",
+   "A Vos, Señor, levanto mi alma; mi Dios, en Vos confío, no quede por ello avergonzado.",
+   "Acordaos, Señor, de vuestras piedades y de vuestras misericordias que son eternas: para que nunca nos dominen nuestros enemigos: libradnos, Dios de Israel, de todas nuestras angustias."
+  ],
+  "Tempora/Quad1-3 [Introitus]": [
+   "Acordaos, Señor, de vuestras piedades y de vuestras misericordias que son eternas: para que nunca nos dominen nuestros enemigos: libradnos, Dios de Israel, de todas nuestras angustias.",
+   "A Vos, Señor, levanto mi alma; mi Dios, en Vos confío, no quede por ello avergonzado.",
+   "Acordaos, Señor, de vuestras piedades y de vuestras misericordias que son eternas: para que nunca nos dominen nuestros enemigos: libradnos, Dios de Israel, de todas nuestras angustias."
+  ],
+  "Tempora/Quad5-0 [Introitus]": [
+   "Juzgadme, oh Dios, y separad mi causa de la de una nación impía; libradme de todo hombre perverso y falaz: porque Vos sois mi Dios y mi fortaleza.",
+   "Enviadme vuestra luz y vuestra verdad; éstas me han de guiar y conducir a vuestro monte santo, hasta vuestros tabernáculos.",
+   "Juzgadme, oh Dios, y separad mi causa de la de una nación impía; libradme de todo hombre perverso y falaz: porque Vos sois mi Dios y mi fortaleza."
+  ],
+  "Tempora/Quad6-0r [Graduale]": [
+   "Tomasteis mi mano derecha, y me guiasteis según vuestra voluntad, recibiéndome con gloria.",
+   "¡Cuán bueno es el Dios de Israel para los rectos de corazón! Casi me faltaron mis pies, por poco se extraviaron mis pasos, porque envidié a los inicuos, viendo la paz de los pecadores.",
+   "¡Oh Dios! ¡oh Dios mío! volved a mí vuestros ojos. ¿Por qué me habéis abandonado?",
+   "La voz de mis pecados alejan de mí la salud.",
+   "Clamaré, oh Dios mío, durante el día y no me oiréis; clamaré de noche y sin que pueda imputárseme a locura.",
+   "Vos, empero, habitáis en el lugar santo, oh gloria de Israel.",
+   "En Vos esperaron nuestros padres: esperaron en Vos y los librasteis.",
+   "A Vos llamaron, y fueron puestos en salvo. Confiaron en Vos, y no tuvieron por qué avergonzarse.",
+   "Mas yo soy un gusano y no un hombre, el oprobio de los hombres y el desecho de la plebe.",
+   "Todos los que me veían, hacían burla de mí con palabras y con meneos de cabeza, diciendo:",
+   "En el Señor esperó, líbrele El; sálvele, ya que le ama.",
+   "Ellos me estuvieron mirando y observando, repartieron entre sí mis vestidos y sortearon mi túnica.",
+   "Libradme de la boca del león; salvad de las astas de los unicornios mi flaqueza.",
+   "Oh vosotros que teméis al Señor, alabadle: glorificadle vosotros, descendientes todos de Jacob.",
+   "Se le hablará del Señor a la generación futura, y los cielos anunciarán su justicia.",
+   "Al pueblo que ha de nacer, el cual es obra del Señor."
+  ],
+  "Tempora/Quad2-2 [Graduale]": [
+   "Arroja en el seno del Señor tus ansiedades, y El te sustentará.",
+   "He clamado al Señor, y El oirá benigno mi voz, sacándome en salvo de los que me persiguen."
+  ],
+  "Tempora/Adv2-0 [Graduale]": [
+   "De Sión viene el esplendor de su belleza: Dios viene visiblemente.",
+   "Congregad ante El a sus Santos, los cuales hicieron con El alianza por medio de los sacrificios. Aleluya, aleluya.",
+   "Gran contento tuve cuando se me dijo: Iremos a la casa del Señor. Aleluya."
+  ],
+  "Sancti/08-06 [Introitus]": [
+   "Los rayos iluminaron el mundo; conmovióse la tierra y retembló.",
+   "¡Cuán amables son vuestros tabernáculos, Señor Dios de las virtudes! mi alma suspira y desfallece por los atrios del Señor.",
+   "Los rayos iluminaron el mundo; conmovióse la tierra y retembló."
+  ],
+  "Sancti/12-08 [Introitus]": [
+   "Con sumo gusto me regocijaré en el Señor, y mi alma se llenará de gozo en mi Dios; pues El me ha revestido del ropaje de la salud, y me ha cubierto con el manto de la justicia, como a esposa ataviada con sus joyas.",
+   "Os glorifico, Señor, porque me socorristeis; y no consentisteis se rieran de mí mis enemigos.",
+   "Con sumo gusto me regocijaré en el Señor, y mi alma se llenará de gozo en mi Dios; pues El me ha revestido del ropaje de la salud, y me ha cubierto con el manto de la justicia, como a esposa ataviada con sus joyas."
+  ],
+  "Sancti/12-24 [Introitus]": [
+   "Hoy sabréis que vendrá el Señor y nos salvará; y mañana veréis su gloria.",
+   "Del Señor es la tierra y cuanto hay en ella, el mundo y todos los que le habitan.",
+   "Hoy sabréis que vendrá el Señor y nos salvará; y mañana veréis su gloria."
+  ],
+  "Sancti/10-18 [Graduale]": [
+   "Su sonido se ha propagado por toda la tierra, y hasta el cabo del mundo sus palabras.",
+   "Los cielos publican la gloria de Dios, y el firmamento anuncia las obras de sus manos. Aleluya, aleluya.",
+   "Yo os he elegido del mundo, para que vayáis, y hagáis fruto, y vuestro fruto sea duradero. Aleluya."
+  ],
+  "Sancti/03-25 [GradualeP]": [
+   "Aleluya, aleluya.",
+   "Dios te salve, María, llena eres de gracia; el Señor es contigo; bendita tú eres entre todas las mujeres. Aleluya.",
+   "La vara de Jesé floreció: una Virgen engendró al que es Dios y hombre; Dios nos volvió la paz, reconciliando en sí mismo lo más bajo con lo más excelso. Aleluya."
   ]
  },
  "ok": [
@@ -719,6 +791,7 @@
   "Sancti/06-28r [Offertorium]",
   "Sancti/06-30 [Offertorium]",
   "Sancti/07-01 [Communio]",
+  "Sancti/07-01 [Introitus]",
   "Sancti/07-01 [Secreta]",
   "Sancti/07-02cc [Postcommunio]",
   "Sancti/07-14 [Postcommunio]",
@@ -741,6 +814,7 @@
   "Sancti/09-15 [Offertorium]",
   "Sancti/09-21 [Oratio]",
   "Sancti/09-22 [Postcommunio]",
+  "Sancti/09-27 [Secreta]",
   "Sancti/09-29 [Introitus]",
   "Sancti/10-18 [Offertorium]",
   "Sancti/10-24 [Introitus]",
@@ -756,6 +830,7 @@
   "Tempora/093-3 [Graduale]",
   "Tempora/093-3 [Secreta]",
   "Tempora/093-6 [Secreta]",
+  "Tempora/Adv3-6 [GradualeL4]",
   "Tempora/Epi1-0a [Secreta]",
   "Tempora/Epi2-0 [Offertorium]",
   "Tempora/Epi3-0 [Communio]",
@@ -789,8 +864,11 @@
   "Tempora/Quad5-0 [Offertorium]",
   "Tempora/Quad5-0 [Oratio]",
   "Tempora/Quad5-0 [Secreta]",
+  "Tempora/Quad5-2 [Offertorium]",
   "Tempora/Quad5-5Feria [Commemoratio Postcommunio]",
+  "Tempora/Quadp2-0 [Graduale]",
   "Tempora/Quadp2-0 [Secreta]",
+  "Tempora/Quadp3-0 [Graduale]",
   "Tempora/Quadp3-0 [Postcommunio]",
   "Tempora/Quadp3-3 [Communio]",
   "Tempora/Quadp3-3 [Oratio]",

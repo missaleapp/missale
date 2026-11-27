@@ -37,8 +37,9 @@ def dice(a, b):
 
 def initials(lines):
     """A drop capital read apart put back on its word: a line that is one capital ("R'"), or a capital
-    opening the second line ("H ron"), belongs to the first line's first word in capitals."""
-    if len(lines) < 2 or not re.match(r"^\W*[A-ZÁÉÍÓÚÑ]{2,}", lines[0]):
+    opening the second line ("H ron"), belongs to the first line's first word, in capitals or, read
+    by Tesseract, in small letters ("is ojos" beside "M elevados")."""
+    if len(lines) < 2 or not re.match(r"^\W*(?:[A-ZÁÉÍÓÚÑ]{2,}|[a-záéíóúñ])", lines[0]):
         return lines
     for i in (1, 2):
         if i >= len(lines):
@@ -46,9 +47,12 @@ def initials(lines):
         m = re.match(r"^\W*([A-ZÁÉÍÓÚÑ])\W*$", lines[i])
         alone = bool(m)
         m = m or re.match(r"^\W*([A-ZÁÉÍÓÚÑ])[^\w\s]*\s+(?=\S)", lines[i])
+        if m and not alone and re.match(r"^\W*[a-záéíóúñ]", lines[0]) and not re.match(r"[a-záéíóúñ]",
+                                                                                       lines[i][m.end():]):
+            m = None  # "A Vos" opening a line: a word, not a capital set apart
         if m:
             rest = "" if alone else lines[i][m.end():]
-            first = re.sub(r"^(\W*)([A-ZÁÉÍÓÚÑ]+)", lambda w: w.group(1) + m.group(1) + w.group(2).lower(),
+            first = re.sub(r"^(\W*)([A-ZÁÉÍÓÚÑa-záéíóúñ]+)", lambda w: w.group(1) + m.group(1) + w.group(2).lower(),
                            lines[0], count=1)
             out = [first] + lines[1:i] + ([rest] if rest.strip() else []) + lines[i + 1:]
             return out

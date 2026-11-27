@@ -384,8 +384,14 @@ def main():
     forms = pm.vocabulary()
     FORMS = forms
     streams = {key: Stream(folder) for key, folder, _, _ in BOOKS}
-    parallels = {key: Parallel(os.path.join(folder, "pairs.jsonl")) for key, folder, _, _ in BOOKS
-                 if os.path.exists(os.path.join(folder, "pairs.jsonl"))}
+    # A book printed beside its Latin: its columns, with Tesseract's reading where it is the better
+    # one (`pairs_ocr.py`, pairs-ocr.jsonl), else the text layer's (pairs.jsonl).
+    def pairs_of(folder):
+        for name in ("pairs-ocr.jsonl", "pairs.jsonl"):
+            if os.path.exists(os.path.join(folder, name)):
+                return os.path.join(folder, name)
+        return None
+    parallels = {key: Parallel(pairs_of(folder)) for key, folder, _, _ in BOOKS if pairs_of(folder)}
     print({k: len(s.tok) for k, s in streams.items()}, "tokens")
     latin_block = pm.read_store(pm.LATIN)
     old_block = pm.read_store(pm.OLD_SPANISH)
