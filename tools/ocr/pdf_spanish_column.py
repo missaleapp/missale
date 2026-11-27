@@ -2,7 +2,8 @@
 layer (Gubianas's *El misal de los fieles*, 1917: Google Books' scan of the University of California's
 copy, `data/sources/El_misal_de_los_fieles.pdf`), as the page folder `scan_match.py` reads (`pNNNN.txt`
 and `report.jsonl`, as `scan_ocr.py` writes): each line's words cut at the gutter, the column with
-more Spanish words kept, the running head with the page.
+more Spanish words kept, the running head with the page; and `pairs.jsonl`, both columns with each
+line's height, to find a text by its Latin.
 
     python -P tools/ocr/pdf_spanish_column.py BOOK.pdf OUT_DIR
 
@@ -32,9 +33,24 @@ def columns(page):
         if best is None or n < best:
             best, gutter = n, x
     margin = min(wd[0] for wd in words)
+    # The notes at the page's foot are set smaller: from the first row of small words in the lower half
+    # on, the page's rest is left out (else a note across both columns cuts a text in two).
+    heights = sorted(wd[3] - wd[1] for wd in words)
+    body = heights[len(heights) // 2]
+    # A printed line: words whose baselines lie within 2.5 points (their heights differ a little).
     rows = {}
-    for x0, y0, x1, y1, word, *_ in words:
-        rows.setdefault(round(y1 / 3), []).append((x0, x1, word))
+    current, at = None, None
+    for x0, y0, x1, y1, word, *_ in sorted(words, key=lambda wd: wd[3]):
+        if at is None or y1 - at > 2.5:
+            current, at = round(y1 / 3), y1
+        rows.setdefault(current, []).append((x0, x1, word, y1 - y0))
+    foot = None
+    for k, ws in sorted(rows.items()):
+        small = sorted(h for *_, h in ws)[len(ws) // 2] < body * 0.85
+        if k * 3 > page.rect.height * 0.5 and small and re.match(r"^\W{0,2}[\d¹²³⁴⁵⁶⁷⁸⁹*]", min(ws)[2]):
+            foot = k
+            break
+    rows = {k: [w[:3] for w in ws] for k, ws in rows.items() if foot is None or k < foot}
     left, right = [], []
     for k, ws in sorted(rows.items()):
         ws.sort()
@@ -59,6 +75,7 @@ def main():
     pdf, out = sys.argv[1:3]
     os.makedirs(out, exist_ok=True)
     doc = pymupdf.open(pdf)
+    pairs = open(os.path.join(out, "pairs.jsonl"), "w", encoding="utf-8")
     with open(os.path.join(out, "report.jsonl"), "w", encoding="utf-8") as rep:
         for n in range(doc.page_count):
             left, right = columns(doc[n])
@@ -70,6 +87,11 @@ def main():
             text = "\n".join(t for _, t in spanish)
             open(os.path.join(out, f"p{n + 1:04d}.txt"), "w", encoding="utf-8").write(text + "\n")
             rep.write(json.dumps({"page": n + 1, "columns": False}) + "\n")
+            # Both columns with each line's height on the page, to find a text by its Latin
+            # (`Parallel` in scan_match.py): the Latin column is the other one.
+            latin = right if spanish is left else left
+            pairs.write(json.dumps({"page": n + 1, "la": latin, "es": spanish}, ensure_ascii=False) + "\n")
+    pairs.close()
     print(f"{doc.page_count} pages -> {out}")
 
 

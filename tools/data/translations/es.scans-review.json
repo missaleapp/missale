@@ -1,5 +1,5 @@
 {
- "_note": "Writes tools/data/translations/es.scans-review.json: the reading of the texts `scan_match.py` found\n(each against its Latin): texts that are another prayer (left out), and the corrections of the\nothers (the scan's misreadings, conclusions and rubrics left in, \"N.\" where the Latin has it), the\nbook's wording kept wherever it is right. Each translator's form of address (\"tú\", \"vos\", both) kept as he wrote it.\nRead 2026-11-20 by Claude (AI), to be confirmed by a reader. Run once; `scan_match.py` applies the file. Gubianas's texts (El misal de los fieles, 1917) read 2026-11-26 by Claude (AI) against their Latin, the doubtful ones against the page images.",
+ "_note": "Writes tools/data/translations/es.scans-review.json: the reading of the texts `scan_match.py` found\n(each against its Latin): texts that are another prayer (left out), and the corrections of the\nothers (the scan's misreadings, conclusions and rubrics left in, \"N.\" where the Latin has it), the\nbook's wording kept wherever it is right. Each translator's form of address (\"tú\", \"vos\", both) kept as he wrote it.\nRead 2026-11-20 by Claude (AI), to be confirmed by a reader. Run once; `scan_match.py` applies the file. Gubianas's texts (El misal de los fieles, 1917) read 2026-11-26 by Claude (AI) against their Latin, the doubtful ones against the page images. Gubianas's texts found by their Latin (parallel_match.py) read 2026-11-27 the same way.",
  "wrong": {
   "Sancti/06-26 [Secreta]": "another prayer: the Missal of 1851's own Secret for Sts John and Paul",
   "Tempora/Quad3-6 [Postcommunio]": "another prayer: St Mary Magdalene's Postcommunion",
@@ -12,7 +12,15 @@
   "Tempora/Quad2-4 [Offertorium]": "the Bible's text of Exodus 32, not the Offertory",
   "Sancti/05-12 [Postcommunio]": "another prayer",
   "Sancti/06-05 [Secreta]": "no Saint named (another Mass's Secret)",
-  "Sancti/06-29 [Secreta]": "leaves out \"per quam nos expiári tríbuas et deféndi\""
+  "Sancti/06-29 [Secreta]": "leaves out \"per quam nos expiári tríbuas et deféndi\"",
+  "Tempora/Quad4-5 [Secreta]": "another prayer",
+  "Sancti/09-08 [Secreta]": "the Visitation's Secret (\"en la solemnidad de la Visitación\")",
+  "Sancti/07-10 [Postcommunio]": "leaves out \"intercedéntibus Sanctis tuis\"",
+  "Sancti/07-10 [Secreta]": "leaves out \"intercedéntibus Sanctis tuis\"",
+  "Sancti/01-20 [Postcommunio]": "leaves out the Saints' names (Fabian and Sebastian)",
+  "Sancti/06-11 [Postcommunio]": "leaves out St Barnabas's intercession",
+  "Tempora/Quad1-5 [Introitus]": "another verse of the psalm, not \"De necessitátibus meis\"",
+  "Tempora/Quad5-1 [Secreta]": "the book's Latin ends \"propitiátio potestátis\" (another Secret)"
  },
  "fixed": {
   "Commune/C10b [Offertorium]": [
@@ -526,12 +534,165 @@
    "Florecerá como la palma el varón justo y se elevará cual cedro del Líbano en la casa del Señor.",
    "Celebrando por la mañana vuestra misericordia y por la noche vuestra verdad. Aleluya, aleluya.",
    "Bienaventurado el varón que sufre la tentación, porque después que fuere así probado, recibirá la corona de la vida. Aleluya."
+  ],
+  "Commune/C4-1 [Secreta]": [
+   "Os suplicamos, Señor, que la solemnidad anual de vuestro santo Confesor y Pontífice N., nos haga agradables a Vos; a fin de que, mediante el cumplimiento de nuestras piadosas ofrendas de aplacación, así participe él del bienaventurado premio como obtengan a nosotros los dones de vuestra gracia."
+  ],
+  "Commune/C4-1 [Graduale]": [
+   "Revestiré a sus sacerdotes de santidad; sus santos se regocijarán.",
+   "Allí prolongaré el poder de David; preparada tengo una antorcha para mi Ungido. Aleluya, aleluya.",
+   "Juró el Señor, y no se arrepentirá: Tú eres sacerdote para siempre según el orden de Melquisedec. Aleluya."
+  ],
+  "Sancti/10-23r [Graduale]": [
+   "Revestiré a sus sacerdotes de santidad; sus santos se regocijarán.",
+   "Allí prolongaré el poder de David; preparada tengo una antorcha para mi Ungido. Aleluya, aleluya.",
+   "Juró el Señor, y no se arrepentirá: Tú eres sacerdote para siempre según el orden de Melquisedec. Aleluya."
+  ],
+  "Commune/C6-1 [Communio]": [
+   "Practiqué, Señor, la equidad y la justicia, no me entreguéis a los que me calumnian; me dirigía al cumplimiento de todos vuestros mandamientos, he aborrecido todo camino de iniquidad."
+  ],
+  "Commune/C6-1 [Introitus]": [
+   "Los pecadores me atisban para perderme, mas yo considero, Señor, vuestras enseñanzas; he visto los límites de todo lo más perfecto; sólo vuestra ley tiene una extensión sin medida.",
+   "Dichosos los de inmaculadas costumbres, que siguen la ley del Señor.",
+   "Los pecadores me atisban para perderme, mas yo considero, Señor, vuestras enseñanzas; he visto los límites de todo lo más perfecto; sólo vuestra ley tiene una extensión sin medida."
+  ],
+  "Commune/C5b [Tractus]": [
+   "Señor, le habéis prevenido con dulces bendiciones; pusisteis sobre su cabeza una corona de piedras preciosas.",
+   "Os pidió vida, y Vos le habéis concedido alargar sus días por los siglos de los siglos.",
+   "Bienaventurado el hombre que teme al Señor, y que toda su afición la pone en cumplir sus mandamientos.",
+   "Poderosa será sobre la tierra la descendencia suya; bendecida será la generación de los justos.",
+   "Habrá en su casa gloria y riquezas, y su justicia durará eternamente."
+  ],
+  "Sancti/01-27 [Tractus]": [
+   "Bienaventurado el hombre que teme al Señor, y que toda su afición la pone en cumplir sus mandamientos.",
+   "Poderosa será sobre la tierra la descendencia suya; bendecida será la generación de los justos.",
+   "Habrá en su casa gloria y riquezas, y su justicia durará eternamente."
+  ],
+  "Tempora/Pent02-5 [Offertorium]": [
+   "Esperó mi corazón el insulto y la miseria; aguardé que alguien se condoliese de mí, y no le hubo; y que alguno me consolase, y no le hallé."
+  ],
+  "Tempora/Quad1-0 [Communio]": [
+   "El Señor con sus alas te hará sombra; y bajo sus plumas estarás lleno de esperanza. Su verdad te cercará como escudo."
+  ],
+  "Tempora/Quad3-0 [Introitus]": [
+   "Mis ojos están siempre elevados al Señor, pues El ha de sacar mis pies del lazo. Miradme, y tened de mí compasión; porque me veo solo y pobre.",
+   "A Vos, Señor, he levantado mi alma. En Vos, oh Dios mío, tengo puesta mi confianza: no quedaré avergonzado.",
+   "Mis ojos están siempre elevados al Señor, pues El ha de sacar mis pies del lazo. Miradme, y tened de mí compasión; porque me veo solo y pobre."
+  ],
+  "Tempora/Quad4-0 [Introitus]": [
+   "Alégrate, oh Jerusalén, y reuníos con ella todos los que la amáis; rebosad con ella de gozo todos cuantos estuvisteis tristes; para que os llenéis de regocijo y os saciéis con la abundancia de sus consuelos.",
+   "Gran contento tuve cuando se me dijo: Iremos a la casa del Señor.",
+   "Alégrate, oh Jerusalén, y reuníos con ella todos los que la amáis; rebosad con ella de gozo todos cuantos estuvisteis tristes; para que os llenéis de regocijo y os saciéis con la abundancia de sus consuelos."
+  ],
+  "Tempora/Quad5-0 [Postcommunio]": [
+   "Asistidnos, Señor Dios nuestro, y defended con vuestro continuo socorro a los que recreasteis con los sagrados misterios."
+  ],
+  "Tempora/Quadp3-3 [Introitus]": [
+   "Os compadecéis, Señor, de todos, y no aborrecéis a ninguno de cuantos habéis criado. Vos disimuláis los pecados de los hombres por la penitencia, y se los perdonáis; porque Vos sois el Señor Dios nuestro.",
+   "Oh Dios, tened piedad de mí, compadeceos de mí, oh Señor; porque mi alma ha puesto en Vos toda su confianza.",
+   "Os compadecéis, Señor, de todos, y no aborrecéis a ninguno de cuantos habéis criado. Vos disimuláis los pecados de los hombres por la penitencia, y se los perdonáis; porque Vos sois el Señor Dios nuestro."
+  ],
+  "Tempora/Quadp1-0 [Graduale]": [
+   "Señor, socorredme oportunamente en la tribulación. Confíen, pues, en Vos, oh Dios mío, los que conocen y adoran vuestro Nombre, porque jamás habéis desamparado, Señor, a los que a Vos recurren.",
+   "Porque el pobre no será perpetuamente olvidado; ni se verá siempre frustrada la esperanza de los afligidos: levantaos, Señor, no prevalezca el hombre.",
+   "Desde lo más profundo clamé a Vos, oh Señor. Oíd, Señor, benignamente mi voz.",
+   "Estén atentos vuestros oídos a la oración de vuestro siervo.",
+   "Si os ponéis a examinar, Señor, nuestras maldades, ¿quién podrá subsistir, oh Señor?",
+   "Mas en Vos se halla la clemencia: por el testimonio de vuestra ley he confiado en Vos, oh Señor."
+  ],
+  "Tempora/Quadp1-5 [Graduale]": [
+   "Señor, socorredme oportunamente en la tribulación. Confíen, pues, en Vos, oh Dios mío, los que conocen y adoran vuestro Nombre, porque jamás habéis desamparado, Señor, a los que a Vos recurren.",
+   "Porque el pobre no será perpetuamente olvidado; ni se verá siempre frustrada la esperanza de los afligidos: levantaos, Señor, no prevalezca el hombre."
+  ],
+  "Tempora/Quad4-4 [Graduale]": [
+   "Volved los ojos, oh Señor, a vuestra alianza, y no olvidéis para siempre las almas de los pobres.",
+   "Levantaos, oh Señor, y juzgad vuestra causa: tened presentes los ultrajes que han sufrido vuestros siervos."
+  ],
+  "Tempora/Quadp3-4 [Introitus]": [
+   "Cuando clamé al Señor, oyó mi voz, salvándome de los que me acechaban para perderme; Aquel que existe antes de todos los siglos y permanece eternamente los humillará. Arroja en el seno del Señor tus ansiedades, y El te sustentará.",
+   "Oíd benigno, oh Dios, mi oración, y no despreciéis mi humilde súplica. Atendedme y escuchadme.",
+   "Cuando clamé al Señor, oyó mi voz, salvándome de los que me acechaban para perderme; Aquel que existe antes de todos los siglos y permanece eternamente los humillará. Arroja en el seno del Señor tus ansiedades, y El te sustentará."
+  ],
+  "Tempora/Nat1-0 [Introitus]": [
+   "Cuando tranquilo silencio reinaba en toda la naturaleza, y la noche, siguiendo su curso, se hallaba en la mitad del camino, vuestra omnipotente palabra vino, oh Señor, desde el cielo, desde vuestro real solio.",
+   "El Señor reinó: revistióse de gloria, armóse de fortaleza, y se ciñó todo de ella.",
+   "Cuando tranquilo silencio reinaba en toda la naturaleza, y la noche, siguiendo su curso, se hallaba en la mitad del camino, vuestra omnipotente palabra vino, oh Señor, desde el cielo, desde vuestro real solio."
+  ],
+  "Tempora/Quadp2-5 [Graduale]": [
+   "Conozcan todos los hombres, que os es propio el nombre del Señor, y que Vos sois el Altísimo en toda la tierra.",
+   "Agitadlos, oh Dios mío, como un torbellino o como la hojarasca al soplo del viento."
+  ],
+  "Sancti/06-24 [Introitus]": [
+   "El Señor me llamó desde el seno de mi madre, con mi nombre; e hizo mi boca como una aguda espada; bajo la sombra de su mano me cobijó; e hizo de mí como una saeta bien afilada.",
+   "Bueno es tributar alabanzas al Señor, y salmear a vuestro nombre, oh Altísimo.",
+   "El Señor me llamó desde el seno de mi madre, con mi nombre; e hizo mi boca como una aguda espada; bajo la sombra de su mano me cobijó; e hizo de mí como una saeta bien afilada."
+  ],
+  "Sancti/06-29 [Graduale]": [
+   "Los estableceréis príncipes sobre toda la tierra; éstos conservarán la memoria de vuestro nombre, oh Señor.",
+   "En lugar de vuestros padres os nacerán hijos; por eso los pueblos os cantarán alabanzas. Aleluya, aleluya.",
+   "Tú eres Pedro, y sobre esta piedra edificaré mi Iglesia. Aleluya."
+  ],
+  "Sancti/06-29 [Introitus]": [
+   "Ahora sí que conozco que el Señor verdaderamente ha enviado su ángel, y me ha librado de las manos de Herodes y de la expectación de todo el pueblo judaico.",
+   "Oh Señor, Vos habéis hecho prueba de mí, y me tenéis bien conocido. Vos conocéis cuándo me siento y cuándo me levanto.",
+   "Ahora sí que conozco que el Señor verdaderamente ha enviado su ángel, y me ha librado de las manos de Herodes y de la expectación de todo el pueblo judaico."
+  ],
+  "Sancti/07-01 [Graduale]": [
+   "Este es el que vino con agua y sangre: no con agua solamente, sino con agua y sangre.",
+   "Tres son los que dan testimonio en el cielo: el Padre, el Verbo, y el Espíritu Santo; y estos tres son una misma cosa. Y tres son los que dan testimonio en la tierra: el espíritu, y el agua, y la sangre: y estos tres son una misma cosa. Aleluya, aleluya.",
+   "Si admitimos el testimonio de los hombres, de mayor autoridad es el testimonio de Dios. Aleluya."
+  ],
+  "Sancti/12-25m1 [Introitus]": [
+   "A mí me dijo el Señor: Tú eres mi hijo; Yo te engendré hoy.",
+   "¿Por qué causa se han embravecido tanto las naciones, y los pueblos maquinan vanos proyectos?",
+   "A mí me dijo el Señor: Tú eres mi hijo; Yo te engendré hoy."
+  ],
+  "Sancti/07-31 [Communio]": [
+   "Fuego vine a poner en la tierra, y ¿qué quiero sino que arda?"
+  ],
+  "Sancti/07-31 [Introitus]": [
+   "Al Nombre de Jesús se doble toda rodilla en el cielo, en la tierra y en el infierno; y toda lengua confiese que el Señor Jesucristo está en la gloria de Dios Padre.",
+   "En Vos se gloriarán cuantos aman vuestro nombre, porque Vos bendecís al justo.",
+   "Al Nombre de Jesús se doble toda rodilla en el cielo, en la tierra y en el infierno; y toda lengua confiese que el Señor Jesucristo está en la gloria de Dios Padre."
+  ],
+  "Sancti/08-16 [Introitus]": [
+   "Prodiga sus larguezas, da a los pobres; su justicia permanece eternamente; su fortaleza será exaltada con gloria.",
+   "Bienaventurado el varón que teme al Señor, y que toda su afición la pone en cumplir sus mandamientos.",
+   "Prodiga sus larguezas, da a los pobres; su justicia permanece eternamente; su fortaleza será exaltada con gloria."
+  ],
+  "Sancti/08-09t [Introitus]": [
+   "Prodiga sus larguezas, da a los pobres; su justicia permanece eternamente; su fortaleza será exaltada con gloria.",
+   "Bienaventurado el varón que teme al Señor, y que toda su afición la pone en cumplir sus mandamientos.",
+   "Prodiga sus larguezas, da a los pobres; su justicia permanece eternamente; su fortaleza será exaltada con gloria."
+  ],
+  "Sancti/12-24 [Graduale]": [
+   "Hoy sabréis que vendrá el Señor y nos salvará; y mañana veréis su gloria.",
+   "Pastor de Israel, prestad vuestro oído, Vos que conducís a José como una oveja: manifestaos, Vos que os sentáis sobre querubines, a los ojos de Efraím, Benjamín y Manasés."
+  ],
+  "Sancti/12-24s [Graduale]": [
+   "Hoy sabréis que vendrá el Señor y nos salvará; y mañana veréis su gloria.",
+   "Pastor de Israel, prestad vuestro oído, Vos que conducís a José como una oveja: manifestaos, Vos que os sentáis sobre querubines, a los ojos de Efraím, Benjamín y Manasés. Aleluya, aleluya.",
+   "El día de mañana se borrará la iniquidad de la tierra: y reinará sobre nosotros el Salvador del mundo. Aleluya."
+  ],
+  "Sancti/03-25 [Tractus]": [
+   "Derramada se ve la gracia en tus labios; por eso te bendijo Dios para siempre.",
+   "Por medio de la verdad, de la dulzura y del derecho; y te guiará maravillosamente tu diestra.",
+   "Escucha, oh hija, y considera, y presta atento oído, porque el Rey quedó prendado de tu beldad.",
+   "Te presentarán humildes súplicas todos los poderosos del pueblo y las hijas de los reyes para tener parte en tu honor.",
+   "Serán presentadas al Rey las vírgenes que han de formar tu séquito; sus damas de honor serán llevadas a tu presencia.",
+   "Conducidas serán con fiestas y regocijos; al templo del Rey serán introducidas."
+  ],
+  "Sancti/05-28 [GradualeP]": [
+   "Aleluya, aleluya.",
+   "Juró el Señor, y no se arrepentirá: Tú eres sacerdote para siempre según el orden de Melquisedec. Aleluya.",
+   "Le amó el Señor y le honró, adornó con vestido de gloria. Aleluya."
   ]
  },
  "ok": [
   "Commune/C2a [Offertorium]",
   "Commune/C3a-1 [Graduale]",
   "Commune/C4 [Secreta]",
+  "Commune/C4-1 [Introitus]",
   "Commune/C4-1 [Postcommunio]",
   "Commune/C6 [Secreta]",
   "Commune/C8 [Secreta]",
@@ -550,20 +711,25 @@
   "Sancti/03-24 [Oratio]",
   "Sancti/04-25 [Commemoratio Secreta]",
   "Sancti/05-02 [Postcommunio]",
+  "Sancti/06-05 [Offertorium]",
   "Sancti/06-14 [Postcommunio]",
   "Sancti/06-23 [Offertorium]",
   "Sancti/06-24 [Communio]",
   "Sancti/06-24 [Oratio]",
   "Sancti/06-28r [Offertorium]",
   "Sancti/06-30 [Offertorium]",
+  "Sancti/07-01 [Communio]",
   "Sancti/07-01 [Secreta]",
+  "Sancti/07-02cc [Postcommunio]",
   "Sancti/07-14 [Postcommunio]",
   "Sancti/07-16 [Communio]",
   "Sancti/07-16 [Offertorium]",
   "Sancti/07-23cc [Secreta]",
   "Sancti/07-25 [Offertorium]",
   "Sancti/07-25 [Oratio]",
+  "Sancti/07-26 [Postcommunio]",
   "Sancti/07-31 [Secreta]",
+  "Sancti/08-06 [Postcommunio]",
   "Sancti/08-06 [Secreta]",
   "Sancti/08-10 [Postcommunio]",
   "Sancti/08-16 [Offertorium]",
@@ -575,19 +741,26 @@
   "Sancti/09-15 [Offertorium]",
   "Sancti/09-21 [Oratio]",
   "Sancti/09-22 [Postcommunio]",
+  "Sancti/09-29 [Introitus]",
   "Sancti/10-18 [Offertorium]",
+  "Sancti/10-24 [Introitus]",
   "Sancti/11-30 [Offertorium]",
   "Sancti/12-03 [Oratio]",
   "Sancti/12-08 [Secreta]",
+  "Sancti/12-13r [Communio]",
   "Sancti/12-21 [Communio]",
   "Sancti/12-24 [Communio]",
   "Sancti/12-25m1 [Communio]",
+  "Sancti/12-25m1 [Secreta]",
+  "Sancti/12-26 [Postcommunio]",
   "Tempora/093-3 [Graduale]",
   "Tempora/093-3 [Secreta]",
   "Tempora/093-6 [Secreta]",
   "Tempora/Epi1-0a [Secreta]",
   "Tempora/Epi2-0 [Offertorium]",
   "Tempora/Epi3-0 [Communio]",
+  "Tempora/Epi3-0 [Oratio]",
+  "Tempora/Epi3-0 [Postcommunio]",
   "Tempora/Epi3-0 [Secreta]",
   "Tempora/Epi4-0 [Communio]",
   "Tempora/Epi5-0 [Communio]",
@@ -601,14 +774,20 @@
   "Tempora/Pent22-0 [Postcommunio]",
   "Tempora/PentEpi3-0 [Secreta]",
   "Tempora/Quad1-0 [Oratio]",
+  "Tempora/Quad1-0 [Secreta]",
   "Tempora/Quad1-4 [Graduale]",
+  "Tempora/Quad2-0 [Oratio]",
   "Tempora/Quad2-2 [Postcommunio]",
   "Tempora/Quad3-0 [Oratio]",
   "Tempora/Quad3-0 [Secreta]",
+  "Tempora/Quad3-2 [Offertorium]",
   "Tempora/Quad3-2 [Oratio]",
+  "Tempora/Quad4-0 [Graduale]",
+  "Tempora/Quad4-0 [Oratio]",
   "Tempora/Quad4-1 [Secreta]",
   "Tempora/Quad4-2 [Secreta]",
   "Tempora/Quad5-0 [Offertorium]",
+  "Tempora/Quad5-0 [Oratio]",
   "Tempora/Quad5-0 [Secreta]",
   "Tempora/Quad5-5Feria [Commemoratio Postcommunio]",
   "Tempora/Quadp2-0 [Secreta]",

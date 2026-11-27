@@ -1,6 +1,6 @@
 # Spanish: missing translations of the Propers
 
-649 texts; 172 days a year show at least one of them in Latin only or in English. See [README](README.md) for how this list is made.
+571 texts; 158 days a year show at least one of them in Latin only or in English. See [README](README.md) for how this list is made.
 
 Each text belongs in the DO file shown, under its `[Section]` (`web/www/` in the Divinum Officium repository). Most used first.
 
@@ -10,17 +10,10 @@ Each text belongs in the DO file shown, under its `[Section]` (`web/www/` in the
 |---|---|---|---|---|
 | `Commune/C4` [Lectio] | Léctio libri Sapiéntiæ | 4.8 | yes | S. Andreæ Corsini Episcopi et Confessoris (4/2); S. Antonini Episcopi et Confessoris (10/5); S. Gregorii Barbadici Episcopi et Confessoris (17/6); S. Gregorii Thaumaturgi Episcopi et Confessoris (17/11); and 3 more |
 | `Commune/C2ap` [Lectio] | Léctio libri Sapiéntiæ | 1.6 | yes | S. Fidelis de Sigmaringa Martyris (24/4); S. Hermenegildi Martyris (13/4); S. Venantii Martyris (18/5) |
-| `Commune/C4-1` [Secreta] | Sancti N. Confessóris tui atque Pontíficis, quǽsumus, Dómine, ánnua so… | 0.9 | yes | S. Antonii Mariæ Claret Episcopi et Confessoris (23/10) |
-| `Commune/C4-1` [Graduale] | Sacerdótes ejus índuam salutári: et sancti ejus exsultatióne exsultábu… | 0.9 | yes | Ss. Cyrilli et Methodii Pont. et Conf. (7/7) |
-| `Commune/C4-1` [Introitus] | Sacerdótes tui, Dómine, índuant justítiam, et sancti tui exsúltent: pr… | 0.9 | yes | Ss. Cyrilli et Methodii Pont. et Conf. (7/7) |
-| `Commune/C6-1` [Communio] | Feci judícium et justítiam, Dómine, non calumniéntur mihi supérbi: ad… | 0.9 | yes | S. Bibianæ Virginis et Martyris (2/12) |
-| `Commune/C6-1` [Introitus] | Me exspectavérunt peccatóres, ut pérderent me: testimónia tua, Dómine,… | 0.9 | yes | S. Bibianæ Virginis et Martyris (2/12) |
 | `Commune/C2-1p` [Lectio] | Léctio libri Sapiéntiæ | 0.8 | yes | S. Stanislai Episcopi et Martyris (7/5) |
 | `Commune/C5` [GradualeP] | Allelúja, allelúja. | 0.7 | yes | S. Paschalis Baylon Confessoris (17/5); S. Vincentii Ferrerii Confessoris (5/4) |
 | `Commune/C2` [Graduale] | Invéni David servum meum, óleo sancto meo unxi eum: manus enim mea aux… | 0.7 | yes | S. Timothei Episcopi et Martyris (24/1) |
 | `Commune/C5` [Tractus] | Justus ut palma florébit: sicut cedrus Líbani multiplicábitur in domo… | 0.7 | yes | S. Casimiri Confessoris (4/3); S. Joannis de Deo Confessoris (8/3); S. Joannis de Matha Confessoris (8/2); S. Raymundi de Peñafort Confessoris (23/1) |
-| `Commune/C5b` [Tractus] | Dómine, prævenísti eum in benedictiónibus dulcédinis: posuísti in cápi… | 0.4 | yes | S. Romualdi Abbatis (7/2) |
-| `Commune/C7b` [Introitus] | Me exspectavérunt peccatóres, ut pérderent me: testimónia tua, Dómine,… | 0.1 | yes | Ss. Perpetuæ et Felicitatis Martyrum (6/3) |
 | `Commune/Propaganda` [Oratio] | Deus, qui omnes hómines vis salvos fíeri, et ad agnitiónem veritátis v… | 0.1 | yes | commemoration in Dominica XIX Post Pentecosten IV. Octobris; commemoration in Dominica XX Post Pentecosten IV. Octobris; commemoration in Dominica XXI Post Pentecosten IV. Octobris; commemoration in Dominica XXII Post Pentecosten IV. Octobris; and 1 more |
 | `Commune/Propaganda` [Secreta] | Protéctor noster, áspice, Deus, et réspice in fáciem Christi tui, qui… | 0.1 | yes | commemoration in Dominica XIX Post Pentecosten IV. Octobris; commemoration in Dominica XX Post Pentecosten IV. Octobris; commemoration in Dominica XXI Post Pentecosten IV. Octobris; commemoration in Dominica XXII Post Pentecosten IV. Octobris; and 1 more |
 | `Commune/C7a` [Tractus] | Diffúsa est grátia in labiis tuis: proptérea benedíxit te Deus in ætér… | 0.1 | yes | S. Franciscæ Romanæ Viduæ (9/3) |
@@ -29,14 +22,10 @@ Each text belongs in the DO file shown, under its `[Section]` (`web/www/` in the
 
 | Text | Latin begins | Days a year | In English | Used by |
 |---|---|---|---|---|
-| `Tempora/Pent02-5` [Offertorium] | Impropérium exspectávit Cor meum et misériam: et sustínui, qui simul m… | 1.0 | yes | Sacratissimi Cordis Domini Nostri Jesu Christi |
 | `Tempora/Pent02-5` [Oratio] | Deus, qui nobis in Corde Fílii tui, nostris vulneráto peccátis, infiní… | 1.0 | yes | Sacratissimi Cordis Domini Nostri Jesu Christi |
 | `Tempora/Pent02-5` [Secreta] | Réspice, quǽsumus, Dómine, ad ineffábilem Cordis dilécti Fílii tui car… | 1.0 | yes | Sacratissimi Cordis Domini Nostri Jesu Christi |
-| `Tempora/Quad1-0` [Communio] | Scápulis suis obumbrábit tibi Dóminus, et sub pennis ejus sperábis: sc… | 1.0 | yes | Dominica I in Quadragesima |
 | `Tempora/Quad1-0` [Graduale] | Angelis suis Deus mandávit de te, ut custódiant te in ómnibus viis tui… | 1.0 | yes | Dominica I in Quadragesima |
 | `Tempora/Quad1-0` [Introitus] | Invocábit me, et ego exáudiam eum: erípiam eum, et glorificábo eum: lo… | 1.0 | yes | Dominica I in Quadragesima |
-| `Tempora/Quad1-0` [Offertorium] | Scápulis suis obumbrábit tibi Dóminus, et sub pennis ejus sperábis: sc… | 1.0 | yes | Dominica I in Quadragesima |
-| `Tempora/Quad1-0` [Secreta] | Sacrifícium quadragesimális inítii sollémniter immolámus, te, Dómine,… | 1.0 | yes | Dominica I in Quadragesima |
 | `Tempora/Quad1-1` [Oratio] | Convérte nos, Deus, salutáris noster: et, ut nobis jejúnium quadragesi… | 1.0 | yes | Feria Secunda infra Hebdomadam I in Quadragesima; commemoration in In Cathedra S. Petri Apostoli (22/2); commemoration in S. Matthiæ Apostoli (24/2); commemoration in S. Matthiæ Apostoli (25/2) |
 | `Tempora/Quad1-1` [Postcommunio] | Salutáris tui, Dómine, múnere satiáti, súpplices exorámus: ut, cujus l… | 1.0 | yes | Feria Secunda infra Hebdomadam I in Quadragesima; commemoration in In Cathedra S. Petri Apostoli (22/2); commemoration in S. Matthiæ Apostoli (24/2); commemoration in S. Matthiæ Apostoli (25/2) |
 | `Tempora/Quad1-2` [Oratio] | Réspice, Dómine, famíliam tuam: et præsta; ut apud te mens nostra tuo… | 1.0 | yes | Feria Tertia infra Hebdomadam I in Quadragesima; commemoration in In Cathedra S. Petri Apostoli (22/2); commemoration in S. Franciscæ Romanæ Viduæ (9/3); commemoration in S. Matthiæ Apostoli (24/2); and 3 more |
@@ -48,7 +37,6 @@ Each text belongs in the DO file shown, under its `[Section]` (`web/www/` in the
 | `Tempora/Quad1-6` [Secreta] | Præséntibus sacrifíciis, quǽsumus, Dómine, jejúnia nostra sanctífica:… | 1.0 | yes | Sabbato Quattuor Temporum Quadrageismæ; commemoration in In Cathedra S. Petri Apostoli (22/2); commemoration in S. Joseph Sponsi B.M.V. Confessoris (19/3); commemoration in S. Matthiæ Apostoli (24/2); and 1 more |
 | `Tempora/Quad2-0` [Graduale] | Tribulatiónes cordis mei dilatátæ sunt: de necessitátibus meis éripe m… | 1.0 | yes | Dominica II in Quadragesima |
 | `Tempora/Quad2-0` [Introitus] | Reminíscere miseratiónum tuarum, Dómine, et misericórdiæ tuæ, quæ a sǽ… | 1.0 | yes | Dominica II in Quadragesima |
-| `Tempora/Quad2-0` [Oratio] | Deus, qui cónspicis omni nos virtúte destítui: intérius exteriúsque cu… | 1.0 | yes | Dominica II in Quadragesima |
 | `Tempora/Quad2-1` [Oratio] | Præsta, quǽsumus, omnípotens Deus: ut família tua, quæ se, affligéndo… | 1.0 | yes | Feria Secunda infra Hebdomadam II in Quadragesima; commemoration in In Cathedra S. Petri Apostoli (22/2); commemoration in S. Joseph Sponsi B.M.V. Confessoris (19/3); commemoration in S. Joseph Sponsi B.M.V. Confessoris (20/3); and 2 more |
 | `Tempora/Quad2-1` [Postcommunio] | Hæc nos commúnio, Dómine, purget a crímine: et cœléstis remédii fáciat… | 1.0 | yes | Feria Secunda infra Hebdomadam II in Quadragesima; commemoration in In Cathedra S. Petri Apostoli (22/2); commemoration in S. Joseph Sponsi B.M.V. Confessoris (19/3); commemoration in S. Joseph Sponsi B.M.V. Confessoris (20/3); and 2 more |
 | `Tempora/Quad2-1` [Secreta] | Hæc hóstia, Dómine, placatiónis et laudis, tua nos protectióne dignos… | 1.0 | yes | Feria Secunda infra Hebdomadam II in Quadragesima; commemoration in In Cathedra S. Petri Apostoli (22/2); commemoration in S. Joseph Sponsi B.M.V. Confessoris (19/3); commemoration in S. Joseph Sponsi B.M.V. Confessoris (20/3); and 2 more |
@@ -65,7 +53,6 @@ Each text belongs in the DO file shown, under its `[Section]` (`web/www/` in the
 | `Tempora/Quad2-6` [Postcommunio] | Sacraménti tui, Dómine, divína libátio, penetrália nostri cordis infún… | 1.0 | yes | Sabbato infra Hebdomadam II in Quadragesima; commemoration in In Annuntiatione Beatæ Mariæ Virginis (25/3); commemoration in In Cathedra S. Petri Apostoli (22/2); commemoration in S. Joseph Sponsi B.M.V. Confessoris (19/3); and 2 more |
 | `Tempora/Quad2-6` [Secreta] | His sacrifíciis, Dómine, concéde placátus: ut, qui própriis orámus abs… | 1.0 | yes | Sabbato infra Hebdomadam II in Quadragesima; commemoration in In Annuntiatione Beatæ Mariæ Virginis (25/3); commemoration in In Cathedra S. Petri Apostoli (22/2); commemoration in S. Joseph Sponsi B.M.V. Confessoris (19/3); and 2 more |
 | `Tempora/Quad3-0` [Graduale] | Exsúrge, Dómine, non præváleat homo: judicéntur gentes in conspéctu tu… | 1.0 | yes | Dominica III in Quadragesima |
-| `Tempora/Quad3-0` [Introitus] | Oculi mei semper ad Dóminum, quia ipse evéllet de láqueo pedes meos: r… | 1.0 | yes | Dominica III in Quadragesima |
 | `Tempora/Quad3-1` [Oratio] | Córdibus nostris, quǽsumus, Dómine, grátiam tuam benígnus infúnde: ut,… | 1.0 | yes | Feria Secunda infra Hebdomadam III in Quadragesima; commemoration in In Annuntiatione Beatæ Mariæ Virginis (25/3); commemoration in In Annuntiatione Beatæ Mariæ Virginis (26/3); commemoration in S. Joseph Sponsi B.M.V. Confessoris (19/3); and 3 more |
 | `Tempora/Quad3-1` [Postcommunio] | Præsta, quǽsumus, omnípotens et miséricors Deus: ut, quod ore contíngi… | 1.0 | yes | Feria Secunda infra Hebdomadam III in Quadragesima; commemoration in In Annuntiatione Beatæ Mariæ Virginis (25/3); commemoration in In Annuntiatione Beatæ Mariæ Virginis (26/3); commemoration in S. Joseph Sponsi B.M.V. Confessoris (19/3); and 3 more |
 | `Tempora/Quad3-1` [Secreta] | Munus, quod tibi, Dómine, nostræ servitútis offérimus, tu salutáre nob… | 1.0 | yes | Feria Secunda infra Hebdomadam III in Quadragesima; commemoration in In Annuntiatione Beatæ Mariæ Virginis (25/3); commemoration in In Annuntiatione Beatæ Mariæ Virginis (26/3); commemoration in S. Joseph Sponsi B.M.V. Confessoris (19/3); and 3 more |
@@ -77,9 +64,6 @@ Each text belongs in the DO file shown, under its `[Section]` (`web/www/` in the
 | `Tempora/Quad3-6` [Oratio] | Præsta, quǽsumus, omnípotens Deus: ut, qui se, affligéndo carnem, ab a… | 1.0 | yes | Sabbato infra Hebdomadam III in Quadragesima; commemoration in In Annuntiatione Beatæ Mariæ Virginis (25/3); commemoration in S. Joseph Sponsi B.M.V. Confessoris (19/3) |
 | `Tempora/Quad3-6` [Postcommunio] | Quǽsumus, omnípotens Deus: ut inter ejus membra numerémur, cujus córpo… | 1.0 | yes | Sabbato infra Hebdomadam III in Quadragesima; commemoration in In Annuntiatione Beatæ Mariæ Virginis (25/3); commemoration in S. Joseph Sponsi B.M.V. Confessoris (19/3) |
 | `Tempora/Quad4-0` [Communio] | Jerúsalem, quæ ædificátur ut cívitas, cujus participátio ejus in idíps… | 1.0 | yes | Dominica IV in Quadragesima |
-| `Tempora/Quad4-0` [Graduale] | Lætátus sum in his, quæ dicta sunt mihi: in domum Dómini íbimus. | 1.0 | yes | Dominica IV in Quadragesima |
-| `Tempora/Quad4-0` [Introitus] | Lætáre, Jerúsalem: et convéntum fácite, omnes qui dilígitis eam: gaudé… | 1.0 | yes | Dominica IV in Quadragesima |
-| `Tempora/Quad4-0` [Oratio] | Concéde, quǽsumus, omnípotens Deus: ut, qui ex mérito nostræ actiónis… | 1.0 | yes | Dominica IV in Quadragesima |
 | `Tempora/Quad4-0` [Postcommunio] | Da nobis, quǽsumus, miséricors Deus: ut sancta tua, quibus incessánter… | 1.0 | yes | Dominica IV in Quadragesima |
 | `Tempora/Quad4-2` [Oratio] | Sacræ nobis, quǽsumus, Dómine, observatiónis jejúnia: et piæ conversat… | 1.0 | yes | Feria Tertia infra Hebdomadam IV in Quadragesima; commemoration in In Annuntiatione Beatæ Mariæ Virginis (25/3); commemoration in S. Joseph Sponsi B.M.V. Confessoris (19/3) |
 | `Tempora/Quad4-3` [Oratio] | Deus, qui et justis prǽmia meritórum et peccatóribus per jejúnium véni… | 1.0 | yes | Feria Quarta infra Hebdomadam IV in Quadragesima; commemoration in In Annuntiatione Beatæ Mariæ Virginis (25/3); commemoration in S. Joseph Sponsi B.M.V. Confessoris (19/3) |
@@ -95,8 +79,6 @@ Each text belongs in the DO file shown, under its `[Section]` (`web/www/` in the
 | `Tempora/Quad4-6` [Postcommunio] | Tua nos, quǽsumus, Dómine, sancta puríficent: et operatióne sua tibi p… | 1.0 | yes | Sabbato infra Hebdomadam IV in Quadragesima; commemoration in In Annuntiatione Beatæ Mariæ Virginis (25/3); commemoration in S. Joseph Sponsi B.M.V. Confessoris (19/3) |
 | `Tempora/Quad5-0` [Graduale] | Eripe me, Dómine, de inimícis meis: doce me fácere voluntátem tuam | 1.0 | yes | Dominica de Passione |
 | `Tempora/Quad5-0` [Introitus] | Júdica me, Deus, et discérne causam meam de gente non sancta: ab hómin… | 1.0 | yes | Dominica de Passione |
-| `Tempora/Quad5-0` [Oratio] | Quǽsumus, omnípotens Deus, famíliam tuam propítius réspice: ut, te lar… | 1.0 | yes | Dominica de Passione |
-| `Tempora/Quad5-0` [Postcommunio] | Adésto nobis, Dómine, Deus noster: et, quos tuis mystériis recreásti,… | 1.0 | yes | Dominica de Passione |
 | `Tempora/Quad5-1` [Oratio] | Sanctífica, quǽsumus, Dómine, nostra jejúnia: et cunctárum nobis indul… | 1.0 | yes | Feria Secunda infra Hebdomadam Passionis; commemoration in In Annuntiatione Beatæ Mariæ Virginis (25/3); commemoration in In Annuntiatione Beatæ Mariæ Virginis (26/3); commemoration in S. Joseph Sponsi B.M.V. Confessoris (19/3); and 1 more |
 | `Tempora/Quad5-1` [Secreta] | Concéde nobis, Dómine, Deus noster: ut hæc hóstia salutáris et nostrór… | 1.0 | yes | Feria Secunda infra Hebdomadam Passionis; commemoration in In Annuntiatione Beatæ Mariæ Virginis (25/3); commemoration in In Annuntiatione Beatæ Mariæ Virginis (26/3); commemoration in S. Joseph Sponsi B.M.V. Confessoris (19/3); and 1 more |
 | `Tempora/Quad5-2` [Oratio] | Nostra tibi, Dómine, quǽsumus, sint accépta jejúnia: quæ nos et expián… | 1.0 | yes | Feria Tertia infra Hebdomadam Passionis; commemoration in In Annuntiatione Beatæ Mariæ Virginis (25/3); commemoration in S. Joseph Sponsi B.M.V. Confessoris (19/3) |
@@ -140,7 +122,6 @@ Each text belongs in the DO file shown, under its `[Section]` (`web/www/` in the
 | `Tempora/Quad6-4rm1` [Graduale] | In Deo sperávit cor meum, et adjútus sum. Et reflóruit caro mea: et ex… | 1.0 | yes | De missa chrismatis |
 | `Tempora/Quad6-4rm1` [Introitus] | Fácies unctiónis óleum, et fíliis Israël dices: Hoc óleum unctiónis sa… | 1.0 | yes | De missa chrismatis |
 | `Tempora/Quadp3-3` [Graduale] | Miserére mei, Deus, miserére mei: quóniam in te confídit ánima mea. | 1.0 | yes | Feria IV Cinerum |
-| `Tempora/Quadp3-3` [Introitus] | Miseréris ómnium, Dómine, et nihil odísti eórum quæ fecísti, dissímula… | 1.0 | yes | Feria IV Cinerum |
 | `Tempora/Quadp3-3` [Prelude] | Exáudi nos, Dómine, quóniam benígna est misericórdia tua: secúndum mul… | 1.0 | yes | Feria IV Cinerum |
 | `Tempora/Quadp3-3` [Super populum] | Orémus. | 1.0 | yes | Feria IV Cinerum |
 | `Tempora/Quadp3-5` [Oratio] | Inchoáta jejúnia, quǽsumus, Dómine, benígno favore proséquere: ut obse… | 1.0 | yes | Feria VI post Cineres; commemoration in In Cathedra S. Petri Apostoli (22/2); commemoration in S. Matthiæ Apostoli (24/2); commemoration in S. Matthiæ Apostoli (25/2) |
@@ -148,7 +129,6 @@ Each text belongs in the DO file shown, under its `[Section]` (`web/www/` in the
 | `Tempora/Quadp3-6` [Oratio] | Adésto, Dómine, supplicatiónibus nostris: et concéde; ut hoc sollémne… | 1.0 | yes | Sabbato post Cineres; commemoration in In Cathedra S. Petri Apostoli (22/2); commemoration in S. Matthiæ Apostoli (24/2); commemoration in S. Matthiæ Apostoli (25/2) |
 | `Tempora/Quadp3-6` [Postcommunio] | Cœléstis vitæ múnere vegetáti, quǽsumus, Dómine: ut, quod est nobis in… | 1.0 | yes | Sabbato post Cineres; commemoration in In Cathedra S. Petri Apostoli (22/2); commemoration in S. Matthiæ Apostoli (24/2); commemoration in S. Matthiæ Apostoli (25/2) |
 | `Tempora/Quadp3-6` [Secreta] | Súscipe, Dómine, sacrifícium, cujus te voluísti dignánter immolatióne… | 1.0 | yes | Sabbato post Cineres; commemoration in In Cathedra S. Petri Apostoli (22/2); commemoration in S. Matthiæ Apostoli (24/2); commemoration in S. Matthiæ Apostoli (25/2) |
-| `Tempora/Quadp1-0` [Graduale] | Adjútor in opportunitátibus, in tribulatióne: sperent in te, qui novér… | 1.0 | yes | Dominica in Septuagesima |
 | `Tempora/Quadp2-0` [Graduale] | Sciant gentes, quóniam nomen tibi Deus: tu solus Altíssimus super omne… | 1.0 | yes | Dominica in Sexagesima |
 | `Tempora/Quadp3-0` [Graduale] | Tu es Deus qui facis mirabília solus: notam fecísti in géntibus virtút… | 1.0 | yes | Dominica in Quinquagesima |
 | `Tempora/Quad1-1` [Graduale] | Protéctor noster, áspice, Deus, et réspice super servos tuos. | 0.9 | yes | Feria Secunda infra Hebdomadam I in Quadragesima |
@@ -179,7 +159,6 @@ Each text belongs in the DO file shown, under its `[Section]` (`web/www/` in the
 | `Tempora/Quad4-3` [Introitus] | Cum sanctificátus fúero in vobis, congregábo vos de univérsis terris:… | 0.9 | yes | Feria Quarta infra Hebdomadam IV in Quadragesima |
 | `Tempora/Quad4-3` [OratioL1] | Præsta, quǽsumus, omnípotens Deus: ut, quos jejúnia votíva castígant,… | 0.9 | yes | Feria Quarta infra Hebdomadam IV in Quadragesima |
 | `Tempora/Quad4-3` [Super populum] | Orémus. | 0.9 | yes | Feria Quarta infra Hebdomadam IV in Quadragesima |
-| `Tempora/Quad4-4` [Graduale] | Réspice, Dómine, in testaméntum tuum: et ánimas páuperum tuórum ne obl… | 0.9 | yes | Feria Quinta infra Hebdomadam IV in Quadragesima |
 | `Tempora/Quad4-4` [Introitus] | Lætétur cor quæréntium Dóminum: quǽrite Dóminum, et confirmámini: quǽr… | 0.9 | yes | Feria Quinta infra Hebdomadam IV in Quadragesima |
 | `Tempora/Quad4-4` [Offertorium] | Dómine, ad adjuvándum me festína: confundántur omnes, qui cógitant ser… | 0.9 | yes | Feria Quinta infra Hebdomadam IV in Quadragesima |
 | `Tempora/Quad4-4` [Super populum] | Orémus. | 0.9 | yes | Feria Quinta infra Hebdomadam IV in Quadragesima |
@@ -213,7 +192,6 @@ Each text belongs in the DO file shown, under its `[Section]` (`web/www/` in the
 | `Tempora/Quad5-6` [Introitus] | Miserére mihi, Dómine, quóniam tríbulor: líbera me, et éripe me de mán… | 0.9 | yes | Sabbato infra Hebdomadam Passionis |
 | `Tempora/Quad5-6` [Offertorium] | Benedíctus es, Dómine, doce me justificatiónes tuas: et non tradas cal… | 0.9 | yes | Sabbato infra Hebdomadam Passionis |
 | `Tempora/Quad5-6` [Super populum] | Orémus. | 0.9 | yes | Sabbato infra Hebdomadam Passionis |
-| `Tempora/Quadp3-4` [Introitus] | Dum clamárem ad Dóminum, exaudívit vocem meam ab his, qui appropínquan… | 0.9 | yes | Feria V post Cineres |
 | `Tempora/Quadp3-5` [Communio] | Servite Dómino in timóre, et exsultáte ei cum tremóre: apprehéndite di… | 0.9 | yes | Feria VI post Cineres |
 | `Tempora/Quadp3-5` [Graduale] | Unam pétii a Dómino, hanc requíram, ut inhábitem in domo Dómini, | 0.9 | yes | Feria VI post Cineres |
 | `Tempora/Quadp3-5` [Introitus] | Audívit Dóminus, et misértus est mihi: Dóminus factus est adjútor meus… | 0.9 | yes | Feria VI post Cineres |
@@ -238,7 +216,6 @@ Each text belongs in the DO file shown, under its `[Section]` (`web/www/` in the
 | `Tempora/Quad2-3` [Introitus] | Ne derelínquas me, Dómine, Deus meus, ne discédas a me: inténde in adj… | 0.9 | yes | Feria Quarta infra Hebdomadam II in Quadragesima |
 | `Tempora/Quad2-3` [Super populum] | Orémus. | 0.9 | yes | Feria Quarta infra Hebdomadam II in Quadragesima |
 | `Tempora/Quad3-2` [Introitus] | Ego clamávi, quóniam exaudísti me, Deus: inclína aurem tuam, et exáudi… | 0.9 | yes | Feria Tertia infra Hebdomadam III in Quadragesima |
-| `Tempora/Quad3-2` [Offertorium] | Déxtera Dómini fecit virtútem, déxtera Dómini exaltávit me: non móriar… | 0.9 | yes | Feria Tertia infra Hebdomadam III in Quadragesima |
 | `Tempora/Quad2-5` [Communio] | Tu, Dómine, servábis nos, et custódies nos a generatióne hac in ætérnu… | 0.9 | yes | Feria Sexta infra Hebdomadam II in Quadragesima |
 | `Tempora/Quad2-5` [Graduale] | Ad Dóminum, cum tribulárer, clamávi, et exaudívit me. | 0.9 | yes | Feria Sexta infra Hebdomadam II in Quadragesima |
 | `Tempora/Quad2-5` [Introitus] | Ego autem cum justítia apparébo in conspéctu tuo: satiábor, dum manife… | 0.9 | yes | Feria Sexta infra Hebdomadam II in Quadragesima |
@@ -292,50 +269,27 @@ Each text belongs in the DO file shown, under its `[Section]` (`web/www/` in the
 | `Tempora/Adv3-6` [OratioL3] | Præsta, quǽsumus, omnípotens Deus: ut Fílii tui ventúra sollémnitas et… | 0.9 | yes | Sabbato Quattuor Temporum in Adventu |
 | `Tempora/Adv3-6` [OratioL4] | Preces pópuli tui, quǽsumus, Dómine, cleménter exáudi: ut, qui juste p… | 0.9 | yes | Sabbato Quattuor Temporum in Adventu |
 | `Tempora/Nat1-0` [Graduale] | Speciósus forma præ fíliis hóminum: diffúsa est grátia in lábiis tuis. | 0.9 | yes | Dominica Infra Octavam Nativitatis |
-| `Tempora/Nat1-0` [Introitus] | Dum médium siléntium tenérent ómnia, et nox in suo cursu médium iter h… | 0.9 | yes | Dominica Infra Octavam Nativitatis |
 | `Tempora/Quad3-1` [Graduale] | Deus, vitam meam annuntiávi tibi: posuísti lácrimas meas in conspéctu… | 0.9 | yes | Feria Secunda infra Hebdomadam III in Quadragesima |
 | `Tempora/Quad3-1` [Introitus] | In Deo laudábo verbum, in Dómino laudábo sermónem: in Deo sperábo, non… | 0.9 | yes | Feria Secunda infra Hebdomadam III in Quadragesima |
 | `Tempora/Quad3-1` [Super populum] | Orémus. | 0.9 | yes | Feria Secunda infra Hebdomadam III in Quadragesima |
-| `Tempora/Epi3-0` [Oratio] | Omnípotens sempitérne Deus, infirmitatem nostram propítius réspice: at… | 0.7 | yes | Dominica III Post Epiphaniam |
-| `Tempora/Epi3-0` [Postcommunio] | Quos tantis, Dómine, largíris uti mystériis: quǽsumus; ut efféctibus n… | 0.7 | yes | Dominica III Post Epiphaniam |
 | `Tempora/104-0` [Commemoratio Oratio] | Deus, qui omnes hómines vis salvos fíeri, et ad agnitiónem veritátis v… | 0.7 | yes | commemoration in Dominica XIX Post Pentecosten IV. Octobris; commemoration in Dominica XX Post Pentecosten IV. Octobris; commemoration in Dominica XXI Post Pentecosten IV. Octobris; commemoration in Dominica XXII Post Pentecosten IV. Octobris; and 1 more |
 | `Tempora/104-0` [Commemoratio Secreta] | Protéctor noster, áspice, Deus, et réspice in fáciem Christi tui, qui… | 0.7 | yes | commemoration in Dominica XIX Post Pentecosten IV. Octobris; commemoration in Dominica XX Post Pentecosten IV. Octobris; commemoration in Dominica XXI Post Pentecosten IV. Octobris; commemoration in Dominica XXII Post Pentecosten IV. Octobris; and 1 more |
-| `Tempora/Quadp2-5` [Graduale] | Sciant gentes, quóniam nomen tibi Deus: tu solus Altíssimus super omne… | 0.5 | yes | Feria VI infra Hebdomadam Sexagesimæ |
-| `Tempora/PentEpi3-0` [Oratio] | Omnípotens sempitérne Deus, infirmitatem nostram propítius réspice: at… | 0.5 | yes | Feria II infra Hebdomadam III quæ superfuit post Epiphaniam V. Octobris; Feria III infra Hebdomadam III quæ superfuit post Epiphaniam V. Octobris; Feria IV infra Hebdomadam III quæ superfuit post Epiphaniam V. Octobris; Feria V infra Hebdomadam III quæ superfuit post Epiphaniam V. Octobris; and 1 more |
-| `Tempora/PentEpi3-0` [Postcommunio] | Quos tantis, Dómine, largíris uti mystériis: quǽsumus; ut efféctibus n… | 0.5 | yes | Feria II infra Hebdomadam III quæ superfuit post Epiphaniam V. Octobris; Feria III infra Hebdomadam III quæ superfuit post Epiphaniam V. Octobris; Feria IV infra Hebdomadam III quæ superfuit post Epiphaniam V. Octobris; Feria V infra Hebdomadam III quæ superfuit post Epiphaniam V. Octobris; and 1 more |
-| `Tempora/Quadp2-3` [Graduale] | Sciant gentes, quóniam nomen tibi Deus: tu solus Altíssimus super omne… | 0.5 | yes | Feria IV infra Hebdomadam Sexagesimæ |
-| `Tempora/Quadp2-4` [Graduale] | Sciant gentes, quóniam nomen tibi Deus: tu solus Altíssimus super omne… | 0.5 | yes | Feria V infra Hebdomadam Sexagesimæ |
-| `Tempora/Quadp2-2` [Graduale] | Sciant gentes, quóniam nomen tibi Deus: tu solus Altíssimus super omne… | 0.4 | yes | Feria III infra Hebdomadam Sexagesimæ |
-| `Tempora/Quadp2-1` [Graduale] | Sciant gentes, quóniam nomen tibi Deus: tu solus Altíssimus super omne… | 0.4 | yes | Feria II infra Hebdomadam Sexagesimæ |
-| `Tempora/Quadp1-5` [Graduale] | Adjútor in opportunitátibus, in tribulatióne: sperent in te, qui novér… | 0.3 | yes | Feria VI infra Hebdomadam Septuagesimæ |
-| `Tempora/Quadp1-4` [Graduale] | Adjútor in opportunitátibus, in tribulatióne: sperent in te, qui novér… | 0.3 | yes | Feria V infra Hebdomadam Septuagesimæ |
-| `Tempora/Quadp1-1` [Graduale] | Adjútor in opportunitátibus, in tribulatióne: sperent in te, qui novér… | 0.3 | yes | Feria II infra Hebdomadam Septuagesimæ |
-| `Tempora/Quadp1-2` [Graduale] | Adjútor in opportunitátibus, in tribulatióne: sperent in te, qui novér… | 0.3 | yes | Feria III infra Hebdomadam Septuagesimæ |
-| `Tempora/Quadp1-3` [Graduale] | Adjútor in opportunitátibus, in tribulatióne: sperent in te, qui novér… | 0.3 | yes | Feria IV infra Hebdomadam Septuagesimæ |
 | `Tempora/Nat1-0a` [Graduale] | Speciósus forma præ fíliis hóminum: diffúsa est grátia in lábiis tuis. | 0.1 | yes | Dominica Infra Octavam Nativitatis |
-| `Tempora/Nat1-0a` [Introitus] | Dum médium siléntium tenérent ómnia, et nox in suo cursu médium iter h… | 0.1 | yes | Dominica Infra Octavam Nativitatis |
 
 ## Proper of the Saints
 
 | Text | Latin begins | Days a year | In English | Used by |
 |---|---|---|---|---|
 | `Sancti/06-24` [Graduale] | Priusquam te formárem in útero, novi te: et ántequam exíres de ventre,… | 1.0 | yes | In Nativitate S. Joannis Baptistæ (24/6); In Nativitate S. Joannis Baptistæ (25/6) |
-| `Sancti/06-24` [Introitus] | De ventre matris meæ vocávit me Dóminus in nómine meo: et pósuit os me… | 1.0 | yes | In Nativitate S. Joannis Baptistæ (24/6); In Nativitate S. Joannis Baptistæ (25/6) |
 | `Sancti/06-24` [Postcommunio] | Sumat Ecclésia tua, Deus, beáti Joánnis Baptístæ generatióne lætítiam:… | 1.0 | yes | In Nativitate S. Joannis Baptistæ (24/6); In Nativitate S. Joannis Baptistæ (25/6) |
-| `Sancti/06-29` [Graduale] | Constítues eos príncipes super omnem terram: mémores erunt nóminis tui… | 1.0 | yes | SS. Apostolorum Petri et Pauli (29/6); SS. Apostolorum Petri et Pauli (30/6) |
-| `Sancti/06-29` [Introitus] | Nunc scio vere, quia misit Dóminus Angelum suum: et erípuit me de manu… | 1.0 | yes | SS. Apostolorum Petri et Pauli (29/6); SS. Apostolorum Petri et Pauli (30/6) |
 | `Sancti/06-29` [Secreta] | Hóstias, Dómine, quas nómini tuo sacrándas offérimus, apostólica prose… | 1.0 | yes | SS. Apostolorum Petri et Pauli (29/6); SS. Apostolorum Petri et Pauli (30/6) |
-| `Sancti/07-01` [Communio] | Christus semel oblátus est ad multórum exhauriénda peccáta: secúndo si… | 1.0 | yes | Pretiosissimi Sanguinis Domini Nostri Jesu Christi (1/7); Pretiosissimi Sanguinis Domini Nostri Jesu Christi (4/7) |
-| `Sancti/07-01` [Graduale] | Hic est, qui venit per aquam et sánguinem, Jesus Christus: non in aqua… | 1.0 | yes | Pretiosissimi Sanguinis Domini Nostri Jesu Christi (1/7); Pretiosissimi Sanguinis Domini Nostri Jesu Christi (4/7) |
 | `Sancti/07-01` [Introitus] | Redemísti nos, Dómine, in sánguine tuo, ex omni tribu et lingua et póp… | 1.0 | yes | Pretiosissimi Sanguinis Domini Nostri Jesu Christi (1/7); Pretiosissimi Sanguinis Domini Nostri Jesu Christi (4/7) |
 | `Sancti/07-01` [Oratio] | Omnípotens sempitérne Deus, qui unigénitum Fílium tuum mundi Redemptór… | 1.0 | yes | Pretiosissimi Sanguinis Domini Nostri Jesu Christi (1/7); Pretiosissimi Sanguinis Domini Nostri Jesu Christi (4/7) |
 | `Sancti/07-25` [Secreta] | Oblatiónes pópuli tui, quǽsumus, Dómine, beáti Jacóbi Apóstoli pássio… | 1.0 | yes | S. Jacobi Apostoli (25/7); commemoration in Dominica IX Post Pentecosten; commemoration in Dominica VI Post Pentecosten; commemoration in Dominica VII Post Pentecosten; and 2 more |
 | `Sancti/07-26` [Oratio] | Deus, qui beátæ Annæ grátiam conférre dignatus es, ut Genetrícis unigé… | 1.0 | yes | S. Annæ Matris B.M.V. (26/7); commemoration in Dominica IX Post Pentecosten; commemoration in Dominica VII Post Pentecosten; commemoration in Dominica VIII Post Pentecosten; and 2 more |
-| `Sancti/07-26` [Postcommunio] | Cœléstibus sacraméntis vegetáti, quǽsumus, Dómine, Deus noster: ut, in… | 1.0 | yes | S. Annæ Matris B.M.V. (26/7); commemoration in Dominica IX Post Pentecosten; commemoration in Dominica VII Post Pentecosten; commemoration in Dominica VIII Post Pentecosten; and 2 more |
 | `Sancti/08-06` [Graduale] | Speciósus forma præ fíliis hóminum: diffúsa est grátia in lábiis tuis. | 1.0 | yes | In Transfiguratione Domini Nostri Jesu Christi (6/8) |
 | `Sancti/08-06` [Introitus] | Illuxérunt coruscatiónes tuæ orbi terræ: commóta est et contrémuit ter… | 1.0 | yes | In Transfiguratione Domini Nostri Jesu Christi (6/8) |
 | `Sancti/08-06` [Oratio] | Deus, qui fídei sacraménta in Unigéniti tui gloriósa Transfiguratióne… | 1.0 | yes | In Transfiguratione Domini Nostri Jesu Christi (6/8) |
-| `Sancti/08-06` [Postcommunio] | Præsta, quǽsumus, omnípotens Deus: ut sacrosáncta Fílii tui Transfigur… | 1.0 | yes | In Transfiguratione Domini Nostri Jesu Christi (6/8) |
 | `Sancti/08-15` [Graduale] | Audi, fília, et vide, et inclína aurem tuam, et concupíscet rex pulchr… | 1.0 | yes | In Assumptione Beatæ Mariæ Virginis (15/8) |
 | `Sancti/08-15` [Lectio] | Léctio libri Judith | 1.0 | yes | In Assumptione Beatæ Mariæ Virginis (15/8) |
 | `Sancti/08-15` [Offertorium] | Inimicítias ponam inter te et mulíerem, et semen tuum et semen illíus. | 1.0 | yes | In Assumptione Beatæ Mariæ Virginis (15/8) |
@@ -358,7 +312,6 @@ Each text belongs in the DO file shown, under its `[Section]` (`web/www/` in the
 | `Sancti/09-14` [Oratio] | Deus, qui nos hodiérna die Exaltatiónis sanctæ Crucis ánnua sollemnitá… | 1.0 | yes | In Exaltatione Sanctæ Crucis (14/9) |
 | `Sancti/09-14` [Postcommunio] | Adésto nobis, Dómine, Deus noster: et, quos sanctæ Crucis lætári facis… | 1.0 | yes | In Exaltatione Sanctæ Crucis (14/9) |
 | `Sancti/09-14` [Secreta] | Jesu Christi, Dómini nostri, Córpore et Sánguine saginándi, per quem C… | 1.0 | yes | In Exaltatione Sanctæ Crucis (14/9) |
-| `Sancti/09-29` [Introitus] | Benedícite Dóminum, omnes Angeli ejus: poténtes virtúte, qui fácitis v… | 1.0 | yes | In Dedicatione S. Michaëlis Archangelis (29/9) |
 | `Sancti/10-07` [Graduale] | Propter veritátem et mansuetúdinem et justítiam, et dedúcet te mirabíl… | 1.0 | yes | Sanctissimi Rosarii Beatæ Mariæ Virginis (7/10) |
 | `Sancti/10-DUr` [Communio] | Sedébit Dóminus Rex in ætérnum: Dóminus benedícet pópulo suo in pace. | 1.0 | yes | In festo Domini Nostri Jesu Christi Regis (25/10); In festo Domini Nostri Jesu Christi Regis (26/10); In festo Domini Nostri Jesu Christi Regis (27/10); In festo Domini Nostri Jesu Christi Regis (28/10); and 3 more |
 | `Sancti/10-DUr` [Graduale] | Dominábitur a mari usque ad mare, et a flúmine usque ad términos orbis… | 1.0 | yes | In festo Domini Nostri Jesu Christi Regis (25/10); In festo Domini Nostri Jesu Christi Regis (26/10); In festo Domini Nostri Jesu Christi Regis (27/10); In festo Domini Nostri Jesu Christi Regis (28/10); and 3 more |
@@ -366,10 +319,7 @@ Each text belongs in the DO file shown, under its `[Section]` (`web/www/` in the
 | `Sancti/10-DUr` [Postcommunio] | Immortalitátis alimóniam consecúti, quǽsumus, Dómine: ut, qui sub Chri… | 1.0 | yes | In festo Domini Nostri Jesu Christi Regis (25/10); In festo Domini Nostri Jesu Christi Regis (26/10); In festo Domini Nostri Jesu Christi Regis (27/10); In festo Domini Nostri Jesu Christi Regis (28/10); and 3 more |
 | `Sancti/12-08` [Graduale] | Benedícta es tu. Virgo María, a Dómino, Deo excélso, præ ómnibus mulié… | 1.0 | yes | In Conceptione Immaculata Beatæ Mariæ Virginis (8/12) |
 | `Sancti/12-08` [Introitus] | Gaudens gaudébo in Dómino, et exsultábit ánima mea in Deo meo: quia ín… | 1.0 | yes | In Conceptione Immaculata Beatæ Mariæ Virginis (8/12) |
-| `Sancti/12-25m1` [Introitus] | Dóminus dixit ad me: Fílius meus es tu, ego hódie génui te. | 1.0 | yes | In Nativitate Domini in nocte (25/12) |
-| `Sancti/12-25m1` [Secreta] | Accépta tibi sit, Dómine, quǽsumus, hodiérnæ festivitátis oblátio: ut,… | 1.0 | yes | In Nativitate Domini in nocte (25/12) |
 | `Sancti/12-25m2` [Graduale] | Benedíctus, qui venit in nómine Dómini: Deus Dóminus, et illúxit nobis… | 1.0 | yes | In Nativitate Domini in aurora (25/12) |
-| `Sancti/12-26` [Postcommunio] | Auxiliéntur nobis, Dómine, sumpta mystéria: et, intercedénte beáto Sté… | 1.0 | yes | S. Stephani Protomartyris (26/12); commemoration in Dominica Infra Octavam Nativitatis |
 | `Sancti/07-02` [Graduale] | Benedícta et venerábilis es, Virgo María: quæ sine tactu pudóris invén… | 1.0 | yes | In Visitatione B. Mariæ Virginis (2/7) |
 | `Sancti/02-22` [Oratio] | Deus, qui beáto Petro Apóstolo tuo, collátis clávibus regni cœléstis,… | 0.9 | yes | In Cathedra S. Petri Apostoli (22/2); commemoration in Dominica in Quinquagesima; commemoration in Dominica in Septuagesima; commemoration in Dominica in Sexagesima |
 | `Sancti/02-22` [Postcommunio] | Lætíficet nos, Dómine, munus oblátum: ut, sicut in Apóstolo tuo Petro… | 0.9 | yes | In Cathedra S. Petri Apostoli (22/2); commemoration in Dominica in Quinquagesima; commemoration in Dominica in Septuagesima; commemoration in Dominica in Sexagesima |
@@ -378,18 +328,13 @@ Each text belongs in the DO file shown, under its `[Section]` (`web/www/` in the
 | `Sancti/07-10` [Graduale] | Anima nostra, sicut passer, erépta est de láqueo venántium. | 0.9 | yes | Ss. Septem Fratrum Martyrum, ac Rufinæ et Secundæ Virginum et Martyrum (10/7) |
 | `Sancti/07-10` [Postcommunio] | Quǽsumus, omnípotens Deus: ut, intercedéntibus Sanctis tuis, illíus sa… | 0.9 | yes | Ss. Septem Fratrum Martyrum, ac Rufinæ et Secundæ Virginum et Martyrum (10/7) |
 | `Sancti/07-10` [Secreta] | Sacrifíciis præséntibus, quǽsumus, Dómine, inténde placátus: et, inter… | 0.9 | yes | Ss. Septem Fratrum Martyrum, ac Rufinæ et Secundæ Virginum et Martyrum (10/7) |
-| `Sancti/07-31` [Communio] | Ignem veni míttere in terram: et quid volo, nisi ut accendátur? | 0.9 | yes | S. Ignatii Confessoris (31/7) |
-| `Sancti/07-31` [Introitus] | In nómine Jesu omne genu flectátur, cœléstium, terréstrium et infernór… | 0.9 | yes | S. Ignatii Confessoris (31/7) |
-| `Sancti/07-31` [Oratio] | Deus, qui ad majórem tui nóminis glóriam propagándam, novo per beátum… | 0.9 | yes | S. Ignatii Confessoris (31/7) |
 | `Sancti/08-07o` [Oratio] | Deus, tuórum glória sacerdótum: præsta, quǽsumus, ut sancti Martyris t… | 0.9 | yes | commemoration in S. Cajetani Confessoris (7/8) |
 | `Sancti/08-07o` [Postcommunio] | Omnípotens et miséricors Deus, qui nos sacramentórum tuórum et partíci… | 0.9 | yes | commemoration in S. Cajetani Confessoris (7/8) |
 | `Sancti/08-07o` [Secreta] | Præsta, quǽsumus, Dómine: ut sancti Martyris tui et Episcopi Donati in… | 0.9 | yes | commemoration in S. Cajetani Confessoris (7/8) |
 | `Sancti/08-07` [Oratio] | Deus, qui beáto Cajetáno Confessóri tuo apostólicam vivéndi formam imi… | 0.9 | yes | S. Cajetani Confessoris (7/8) |
 | `Sancti/08-28cc` [Postcommunio] | Repleti, Dómine, benedictióne cœlésti, quǽsumus cleméntiam tuam: ut, i… | 0.9 | yes | commemoration in S. Augustini Episcopi et Confessoris et Ecclesiæ Doctoris (28/8) |
 | `Sancti/08-28` [Graduale] | Os justi meditábitur sapiéntiam, et lingua ejus loquétur judícium. | 0.9 | yes | S. Augustini Episcopi et Confessoris et Ecclesiæ Doctoris (28/8) |
-| `Sancti/10-02` [Introitus] | Benedícite Dóminum, omnes Angeli ejus: poténtes virtúte, qui fácitis v… | 0.9 | yes | Ss. Angelorum Custodum (2/10) |
 | `Sancti/10-16` [Oratio] | Deus, qui beátam Hedwígem a sǽculi pompa ad húmilem tuæ Crucis sequéla… | 0.9 | yes | S. Hedwigis Viduæ (16/10) |
-| `Sancti/10-23r` [Graduale] | Sacerdótes ejus índuam salutári, et sancti ejus exsultatióne exsultábu… | 0.9 | yes | S. Antonii Mariæ Claret Episcopi et Confessoris (23/10) |
 | `Sancti/01-13` [Oratio] | Deus, cujus Unigénitus in substántia nostræ carnis appáruit: præsta, q… | 0.9 | yes | Commemoratio Baptismatis Domini Nostri Jesu Christi (13/1) |
 | `Sancti/01-13` [Postcommunio] | Cœlésti lúmine, quǽsumus, Dómine, semper et ubíque nos præveni: ut mys… | 0.9 | yes | Commemoratio Baptismatis Domini Nostri Jesu Christi (13/1) |
 | `Sancti/01-13` [Secreta] | Hóstias tibi, Dómine, pro nati Fílii tui apparitióne deférimus, supplí… | 0.9 | yes | Commemoratio Baptismatis Domini Nostri Jesu Christi (13/1) |
@@ -399,13 +344,11 @@ Each text belongs in the DO file shown, under its `[Section]` (`web/www/` in the
 | `Sancti/01-20` [Oratio] | Infirmitátem nostram réspice, omnípotens Deus: et, quia pondus própriæ… | 0.9 | yes | Ss. Fabiani et Sebastiani Martyrum (20/1) |
 | `Sancti/01-20` [Postcommunio] | Refécti participatióne múneris sacri, quǽsumus, Dómine, Deus noster: u… | 0.9 | yes | Ss. Fabiani et Sebastiani Martyrum (20/1) |
 | `Sancti/01-20` [Secreta] | Hóstias tibi, Dómine, beatórum Mártyrum tuórum Fabiáni et Sebastiáni d… | 0.9 | yes | Ss. Fabiani et Sebastiani Martyrum (20/1) |
-| `Sancti/01-21` [Introitus] | Me exspectavérunt peccatóres, ut pérderent me: testimónia tua, Dómine,… | 0.9 | yes | S. Agnetis Virginis et Martyris (21/1) |
 | `Sancti/01-21` [Oratio] | Omnípotens sempitérne Deus, qui infírma mundi éligis, ut fórtia quæque… | 0.9 | yes | S. Agnetis Virginis et Martyris (21/1) |
 | `Sancti/01-21` [Secreta] | Hóstias, Dómine, quas tibi offérimus, propítius súscipe: et, intercedé… | 0.9 | yes | S. Agnetis Virginis et Martyris (21/1) |
 | `Sancti/01-23` [Oratio] | Deus, qui beátum Raymúndum pœniténtiæ sacraménti insígnem minístrum el… | 0.9 | yes | S. Raymundi de Peñafort Confessoris (23/1) |
 | `Sancti/01-25r` [Postcommunio] | Sanctificáti, Dómine, salutári mystério: quǽsumus; ut nobis ejus non d… | 0.9 | yes | In Conversione S. Pauli Apostoli (25/1) |
 | `Sancti/01-25r` [Secreta] | Apóstoli tui Pauli précibus, Dómine, plebis tuæ dona sanctífica: ut, q… | 0.9 | yes | In Conversione S. Pauli Apostoli (25/1) |
-| `Sancti/03-19` [Graduale] | Dómine, prævenísti eum in benedictiónibus dulcédinis: posuísti in cápi… | 0.9 | yes | S. Joseph Sponsi B.M.V. Confessoris (19/3); S. Joseph Sponsi B.M.V. Confessoris (20/3) |
 | `Sancti/07-05` [Communio] | Imitatóres mei estóte, fratres, et observáte eos, qui ita ámbulant, si… | 0.9 | yes | S. Antonii Mariæ Zaccaria Confessoris (5/7) |
 | `Sancti/07-05` [Graduale] | Testis mihi est Deus, quo modo cúpiam omnes vos in viscéribus Jesu Chr… | 0.9 | yes | S. Antonii Mariæ Zaccaria Confessoris (5/7) |
 | `Sancti/07-05` [Introitus] | Sermo meus et prædicátio mea non in persuasibílibus humánæ sapiéntiæ v… | 0.9 | yes | S. Antonii Mariæ Zaccaria Confessoris (5/7) |
@@ -420,7 +363,6 @@ Each text belongs in the DO file shown, under its `[Section]` (`web/www/` in the
 | `Sancti/07-12o` [Postcommunio] | Natalítiis Sanctórum tuórum, quǽsumus, Dómine: ut, sacraménti múnere v… | 0.9 | yes | commemoration in S. Joannis Gualberti Abbatis (12/7) |
 | `Sancti/07-12o` [Secreta] | Múnera plebis tuæ, quǽsumus, Dómine, sanctórum Mártyrum tuórum Nabóris… | 0.9 | yes | commemoration in S. Joannis Gualberti Abbatis (12/7) |
 | `Sancti/07-14` [Graduale] | Os justi meditábitur sapiéntiam, et lingua ejus loquétur judícium. | 0.9 | yes | S. Bonaventuræ Episcopi Confessoris et Ecclesiæ Doctoris (14/7) |
-| `Sancti/07-14` [Secreta] | Sancti N. Confessóris tui atque Pontíficis, quǽsumus, Dómine, ánnua so… | 0.9 | yes | S. Bonaventuræ Episcopi Confessoris et Ecclesiæ Doctoris (14/7) |
 | `Sancti/07-15` [Oratio] | Deus, qui hodiérna die beátum Henrícum Confessórem tuum e terréni cúlm… | 0.9 | yes | S. Henrici Imperatoris Confessoris (15/7) |
 | `Sancti/07-18` [Introitus] | Majórem hac dilectiónem nemo habet, ut ánimam suam ponat quis pro amíc… | 0.9 | yes | S. Camilli de Lellis Confessoris (18/7) |
 | `Sancti/07-18` [Oratio] | Deus, qui sanctum Camíllum, ad animárum in extrémo agóne luctántium su… | 0.9 | yes | S. Camilli de Lellis Confessoris (18/7) |
@@ -429,9 +371,7 @@ Each text belongs in the DO file shown, under its `[Section]` (`web/www/` in the
 | `Sancti/07-20` [Introitus] | Effúsum est in terra jecur meum super contritióne fíliæ pópuli mei, cu… | 0.9 | yes | S. Hieronymi Æmiliani Confessoris (20/7) |
 | `Sancti/07-20` [Oratio] | Deus, misericordiárum pater, per mérita et intercessiónem beáti Hieron… | 0.9 | yes | S. Hieronymi Æmiliani Confessoris (20/7) |
 | `Sancti/07-20` [Secreta] | Clementíssime Deus, qui, véteri homine consúmpto, novum secúndum te in… | 0.9 | yes | S. Hieronymi Æmiliani Confessoris (20/7) |
-| `Sancti/07-22` [Communio] | Feci judícium et justítiam, Dómine, non calumniéntur mihi supérbi: ad… | 0.9 | yes | S. Mariæ Magdalenæ Pœnitentis (22/7) |
 | `Sancti/07-22` [Graduale] | Dilexísti justítiam, et odísti iniquitátem. | 0.9 | yes | S. Mariæ Magdalenæ Pœnitentis (22/7) |
-| `Sancti/07-22` [Introitus] | Me exspectavérunt peccatóres, ut pérderent me: testimónia tua, Dómine,… | 0.9 | yes | S. Mariæ Magdalenæ Pœnitentis (22/7) |
 | `Sancti/07-22` [Lectio] | Léctio libri Sapiéntiæ | 0.9 | yes | S. Mariæ Magdalenæ Pœnitentis (22/7) |
 | `Sancti/07-22` [Oratio] | Beátæ Maríæ Magdalénæ, quǽsumus, Dómine, suffrágiis adjuvémur: cujus p… | 0.9 | yes | S. Mariæ Magdalenæ Pœnitentis (22/7) |
 | `Sancti/07-22` [Secreta] | Múnera nostra, quǽsumus. Dómine, beátæ Maríæ Magdalénæ gloriósa mérita… | 0.9 | yes | S. Mariæ Magdalenæ Pœnitentis (22/7) |
@@ -463,7 +403,6 @@ Each text belongs in the DO file shown, under its `[Section]` (`web/www/` in the
 | `Sancti/08-04` [Secreta] | Múnera tibi, Dómine, dicáta sanctífica: ut, méritis beáti Domínici Con… | 0.9 | yes | S. Dominici Confessoris (4/8) |
 | `Sancti/08-09` [Oratio] | Omnípotens et miséricors Deus, qui sanctum Joánnem Maríam pastoráli st… | 0.9 | yes | S. Joannis Mariæ Vianney Confessoris (8/8) |
 | `Sancti/08-11` [Postcommunio] | Súmpsimus, Dómine, pignus redemptiónis ætérnæ: quod sit nobis, quǽsumu… | 0.9 | yes | commemoration in Feria Quarta infra Hebdomadam XII post Octavam Pentecostes II. Augusti; commemoration in Feria Quinta infra Hebdomadam XII post Octavam Pentecostes I. Augusti; commemoration in Feria Secunda infra Hebdomadam XIII post Octavam Pentecostes II. Augusti; commemoration in Feria Sexta infra Hebdomadam XII post Octavam Pentecostes I. Augusti; and 22 more |
-| `Sancti/08-16` [Introitus] | Dispérsit, dedit paupéribus: justítia ejus manet in sǽculum sǽculi: co… | 0.9 | yes | S. Joachim Confessoris, Patris B. M. V. (16/8) |
 | `Sancti/08-19` [Oratio] | Deus, qui beátum Joánnem, Confessórem tuum, ad cultum sacrórum Córdium… | 0.9 | yes | S. Joannis Eudes Confessoris (19/8) |
 | `Sancti/08-22cc` [Oratio] | Auxílium tuum nobis, Dómine, quǽsumus, placátus impende: et, intercedé… | 0.9 | yes | commemoration in Immaculati Cordis Beatæ Mariæ Virginis (22/8) |
 | `Sancti/08-23` [Oratio] | Deus, qui per beátum Philippum Confessórem tuum, exímium nobis humilit… | 0.9 | yes | S. Philippi Benitii Confessoris (23/8) |
@@ -493,7 +432,6 @@ Each text belongs in the DO file shown, under its `[Section]` (`web/www/` in the
 | `Sancti/09-16cc` [Oratio] | Præsta, Dómine, précibus nostris cum exsultatióne provéntum: ut sanctó… | 0.9 | yes | commemoration in Ss. Cornelii Papæ et Cypriani Episcopi, Martyrum (16/9) |
 | `Sancti/09-16cc` [Postcommunio] | Exáudi, Dómine, preces nostras: et sanctórum Mártyrum tuórum Euphémiæ,… | 0.9 | yes | commemoration in Ss. Cornelii Papæ et Cypriani Episcopi, Martyrum (16/9) |
 | `Sancti/09-22` [Oratio] | Deus, qui beátum Thomam Pontíficem insígnis in páuperes misericórdiæ v… | 0.9 | yes | S. Thomæ de Villanova Episcopi et Confessoris (22/9); commemoration in Feria Quarta Quattuor Temporum Septembris; commemoration in Feria Sexta Quattuor Temporum Septembris; commemoration in Sabbato Quattuor Temporum Septembris |
-| `Sancti/09-22` [Secreta] | Sancti N. Confessóris tui atque Pontíficis, quǽsumus, Dómine, ánnua so… | 0.9 | yes | S. Thomæ de Villanova Episcopi et Confessoris (22/9); commemoration in Feria Quarta Quattuor Temporum Septembris; commemoration in Feria Sexta Quattuor Temporum Septembris; commemoration in Sabbato Quattuor Temporum Septembris |
 | `Sancti/09-27` [Oratio] | Præsta, quǽsumus, omnípotens Deus: ut, qui sanctórum Mártyrum tuórum C… | 0.9 | yes | Ss. Cosmæ et Damiani Martyrum (27/9); commemoration in Sabbato Quattuor Temporum Septembris |
 | `Sancti/09-27` [Secreta] | Sanctórum tuórum nobis, Dómine, pia non desit orátio: quæ et múnera no… | 0.9 | yes | Ss. Cosmæ et Damiani Martyrum (27/9); commemoration in Sabbato Quattuor Temporum Septembris |
 | `Sancti/09-30` [Secreta] | Donis cœléstibus da nobis, quǽsumus, Dómine, líbera tibi mente servíre… | 0.9 | yes | S. Hieronymi Presbyteris Confessoris et Ecclesiæ Doctoris (30/9) |
@@ -510,7 +448,6 @@ Each text belongs in the DO file shown, under its `[Section]` (`web/www/` in the
 | `Sancti/10-11` [Offertorium] | Cum esset desponsáta mater ejus María Joseph, invénta est in útero hab… | 0.9 | yes | Maternitatis Beatæ Mariæ Virginis (11/10) |
 | `Sancti/10-18` [Graduale] | In omnem terram exívit sonus eórum: et in fines orbis terræ verba eóru… | 0.9 | yes | S. Lucæ Evangelistæ (18/10) |
 | `Sancti/10-18` [Introitus] | Mihi autem nimis honoráti sunt amíci tui, Deus: nimis confortátus est… | 0.9 | yes | S. Lucæ Evangelistæ (18/10) |
-| `Sancti/10-24` [Introitus] | Benedícite Dóminum, omnes Angeli ejus: poténtes virtúte, qui fácitis v… | 0.9 | yes | S. Raphaëlis Archangeli (24/10) |
 | `Sancti/10-28` [Introitus] | Mihi autem nimis honoráti sunt amíci tui, Deus: nimis confortátus est… | 0.9 | yes | Ss. Simonis et Judæ Apostolorum (28/10) |
 | `Sancti/11-04` [Lectio] | Léctio libri Sapiéntiæ | 0.9 | yes | S. Caroli Episcopi et Confessoris (4/11) |
 | `Sancti/11-11` [Lectio] | Léctio libri Sapiéntiæ | 0.9 | yes | S. Martini Episcopi et Confessoris (11/11) |
@@ -527,13 +464,11 @@ Each text belongs in the DO file shown, under its `[Section]` (`web/www/` in the
 | `Sancti/12-06` [Secreta] | Sanctífica, quǽsumus, Dómine Deus, hæc múnera, quæ in sollemnitáte san… | 0.9 | yes | S. Nicolai Episcopi et Confessoris (6/12) |
 | `Sancti/12-07` [Postcommunio] | Sacraménta salútis nostræ suscipiéntes, concéde, quǽsumus, omnípotens… | 0.9 | yes | S. Ambrosii Episcopi Confessoris et Ecclesiæ Doctoris (7/12) |
 | `Sancti/12-07` [Secreta] | Omnípotens sempitérne Deus, múnera tuæ majestáti obláta, per intercess… | 0.9 | yes | S. Ambrosii Episcopi Confessoris et Ecclesiæ Doctoris (7/12) |
-| `Sancti/12-13r` [Communio] | Príncipes persecúti sunt me gratis, et a verbis tuis formidávit cor me… | 0.9 | yes | S. Luciæ Virginis et Martyris (13/12) |
 | `Sancti/12-13r` [Graduale] | Dilexísti justítiam, et odísti iniquitátem. | 0.9 | yes | S. Luciæ Virginis et Martyris (13/12) |
 | `Sancti/12-21` [Graduale] | Nimis honoráti sunt amíci tui, Deus: nimis confortátus est principátus… | 0.9 | yes | S. Thomæ Apostoli (21/12) |
 | `Sancti/12-21` [Introitus] | Mihi autem nimis honoráti sunt amíci tui, Deus: nimis confortátus est… | 0.9 | yes | S. Thomæ Apostoli (21/12) |
 | `Sancti/12-21` [Oratio] | Da nobis, quǽsumus, Dómine, beáti Apóstoli tui Thomæ sollemnitátibus g… | 0.9 | yes | S. Thomæ Apostoli (21/12) |
 | `Sancti/12-21` [Secreta] | Débitum tibi, Dómine, nostræ réddimus servitútis, supplíciter exoránte… | 0.9 | yes | S. Thomæ Apostoli (21/12) |
-| `Sancti/12-24` [Graduale] | Hódie sciétis, quia véniet Dóminus et salvábit nos: et mane vidébitis… | 0.9 | yes | In Vigilia Nativitatis Domini (24/12) |
 | `Sancti/12-24` [Introitus] | Hódie sciétis, quia véniet Dóminus et salvábit nos: et mane vidébitis… | 0.9 | yes | In Vigilia Nativitatis Domini (24/12) |
 | `Sancti/02-27` [Oratio] | Deus, qui beátum Gabriélem dulcíssimæ Matris tuæ dolóres assídue recól… | 0.8 | yes | S. Gabrielis a Virgine Perdolente Confessoris (27/2); S. Gabrielis a Virgine Perdolente Confessoris (28/2); commemoration in Feria Quarta Quatuor Temporum Quadragesimæ; commemoration in Feria Quarta infra Hebdomadam II in Quadragesima; and 18 more |
 | `Sancti/02-27` [Postcommunio] | Quas tibi, Dómine, in festivitáte sancti Gabriélis Confessóris tui, pr… | 0.8 | yes | S. Gabrielis a Virgine Perdolente Confessoris (27/2); S. Gabrielis a Virgine Perdolente Confessoris (28/2); commemoration in Feria Quarta Quatuor Temporum Quadragesimæ; commemoration in Feria Quarta infra Hebdomadam II in Quadragesima; and 18 more |
@@ -557,7 +492,6 @@ Each text belongs in the DO file shown, under its `[Section]` (`web/www/` in the
 | `Sancti/06-28r` [Introitus] | Dicit Dóminus Petro: Cum esses júnior, cingébas te et ambulábas, ubi v… | 0.8 | yes | In Vigilia Ss. Petri et Pauli Apostolorum (28/6) |
 | `Sancti/06-28r` [Oratio] | Præsta, quǽsumus, omnípotens Deus: ut nullis nos permíttas perturbatió… | 0.8 | yes | In Vigilia Ss. Petri et Pauli Apostolorum (28/6) |
 | `Sancti/06-28r` [Secreta] | Munus pópuli tui, quǽsumus, Dómine, apostólica intercessióne sanctífic… | 0.8 | yes | In Vigilia Ss. Petri et Pauli Apostolorum (28/6) |
-| `Sancti/07-02cc` [Postcommunio] | Córporis sacri et pretiósi Sánguinis repléti libámine, quǽsumus, Dómin… | 0.8 | yes | commemoration in In Visitatione B. Mariæ Virginis (2/7) |
 | `Sancti/01-20` [Graduale] | Gloriósus Deus in Sanctis suis: mirábilis in majestáte, fáciens prodíg… | 0.8 | yes | Ss. Fabiani et Sebastiani Martyrum (20/1) |
 | `Sancti/05-10` [Oratio] | Sancti Antoníni, Dómine, Confessóris tui atque Pontíficis méritis adju… | 0.8 | yes | S. Antonini Episcopi et Confessoris (10/5); commemoration in In Vigilia Ascensionis |
 | `Sancti/06-21` [Graduale] | Dómine, spes mea a juventúte mea: in te confirmátus sum ex útero: de v… | 0.8 | yes | S. Aloisii Gonzagæ Confessoris (21/6) |
@@ -565,7 +499,6 @@ Each text belongs in the DO file shown, under its `[Section]` (`web/www/` in the
 | `Sancti/06-21` [Oratio] | Cœléstium donórum distribútor, Deus, qui in angélico júvene Aloísio mi… | 0.8 | yes | S. Aloisii Gonzagæ Confessoris (21/6) |
 | `Sancti/06-21` [Postcommunio] | Angelórum esca nutrítos, angélicis étiam, Dómine, da móribus vívere: e… | 0.8 | yes | S. Aloisii Gonzagæ Confessoris (21/6) |
 | `Sancti/06-21` [Secreta] | Cœlésti convívio fac nos, Dómine, nuptiáli veste indútos accúmbere: qu… | 0.8 | yes | S. Aloisii Gonzagæ Confessoris (21/6) |
-| `Sancti/06-22` [Introitus] | Sacerdótes tui, Dómine, índuant justítiam, et sancti tui exsúltent: pr… | 0.8 | yes | S. Paulini Episcopi et Confessoris (22/6) |
 | `Sancti/06-22` [Oratio] | Deus, qui ómnia pro te in hoc sǽculo relinquéntibus, céntuplum in futú… | 0.8 | yes | S. Paulini Episcopi et Confessoris (22/6) |
 | `Sancti/06-22` [Postcommunio] | Tríbue nobis per hæc sancta, Dómine, illum pietátis et humilitátis aff… | 0.8 | yes | S. Paulini Episcopi et Confessoris (22/6) |
 | `Sancti/06-22` [Secreta] | Da nobis, Dómine, perféctæ caritátis sacrifícium, exémplo sancti Pontí… | 0.8 | yes | S. Paulini Episcopi et Confessoris (22/6) |
@@ -575,7 +508,6 @@ Each text belongs in the DO file shown, under its `[Section]` (`web/www/` in the
 | `Sancti/01-21` [Graduale] | Diffúsa est grátia in lábiis tuis: proptérea benedíxit te Deus in ætér… | 0.8 | yes | S. Agnetis Virginis et Martyris (21/1) |
 | `Sancti/02-06` [Lectio] | Léctio libri Sapiéntiæ | 0.8 | yes | S. Titi Episcopi et Confessoris (6/2) |
 | `Sancti/04-29` [Oratio] | Præsta, quǽsumus, omnípotens Deus: ut beáti Petri Mártyris tui fidem c… | 0.8 | yes | S. Petri Martyris (29/4); commemoration in In Vigilia Ascensionis |
-| `Sancti/05-02` [Secreta] | Sancti N. Confessóris tui atque Pontíficis, quǽsumus, Dómine, ánnua so… | 0.8 | yes | S. Athanasii Episcopi Confessoris et Ecclesiæ Doctoris (2/5); commemoration in In Vigilia Ascensionis |
 | `Sancti/06-23` [Graduale] | Fuit homo missus a Deo, cui nomen erat Joánnes. | 0.8 | yes | In Vigilia S. Joannis Baptistæ (23/6) |
 | `Sancti/06-23` [Introitus] | Ne tímeas, Zacharía, exaudíta est orátio tua: et Elísabeth uxor tua pá… | 0.8 | yes | In Vigilia S. Joannis Baptistæ (23/6) |
 | `Sancti/06-23` [Oratio] | Præsta, quǽsumus, omnípotens Deus: ut família tua per viam salútis inc… | 0.8 | yes | In Vigilia S. Joannis Baptistæ (23/6) |
@@ -598,13 +530,11 @@ Each text belongs in the DO file shown, under its `[Section]` (`web/www/` in the
 | `Sancti/05-13` [Oratio] | Deus, qui ad errórum insídias repelléndas et apostólicæ Sedis jura pro… | 0.7 | yes | S. Roberti Bellarmino Episcopi Confessoris et Ecclesiæ Doctoris (13/5); commemoration in In Vigilia Ascensionis |
 | `Sancti/05-13` [Postcommunio] | Sacraménta, quæ súmpsimus, Dómine Deus noster, in nobis fóveant caritá… | 0.7 | yes | S. Roberti Bellarmino Episcopi Confessoris et Ecclesiæ Doctoris (13/5); commemoration in In Vigilia Ascensionis |
 | `Sancti/05-13` [Secreta] | Hóstias tibi, Dómine, in odórem suavitátis offérimus: et præsta; ut, b… | 0.7 | yes | S. Roberti Bellarmino Episcopi Confessoris et Ecclesiæ Doctoris (13/5); commemoration in In Vigilia Ascensionis |
-| `Sancti/08-09t` [Introitus] | Dispérsit, dedit paupéribus: justítia ejus manet in sǽculum sǽculi: co… | 0.7 | yes | In Vigilia S. Laurentii Mart. (9/8) |
 | `Sancti/08-09t` [Oratio] | Adésto, Dómine, supplicatiónibus nostris: et intercessióne beáti Lauré… | 0.7 | yes | In Vigilia S. Laurentii Mart. (9/8) |
 | `Sancti/08-09t` [Postcommunio] | Da, quǽsumus, Dómine, Deus noster: ut, sicut beáti Lauréntii Mártyris… | 0.7 | yes | In Vigilia S. Laurentii Mart. (9/8) |
 | `Sancti/08-09t` [Secreta] | Hóstias, Dómine, quas tibi offérimus, propítius súscipe: et, intercedé… | 0.7 | yes | In Vigilia S. Laurentii Mart. (9/8) |
 | `Sancti/09-27` [Graduale] | Clamavérunt justi, et Dóminus exaudívit eos: et ex ómnibus tribulatión… | 0.7 | yes | Ss. Cosmæ et Damiani Martyrum (27/9) |
 | `Sancti/09-27` [Offertorium] | Gloriabúntur in te omnes, qui díligunt nomen tuum: quóniam tu, Dómine,… | 0.7 | yes | Ss. Cosmæ et Damiani Martyrum (27/9) |
-| `Sancti/03-25` [Tractus] | Diffúsa est grátia in lábiis tuis: proptérea benedíxit te Deus in ætér… | 0.7 | yes | In Annuntiatione Beatæ Mariæ Virginis (25/3); In Annuntiatione Beatæ Mariæ Virginis (26/3) |
 | `Sancti/05-13` [GradualeP] | Allelúja, allelúja. | 0.7 | yes | S. Roberti Bellarmino Episcopi Confessoris et Ecclesiæ Doctoris (13/5) |
 | `Sancti/05-13` [Offertorium] | Mihi autem adhærére Deo bonum est, pónere in Dómino Deo spem meam: ut… | 0.7 | yes | S. Roberti Bellarmino Episcopi Confessoris et Ecclesiæ Doctoris (13/5) |
 | `Sancti/04-24` [Oratio] | Deus, qui beátum Fidélem, seráphico spíritus ardóre succénsum, in veræ… | 0.7 | yes | S. Fidelis de Sigmaringa Martyris (24/4) |
@@ -615,10 +545,8 @@ Each text belongs in the DO file shown, under its `[Section]` (`web/www/` in the
 | `Sancti/02-12` [Communio] | Ego vos elégi de mundo, ut eátis et fructum afferátis: et fructus vest… | 0.6 | yes | Ss. Septem Fundatorum Ordinis Servorum B. M. V. (12/2) |
 | `Sancti/05-15` [Graduale] | Allelúja, allelúja. | 0.6 | yes | S. Joannis Baptistæ de la Salle Confessoris (15/5) |
 | `Sancti/06-14` [Graduale] | Os justi meditábitur sapiéntiam, et lingua ejus loquétur judícium. | 0.6 | yes | S. Basilii Magni Confessoris et Ecclesiæ Doctoris (14/6) |
-| `Sancti/06-14` [Secreta] | Sancti N. Confessóris tui atque Pontíficis, quǽsumus, Dómine, ánnua so… | 0.6 | yes | S. Basilii Magni Confessoris et Ecclesiæ Doctoris (14/6) |
 | `Sancti/05-18` [Oratio] | Deus, qui hunc diem beáti Venántii Mártyris tui triúmpho consecrásti:… | 0.6 | yes | S. Venantii Martyris (18/5); commemoration in In Vigilia Ascensionis |
 | `Sancti/06-05` [Introitus] | Exsultábo in Jerúsalem et gaudébo in pópulo meo: et non audiétur in eo… | 0.6 | yes | S. Bonifatii Episcopi et Martyris (5/6) |
-| `Sancti/06-05` [Offertorium] | Benedícam Dóminum, qui tríbuit mihi intelléctum: providébam Deum in co… | 0.6 | yes | S. Bonifatii Episcopi et Martyris (5/6) |
 | `Sancti/06-05` [Oratio] | Deus, qui multitúdinem populórum, beáti Bonifátii Mártyris tui atque P… | 0.6 | yes | S. Bonifatii Episcopi et Martyris (5/6) |
 | `Sancti/06-05` [Secreta] | Super has hóstias, Dómine, quǽsumus, benedíctio copiósa descéndat: quæ… | 0.6 | yes | S. Bonifatii Episcopi et Martyris (5/6) |
 | `Sancti/06-11` [Graduale] | In omnem terram exívit sonus eórum: et in fines orbis terræ verba eóru… | 0.6 | yes | S. Barnabæ Apostoli (11/6) |
@@ -642,7 +570,6 @@ Each text belongs in the DO file shown, under its `[Section]` (`web/www/` in the
 | `Sancti/06-02` [Oratio] | Deus, qui nos ánnua beatórum Mártyrum tuórum Marcellíni, Petri atque E… | 0.6 | yes | commemoration in Feria II infra Hebdomadam II post Octavam Pentecostes; commemoration in Feria II post Ascensionem; commemoration in Feria III infra Hebdomadam II post Octavam Pentecostes; commemoration in Feria III post Ascensionem; and 14 more |
 | `Sancti/05-25o` [Secreta] | Múnera, quæ tibi, Dómine, lætántes offérimus, súscipe benígnus, et præ… | 0.6 | yes | commemoration in S. Gregorii VII Papæ et Confessoris (25/5) |
 | `Sancti/05-26` [Introitus] | Cáritas Dei diffúsa est in córdibus nostris per inhabitántem Spíritum… | 0.6 | yes | S. Philippi Neri Confessoris (26/5) |
-| `Sancti/05-28` [Introitus] | Sacerdótes tui, Dómine, índuant justítiam, et sancti tui exsúltent: pr… | 0.6 | yes | S. Augustini Episcopi et Confessoris (28/5) |
 | `Sancti/06-01` [Oratio] | Deus, qui novum per beátam Angelam sacrárum Virginum collégium in Eccl… | 0.6 | yes | S. Angelæ Mericiæ Virginis (1/6); commemoration in In Vigilia Ascensionis |
 | `Sancti/06-01` [Postcommunio] | Cœlésti alimónia refécti, súpplices te, Dómine, deprecámur: ut, beátæ… | 0.6 | yes | S. Angelæ Mericiæ Virginis (1/6); commemoration in In Vigilia Ascensionis |
 | `Sancti/06-01` [Secreta] | Hóstia, Dómine, quam tibi beátæ Angelæ memóriam recoléntes offérimus,… | 0.6 | yes | S. Angelæ Mericiæ Virginis (1/6); commemoration in In Vigilia Ascensionis |
@@ -655,15 +582,10 @@ Each text belongs in the DO file shown, under its `[Section]` (`web/www/` in the
 | `Sancti/02-02` [Tractus] | Suscépimus, Deus, misericórdiam tuam in médio templi tui: secúndum nom… | 0.4 | yes | In Purificatione Beatæ Mariæ Virginis (2/2) |
 | `Sancti/05-31` [Graduale] | Ipse habet in vestiménto et in fémore suo scriptum: Rex regum et Dómin… | 0.3 | yes | Beatæ Mariæ Virginis Reginæ (31/5) |
 | `Sancti/03-25` [GradualeP] | Allelúja, allelúja. | 0.3 | yes | In Annuntiatione Beatæ Mariæ Virginis (1/4); In Annuntiatione Beatæ Mariæ Virginis (2/4); In Annuntiatione Beatæ Mariæ Virginis (3/4); In Annuntiatione Beatæ Mariæ Virginis (30/3); and 7 more |
-| `Sancti/05-28` [GradualeP] | Allelúja, allelúja. | 0.3 | yes | S. Augustini Episcopi et Confessoris (28/5) |
 | `Sancti/02-11` [Graduale] | Flores apparuérunt in terra nostra, tempus putatiónis advénit, vox túr… | 0.3 | yes | In Apparitione Beatæ Mariæ Virginis (11/2) |
 | `Sancti/02-27` [Introitus] | Oculus Dei respéxit illum in bono, et eréxit eum ab humilitáte ipsíus,… | 0.3 | yes | S. Gabrielis a Virgine Perdolente Confessoris (27/2); S. Gabrielis a Virgine Perdolente Confessoris (28/2) |
 | `Sancti/02-27` [Offertorium] | O Dómine, quia ego servus tuus, et fílius ancíllæ tuæ: dirupísti víncu… | 0.3 | yes | S. Gabrielis a Virgine Perdolente Confessoris (27/2); S. Gabrielis a Virgine Perdolente Confessoris (28/2) |
 | `Sancti/02-27` [Tractus] | Quam magna multitúdo dulcédinis tuæ, Dómine, quam abscondísti timéntib… | 0.3 | yes | S. Gabrielis a Virgine Perdolente Confessoris (27/2); S. Gabrielis a Virgine Perdolente Confessoris (28/2) |
-| `Sancti/05-28` [Graduale] | Sacerdótes ejus índuam salutári: et sancti ejus exsultatióne exsultábu… | 0.3 | yes | S. Augustini Episcopi et Confessoris (28/5) |
-| `Sancti/01-27` [Tractus] | Beátus vir, qui timet Dóminum: in mandátis ejus cupit nimis, | 0.2 | yes | S. Joannis Chrysostomi Episcopi Confessoris et Ecclesiæ Doctoris (27/1) |
-| `Sancti/03-06` [Communio] | Feci judícium et justítiam, Dómine, non calumniéntur mihi supérbi: ad… | 0.1 | yes | Ss. Perpetuæ et Felicitatis Martyrum (6/3) |
-| `Sancti/12-24s` [Graduale] | Hódie sciétis, quia véniet Dóminus et salvábit nos: et mane vidébitis… | 0.1 | yes | In Vigilia Nativitatis Domini (24/12) |
 | `Sancti/12-24s` [Introitus] | Hódie sciétis, quia véniet Dóminus et salvábit nos: et mane vidébitis… | 0.1 | yes | In Vigilia Nativitatis Domini (24/12) |
 | `Sancti/02-02-quadp` [Tractus] | Suscépimus, Deus, misericórdiam tuam in médio templi tui: secúndum nom… | 0.1 | yes | In Purificatione Beatæ Mariæ Virginis (2/2) |
 | `Sancti/01-21` [Tractus] | Diffúsa est grátia in labiis tuis: proptérea benedíxit te Deus in ætér… | 0.1 | yes | S. Agnetis Virginis et Martyris (21/1) |

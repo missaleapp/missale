@@ -24,6 +24,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
 import pulido_match as pm  # noqa: E402
+from parallel_match import Parallel  # noqa: E402
 
 BOOKS = [
     # (key, OCR folder, output, source as credited)
@@ -154,6 +155,7 @@ class Stream:
 
     def text(self, start, end):
         return " ".join(self.tok[start:end])
+
 
 
 def gaps_left():
@@ -382,6 +384,8 @@ def main():
     forms = pm.vocabulary()
     FORMS = forms
     streams = {key: Stream(folder) for key, folder, _, _ in BOOKS}
+    parallels = {key: Parallel(os.path.join(folder, "pairs.jsonl")) for key, folder, _, _ in BOOKS
+                 if os.path.exists(os.path.join(folder, "pairs.jsonl"))}
     print({k: len(s.tok) for k, s in streams.items()}, "tokens")
     latin_block = pm.read_store(pm.LATIN)
     old_block = pm.read_store(pm.OLD_SPANISH)
@@ -394,31 +398,34 @@ def main():
         kind = pm.gap_kind(section)
         la = latin_block(f, section)
         old = old_block(f, section)
-        if kind is None or la is None or old is None:
+        if kind is None or la is None:
             held.append((f, section, "kind not handled yet", ""))
             continue
-        ref = pm.content(" ".join(pm.spoken(old)))
-        lat = pm.content(" ".join(pm.spoken(la)), latin=True)
-        if len(ref) < 3:
-            held.append((f, section, "too short to find", ""))
-            continue
-        n = sum(len(pm.WORD.findall(t)) for t in pm.spoken(old))
+        # The other translation (DO's Spanish before the exclusion) gives the words to look for in a
+        # book's running text; a book printed beside its Latin is searched by the Latin instead.
         cands = []
-        for key, s in streams.items():
-            for a, b in s.places(ref, n):
-                c = s.cut(a, b, ref, n)
-                if not c:
+        ref = set()
+        if old is not None:
+            ref = pm.content(" ".join(pm.spoken(old)))
+            lat = pm.content(" ".join(pm.spoken(la)), latin=True)
+            n = sum(len(pm.WORD.findall(t)) for t in pm.spoken(old))
+            for key, s in streams.items():
+                if len(ref) < 3:
                     continue
-                start, end, hk = c
-                if hk in (None, "Rubric"):
-                    continue  # no heading before it: where it begins is a guess
-                if hk != "Title" and hk not in pm.ALLOWED[kind]:
-                    continue
-                if hk == "Title" and kind != "Introitus":
-                    continue
-                raw = s.text(start, end)
-                score = pm.dice(pm.content(raw), ref) + 0.5 * pm.dice(pm.content(raw, latin=True), lat)
-                cands.append((score, key, s.page[start], raw))
+                for a, b in s.places(ref, n):
+                    c = s.cut(a, b, ref, n)
+                    if not c:
+                        continue
+                    start, end, hk = c
+                    if hk in (None, "Rubric"):
+                        continue  # no heading before it: where it begins is a guess
+                    if hk != "Title" and hk not in pm.ALLOWED[kind]:
+                        continue
+                    if hk == "Title" and kind != "Introitus":
+                        continue
+                    raw = s.text(start, end)
+                    score = pm.dice(pm.content(raw), ref) + 0.5 * pm.dice(pm.content(raw, latin=True), lat)
+                    cands.append((score, key, s.page[start], raw))
         cands.sort(key=lambda x: -x[0])
         # Each book on its own, in the order of BOOKS (the texts taken from the earlier books stay):
         # two books are two translations of the same Latin, never rivals; two places of one book
@@ -427,6 +434,18 @@ def main():
         # The book a section's text came from before goes first (a run does not change a text in use).
         before = next((k for k, *_ in BOOKS if f"{f} [{section}]" in previous[k]), None)
         for key in sorted(streams, key=lambda k: k != before):
+            if key in parallels:
+                c = parallels[key].find(pm.spoken(la), kind)
+                if c:
+                    raw, page, d = c
+                    lines, why = try_text(raw, kind, la, set(), forms, [])
+                    if lines:
+                        taken[key][f"{f} [{section}]"] = {"lines": lines, "page": page, "score": round(d, 2)}
+                        break
+                    reasons.append((why, raw[:100]))
+                else:
+                    reasons.append(("not found by its Latin", ""))
+                # Else as the other books, by the other translation's words (where there is one).
             own = [c for c in cands if c[1] == key]
             if not own or own[0][0] < 0.40:
                 reasons.append((f"not found (best {own[0][0]:.2f})" if own else "not found (best -)",
