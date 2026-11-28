@@ -55,7 +55,11 @@
     "Oratio super populum": "Oración sobre el pueblo",
     "Hic genuflectitur, et pausatur aliquantulum.": "Aquí todos se arrodillan, y se hace una breve pausa.",
     "Deinde Sacerdos absolute dicit:": "Después el sacerdote dice sin más:",
-    "Et Diaconus, si in officio Diaconatus serviat versus ad populum, junctis manibus, dicit. Alioquin ipse Sacerdos, stans in eodem loco ante librum, et non vertens se ad populum.": "Y el diácono, si sirve en el oficio de diácono, vuelto hacia el pueblo, con las manos juntas, dice; si no, el mismo sacerdote, de pie en el mismo lugar ante el libro, y sin volverse hacia el pueblo:"
+    "Et Diaconus, si in officio Diaconatus serviat versus ad populum, junctis manibus, dicit. Alioquin ipse Sacerdos, stans in eodem loco ante librum, et non vertens se ad populum.": "Y el diácono, si sirve en el oficio de diácono, vuelto hacia el pueblo, con las manos juntas, dice; si no, el mismo sacerdote, de pie en el mismo lugar ante el libro, y sin volverse hacia el pueblo:",
+    "Oratio super Populum": "Oración sobre el pueblo",
+    "Commemoratio S. Pauli": "Conmemoración de San Pablo",
+    "Pro fidei propagatione": "Por la propagación de la fe",
+    "Sedulius": "Sedulio"
   },
   "Commune/C9 [Oratio1]": [
     "Oh Dios, que entre los sacerdotes apostólicos hiciste brillar a tus siervos con la dignidad pontifical o sacerdotal: concédenos, te rogamos, que sean también asociados para siempre a su compañía."
@@ -5758,5 +5762,397 @@
   ],
   "Sancti/07-30 [Postcommunio]": [
     "Por la eficacia de este misterio, Señor, purifíquense nuestros vicios, y, por la intercesión de tus santos Mártires Abdón y Senén, cúmplanse nuestros justos deseos."
+  ],
+  "Sancti/08-01r [Secreta]": [
+    "Celebremos, Señor, con alma devota tus misterios en honor de tus santos Mártires, para que por ellos crezcan en nosotros tu protección y nuestra alegría."
+  ],
+  "Sancti/08-02 [Communio]": [
+    "Sumo sacerdote que durante su vida apuntaló la casa y en su tiempo afianzó el templo: brilló como fuego, y como incienso que se quema en el fuego."
+  ],
+  "Sancti/08-02 [Graduale]": [
+    "Me acordé, Señor, de tus juicios de antaño, y me consolé; el desaliento se apoderó de mí a causa de los pecadores que abandonan tu ley.",
+    "No escondí tu justicia en mi corazón; proclamé tu verdad y tu salvación. Aleluya, aleluya.",
+    "Él fue destinado por Dios para convertir a la nación, y quitó las abominaciones de la impiedad; dirigió su corazón hacia el Señor, y en los días de los pecadores fortaleció la piedad. Aleluya."
+  ],
+  "Sancti/08-02 [Introitus]": [
+    "El Espíritu del Señor está sobre mí, porque me ha ungido; me ha enviado a evangelizar a los pobres, a sanar a los de corazón contrito.",
+    "Escucha, pueblo mío, mi ley; inclinad vuestro oído a las palabras de mi boca.",
+    "El Espíritu del Señor está sobre mí, porque me ha ungido; me ha enviado a evangelizar a los pobres, a sanar a los de corazón contrito."
+  ],
+  "Sancti/08-02 [Offertorium]": [
+    "Honra al Señor con tus bienes, y dale las primicias de todos tus frutos. No impidas hacer el bien a quien puede hacerlo; si puedes, haz el bien tú también."
+  ],
+  "Sancti/08-02 [Oratio]": [
+    "Oh Dios, que por el bienaventurado Alfonso María, tu Confesor y Pontífice, abrasado en celo por las almas, enriqueciste a tu Iglesia con una nueva descendencia, te rogamos que, instruidos por sus saludables consejos y fortalecidos por sus ejemplos, podamos llegar felizmente a ti."
+  ],
+  "Sancti/08-02 [Postcommunio]": [
+    "Oh Dios, que hiciste del bienaventurado Alfonso María, tu Confesor y Pontífice, fiel dispensador y pregonero del divino misterio, concédenos por sus méritos y sus ruegos que tus fieles lo reciban con frecuencia, y, al recibirlo, te alaben sin fin."
+  ],
+  "Sancti/08-02 [Secreta]": [
+    "Abrasa, Señor Jesucristo, nuestros corazones en olor de suavidad con el fuego celestial del sacrificio, tú que concediste al bienaventurado Alfonso María celebrar estos misterios y ofrecerse a sí mismo por ellos como hostia santa para ti:"
+  ],
+  "Sancti/08-04 [Oratio]": [
+    "Oh Dios, que te dignaste iluminar a tu Iglesia con los méritos y las enseñanzas del bienaventurado Domingo, tu Confesor, concédele que, por su intercesión, no se vea privada de los auxilios temporales, y progrese siempre en los bienes espirituales."
+  ],
+  "Sancti/08-04 [Postcommunio]": [
+    "Concédenos, te rogamos, Dios omnipotente, que, abrumados por el peso de nuestros pecados, seamos aliviados por el patrocinio del bienaventurado Domingo, tu Confesor."
+  ],
+  "Sancti/08-04 [Secreta]": [
+    "Santifica, Señor, los dones que te están consagrados, para que, por los méritos del bienaventurado Domingo, tu Confesor, nos sirvan de remedio."
+  ],
+  "Sancti/08-09 [Oratio]": [
+    "Dios omnipotente y misericordioso, que hiciste admirable a san Juan María por su celo pastoral y por su ardor continuo en la oración y la penitencia, concédenos, te rogamos, que, por su ejemplo y su intercesión, podamos ganar para Cristo las almas de nuestros hermanos y alcanzar con ellos la gloria eterna."
+  ],
+  "Sancti/08-11 [Postcommunio]": [
+    "Hemos recibido, Señor, la prenda de la redención eterna; sea para nosotros, te rogamos, por la intercesión de tus santos Mártires, auxilio para la vida presente y también para la futura."
+  ],
+  "Sancti/08-19 [Oratio]": [
+    "Oh Dios, que inflamaste admirablemente al bienaventurado Juan, tu Confesor, para promover debidamente el culto de los sagrados Corazones de Jesús y de María, y quisiste reunir por él nuevas familias en tu Iglesia, concédenos, te rogamos, que, venerando sus piadosos méritos, seamos instruidos también por los ejemplos de sus virtudes."
+  ],
+  "Sancti/08-22cc [Oratio]": [
+    "Concédenos aplacado, Señor, te rogamos, tu auxilio, y, por la intercesión de tus bienaventurados Mártires Timoteo, Hipólito y Sinforiano, extiende sobre nosotros la diestra de tu propiciación."
+  ],
+  "Sancti/08-23 [Oratio]": [
+    "Oh Dios, que por el bienaventurado Felipe, tu Confesor, nos diste un admirable ejemplo de humildad, concede a tus siervos que, imitándolo, desprecien las prosperidades del mundo y busquen siempre las cosas celestiales."
+  ],
+  "Sancti/08-24 [Graduale]": [
+    "Los harás príncipes de toda la tierra; se acordarán de tu nombre, Señor.",
+    "Hijos te nacerán en vez de tus padres; por ello los pueblos te darán gracias.",
+    "Aleluya, aleluya.",
+    "A ti, Señor, te alaba el glorioso coro de los Apóstoles. Aleluya."
+  ],
+  "Sancti/08-25 [Oratio]": [
+    "Oh Dios, que trasladaste al bienaventurado Luis, tu Confesor, del reino terreno a la gloria del reino celestial, te rogamos que, por sus méritos y su intercesión, nos hagas partícipes del Rey de los reyes, Jesucristo, tu Hijo:"
+  ],
+  "Sancti/08-25 [Secreta]": [
+    "Concédenos, te rogamos, Dios omnipotente, que, así como el bienaventurado Luis, tu Confesor, despreciando los deleites del mundo, procuró agradar solo a Cristo Rey, así su oración nos haga aceptos a ti."
+  ],
+  "Sancti/08-27 [Graduale]": [
+    "La boca del justo meditará la sabiduría, y su lengua hablará lo que es recto.",
+    "La ley de su Dios está en su corazón, y no vacilarán sus pasos.",
+    "Aleluya, aleluya.",
+    "Bienaventurado el varón que soporta la tentación, porque, una vez probado, recibirá la corona de la vida. Aleluya."
+  ],
+  "Sancti/08-27 [Introitus]": [
+    "Acercaos, hijos, y oídme: yo os instruiré en el temor del Señor.",
+    "En todo momento bendeciré al Señor; en mis labios estará siempre su alabanza.",
+    "Acercaos, hijos, y oídme: yo os instruiré en el temor del Señor."
+  ],
+  "Sancti/08-27 [Oratio]": [
+    "Oh Dios, que por san José, tu Confesor, te dignaste proveer a tu Iglesia de un nuevo auxilio para formar a la juventud en el espíritu de inteligencia y de piedad, concédenos, te rogamos, que, por su ejemplo y su intercesión, obremos y enseñemos de tal modo que alcancemos los premios eternos."
+  ],
+  "Sancti/08-29cc [Postcommunio]": [
+    "Saciados con la abundancia del don divino, te rogamos, Señor, Dios nuestro, que, por la intercesión de la bienaventurada N., tu Mártir, vivamos siempre participando de él."
+  ],
+  "Sancti/08-29cc [Secreta]": [
+    "Recibe benigno, Señor, las ofrendas que te consagramos por los méritos de la bienaventurada N., tu Mártir, y concédenos que nos sirvan de auxilio perpetuo."
+  ],
+  "Sancti/08-29 [Graduale]": [
+    "Como la palma florecerá el justo; como el cedro del Líbano se multiplicará en la casa del Señor.",
+    "Para pregonar de mañana tu misericordia, y de noche tu fidelidad.",
+    "Aleluya, aleluya.",
+    "Como el lirio germinará el justo, y florecerá para siempre delante del Señor. Aleluya."
+  ],
+  "Sancti/08-30o [Oratio]": [
+    "Suplicantes imploramos, Señor, tu majestad, para que, así como nos alegras continuamente con la conmemoración de tus Santos, así nos defiendas siempre por su intercesión."
+  ],
+  "Sancti/09-01cc [Secreta]": [
+    "Celebremos, Señor, con alma devota tus misterios en la conmemoración de tus santos Mártires, para que por ellos crezcan en nosotros tu protección y nuestra alegría."
+  ],
+  "Sancti/09-02 [Oratio]": [
+    "Concede, te rogamos, Dios omnipotente, a tu Iglesia que merezca tener como glorioso defensor en los cielos al bienaventurado Esteban, tu Confesor, a quien tuvo como propagador mientras reinaba en la tierra."
+  ],
+  "Sancti/09-02 [Postcommunio]": [
+    "Concédenos, te rogamos, Dios omnipotente, que sigamos con la debida devoción la fe del bienaventurado Esteban, tu Confesor, que, por haber dilatado esa misma fe, mereció pasar del reino terreno a la gloria del reino celestial."
+  ],
+  "Sancti/09-02 [Secreta]": [
+    "Mira, Dios omnipotente, las ofrendas que te presentamos, y concédenos que, al celebrar los misterios de la pasión del Señor, imitemos lo que realizamos."
+  ],
+  "Sancti/09-03 [Graduale]": [
+    "Anuncié tu justicia en la gran asamblea; mira que no he cerrado mis labios: Señor, tú lo sabes.",
+    "No escondí tu justicia en mi corazón; proclamé tu fidelidad y tu auxilio. Aleluya, aleluya.",
+    "Preparas una mesa ante mí, unges con óleo mi cabeza, y mi copa rebosa. Aleluya."
+  ],
+  "Sancti/09-03 [Introitus]": [
+    "Ensalcé a un elegido de mi pueblo, lo ungí con mi óleo santo, para que mi mano esté siempre con él, y mi brazo lo fortalezca.",
+    "Cantaré eternamente las misericordias del Señor; de generación en generación anunciaré con mi boca tu fidelidad.",
+    "Ensalcé a un elegido de mi pueblo, lo ungí con mi óleo santo, para que mi mano esté siempre con él, y mi brazo lo fortalezca."
+  ],
+  "Sancti/09-03 [Oratio]": [
+    "Oh Dios, que, para defender la fe católica e instaurar todas las cosas en Cristo, llenaste de sabiduría celestial y de fortaleza apostólica a san Pío, Sumo Pontífice, concédenos propicio que, siguiendo sus enseñanzas y ejemplos, alcancemos los premios eternos."
+  ],
+  "Sancti/09-03 [Postcommunio]": [
+    "Restaurados por la virtud de la mesa celestial, te rogamos, Señor, Dios nuestro, que, por la intercesión de san Pío, Sumo Pontífice, seamos fuertes en la fe y concordes en tu caridad."
+  ],
+  "Sancti/09-03 [Secreta]": [
+    "Recibidas benignamente, Señor, nuestras ofrendas, concédenos, te rogamos, que, por la intercesión de san Pío, Sumo Pontífice, celebremos estos divinos misterios con sincera reverencia y los recibamos con alma fiel."
+  ],
+  "Sancti/09-09 [Oratio]": [
+    "Alégrenos, Señor, tu santo Gorgonio con su intercesión, y háganos gozar en su piadosa solemnidad."
+  ],
+  "Sancti/09-09 [Postcommunio]": [
+    "Llegue a tu familia, oh Dios, y la vivifique la suavidad eterna, ya que en tu Mártir Gorgonio se alimenta sin cesar del buen olor de Cristo, tu Hijo:"
+  ],
+  "Sancti/09-16cc [Oratio]": [
+    "Concede, Señor, a nuestras súplicas un éxito gozoso, para que, al recordar con devoción anual el día de la pasión de los santos Mártires Eufemia, Lucía y Geminiano, imitemos también la constancia de su fe."
+  ],
+  "Sancti/09-16cc [Postcommunio]": [
+    "Escucha, Señor, nuestras súplicas, y seamos sostenidos con auxilios continuos por tus santos Mártires Eufemia, Lucía y Geminiano, cuya fiesta celebramos solemnemente."
+  ],
+  "Sancti/09-22 [Oratio]": [
+    "Oh Dios, que adornaste al bienaventurado Tomás, Pontífice, con la virtud de una insigne misericordia para con los pobres, te rogamos que, por su intercesión, derrames benigno las riquezas de tu misericordia sobre todos los que te suplican."
+  ],
+  "Sancti/09-27 [Oratio]": [
+    "Concédenos, te rogamos, Dios omnipotente, que, al celebrar el nacimiento al cielo de tus santos Mártires Cosme y Damián, seamos librados por su intercesión de todos los males que nos amenazan."
+  ],
+  "Sancti/09-30 [Secreta]": [
+    "Concédenos, Señor, te rogamos, servirte con alma libre gracias a los dones celestiales, para que las ofrendas que te presentamos, por la intercesión del bienaventurado Jerónimo, tu Confesor, obren en nosotros la curación y la gloria."
+  ],
+  "Sancti/10-03 [Communio]": [
+    "La condujo por todas partes y la instruyó, y la guardó como a la niña de sus ojos. Como el águila, extendió sus alas, la tomó y la llevó sobre sus hombros. Solo el Señor fue su guía. ⦅Aleluya, aleluya.⦆"
+  ],
+  "Sancti/10-03 [Graduale]": [
+    "Te alabo, Padre, Señor del cielo y de la tierra, porque ocultaste estas cosas a los sabios y prudentes, y las revelaste a los pequeños.",
+    "Señor, tú eres mi esperanza desde mi juventud.",
+    "Aleluya, aleluya.",
+    "Como rosa plantada junto a las corrientes de las aguas, dad fruto; como el Líbano, exhalad olor de suavidad; floreced como el lirio, y dad fragancia, y echad ramas graciosas, y entonad un cántico de alabanza, y bendecid al Señor en sus obras. Aleluya."
+  ],
+  "Sancti/10-03 [Offertorium]": [
+    "Engrandece mi alma al Señor, y mi espíritu se llena de gozo en Dios, que me salva, pues ha mirado la pequeñez de su sierva; el Poderoso ha obrado en mí maravillas. ⦅Aleluya, aleluya.⦆"
+  ],
+  "Sancti/10-03 [Oratio]": [
+    "Señor, que dijiste: Si no os hacéis como niños, no entraréis en el reino de los cielos, concédenos, te rogamos, seguir de tal modo las huellas de santa Teresa, Virgen, en la humildad y sencillez de corazón, que alcancemos los premios eternos."
+  ],
+  "Sancti/10-03 [Postcommunio]": [
+    "Inflámenos, Señor, este misterio celestial con aquel fuego de amor con el cual santa Teresa, tu Virgen, se ofreció a ti como víctima de caridad por los hombres."
+  ],
+  "Sancti/10-03 [Secreta]": [
+    "Te rogamos, Señor, que la santa oración de santa Teresa, tu Virgen, te haga propicio nuestro sacrificio, para que, ofrecido solemnemente en su honor, te sea acepto por sus méritos."
+  ],
+  "Sancti/10-04 [Graduale]": [
+    "La boca del justo meditará la sabiduría, y su lengua hablará lo que es recto.",
+    "La ley de su Dios está en su corazón, y no vacilarán sus pasos.",
+    "Aleluya, aleluya.",
+    "Francisco, pobre y humilde, entra rico en el cielo, y es honrado con himnos celestiales. Aleluya."
+  ],
+  "Sancti/10-04 [Introitus]": [
+    "En cuanto a mí, no quiera Dios que me gloríe sino en la Cruz de nuestro Señor Jesucristo, por la cual el mundo ha sido crucificado para mí, y yo para el mundo.",
+    "A voz en grito clamé al Señor; a voz en grito supliqué al Señor.",
+    "En cuanto a mí, no quiera Dios que me gloríe sino en la Cruz de nuestro Señor Jesucristo, por la cual el mundo ha sido crucificado para mí, y yo para el mundo."
+  ],
+  "Sancti/10-06 [Oratio]": [
+    "Ayúdennos, Señor, te rogamos, las intercesiones de san Bruno, tu Confesor, para que, habiendo ofendido gravemente tu majestad con nuestros pecados, alcancemos por sus méritos y sus ruegos el perdón de nuestros delitos."
+  ],
+  "Sancti/10-10 [Oratio]": [
+    "Señor Jesucristo, modelo y premio de la verdadera humildad, te rogamos que, así como hiciste al bienaventurado Francisco glorioso imitador tuyo en el desprecio de los honores terrenos, así nos concedas tener parte en esa misma imitación y en su gloria:"
+  ],
+  "Sancti/10-11 [Offertorium]": [
+    "Estando María, su madre, desposada con José, se halló que había concebido del Espíritu Santo."
+  ],
+  "Sancti/11-14 [Graduale]": [
+    "Hallé a David, mi siervo; lo ungí con mi óleo santo; porque mi mano lo ayudará, y mi brazo lo fortalecerá.",
+    "Nada podrá contra él el enemigo, y el hijo de la iniquidad no le hará daño. Aleluya, aleluya.",
+    "Este es el Sacerdote a quien coronó el Señor. Aleluya."
+  ],
+  "Sancti/11-16 [Oratio]": [
+    "Oh Dios, que en el corazón de la bienaventurada Gertrudis, Virgen, te preparaste una agradable morada, por sus méritos y su intercesión, limpia clemente las manchas de nuestro corazón, y concédenos gozar de su compañía."
+  ],
+  "Sancti/11-22 [Graduale]": [
+    "Escucha, hija, mira e inclina tu oído, porque el Rey se ha prendado de tu hermosura.",
+    "Con tu gracia y tu hermosura, avanza, prospera y reina.",
+    "Aleluya, aleluya.",
+    "Las cinco vírgenes prudentes tomaron aceite en sus vasos con las lámparas; y a medianoche se oyó un clamor: He aquí que viene el esposo; salid al encuentro de Cristo, el Señor. Aleluya."
+  ],
+  "Sancti/11-22 [Oratio]": [
+    "Oh Dios, que nos alegras con la solemnidad anual de la bienaventurada Cecilia, tu Virgen y Mártir, concédenos imitar el ejemplo de la santa vida de aquella a quien veneramos con este oficio."
+  ],
+  "Sancti/11-22 [Secreta]": [
+    "Que esta hostia de propiciación y de alabanza, Señor, te rogamos, nos haga siempre dignos de tu favor, por la intercesión de la bienaventurada Cecilia, tu Virgen y Mártir."
+  ],
+  "Sancti/12-02 [Oratio]": [
+    "Oh Dios, dador de todos los bienes, que en tu sierva Bibiana uniste la palma del martirio a la flor de la virginidad, une a ti por la caridad nuestras almas por su intercesión, para que, alejados los peligros, alcancemos los premios eternos."
+  ],
+  "Sancti/12-06 [Graduale]": [
+    "Hallé a David, mi siervo; lo ungí con mi óleo santo; porque mi mano lo ayudará, y mi brazo lo fortalecerá.",
+    "Nada podrá contra él el enemigo, y el hijo de la iniquidad no le hará daño.",
+    "Aleluya, aleluya.",
+    "Como la palma florecerá el justo; como el cedro del Líbano se multiplicará. Aleluya."
+  ],
+  "Sancti/12-06 [Oratio]": [
+    "Oh Dios, que adornaste al bienaventurado Pontífice Nicolás con innumerables milagros, concédenos, te rogamos, que por sus méritos y sus ruegos seamos librados de los fuegos del infierno."
+  ],
+  "Sancti/12-06 [Postcommunio]": [
+    "Los sacrificios que hemos recibido, Señor, en la solemnidad de tu santo Pontífice Nicolás, nos guarden con protección eterna."
+  ],
+  "Sancti/12-06 [Secreta]": [
+    "Santifica, Señor Dios, te rogamos, estos dones que te ofrecemos en la solemnidad de tu santo Obispo Nicolás, para que por ellos sea dirigida nuestra vida en todas partes, en la adversidad y en la prosperidad."
+  ],
+  "Sancti/12-07 [Postcommunio]": [
+    "Al recibir los sacramentos de nuestra salvación, concédenos, te rogamos, Dios omnipotente, que nos ayude en todas partes la oración del bienaventurado Ambrosio, tu Confesor y Pontífice, en cuyo honor hemos ofrecido estos dones a tu majestad."
+  ],
+  "Sancti/12-07 [Secreta]": [
+    "Dios omnipotente y eterno, haz que los dones ofrecidos a tu majestad nos sirvan para la salvación perpetua, por la intercesión del bienaventurado Ambrosio, tu Confesor y Pontífice."
+  ],
+  "Sancti/12-21 [Graduale]": [
+    "Muy honrados son tus amigos, oh Dios; su principado es en extremo poderoso.",
+    "Si los cuento, serán más numerosos que la arena. Aleluya, aleluya.",
+    "Alegraos, justos, en el Señor; a los rectos conviene la alabanza. Aleluya."
+  ],
+  "Sancti/12-21 [Oratio]": [
+    "Concédenos, Señor, te rogamos, gloriarnos en la solemnidad de tu bienaventurado Apóstol Tomás, para que seamos siempre sostenidos por su patrocinio, y sigamos su fe con la debida devoción."
+  ],
+  "Sancti/12-21 [Secreta]": [
+    "Te ofrecemos, Señor, el tributo de nuestra servidumbre, suplicándote humildemente que, por los sufragios del bienaventurado Apóstol Tomás, guardes en nosotros tus dones, ya que en honor de su confesión te inmolamos estas hostias de alabanza."
+  ],
+  "Sancti/02-27 [Oratio]": [
+    "Oh Dios, que enseñaste al bienaventurado Gabriel a meditar asiduamente los dolores de tu dulcísima Madre, y por ella lo ensalzaste con la gloria de la santidad y de los milagros, concédenos, por su intercesión y su ejemplo, unirnos de tal modo a las lágrimas de tu Madre, que seamos salvados por su protección maternal:"
+  ],
+  "Sancti/02-27 [Postcommunio]": [
+    "Recibe propicio, Señor, por las manos de la gloriosa siempre Virgen María, las acciones de gracias que te damos en la fiesta de san Gabriel, tu Confesor, por los dones recibidos; de ella tomaste aquella carne cuya dulzura hemos merecido gustar en este banquete de salvación:"
+  ],
+  "Sancti/02-27 [Secreta]": [
+    "Al ofrecerte, Señor, la hostia de salvación en memoria de san Gabriel, haz que recordemos debidamente el sacrificio de tu muerte, y, por los méritos de la Virgen dolorosa, recibamos abundantemente el fruto de ese mismo sacrificio:"
+  ],
+  "Sancti/06-26 [Graduale]": [
+    "¡Mirad qué bueno y qué agradable es que los hermanos vivan unidos!",
+    "Es como el ungüento sobre la cabeza, que desciende por la barba, la barba de Aarón. Aleluya, aleluya.",
+    "Esta es la verdadera fraternidad, que venció los crímenes del mundo: siguió a Cristo, y posee el ínclito reino celestial. Aleluya."
+  ],
+  "Sancti/06-26 [Introitus]": [
+    "Muchas son las tribulaciones de los justos, y de todas ellas los libró el Señor; el Señor guarda todos sus huesos, ni uno solo de ellos será quebrantado.",
+    "Bendeciré al Señor en todo tiempo; su alabanza estará siempre en mi boca.",
+    "Muchas son las tribulaciones de los justos, y de todas ellas los libró el Señor; el Señor guarda todos sus huesos, ni uno solo de ellos será quebrantado."
+  ],
+  "Sancti/06-26 [Offertorium]": [
+    "Que se gloríen en ti cuantos aman tu nombre, pues tú, Señor, bendices al justo; con tu benevolencia, Señor, nos rodeaste como con un escudo y nos coronaste."
+  ],
+  "Sancti/06-26 [Oratio]": [
+    "Te rogamos, Dios omnipotente, que nos colme la doble alegría de la fiesta de hoy, que procede de la glorificación de los bienaventurados Juan y Pablo, a quienes una misma fe y un mismo martirio hicieron verdaderamente hermanos."
+  ],
+  "Sancti/06-26 [Postcommunio]": [
+    "Hemos recibido, Señor, los sacramentos celestiales al celebrar la solemnidad de tus santos Mártires Juan y Pablo; concédenos, te rogamos, que lo que celebramos en el tiempo lo alcancemos en los gozos eternos."
+  ],
+  "Sancti/06-26 [Secreta]": [
+    "Recibe benigno, Señor, las ofrendas que te consagramos por los méritos de tus santos Mártires Juan y Pablo, y concédenos que nos sirvan de auxilio perpetuo."
+  ],
+  "Sancti/02-09 [Oratio]": [
+    "Oh Dios, que hiciste del bienaventurado Cirilo, tu Confesor y Pontífice, invicto defensor de la divina maternidad de la bienaventurada Virgen María, concédenos, por su intercesión, que, creyéndola verdaderamente Madre de Dios, seamos salvados por su protección maternal."
+  ],
+  "Sancti/02-11 [Oratio]": [
+    "Oh Dios, que por la Concepción inmaculada de la Virgen preparaste a tu Hijo una morada digna, te rogamos suplicantes que, al celebrar la Aparición de la misma Virgen, alcancemos la salud del alma y del cuerpo."
+  ],
+  "Sancti/02-11 [Postcommunio]": [
+    "Sostenga, Señor, la diestra de tu Madre inmaculada a los que has saciado con el alimento celestial, para que, con su ayuda, merezcamos llegar a la patria eterna:"
+  ],
+  "Sancti/02-11 [Secreta]": [
+    "Que la hostia de alabanza que te ofrecemos, Señor, por los méritos de la gloriosa e inmaculada Virgen, suba hasta ti en olor de suavidad, y nos alcance la deseada salud del cuerpo y del alma."
+  ],
+  "Sancti/02-24 [Tractus]": [
+    "Muy honrados son tus amigos, oh Dios; su principado es en extremo poderoso.",
+    "Si los cuento, serán más numerosos que la arena.",
+    "Le concediste el deseo de su alma, y no le negaste lo que pedían sus labios.",
+    "Porque te adelantaste a él con bendiciones de dulzura.",
+    "Pusiste sobre su cabeza una corona de piedras preciosas."
+  ],
+  "Sancti/03-04 [Oratio]": [
+    "Oh Dios, que en medio de las delicias reales y los atractivos del mundo fortaleciste a san Casimiro con la virtud de la constancia, te rogamos que, por su intercesión, tus fieles desprecien lo terreno y aspiren siempre a lo celestial."
+  ],
+  "Sancti/03-07 [Oratio]": [
+    "Oh Dios, que esclareces a tu Iglesia con la admirable erudición del bienaventurado Tomás, tu Confesor, y la fecundas con su santa actividad, concédenos, te rogamos, comprender con la inteligencia lo que enseñó, y cumplir con la imitación lo que hizo."
+  ],
+  "Sancti/06-28r [Communio]": [
+    "Simón, hijo de Juan, ¿me quieres más que estos? Señor, tú conoces todas las cosas; bien sabes, Señor, que yo te quiero."
+  ],
+  "Sancti/06-28r [Graduale]": [
+    "Por toda la tierra resonó su voz, y su palabra llegó hasta el fin del mundo.",
+    "Los cielos cuentan la gloria de Dios, y el firmamento anuncia la obra de sus manos."
+  ],
+  "Sancti/06-28r [Introitus]": [
+    "Dijo el Señor a Pedro: Cuando eras más joven, te ceñías e ibas adonde querías; pero cuando seas viejo, extenderás tus manos, y otro te ceñirá y te llevará adonde tú no quieres. Esto lo dijo indicando con qué muerte había de glorificar a Dios.",
+    "Los cielos cuentan la gloria de Dios, y el firmamento anuncia la obra de sus manos.",
+    "Dijo el Señor a Pedro: Cuando eras más joven, te ceñías e ibas adonde querías; pero cuando seas viejo, extenderás tus manos, y otro te ceñirá y te llevará adonde tú no quieres. Esto lo dijo indicando con qué muerte había de glorificar a Dios."
+  ],
+  "Sancti/06-28r [Oratio]": [
+    "Concédenos, te rogamos, Dios omnipotente, que no permitas que seamos sacudidos por ninguna perturbación, ya que nos has afianzado sobre la piedra de la confesión apostólica."
+  ],
+  "Sancti/06-28r [Secreta]": [
+    "Santifica, Señor, te rogamos, por la intercesión de los Apóstoles, la ofrenda de tu pueblo, y purifícanos de las manchas de nuestros pecados."
+  ],
+  "Sancti/01-20 [Graduale]": [
+    "Glorioso es Dios en sus Santos, admirable en majestad, obrador de prodigios.",
+    "Tu diestra, Señor, se ha engrandecido en fortaleza; tu diestra ha destrozado a los enemigos.",
+    "Aleluya, aleluya.",
+    "Tus Santos, Señor, te bendecirán; proclamarán la gloria de tu reino. Aleluya."
+  ],
+  "Sancti/05-10 [Oratio]": [
+    "Ayúdennos, Señor, los méritos de san Antonino, tu Confesor y Pontífice, para que, así como proclamamos que tú eres admirable en él, así nos gloriemos de que has sido misericordioso con nosotros."
+  ],
+  "Sancti/06-21 [Graduale]": [
+    "Señor, tú eres mi esperanza desde mi juventud; en ti me he apoyado desde el seno materno; desde el vientre de mi madre tú eres mi protector.",
+    "A mí, en cambio, me acogiste por mi inocencia, y me afianzaste en tu presencia para siempre.",
+    "Aleluya, aleluya.",
+    "Bienaventurado aquel a quien elegiste y tomaste contigo: habitará en tus atrios. Aleluya."
+  ],
+  "Sancti/06-21 [Offertorium]": [
+    "¿Quién podrá subir al monte del Señor, quién permanecerá en su recinto santo? El que tiene limpias las manos y puro el corazón."
+  ],
+  "Sancti/06-21 [Oratio]": [
+    "Oh Dios, distribuidor de los dones celestiales, que en el angélico joven Luis uniste una admirable inocencia de vida a una penitencia igual, concédenos, por sus méritos y sus ruegos, que, ya que no lo hemos seguido inocente, lo imitemos penitente."
+  ],
+  "Sancti/06-21 [Postcommunio]": [
+    "Alimentados con el pan de los Ángeles, concédenos, Señor, vivir también con costumbres angélicas, y, a ejemplo de aquel a quien hoy honramos, permanecer siempre en acción de gracias."
+  ],
+  "Sancti/06-21 [Secreta]": [
+    "Haz, Señor, que nos sentemos en el banquete celestial revestidos del traje nupcial, que la piadosa preparación y las continuas lágrimas del bienaventurado Luis adornaban con perlas inestimables."
+  ],
+  "Sancti/06-22 [Oratio]": [
+    "Oh Dios, que a los que dejan todo por ti en este siglo prometiste el ciento por uno en el venidero y la vida eterna, concédenos propicio que, siguiendo las huellas del santo Pontífice Paulino, podamos despreciar lo terreno y desear solo lo celestial:"
+  ],
+  "Sancti/06-22 [Postcommunio]": [
+    "Concédenos, Señor, por estos santos misterios, aquel afecto de piedad y de humildad que tu santo Pontífice Paulino bebió en esta fuente divina, y, por su intercesión, derrama benigno las riquezas de tu gracia sobre todos los que te suplican."
+  ],
+  "Sancti/06-22 [Secreta]": [
+    "Concédenos, Señor, a ejemplo del santo Pontífice Paulino, unir a la oblación del altar el sacrificio de una caridad perfecta, y merecer, con el afán de hacer el bien, tu misericordia eterna."
+  ],
+  "Sancti/06-30 [Oratio]": [
+    "Oh Dios, que enseñaste a la multitud de los gentiles por la predicación del bienaventurado Apóstol Pablo, concédenos, te rogamos, que sintamos ante ti el patrocinio de aquel cuyo nacimiento al cielo celebramos.",
+    "Oh Dios, que, al entregar a tu bienaventurado Apóstol Pedro las llaves del reino de los cielos, le diste el poder pontificio de atar y desatar, concédenos que, con el auxilio de su intercesión, seamos librados de las ataduras de nuestros pecados:"
+  ],
+  "Sancti/06-30 [Postcommunio]": [
+    "Habiendo recibido, Señor, los sacramentos, te suplicamos que, por la intercesión de tu bienaventurado Apóstol Pablo, lo que se ha celebrado para su gloria nos sirva de remedio.",
+    "Alégrenos, Señor, la ofrenda presentada, para que, así como en tu Apóstol Pedro proclamamos tu grandeza, así por él recibamos la abundancia de tu perdón."
+  ],
+  "Sancti/01-21 [Graduale]": [
+    "La gracia está derramada en tus labios; por eso te bendijo Dios para siempre.",
+    "Por la verdad, la mansedumbre y la justicia; y tu diestra te guiará maravillosamente.",
+    "Aleluya, aleluya.",
+    "Las cinco vírgenes prudentes tomaron aceite en sus vasos con las lámparas; y a medianoche se oyó un clamor: He aquí que viene el esposo; salid al encuentro de Cristo, el Señor. Aleluya."
+  ],
+  "Sancti/04-29 [Oratio]": [
+    "Concédenos, te rogamos, Dios omnipotente, que sigamos con la debida devoción la fe del bienaventurado Pedro, tu Mártir, que, por haber dilatado esa misma fe, mereció obtener la palma del martirio."
+  ],
+  "Sancti/06-23 [Graduale]": [
+    "Hubo un hombre enviado por Dios, que se llamaba Juan.",
+    "Este vino para dar testimonio de la luz, y preparar al Señor un pueblo perfecto."
+  ],
+  "Sancti/06-23 [Introitus]": [
+    "No temas, Zacarías, tu oración ha sido escuchada: Isabel, tu mujer, te dará un hijo, y le pondrás por nombre Juan; y será grande delante del Señor, y será lleno del Espíritu Santo ya desde el seno de su madre; y muchos se alegrarán en su nacimiento.",
+    "Señor, en tu poder se alegrará el rey, y en tu salvación se regocijará en gran manera.",
+    "No temas, Zacarías, tu oración ha sido escuchada: Isabel, tu mujer, te dará un hijo, y le pondrás por nombre Juan; y será grande delante del Señor, y será lleno del Espíritu Santo ya desde el seno de su madre; y muchos se alegrarán en su nacimiento."
+  ],
+  "Sancti/06-23 [Oratio]": [
+    "Concédenos, te rogamos, Dios omnipotente, que tu familia camine por la senda de la salvación, y, siguiendo las exhortaciones del bienaventurado Juan, el Precursor, llegue segura a aquel que él anunció, nuestro Señor Jesucristo, tu Hijo:"
+  ],
+  "Sancti/06-23 [Postcommunio]": [
+    "Acompáñenos, Señor, la ilustre oración del bienaventurado Juan Bautista, y pida que nos sea propicio aquel cuya venida anunció, nuestro Señor Jesucristo, tu Hijo:"
+  ],
+  "Sancti/06-23 [Secreta]": [
+    "Santifica, Señor, los dones ofrecidos, y, por la intercesión del bienaventurado Juan Bautista, purifícanos por ellos de las manchas de nuestros pecados."
+  ],
+  "Sancti/06-25 [Oratio]": [
+    "Oh Dios, que pusiste en tus Santos ejemplo y amparo para nuestra flaqueza, a fin de que recorriéramos el camino de la salvación, concédenos venerar de tal modo los méritos del bienaventurado Abad Guillermo, que obtengamos sus sufragios y sigamos sus huellas."
+  ],
+  "Sancti/06-18 [Oratio]": [
+    "Oh Dios, que quisiste ilustrar a tu Iglesia con la admirable erudición y los preclaros méritos de la vida del bienaventurado Efrén, tu Confesor y Doctor, te suplicamos humildemente que, por su intercesión, la defiendas con tu perpetuo poder contra las asechanzas del error y de la maldad."
   ]
 }
