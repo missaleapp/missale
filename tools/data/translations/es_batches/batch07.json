@@ -1,0 +1,332 @@
+{
+ "_note": "This missal's own Spanish, translated from the Latin by Claude (AI), 2026-11-28; merged into es.json by tools/ocr/merge_batch.py.",
+ "Tempora/Quad3-6 [Super populum]": [
+  "Humillad vuestras cabezas ante Dios.",
+  "Tiende, Señor, a tus fieles la mano del socorro celestial, de modo que te busquen con todo el corazón y logren obtener lo que con justicia te piden."
+ ],
+ "Tempora/Quad4-2 [Communio]": [
+  "Nos alegraremos en tu salvación, y nos gloriaremos en el nombre del Señor, Dios nuestro."
+ ],
+ "Tempora/Quad4-2 [Graduale]": [
+  "Levántate, Señor, ayúdanos, y líbranos por amor de tu nombre.",
+  "Oh Dios, con nuestros oídos lo oímos, y nuestros padres nos contaron la obra que hiciste en sus días y en los días antiguos."
+ ],
+ "Tempora/Quad4-2 [Super populum]": [
+  "Humillad vuestras cabezas ante Dios.",
+  "Ten misericordia, Señor, de tu pueblo, y concédele propicio respirar en medio de las continuas tribulaciones que lo afligen."
+ ],
+ "Tempora/Quad4-3 [Communio]": [
+  "El Señor hizo lodo con la saliva y me untó los ojos; fui, me lavé, vi, y creí en Dios."
+ ],
+ "Tempora/Quad4-3 [Graduale]": [
+  "Dichosa la nación cuyo Dios es el Señor, el pueblo que el Señor eligió por herencia suya.",
+  "Por la palabra del Señor fueron hechos los cielos, y por el aliento de su boca todo su ejército.",
+  "Señor, no nos pagues según nuestros pecados que hemos cometido, ni según nuestras iniquidades.",
+  "Señor, no te acuerdes",
+  "de nuestras antiguas iniquidades; vengan pronto a nuestro encuentro tus misericordias, porque estamos sumamente abatidos.",
+  "Ayúdanos, oh Dios, salvador nuestro, y, por la gloria de tu nombre, Señor, líbranos, y perdona nuestros pecados por amor de tu nombre."
+ ],
+ "Tempora/Quad4-3 [Introitus]": [
+  "Cuando sea santificado en vosotros, os reuniré de todas las tierras, y derramaré sobre vosotros agua pura, y quedaréis limpios de todas vuestras inmundicias, y os daré un espíritu nuevo.",
+  "Bendeciré al Señor en todo tiempo; su alabanza estará siempre en mi boca.",
+  "Cuando sea santificado en vosotros, os reuniré de todas las tierras, y derramaré sobre vosotros agua pura, y quedaréis limpios de todas vuestras inmundicias, y os daré un espíritu nuevo."
+ ],
+ "Tempora/Quad4-3 [Super populum]": [
+  "Humillad vuestras cabezas ante Dios.",
+  "Estén abiertos, Señor, los oídos de tu misericordia a las súplicas de los que te ruegan; y, para conceder a los que piden lo que desean, haz que te pidan lo que te agrada."
+ ],
+ "Tempora/Quad4-4 [Introitus]": [
+  "Alégrese el corazón de los que buscan al Señor; buscad al Señor, y sed fortalecidos; buscad siempre su rostro.",
+  "Alabad al Señor, e invocad su nombre; anunciad entre las naciones sus obras.",
+  "Alégrese el corazón de los que buscan al Señor; buscad al Señor, y sed fortalecidos; buscad siempre su rostro."
+ ],
+ "Tempora/Quad4-4 [Offertorium]": [
+  "Señor, apresúrate a socorrerme; sean confundidos todos los que traman males contra tus siervos."
+ ],
+ "Tempora/Quad4-4 [Super populum]": [
+  "Humillad vuestras cabezas ante Dios.",
+  "Oh Dios, fundador y guía de tu pueblo, aparta de él los pecados que lo combaten, para que siempre te sea agradable y viva seguro con tu protección."
+ ],
+ "Tempora/Quad4-5 [Communio]": [
+  "Viendo el Señor a las hermanas de Lázaro llorando junto al sepulcro, lloró delante de los judíos, y clamó: Lázaro, sal fuera; y salió, atado de manos y pies, el que llevaba cuatro días muerto."
+ ],
+ "Tempora/Quad4-5 [Graduale]": [
+  "Mejor es confiar en el Señor que confiar en el hombre.",
+  "Mejor es esperar en el Señor que esperar en los príncipes.",
+  "Señor, no nos pagues según nuestros pecados que hemos cometido, ni según nuestras iniquidades.",
+  "Señor, no te acuerdes de nuestras antiguas iniquidades; vengan pronto a nuestro encuentro tus misericordias, porque estamos sumamente abatidos.",
+  "Ayúdanos, oh Dios, salvador nuestro, y, por la gloria de tu nombre, Señor, líbranos, y perdona nuestros pecados por amor de tu nombre."
+ ],
+ "Tempora/Quad4-5 [Introitus]": [
+  "La meditación de mi corazón esté siempre en tu presencia, Señor, mi ayuda y mi redentor.",
+  "Los cielos cuentan la gloria de Dios, y el firmamento anuncia las obras de sus manos.",
+  "La meditación de mi corazón esté siempre en tu presencia, Señor, mi ayuda y mi redentor."
+ ],
+ "Tempora/Quad4-5 [Super populum]": [
+  "Humillad vuestras cabezas ante Dios.",
+  "Concédenos, te rogamos, Dios omnipotente, que los que, conscientes de nuestra flaqueza, confiamos en tu poder, nos alegremos siempre bajo tu bondad."
+ ],
+ "Tempora/Quad4-6 [Communio]": [
+  "El Señor me gobierna, y nada me faltará; en lugar de buenos pastos me ha puesto; me ha conducido junto a las aguas que reconfortan."
+ ],
+ "Tempora/Quad4-6 [Graduale]": [
+  "A ti, Señor, se ha confiado el pobre; tú serás el amparo del huérfano.",
+  "¿Por qué, Señor, te has alejado, nos desprecias en el tiempo de la necesidad, en la tribulación? Mientras el impío se ensoberbece, el pobre se consume."
+ ],
+ "Tempora/Quad4-6 [Introitus]": [
+  "Los que tenéis sed, venid a las aguas, dice el Señor; y los que no tenéis dinero, venid y bebed con alegría.",
+  "Atiende, pueblo mío, a mi ley; inclinad vuestro oído a las palabras de mi boca.",
+  "Los que tenéis sed, venid a las aguas, dice el Señor; y los que no tenéis dinero, venid y bebed con alegría."
+ ],
+ "Tempora/Quad4-6 [Offertorium]": [
+  "El Señor se ha hecho mi firmeza, mi refugio y mi libertador; y en él esperaré."
+ ],
+ "Tempora/Quad4-6 [Super populum]": [
+  "Humillad vuestras cabezas ante Dios.",
+  "Oh Dios, que con los que esperan en ti prefieres compadecerte antes que airarte: concédenos llorar dignamente los males que hemos hecho, para que merezcamos hallar la gracia de tu consuelo."
+ ],
+ "Tempora/Quad5-2 [Graduale]": [
+  "Defiende mi causa, Señor; líbrame del hombre inicuo y engañador.",
+  "Envía tu luz y tu verdad; ellas me guiaron y me condujeron a tu monte santo."
+ ],
+ "Tempora/Quad5-2 [Introitus]": [
+  "Espera en el Señor, pórtate varonilmente; esfuércese tu corazón, y espera en el Señor.",
+  "El Señor es mi luz y mi salvación: ¿a quién temeré?",
+  "Espera en el Señor, pórtate varonilmente; esfuércese tu corazón, y espera en el Señor."
+ ],
+ "Tempora/Quad5-2 [Super populum]": [
+  "Humillad vuestras cabezas ante Dios.",
+  "Concédenos, Señor, te rogamos, un servicio perseverante en tu voluntad, para que en nuestros días crezca en méritos y en número el pueblo que te sirve."
+ ],
+ "Tempora/Quad5-3 [Communio]": [
+  "Entre los inocentes lavaré mis manos, y rodearé, Señor, tu altar, para escuchar el canto de tu alabanza y narrar todos tus prodigios."
+ ],
+ "Tempora/Quad5-3 [Graduale]": [
+  "Te ensalzaré, Señor, porque me has acogido, y no has dejado que mis enemigos se alegren a costa mía.",
+  "Señor, Dios mío, a ti clamé, y me sanaste; Señor, sacaste mi alma del abismo, me salvaste de entre los que bajan a la fosa.",
+  "Señor, no nos pagues según nuestros pecados que hemos cometido, ni según nuestras iniquidades.",
+  "Señor, no te acuerdes de nuestras antiguas iniquidades; vengan pronto a nuestro encuentro tus misericordias, porque estamos sumamente abatidos.",
+  "Ayúdanos, oh Dios, salvador nuestro, y, por la gloria de tu nombre, Señor, líbranos, y perdona nuestros pecados por amor de tu nombre."
+ ],
+ "Tempora/Quad5-3 [Introitus]": [
+  "Libertador mío de las naciones airadas: me levantarás sobre los que se alzan contra mí; del hombre inicuo me librarás, Señor.",
+  "Te amaré, Señor, fortaleza mía; el Señor es mi firmeza, mi refugio y mi libertador.",
+  "Libertador mío de las naciones airadas: me levantarás sobre los que se alzan contra mí; del hombre inicuo me librarás, Señor."
+ ],
+ "Tempora/Quad5-3 [Super populum]": [
+  "Humillad vuestras cabezas ante Dios.",
+  "Atiende, Dios omnipotente, nuestras súplicas, y a quienes concedes la confianza de esperar en tu bondad, otórgales benigno el efecto de tu acostumbrada misericordia."
+ ],
+ "Tempora/Quad5-4 [Graduale]": [
+  "Traed ofrendas y entrad en sus atrios; adorad al Señor en su santa morada.",
+  "El Señor descubrió las espesuras, y en su templo todos proclamarán su gloria."
+ ],
+ "Tempora/Quad5-4 [Introitus]": [
+  "Todo lo que nos has hecho, Señor, con justo juicio lo has hecho, porque pecamos contra ti y no obedecimos tus mandamientos; pero da gloria a tu nombre, y trátanos según la grandeza de tu misericordia.",
+  "Dichosos los de vida intachable, los que caminan en la ley del Señor.",
+  "Todo lo que nos has hecho, Señor, con justo juicio lo has hecho, porque pecamos contra ti y no obedecimos tus mandamientos; pero da gloria a tu nombre, y trátanos según la grandeza de tu misericordia."
+ ],
+ "Tempora/Quad5-4 [Super populum]": [
+  "Humillad vuestras cabezas ante Dios.",
+  "Sé propicio, Señor, te rogamos, a tu pueblo, para que, rechazando lo que no te agrada, se llene más bien del deleite de tus mandamientos."
+ ],
+ "Tempora/Quad5-5Feria [Communio]": [
+  "No me entregues, Señor, a la voluntad de mis perseguidores, porque se han levantado contra mí testigos inicuos, y la iniquidad se ha mentido a sí misma."
+ ],
+ "Tempora/Quad5-5Feria [Graduale]": [
+  "Mis enemigos me hablaban de paz, y en su ira me hostigaban.",
+  "Tú lo has visto, Señor; no calles, no te apartes de mí.",
+  "Señor, no nos pagues según nuestros pecados que hemos cometido, ni según nuestras iniquidades.",
+  "Señor, no te acuerdes de nuestras antiguas iniquidades; vengan pronto a nuestro encuentro tus misericordias, porque estamos sumamente abatidos.",
+  "Ayúdanos, oh Dios, salvador nuestro, y, por la gloria de tu nombre, Señor, líbranos, y perdona nuestros pecados por amor de tu nombre."
+ ],
+ "Tempora/Quad5-5Feria [Introitus]": [
+  "Compadécete de mí, Señor, que estoy en angustia; sálvame y arráncame del poder de mis enemigos y de quienes me persiguen; que no quede yo confundido, Señor, pues a ti te he invocado.",
+  "En ti, Señor, he esperado, no sea yo confundido para siempre; por tu justicia líbrame.",
+  "Compadécete de mí, Señor, que estoy en angustia; sálvame y arráncame del poder de mis enemigos y de quienes me persiguen; que no quede yo confundido, Señor, pues a ti te he invocado."
+ ],
+ "Tempora/Quad5-5Feria [Offertorium]": [
+  "Señor, tú eres bendito; instrúyeme en tus mandatos; no me abandones a los soberbios que me calumnian, y tendré qué responder a quienes me afrentan."
+ ],
+ "Tempora/Quad5-6 [Graduale]": [
+  "Mis enemigos me hablaban de paz, y en su ira me hostigaban.",
+  "Tú lo has visto, Señor; no calles, no te apartes de mí."
+ ],
+ "Tempora/Quad5-6 [Super populum]": [
+  "Humillad vuestras cabezas ante Dios.",
+  "Que tu diestra, Señor, te rogamos, proteja al pueblo que te suplica, y, purificado, lo instruya benigna, para que, con el consuelo presente, avance hacia los bienes futuros."
+ ],
+ "Tempora/Quadp3-5 [Communio]": [
+  "Servid al Señor con temor, y alegraos en él con temblor; abrazad la enseñanza, para que no os perdáis del recto camino."
+ ],
+ "Tempora/Quadp3-5 [Graduale]": [
+  "Una sola cosa he pedido al Señor, y ésta buscaré: habitar en la casa del Señor,",
+  "para gozar de la dulzura del Señor, y estar protegido en su santo templo.",
+  "Señor, no nos pagues según nuestros pecados que hemos cometido, ni según nuestras iniquidades.",
+  "Señor, no te acuerdes de nuestras antiguas iniquidades; vengan pronto a nuestro encuentro tus misericordias, porque estamos sumamente abatidos.",
+  "Ayúdanos, oh Dios, salvador nuestro, y, por la gloria de tu nombre, Señor, líbranos, y perdona nuestros pecados por amor de tu nombre."
+ ],
+ "Tempora/Quadp3-5 [Introitus]": [
+  "Oyó el Señor, y tuvo misericordia de mí; el Señor se ha hecho mi ayuda.",
+  "Te ensalzaré, Señor, porque me has acogido, y no has dejado que mis enemigos se alegren a costa mía.",
+  "Oyó el Señor, y tuvo misericordia de mí; el Señor se ha hecho mi ayuda."
+ ],
+ "Tempora/Quadp3-5 [Super populum]": [
+  "Humillad vuestras cabezas ante Dios.",
+  "Protege, Señor, a tu pueblo, y purifícalo con clemencia de todos sus pecados, porque ninguna adversidad le dañará, si ninguna iniquidad lo domina."
+ ],
+ "Tempora/Quadp3-6 [Graduale]": [
+  "Una sola cosa he pedido al Señor, y ésta buscaré: habitar en la casa del Señor,",
+  "para gozar de la dulzura del Señor, y estar protegido en su santo templo."
+ ],
+ "Tempora/Quadp3-6 [Super populum]": [
+  "Humillad vuestras cabezas ante Dios.",
+  "Que tus fieles, oh Dios, sean fortalecidos por tus dones, para que, recibiéndolos, los busquen, y, buscándolos, los reciban sin fin."
+ ],
+ "Tempora/Quad1-6 [Communio]": [
+  "Señor, Dios mío, en ti he esperado: líbrame de todos los que me persiguen, y sálvame."
+ ],
+ "Tempora/Quad1-6 [Introitus]": [
+  "Llegue mi oración a tu presencia; inclina tu oído a mi súplica, Señor.",
+  "Señor, Dios de mi salvación, de día y de noche he clamado ante ti.",
+  "Llegue mi oración a tu presencia; inclina tu oído a mi súplica, Señor."
+ ],
+ "Tempora/Quad1-6 [Offertorium]": [
+  "Señor, Dios de mi salvación, de día y de noche he clamado ante ti; llegue mi oración a tu presencia, Señor."
+ ],
+ "Tempora/Quad1-6 [OratioL1]": [
+  "Mira, oh Dios, protector nuestro, para que los que somos oprimidos por el peso de nuestros males, alcanzada tu misericordia, te sirvamos con alma libre."
+ ],
+ "Tempora/Quad1-6 [Super populum]": [
+  "Humillad vuestras cabezas ante Dios.",
+  "Que la bendición deseada, oh Dios, fortalezca a tus fieles, para que nunca se aparten de tu voluntad y siempre se alegren de tus beneficios."
+ ],
+ "Tempora/Quad1-5 [Graduale]": [
+  "Salva, Dios mío, a tu siervo, que espera en ti.",
+  "Escucha, Señor, mi oración.",
+  "Señor, no nos pagues según nuestros pecados que hemos cometido, ni según nuestras iniquidades.",
+  "Señor, no te acuerdes de nuestras antiguas iniquidades; vengan pronto a nuestro encuentro tus misericordias, porque estamos sumamente abatidos.",
+  "Ayúdanos, oh Dios, salvador nuestro, y, por la gloria de tu nombre, Señor, líbranos, y perdona nuestros pecados por amor de tu nombre."
+ ],
+ "Tempora/Quad1-5 [Introitus]": [
+  "Sácame de mis apuros, Señor; contempla mi abatimiento y mi fatiga, y perdóname todos mis pecados.",
+  "A ti, Señor, levanté mi alma; Dios mío, en ti confío, no sea yo avergonzado.",
+  "Sácame de mis apuros, Señor; contempla mi abatimiento y mi fatiga, y perdóname todos mis pecados."
+ ],
+ "Tempora/Quad1-5 [Super populum]": [
+  "Humillad vuestras cabezas ante Dios.",
+  "Escúchanos, Dios misericordioso, y muestra a nuestras almas la luz de tu gracia."
+ ],
+ "Tempora/Quad2-2 [Communio]": [
+  "Contaré todas tus maravillas; me alegraré y me regocijaré en ti; cantaré salmos a tu nombre, Altísimo."
+ ],
+ "Tempora/Quad2-2 [Offertorium]": [
+  "Ten misericordia de mí, Señor, según tu gran misericordia; borra, Señor, mi iniquidad."
+ ],
+ "Tempora/Quad2-2 [Super populum]": [
+  "Humillad vuestras cabezas ante Dios.",
+  "Aplácate, Señor, con nuestras súplicas, y sana las dolencias de nuestras almas, para que, recibido el perdón, nos alegremos siempre en tu bendición."
+ ],
+ "Tempora/Quad2-3 [Graduale]": [
+  "Salva, Señor, a tu pueblo, y bendice tu heredad.",
+  "A ti, Señor, he clamado; Dios mío, no te calles conmigo, no sea yo como los que bajan a la fosa.",
+  "Señor, no nos pagues según nuestros pecados que hemos cometido, ni según nuestras iniquidades.",
+  "Señor, no te acuerdes de nuestras antiguas iniquidades; vengan pronto a nuestro encuentro tus misericordias, porque estamos sumamente abatidos.",
+  "Ayúdanos, oh Dios, salvador nuestro, y, por la gloria de tu nombre, Señor, líbranos, y perdona nuestros pecados por amor de tu nombre."
+ ],
+ "Tempora/Quad2-3 [Introitus]": [
+  "No me abandones, Señor, Dios mío, no te apartes de mí; ven pronto en mi ayuda, Señor, fortaleza de mi salvación.",
+  "Señor, no me reprendas en tu furor, ni me castigues en tu ira.",
+  "No me abandones, Señor, Dios mío, no te apartes de mí; ven pronto en mi ayuda, Señor, fortaleza de mi salvación."
+ ],
+ "Tempora/Quad2-3 [Super populum]": [
+  "Humillad vuestras cabezas ante Dios.",
+  "Oh Dios, que restauras y amas la inocencia, dirige hacia ti los corazones de tus siervos, para que, encendidos en el fervor de tu Espíritu, sean firmes en la fe y eficaces en las obras."
+ ],
+ "Tempora/Quad3-2 [Introitus]": [
+  "Yo clamé, porque tú me escuchaste, oh Dios; inclina tu oído, y escucha mis palabras; guárdame, Señor, como a la niña de los ojos; protégeme a la sombra de tus alas.",
+  "Escucha, Señor, mi justa causa; atiende a mi súplica.",
+  "Yo clamé, porque tú me escuchaste, oh Dios; inclina tu oído, y escucha mis palabras; guárdame, Señor, como a la niña de los ojos; protégeme a la sombra de tus alas."
+ ],
+ "Tempora/Quad2-5 [Communio]": [
+  "Tú, Señor, nos salvarás, y nos guardarás de esta generación para siempre."
+ ],
+ "Tempora/Quad2-5 [Graduale]": [
+  "En mi tribulación clamé al Señor, y él me escuchó.",
+  "Señor, libra mi alma de los labios inicuos y de la lengua engañosa.",
+  "Señor, no nos pagues según nuestros pecados que hemos cometido, ni según nuestras iniquidades.",
+  "Señor, no te acuerdes de nuestras antiguas iniquidades; vengan pronto a nuestro encuentro tus misericordias, porque estamos sumamente abatidos.",
+  "Ayúdanos, oh Dios, salvador nuestro, y, por la gloria de tu nombre, Señor, líbranos, y perdona nuestros pecados por amor de tu nombre."
+ ],
+ "Tempora/Quad2-5 [Introitus]": [
+  "Pero yo, con justicia, compareceré ante tu presencia; me saciaré cuando se manifieste tu gloria.",
+  "Escucha, Señor, mi justa causa; atiende a mi súplica.",
+  "Pero yo, con justicia, compareceré ante tu presencia; me saciaré cuando se manifieste tu gloria."
+ ],
+ "Tempora/Quad2-5 [Super populum]": [
+  "Humillad vuestras cabezas ante Dios.",
+  "Da, Señor, te rogamos, a tu pueblo la salud del alma y del cuerpo, para que, entregado a las buenas obras, merezca ser defendido siempre por la protección de tu poder."
+ ],
+ "Tempora/Quad1-3 [Graduale]": [
+  "Líbrame de mis angustias, Señor; mira mi humillación y mi trabajo, y perdona todos mis pecados.",
+  "A ti, Señor, levanté mi alma; Dios mío, en ti confío, no sea yo avergonzado; que no se burlen de mí mis enemigos.",
+  "Porque ninguno de los que esperan en ti será confundido; sean confundidos todos los que obran la vanidad."
+ ],
+ "Tempora/Quad1-3 [Super populum]": [
+  "Humillad vuestras cabezas ante Dios.",
+  "Ilumina, Señor, te rogamos, nuestras almas con la luz de tu claridad, para que podamos ver lo que debemos hacer y seamos capaces de hacer lo que es recto."
+ ],
+ "Tempora/Quad2-1 [Graduale]": [
+  "Sé mi ayuda y mi libertador; Señor, no tardes.",
+  "Sean confundidos y avergonzados mis enemigos, que buscan mi vida.",
+  "Señor, no nos pagues según nuestros pecados que hemos cometido, ni según nuestras iniquidades.",
+  "Señor, no te acuerdes de nuestras antiguas iniquidades; vengan pronto a nuestro encuentro tus misericordias, porque estamos sumamente abatidos.",
+  "Ayúdanos, oh Dios, salvador nuestro, y, por la gloria de tu nombre, Señor, líbranos, y perdona nuestros pecados por amor de tu nombre."
+ ],
+ "Tempora/Quad2-1 [Introitus]": [
+  "Rescátame, Señor, y ten misericordia de mí, porque mi pie se ha mantenido en el camino recto; en las asambleas bendeciré al Señor.",
+  "Júzgame, Señor, porque he caminado en mi inocencia, y, esperando en el Señor, no vacilaré.",
+  "Rescátame, Señor, y ten misericordia de mí, porque mi pie se ha mantenido en el camino recto; en las asambleas bendeciré al Señor."
+ ],
+ "Tempora/Quad2-4 [Offertorium]": [
+  "Oró Moisés en presencia del Señor, su Dios, y dijo: ¿Por qué, Señor, te enojas con tu pueblo? Aplaca la ira de tu alma; acuérdate de Abrahán, Isaac y Jacob, a quienes juraste dar una tierra que mana leche y miel. Y se aplacó el Señor del mal que había dicho que haría a su pueblo."
+ ],
+ "Tempora/Quad2-4 [Super populum]": [
+  "Humillad vuestras cabezas ante Dios.",
+  "Asiste, Señor, a tus siervos, y concede tu perpetua bondad a los que te la piden, para que a los que se glorían de tenerte por autor y gobernador, les restaures lo reunido y les conserves lo restaurado."
+ ],
+ "Tempora/Quad2-6 [Communio]": [
+  "Era justo, hijo, que te alegraras, porque tu hermano había muerto, y ha revivido; se había perdido, y ha sido hallado."
+ ],
+ "Tempora/Quad2-6 [Introitus]": [
+  "La ley del Señor es perfecta, convierte las almas; el testimonio del Señor es fiel, da sabiduría a los pequeños.",
+  "Los cielos cuentan la gloria de Dios, y el firmamento anuncia las obras de sus manos.",
+  "La ley del Señor es perfecta, convierte las almas; el testimonio del Señor es fiel, da sabiduría a los pequeños."
+ ],
+ "Tempora/Quad2-6 [Super populum]": [
+  "Humillad vuestras cabezas ante Dios.",
+  "Guarda, Señor, te rogamos, a tu familia con tu continua bondad, para que, apoyada sólo en la esperanza de la gracia celestial, sea defendida también con la protección del cielo."
+ ],
+ "Tempora/Quad4-1 [Communio]": [
+  "Límpiame, Señor, de mis faltas ocultas, y libra a tu siervo de las ajenas."
+ ],
+ "Tempora/Quad4-1 [Graduale]": [
+  "Sé para mí un Dios protector y un lugar de refugio, para que me salves.",
+  "Oh Dios, en ti he esperado; Señor, no sea yo confundido para siempre.",
+  "Señor, no nos pagues según nuestros pecados que hemos cometido, ni según nuestras iniquidades.",
+  "Señor, no te acuerdes de nuestras antiguas iniquidades; vengan pronto a nuestro encuentro tus misericordias, porque estamos sumamente abatidos.",
+  "Ayúdanos, oh Dios, salvador nuestro, y, por la gloria de tu nombre, Señor, líbranos, y perdona nuestros pecados por amor de tu nombre."
+ ],
+ "Tempora/Quad4-1 [Introitus]": [
+  "Oh Dios, sálvame por tu nombre, y líbrame con tu poder; oh Dios, escucha mi oración, presta oído a las palabras de mi boca.",
+  "Porque se han levantado contra mí los extraños, y los poderosos han buscado mi vida.",
+  "Oh Dios, sálvame por tu nombre, y líbrame con tu poder; oh Dios, escucha mi oración, presta oído a las palabras de mi boca."
+ ],
+ "Tempora/Quad4-1 [Super populum]": [
+  "Humillad vuestras cabezas ante Dios.",
+  "Escucha benigno, Señor, te rogamos, nuestra súplica, y a quienes das el afecto de suplicarte, concédeles el auxilio de tu defensa."
+ ],
+ "Tempora/Quad5-1 [Communio]": [
+  "El Señor de los ejércitos, él es el Rey de la gloria."
+ ]
+}

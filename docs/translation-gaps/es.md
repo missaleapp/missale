@@ -1,6 +1,6 @@
 # Spanish: missing translations of the Propers
 
-383 texts; 116 days a year show at least one of them in Latin only or in English. See [README](README.md) for how this list is made.
+301 texts; 96 days a year show at least one of them in Latin only or in English. See [README](README.md) for how this list is made.
 
 Each text belongs in the DO file shown, under its `[Section]` (`web/www/` in the Divinum Officium repository). Most used first.
 
@@ -20,88 +20,7 @@ Each text belongs in the DO file shown, under its `[Section]` (`web/www/` in the
 | Text | Latin begins | Days a year | In English | Used by |
 |---|---|---|---|---|
 | `Tempora/Quadp3-3` [Prelude] | Exáudi nos, Dómine, quóniam benígna est misericórdia tua: secúndum mul… | 1.0 | yes | Feria IV Cinerum |
-| `Tempora/Quad3-6` [Super populum] | Orémus. | 0.9 | yes | Sabbato infra Hebdomadam III in Quadragesima |
-| `Tempora/Quad4-2` [Communio] | Lætábimur in salutári tuo: et in nómine Dómini, Dei nostri, magnificáb… | 0.9 | yes | Feria Tertia infra Hebdomadam IV in Quadragesima |
-| `Tempora/Quad4-2` [Graduale] | Exsúrge, Dómine, fer opem nobis: et líbera nos propter nomen tuum. | 0.9 | yes | Feria Tertia infra Hebdomadam IV in Quadragesima |
-| `Tempora/Quad4-2` [Super populum] | Orémus. | 0.9 | yes | Feria Tertia infra Hebdomadam IV in Quadragesima |
-| `Tempora/Quad4-3` [Communio] | Lutum fecit ex sputo Dóminus, et linívit óculos meos: et ábii, et lavi… | 0.9 | yes | Feria Quarta infra Hebdomadam IV in Quadragesima |
-| `Tempora/Quad4-3` [Graduale] | Beáta gens, cujus est Dóminus Deus eórum: pópulus, quem elégit Dóminus… | 0.9 | yes | Feria Quarta infra Hebdomadam IV in Quadragesima |
-| `Tempora/Quad4-3` [Introitus] | Cum sanctificátus fúero in vobis, congregábo vos de univérsis terris:… | 0.9 | yes | Feria Quarta infra Hebdomadam IV in Quadragesima |
-| `Tempora/Quad4-3` [Super populum] | Orémus. | 0.9 | yes | Feria Quarta infra Hebdomadam IV in Quadragesima |
-| `Tempora/Quad4-4` [Introitus] | Lætétur cor quæréntium Dóminum: quǽrite Dóminum, et confirmámini: quǽr… | 0.9 | yes | Feria Quinta infra Hebdomadam IV in Quadragesima |
-| `Tempora/Quad4-4` [Offertorium] | Dómine, ad adjuvándum me festína: confundántur omnes, qui cógitant ser… | 0.9 | yes | Feria Quinta infra Hebdomadam IV in Quadragesima |
-| `Tempora/Quad4-4` [Super populum] | Orémus. | 0.9 | yes | Feria Quinta infra Hebdomadam IV in Quadragesima |
-| `Tempora/Quad4-5` [Communio] | Videns Dóminus flentes soróres Lázari ad monuméntum, lacrimátus est co… | 0.9 | yes | Feria Sexta infra Hebdomadam IV in Quadragesima |
-| `Tempora/Quad4-5` [Graduale] | Bonum est confídere in Dómino, quam confídere in hómine. | 0.9 | yes | Feria Sexta infra Hebdomadam IV in Quadragesima |
-| `Tempora/Quad4-5` [Introitus] | Meditátio cordis mei in conspéctu tuo semper: Dómine, adjútor meus, et… | 0.9 | yes | Feria Sexta infra Hebdomadam IV in Quadragesima |
-| `Tempora/Quad4-5` [Super populum] | Orémus. | 0.9 | yes | Feria Sexta infra Hebdomadam IV in Quadragesima |
-| `Tempora/Quad4-6` [Communio] | Dóminus regit me, et nihil mihi déerit: in loco páscuæ ibi me collocáv… | 0.9 | yes | Sabbato infra Hebdomadam IV in Quadragesima |
-| `Tempora/Quad4-6` [Graduale] | Tibi, Dómine, derelíctus est pauper: pupíllo tu eris adjútor. | 0.9 | yes | Sabbato infra Hebdomadam IV in Quadragesima |
-| `Tempora/Quad4-6` [Introitus] | Sitiéntes, veníte ad aquas, dicit Dóminus: et qui non habétis prétium,… | 0.9 | yes | Sabbato infra Hebdomadam IV in Quadragesima |
-| `Tempora/Quad4-6` [Offertorium] | Factus est Dóminus firmaméntum meum, et refúgium meum, et liberátor me… | 0.9 | yes | Sabbato infra Hebdomadam IV in Quadragesima |
-| `Tempora/Quad4-6` [Super populum] | Orémus. | 0.9 | yes | Sabbato infra Hebdomadam IV in Quadragesima |
-| `Tempora/Quad5-2` [Graduale] | Discérne causam meam, Dómine: ab hómine iníquo et dolóso éripe me. | 0.9 | yes | Feria Tertia infra Hebdomadam Passionis |
-| `Tempora/Quad5-2` [Introitus] | Exspécta Dóminum, viríliter age: et confortétur cor tuum, et sústine D… | 0.9 | yes | Feria Tertia infra Hebdomadam Passionis |
-| `Tempora/Quad5-2` [Super populum] | Orémus. | 0.9 | yes | Feria Tertia infra Hebdomadam Passionis |
-| `Tempora/Quad5-3` [Communio] | Lavábo inter innocéntes manus meas, et circuíbo altáre tuum, Dómine: u… | 0.9 | yes | Feria Quarta infra Hebdomadam Passionis |
-| `Tempora/Quad5-3` [Graduale] | Exaltábo te, Dómine, quóniam suscepísti me: nec delectásti inimícos me… | 0.9 | yes | Feria Quarta infra Hebdomadam Passionis |
-| `Tempora/Quad5-3` [Introitus] | Liberátor meus de géntibus iracúndis: ab insurgéntibus in me exaltábis… | 0.9 | yes | Feria Quarta infra Hebdomadam Passionis |
-| `Tempora/Quad5-3` [Super populum] | Orémus. | 0.9 | yes | Feria Quarta infra Hebdomadam Passionis |
-| `Tempora/Quad5-4` [Graduale] | Tóllite hóstias, et introíte in átria ejus: adoráte Dóminum in aula sa… | 0.9 | yes | Feria Quinta infra Hebdomadam Passionis |
-| `Tempora/Quad5-4` [Introitus] | Omnia, quæ fecísti nobis, Dómine, in vero judício fecísti: quia peccáv… | 0.9 | yes | Feria Quinta infra Hebdomadam Passionis |
-| `Tempora/Quad5-4` [Super populum] | Orémus. | 0.9 | yes | Feria Quinta infra Hebdomadam Passionis |
-| `Tempora/Quad5-5Feria` [Communio] | Ne tradíderis me, Dómine, in ánimas persequéntium me: quóniam insurrex… | 0.9 | yes | Feria Sexta infra Hebdomadam Passionis |
-| `Tempora/Quad5-5Feria` [Graduale] | Pacífice loquebántur mihi inimíci mei: et in ira molésti erant mihi. | 0.9 | yes | Feria Sexta infra Hebdomadam Passionis |
-| `Tempora/Quad5-5Feria` [Introitus] | Miserére mihi, Dómine, quóniam tríbulor: líbera me, et éripe me de mán… | 0.9 | yes | Feria Sexta infra Hebdomadam Passionis |
-| `Tempora/Quad5-5Feria` [Offertorium] | Benedíctus es, Dómine, doce me justificatiónes tuas: et non tradas cal… | 0.9 | yes | Feria Sexta infra Hebdomadam Passionis |
-| `Tempora/Quad5-6` [Communio] | Ne tradíderis me, Dómine, in ánimas persequéntium me: quóniam insurrex… | 0.9 | yes | Sabbato infra Hebdomadam Passionis |
-| `Tempora/Quad5-6` [Graduale] | Pacífice loquebántur mihi inimíci mei: et in ira molésti erant mihi. | 0.9 | yes | Sabbato infra Hebdomadam Passionis |
-| `Tempora/Quad5-6` [Introitus] | Miserére mihi, Dómine, quóniam tríbulor: líbera me, et éripe me de mán… | 0.9 | yes | Sabbato infra Hebdomadam Passionis |
-| `Tempora/Quad5-6` [Offertorium] | Benedíctus es, Dómine, doce me justificatiónes tuas: et non tradas cal… | 0.9 | yes | Sabbato infra Hebdomadam Passionis |
-| `Tempora/Quad5-6` [Super populum] | Orémus. | 0.9 | yes | Sabbato infra Hebdomadam Passionis |
-| `Tempora/Quadp3-5` [Communio] | Servite Dómino in timóre, et exsultáte ei cum tremóre: apprehéndite di… | 0.9 | yes | Feria VI post Cineres |
-| `Tempora/Quadp3-5` [Graduale] | Unam pétii a Dómino, hanc requíram, ut inhábitem in domo Dómini, | 0.9 | yes | Feria VI post Cineres |
-| `Tempora/Quadp3-5` [Introitus] | Audívit Dóminus, et misértus est mihi: Dóminus factus est adjútor meus… | 0.9 | yes | Feria VI post Cineres |
-| `Tempora/Quadp3-5` [Super populum] | Orémus. | 0.9 | yes | Feria VI post Cineres |
-| `Tempora/Quadp3-6` [Communio] | Servite Dómino in timóre, et exsultáte ei cum tremóre: apprehéndite di… | 0.9 | yes | Sabbato post Cineres |
-| `Tempora/Quadp3-6` [Graduale] | Unam pétii a Dómino, hanc requíram, ut inhábitem in domo Dómini, | 0.9 | yes | Sabbato post Cineres |
-| `Tempora/Quadp3-6` [Introitus] | Audívit Dóminus, et misértus est mihi: Dóminus factus est adjútor meus… | 0.9 | yes | Sabbato post Cineres |
-| `Tempora/Quadp3-6` [Super populum] | Orémus. | 0.9 | yes | Sabbato post Cineres |
-| `Tempora/Quad1-6` [Communio] | Dómine, Deus meus, in te sperávi: líbera me ab ómnibus persequéntibus… | 0.9 | yes | Sabbato Quattuor Temporum Quadrageismæ |
-| `Tempora/Quad1-6` [Introitus] | Intret orátio mea in conspéctu tuo: inclína aurem tuam ad precem meam,… | 0.9 | yes | Sabbato Quattuor Temporum Quadrageismæ |
-| `Tempora/Quad1-6` [Offertorium] | Dómine, Deus salútis meæ, in die clamávi et nocte coram te: intret orá… | 0.9 | yes | Sabbato Quattuor Temporum Quadrageismæ |
-| `Tempora/Quad1-6` [OratioL1] | Protéctor noster, áspice, Deus: ut, qui malórum nostrórum póndere prém… | 0.9 | yes | Sabbato Quattuor Temporum Quadrageismæ |
-| `Tempora/Quad1-6` [Super populum] | Orémus. | 0.9 | yes | Sabbato Quattuor Temporum Quadrageismæ |
-| `Tempora/Quad1-5` [Graduale] | Salvum fac servum tuum. Deus meus, sperántem in te. | 0.9 | yes | Feria Sexta Quattuor Temporum |
-| `Tempora/Quad1-5` [Introitus] | De necessitátibus meis éripe me, Dómine: vide humilitátem meam et labó… | 0.9 | yes | Feria Sexta Quattuor Temporum |
-| `Tempora/Quad1-5` [Super populum] | Orémus. | 0.9 | yes | Feria Sexta Quattuor Temporum |
-| `Tempora/Quad2-2` [Communio] | Narrábo ómnia mirabília tua: lætábor, et exsultábo in te: psallam nómi… | 0.9 | yes | Feria Tertia infra Hebdomadam II in Quadragesima |
-| `Tempora/Quad2-2` [Offertorium] | Miserére mei, Dómine, secúndum magnam misericórdiam tuam: dele, Dómine… | 0.9 | yes | Feria Tertia infra Hebdomadam II in Quadragesima |
-| `Tempora/Quad2-2` [Super populum] | Orémus. | 0.9 | yes | Feria Tertia infra Hebdomadam II in Quadragesima |
-| `Tempora/Quad2-3` [Graduale] | Salvum fac pópulum tuum, Dómine, et bénedic hereditáti tuæ. | 0.9 | yes | Feria Quarta infra Hebdomadam II in Quadragesima |
-| `Tempora/Quad2-3` [Introitus] | Ne derelínquas me, Dómine, Deus meus, ne discédas a me: inténde in adj… | 0.9 | yes | Feria Quarta infra Hebdomadam II in Quadragesima |
-| `Tempora/Quad2-3` [Super populum] | Orémus. | 0.9 | yes | Feria Quarta infra Hebdomadam II in Quadragesima |
-| `Tempora/Quad3-2` [Introitus] | Ego clamávi, quóniam exaudísti me, Deus: inclína aurem tuam, et exáudi… | 0.9 | yes | Feria Tertia infra Hebdomadam III in Quadragesima |
-| `Tempora/Quad2-5` [Communio] | Tu, Dómine, servábis nos, et custódies nos a generatióne hac in ætérnu… | 0.9 | yes | Feria Sexta infra Hebdomadam II in Quadragesima |
-| `Tempora/Quad2-5` [Graduale] | Ad Dóminum, cum tribulárer, clamávi, et exaudívit me. | 0.9 | yes | Feria Sexta infra Hebdomadam II in Quadragesima |
-| `Tempora/Quad2-5` [Introitus] | Ego autem cum justítia apparébo in conspéctu tuo: satiábor, dum manife… | 0.9 | yes | Feria Sexta infra Hebdomadam II in Quadragesima |
-| `Tempora/Quad2-5` [Super populum] | Orémus. | 0.9 | yes | Feria Sexta infra Hebdomadam II in Quadragesima |
-| `Tempora/Quad1-3` [Graduale] | De necessitátibus meis éripe me, Dómine: vide humilitátem meam et labó… | 0.9 | yes | Feria Quarta Quatuor Temporum Quadragesimæ |
-| `Tempora/Quad1-3` [Super populum] | Orémus. | 0.9 | yes | Feria Quarta Quatuor Temporum Quadragesimæ |
-| `Tempora/Quad2-1` [Graduale] | Adjútor meus et liberátor meus esto: Dómine, ne tardáveris. | 0.9 | yes | Feria Secunda infra Hebdomadam II in Quadragesima |
-| `Tempora/Quad2-1` [Introitus] | Rédime me, Dómine, et miserére mei: pes enim meus stetit in via recta:… | 0.9 | yes | Feria Secunda infra Hebdomadam II in Quadragesima |
-| `Tempora/Quad2-1` [Super populum] | Orémus. | 0.9 | yes | Feria Secunda infra Hebdomadam II in Quadragesima |
-| `Tempora/Quad2-4` [Offertorium] | Precátus est Móyses in conspéctu Dómini, Dei sui, et dixit: Quare, Dóm… | 0.9 | yes | Feria Quinta infra Hebdomadam II in Quadragesima |
-| `Tempora/Quad2-4` [Super populum] | Orémus. | 0.9 | yes | Feria Quinta infra Hebdomadam II in Quadragesima |
-| `Tempora/Quad2-6` [Communio] | Opórtet te, fili, gaudére, quia frater tuus mórtuus fúerat, et revíxit… | 0.9 | yes | Sabbato infra Hebdomadam II in Quadragesima |
-| `Tempora/Quad2-6` [Introitus] | Lex Dómini irreprehensíbilis, convértens ánimas: testimónium Dómini fi… | 0.9 | yes | Sabbato infra Hebdomadam II in Quadragesima |
 | `Tempora/Quad2-6` [Lectio] | Léctio libri Genesis | 0.9 | yes | Sabbato infra Hebdomadam II in Quadragesima |
-| `Tempora/Quad2-6` [Super populum] | Orémus. | 0.9 | yes | Sabbato infra Hebdomadam II in Quadragesima |
-| `Tempora/Quad4-1` [Communio] | Ab occúltis meis munda me, Dómine: et ab aliénis parce servo tuo. | 0.9 | yes | Feria Secunda infra Hebdomadam IV in Quadragesima |
-| `Tempora/Quad4-1` [Graduale] | Esto mihi in Deum protectórem et in locum refúgii, ut salvum me fácias… | 0.9 | yes | Feria Secunda infra Hebdomadam IV in Quadragesima |
-| `Tempora/Quad4-1` [Introitus] | Deus, in nómine tuo salvum me fac, et in virtúte tua líbera me: Deus,… | 0.9 | yes | Feria Secunda infra Hebdomadam IV in Quadragesima |
-| `Tempora/Quad4-1` [Super populum] | Orémus. | 0.9 | yes | Feria Secunda infra Hebdomadam IV in Quadragesima |
-| `Tempora/Quad5-1` [Communio] | Dóminus virtútum ipse est Rex glóriæ. | 0.9 | yes | Feria Secunda infra Hebdomadam Passionis |
 | `Tempora/Quad5-1` [Graduale] | Deus, exáudi oratiónem meam: áuribus pércipe verba oris mei. | 0.9 | yes | Feria Secunda infra Hebdomadam Passionis |
 | `Tempora/Quad5-1` [Introitus] | Miserére mihi, Dómine, quóniam conculcávit me homo: tota die bellans t… | 0.9 | yes | Feria Secunda infra Hebdomadam Passionis |
 | `Tempora/Quad5-1` [Lectio] | Léctio Jonæ Prophétæ. | 0.9 | yes | Feria Secunda infra Hebdomadam Passionis |
@@ -117,7 +36,6 @@ Each text belongs in the DO file shown, under its `[Section]` (`web/www/` in the
 | `Tempora/093-5` [Introitus] | Lætétur cor quæréntium Dóminum: quǽrite Dóminum, et confirmámini: quǽr… | 0.9 | yes | Feria Sexta Quattuor Temporum Septembris |
 | `Tempora/093-6` [Communio] | Mense séptimo festa celebrábitis, cum in tabernáculis habitáre fécerim… | 0.9 | yes | Sabbato Quattuor Temporum Septembris |
 | `Tempora/093-6` [Introitus] | Veníte, adorémus Deum et procidámus ante Dóminum, plorémus ante eum, q… | 0.9 | yes | Sabbato Quattuor Temporum Septembris |
-| `Tempora/093-6` [Offertorium] | Dómine, Deus salútis meæ, in die clamávi et nocte coram te: intret orá… | 0.9 | yes | Sabbato Quattuor Temporum Septembris |
 | `Tempora/Adv3-5` [Communio] | Ecce, Dóminus véniet et omnes Sancti ejus cum eo: et erit in die illa… | 0.9 | yes | Feria VI Quattuor Temporum in Adventu |
 | `Tempora/Adv3-5` [Graduale] | Osténde nobis, Dómine, misericórdiam tuam: et salutáre tuum da nobis. | 0.9 | yes | Feria VI Quattuor Temporum in Adventu |
 | `Tempora/Adv3-5` [Introitus] | Prope es tu, Dómine, et omnes viæ tuæ véritas: inítio cognóvi de testi… | 0.9 | yes | Feria VI Quattuor Temporum in Adventu |
