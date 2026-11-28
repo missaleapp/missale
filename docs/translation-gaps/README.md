@@ -6,7 +6,7 @@ Texts of the 1962 Missal that Divinum Officium has in Latin but not in the trans
 |---|---|---|---|
 | [English](en.md) ([CSV](en.csv)) | 0 | 0 | — |
 | [Portuguese](pt.md) ([CSV](pt.csv)) | 0 | 0 | 0 |
-| [Spanish](es.md) ([CSV](es.csv)) | 301 | 96 | 0 |
+| [Spanish](es.md) ([CSV](es.csv)) | 189 | 64 | 0 |
 | [French](fr.md) ([CSV](fr.csv)) | 0 | 0 | 0 |
 | [German](de.md) ([CSV](de.csv)) | 0 | 0 | 0 |
 
