@@ -35,7 +35,7 @@ What is left before the first release, and after. Strike an item when it is done
       OCR could not give whole, readings that are no Bible's verses; Gubianas's *Misal de los fieles*
       (1917) if a good scan is found; this missal's own translations for the rest, most used first, in batches
       (`tools/data/translations/es_batches/`, `tools/ocr/gap_batch.py` lists the next, `merge_batch.py` checks
-      each entry's lines and its overlap with the protected missals before merging it into `es.json`; 683 done
+      each entry's lines and its overlap with the protected missals before merging it into `es.json`; 752 done
       by 2026-11-28; the Holy Week Passions from Scío's New Testament, `es.scio1797.json`). No one reads Spanish for this project: every new
       text is read against its Latin by Claude and measured by `tools/ocr/overlap_check.py` (no text may
       share half its six-word runs with a protected missal). Then report it to DO.
