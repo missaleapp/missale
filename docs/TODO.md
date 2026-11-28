@@ -37,7 +37,8 @@ What is left before the first release, and after. Strike an item when it is done
       each entry's lines, its rubrics in `_rubrics` and its overlap with the protected missals before merging
       it into `es.json`). No one reads Spanish for this project: every new text is read against its Latin by
       Claude and measured by `tools/ocr/overlap_check.py` (no text may share half its six-word runs with a
-      protected missal).
+      protected missal); then read again by a second model, Sonnet 5.5, with Fable 5.2 on what was
+      disputed (`docs/checks/spanish-review.md`, `tools/ocr/review_packets.py`): 12 texts corrected.
 - [ ] Report the Spanish that DO took from Lefebvre's missals to DO, with this missal's texts in their place.
 - [x] This missal's own Spanish measured against the protected missals (2026-11-20,
       `tools/ocr/overlap_check.py`, `docs/checks/spanish-overlap.md`): 75 texts of `es.json` shared half
