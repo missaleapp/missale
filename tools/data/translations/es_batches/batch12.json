@@ -1,0 +1,244 @@
+{
+ "_note": "This missal's own Spanish, translated from the Latin by Claude (AI), 2026-11-28; merged into es.json by tools/ocr/merge_batch.py.",
+ "Commune/Trinitas [Graduale]": [
+  "Bendito seas, Señor, tú que penetras con tu mirada los abismos y tienes tu trono sobre los Querubines.",
+  "Bendito seas, Señor, en la bóveda del cielo, y alabado por siempre. Aleluya, aleluya.",
+  "Bendito seas, Señor, Dios de nuestros padres, y alabado por siempre. Aleluya."
+ ],
+ "Commune/Angeli [Introitus]": [
+  "Bendecid al Señor, todos sus Ángeles, poderosos en fuerza, que cumplís su palabra, obedientes a la voz de su mandato. ⦅Aleluya, aleluya.⦆",
+  "Bendice, alma mía, al Señor, y todo mi ser a su santo nombre.",
+  "Bendecid al Señor, todos sus Ángeles, poderosos en fuerza, que cumplís su palabra, obedientes a la voz de su mandato. ⦅Aleluya, aleluya.⦆"
+ ],
+ "Commune/Angeli [Offertorium]": [
+  "Se puso el Ángel junto al altar del templo, con un incensario de oro en la mano, y se le dio mucho incienso; y subió el humo de los perfumes a la presencia de Dios. ⦅Aleluya.⦆"
+ ],
+ "Commune/PetrusPaulus [Introitus]": [
+  "Para mí son muy honrados tus amigos, oh Dios; su principado es en extremo poderoso.",
+  "Señor, tú me has probado y me conoces; tú conoces mi sentarme y mi levantarme.",
+  "Para mí son muy honrados tus amigos, oh Dios; su principado es en extremo poderoso."
+ ],
+ "Commune/Eucharistia [Graduale]": [
+  "Los ojos de todos esperan en ti, Señor, y tú les das su alimento a su tiempo.",
+  "Abres tu mano, y colmas de bendición a todo viviente. Aleluya, aleluya.",
+  "Mi carne es verdaderamente comida, y mi sangre es verdaderamente bebida: el que come mi carne y bebe mi sangre, permanece en mí, y yo en él. Aleluya."
+ ],
+ "Commune/Eucharistia [Offertorium]": [
+  "Los sacerdotes del Señor presentan a Dios el incienso y los panes; así serán santos para su Dios y no deshonrarán su nombre. ⦅Aleluya.⦆"
+ ],
+ "Commune/Eucharistia [Communio]": [
+  "Cuantas veces comáis este pan y bebáis este cáliz, anunciaréis la muerte del Señor hasta que venga; por tanto, quien coma el pan o beba el cáliz del Señor indignamente, será reo del cuerpo y de la sangre del Señor. ⦅Aleluya.⦆"
+ ],
+ "Commune/Eucharistia [Postcommunio]": [
+  "Haz, Señor, te rogamos, que seamos colmados del goce eterno de tu divinidad, que prefigura la recepción temporal de tu precioso Cuerpo y Sangre:"
+ ],
+ "Commune/Sacerdos [Communio]": [
+  "Este es el Cuerpo que será entregado por vosotros; este cáliz es el nuevo testamento en mi Sangre, dice el Señor; haced esto, cuantas veces lo recibáis, en memoria mía. ⦅Aleluya.⦆"
+ ],
+ "Commune/Crux [Graduale]": [
+  "Cristo se hizo por nosotros obediente hasta la muerte, y muerte de cruz.",
+  "Por lo cual Dios lo exaltó, y le dio un nombre que está sobre todo nombre. Aleluya, aleluya.",
+  "Dulce leño, dulces clavos, dulce peso el que llevaste, que sola fuiste digna de sostener al Rey de los cielos y Señor. Aleluya."
+ ],
+ "Commune/Crux [Offertorium]": [
+  "Protege, Señor, a tu pueblo, por la señal de la santa Cruz, de todas las asechanzas de todos sus enemigos, para que te ofrezcamos un servicio grato y nuestro sacrificio te sea acepto. ⦅Aleluya.⦆"
+ ],
+ "Commune/Crux [Communio]": [
+  "Por la señal de la Cruz, líbranos de nuestros enemigos, Dios nuestro. ⦅Aleluya.⦆"
+ ],
+ "Commune/Crux [Postcommunio]": [
+  "Asístenos, Señor, Dios nuestro, y a los que alegras con el honor de la santa Cruz, defiéndelos también con sus auxilios perpetuos."
+ ],
+ "Commune/NomenJesu [Introitus]": [
+  "Al nombre de Jesús doble la rodilla todo cuanto hay en el cielo, en la tierra y en los abismos, y toda lengua confiese que el Señor Jesucristo está en la gloria de Dios Padre. ⦅Aleluya, aleluya.⦆",
+  "Señor, Señor nuestro, ¡qué admirable es tu nombre en toda la tierra!",
+  "Al nombre de Jesús doble la rodilla todo cuanto hay en el cielo, en la tierra y en los abismos, y toda lengua confiese que el Señor Jesucristo está en la gloria de Dios Padre. ⦅Aleluya, aleluya.⦆"
+ ],
+ "Commune/PretiosissimusSanguis [Introitus]": [
+  "Con tu sangre, Señor, nos rescataste de toda tribu, lengua, pueblo y nación, e hiciste de nosotros un reino para nuestro Dios. ⦅Aleluya, aleluya.⦆",
+  "Por siempre cantaré las misericordias del Señor; de edad en edad proclamaré con mi boca tu verdad.",
+  "Con tu sangre, Señor, nos rescataste de toda tribu, lengua, pueblo y nación, e hiciste de nosotros un reino para nuestro Dios. ⦅Aleluya, aleluya.⦆"
+ ],
+ "Commune/ChristusRex [Introitus]": [
+  "El Cordero inmolado merece recibir el poder y la divinidad, la sabiduría, la fuerza y el honor; suya es la gloria y el dominio por los siglos de los siglos. ⦅Aleluya, aleluya.⦆",
+  "Concede, oh Dios, tu juicio al Rey, y tu justicia al hijo del Rey.",
+  "El Cordero inmolado merece recibir el poder y la divinidad, la sabiduría, la fuerza y el honor; suya es la gloria y el dominio por los siglos de los siglos. ⦅Aleluya, aleluya.⦆"
+ ],
+ "Commune/ChristusRex [Communio]": [
+  "El Señor se sentará como Rey para siempre; el Señor bendecirá a su pueblo con la paz. ⦅Aleluya.⦆"
+ ],
+ "Commune/SanctaFamilia [Introitus]": [
+  "El padre del Justo salta de gozo; alégrense tu padre y tu madre, y regocíjese la que te engendró. ⦅Aleluya, aleluya.⦆",
+  "¡Qué amables son tus moradas, Señor de los ejércitos! Mi alma anhela y desfallece por los atrios del Señor.",
+  "El padre del Justo salta de gozo; alégrense tu padre y tu madre, y regocíjese la que te engendró. ⦅Aleluya, aleluya.⦆"
+ ],
+ "Commune/ConceptioImmaculata [Introitus]": [
+  "Me gozaré en gran manera en el Señor, y mi alma se alegrará en mi Dios, porque me ha revestido con vestiduras de salvación, y me ha envuelto en el manto de la justicia, como a una esposa adornada con sus joyas. ⦅Aleluya, aleluya.⦆",
+  "Te ensalzaré, Señor, porque me has acogido, y no has dejado que mis enemigos se alegren a costa mía.",
+  "Me gozaré en gran manera en el Señor, y mi alma se alegrará en mi Dios, porque me ha revestido con vestiduras de salvación, y me ha envuelto en el manto de la justicia, como a una esposa adornada con sus joyas. ⦅Aleluya, aleluya.⦆"
+ ],
+ "Commune/ConceptioImmaculata [Communio]": [
+  "Cosas gloriosas se han dicho de ti, María, porque ha hecho en ti grandes cosas el que es poderoso. ⦅Aleluya.⦆"
+ ],
+ "Commune/Coronatio [Oratio]": [
+  "Oh Dios, pastor y guía de todos los fieles, mira propicio a tu siervo N., a quien quisiste poner al frente de tu Iglesia como pastor; concédele, te rogamos, que con su palabra y su ejemplo aproveche a aquellos a quienes preside, para que, junto con la grey que le ha sido confiada, llegue a la vida eterna."
+ ],
+ "Commune/Coronatio [Secreta]": [
+  "Aplácate, Señor, te rogamos, con las ofrendas presentadas, y gobierna con asidua protección a tu siervo N., a quien quisiste poner al frente de tu Iglesia como pastor."
+ ],
+ "Commune/Coronatio [Postcommunio]": [
+  "Protéjanos, Señor, te rogamos, la recepción de este divino sacramento, y salve y defienda siempre a tu siervo N., a quien quisiste poner al frente de tu Iglesia como pastor, junto con la grey que le ha sido confiada."
+ ],
+ "Commune/Propaganda [Introitus]": [
+  "Dios tenga misericordia de nosotros y nos bendiga; haga brillar su rostro sobre nosotros, y tenga misericordia de nosotros, para que conozcamos en la tierra tu camino, y entre todas las naciones tu salvación. ⦅Aleluya, aleluya.⦆",
+  "Te alaben los pueblos, oh Dios; te alaben todos los pueblos.",
+  "Dios tenga misericordia de nosotros y nos bendiga; haga brillar su rostro sobre nosotros, y tenga misericordia de nosotros, para que conozcamos en la tierra tu camino, y entre todas las naciones tu salvación. ⦅Aleluya, aleluya.⦆"
+ ],
+ "Commune/Propaganda [Graduale]": [
+  "Te alaben los pueblos, oh Dios; te alaben todos los pueblos; la tierra ha dado su fruto.",
+  "Bendíganos Dios, nuestro Dios, bendíganos Dios, y témanlo todos los confines de la tierra.",
+  "Aleluya, aleluya.",
+  "Aclamad a Dios, toda la tierra; servid al Señor con alegría; entrad en su presencia con júbilo. Aleluya."
+ ],
+ "Commune/Propaganda [Offertorium]": [
+  "Dad al Señor, oh familias de las naciones, dad al Señor la gloria y el honor; dad al Señor la gloria que merece su nombre; traed vuestras ofrendas y entrad en sus atrios; postraos ante el Señor en su atrio santo. ⦅Aleluya.⦆"
+ ],
+ "Commune/AnniversariumEpiscopi [Graduale]": [
+  "Revestiré de salvación a sus sacerdotes, y sus santos saltarán de júbilo.",
+  "Allí haré germinar el poder de David; he preparado una lámpara para mi Ungido. Aleluya, aleluya.",
+  "Juró el Señor, y no se arrepentirá: Tú eres sacerdote eternamente, según el orden de Melquisedec. Aleluya."
+ ],
+ "Commune/ProfessioReligiosorum [Communio]": [
+  "Gustad y ved qué suave es el Señor; dichoso el hombre que espera en él. ⦅Aleluya.⦆"
+ ],
+ "Commune/VocationesServandae [Introitus]": [
+  "Gócese el corazón de quienes buscan al Señor; buscad al Señor y cobrad ánimo; buscad sin cesar su rostro. ⦅Aleluya, aleluya.⦆",
+  "Dad gracias al Señor e invocad su nombre; pregonad sus obras entre los pueblos.",
+  "Gócese el corazón de quienes buscan al Señor; buscad al Señor y cobrad ánimo; buscad sin cesar su rostro. ⦅Aleluya, aleluya.⦆"
+ ],
+ "Commune/Bellum [Introitus]": [
+  "Recuerda, Señor, tu compasión y tu misericordia, que existen desde siempre; no permitas que jamás nos dominen nuestros enemigos; oh Dios de Israel, sácanos de todas nuestras angustias. ⦅Aleluya, aleluya.⦆",
+  "Hacia ti, Señor, elevo mi alma; Dios mío, en ti pongo mi confianza; que no sea yo confundido.",
+  "Recuerda, Señor, tu compasión y tu misericordia, que existen desde siempre; no permitas que jamás nos dominen nuestros enemigos; oh Dios de Israel, sácanos de todas nuestras angustias. ⦅Aleluya, aleluya.⦆"
+ ],
+ "Commune/Bellum [Offertorium]": [
+  "Al pueblo humilde lo pondrás a salvo, Señor, y abatirás la mirada altiva; pues ¿quién es Dios sino tú, Señor? ⦅Aleluya.⦆"
+ ],
+ "Commune/Pax [Introitus]": [
+  "Da la paz, Señor, a los que esperan en ti, para que tus profetas sean hallados fieles; escucha las súplicas de tu siervo y de tu pueblo Israel. ⦅Aleluya, aleluya.⦆",
+  "Me alegré cuando me dijeron: Vamos a la casa del Señor.",
+  "Da la paz, Señor, a los que esperan en ti, para que tus profetas sean hallados fieles; escucha las súplicas de tu siervo y de tu pueblo Israel. ⦅Aleluya, aleluya.⦆"
+ ],
+ "Commune/Pax [Offertorium]": [
+  "Alabad al Señor, porque es bueno; cantad a su nombre, porque es suave; todo cuanto quiso lo hizo en el cielo y en la tierra. ⦅Aleluya.⦆"
+ ],
+ "Commune/Mortalitas [Communio]": [
+  "Una multitud de enfermos y de atormentados por espíritus inmundos venía a él, porque salía de él una virtud que los sanaba a todos. ⦅Aleluya.⦆"
+ ],
+ "Commune/RemissioPeccatorum [Introitus]": [
+  "Tienes misericordia de todos, Señor, y no aborreces nada de lo que hiciste; disimulas los pecados de los hombres para que se arrepientan, y los perdonas, porque tú eres el Señor, nuestro Dios. ⦅Aleluya, aleluya.⦆",
+  "Ten piedad de mí, oh Dios, ten piedad de mí, porque en ti confía mi alma.",
+  "Tienes misericordia de todos, Señor, y no aborreces nada de lo que hiciste; disimulas los pecados de los hombres para que se arrepientan, y los perdonas, porque tú eres el Señor, nuestro Dios. ⦅Aleluya, aleluya.⦆"
+ ],
+ "Commune/Peregrini [Introitus]": [
+  "Redímeme, Señor, y ten piedad de mí, porque mi pie está firme en el camino recto; en las asambleas bendeciré al Señor. ⦅Aleluya, aleluya.⦆",
+  "Júzgame, Señor, porque he caminado en mi inocencia, y, esperando en el Señor, no vacilaré.",
+  "Redímeme, Señor, y ten piedad de mí, porque mi pie está firme en el camino recto; en las asambleas bendeciré al Señor. ⦅Aleluya, aleluya.⦆"
+ ],
+ "Commune/Peregrini [Communio]": [
+  "Tú mandaste que tus mandamientos se guarden con todo cuidado; ojalá se encaminen mis pasos a guardar tus preceptos. ⦅Aleluya.⦆"
+ ],
+ "Commune/Infirmi [Introitus]": [
+  "Escucha, oh Dios, mi oración, y no desprecies mi súplica; atiéndeme y escúchame. ⦅Aleluya, aleluya.⦆",
+  "Me he entristecido en mi aflicción, y me ha turbado la voz del enemigo y la opresión del pecador.",
+  "Escucha, oh Dios, mi oración, y no desprecies mi súplica; atiéndeme y escúchame. ⦅Aleluya, aleluya.⦆"
+ ],
+ "Commune/Infirmi [Offertorium]": [
+  "Escucha, oh Dios, mi oración, y no desprecies mi súplica; atiéndeme y escúchame. ⦅Aleluya.⦆"
+ ],
+ "Commune/Infirmi [Communio]": [
+  "Que brille tu rostro sobre tu siervo; sálvame, Señor, por tu misericordia; que no quede avergonzado, pues a ti he clamado. ⦅Aleluya.⦆"
+ ],
+ "Commune/BeneMoriendi [Introitus]": [
+  "Ilumina mis ojos, para que nunca me duerma en la muerte, para que no diga mi enemigo: He prevalecido contra él. ⦅Aleluya, aleluya.⦆",
+  "¿Hasta cuándo, Señor, me olvidarás del todo? ¿Hasta cuándo apartarás de mí tu rostro?",
+  "Ilumina mis ojos, para que nunca me duerma en la muerte, para que no diga mi enemigo: He prevalecido contra él. ⦅Aleluya, aleluya.⦆"
+ ],
+ "Commune/Necessitas [Introitus]": [
+  "Yo soy la salvación del pueblo, dice el Señor; en cualquier tribulación en que clamen a mí, los escucharé, y seré su Señor para siempre. ⦅Aleluya, aleluya.⦆",
+  "Escucha, pueblo mío, mi ley; inclinad vuestro oído a las palabras de mi boca.",
+  "Yo soy la salvación del pueblo, dice el Señor; en cualquier tribulación en que clamen a mí, los escucharé, y seré su Señor para siempre. ⦅Aleluya, aleluya.⦆"
+ ],
+ "Commune/Necessitas [Offertorium]": [
+  "Si ando en medio de la tribulación, tú me darás vida, Señor; extenderás tu mano contra la ira de mis enemigos, y tu diestra me salvará. ⦅Aleluya.⦆"
+ ],
+ "Commune/C1v [Graduale]": [
+  "Como la palma florecerá el justo; como el cedro del Líbano se multiplicará en la casa del Señor.",
+  "Para pregonar de mañana tu misericordia, y de noche tu fidelidad."
+ ],
+ "Commune/C1v [Postcommunio]": [
+  "Aplacado, Señor, te rogamos, por la súplica de tu santo Apóstol N., concédenos el perdón y danos los remedios eternos."
+ ],
+ "Commune/C7 [Graduale]": [
+  "Amaste la justicia y odiaste la iniquidad.",
+  "Por eso te ungió Dios, tu Dios, con óleo de alegría.",
+  "Aleluya, aleluya.",
+  "Con tu gracia y tu hermosura, avanza, prospera y reina. Aleluya."
+ ],
+ "Commune/C7 [Secreta]": [
+  "Recibe, Señor, las ofrendas que te presentamos en la solemnidad de la bienaventurada N., tu Mártir, por cuyo patrocinio confiamos ser librados."
+ ],
+ "Commune/C7 [Postcommunio]": [
+  "Ayúdennos, Señor, los misterios recibidos, y, por la intercesión de la bienaventurada N., tu Mártir, nos hagan gozar de tu perpetua protección."
+ ],
+ "Commune/C7b [Postcommunio]": [
+  "Concédenos, Señor, te rogamos, por la intercesión de tus santos Mártires N. y N., que recibamos con alma pura lo que tocamos con la boca."
+ ],
+ "Commune/CorJesu [Tractus]": [
+  "Dulce y recto es el Señor; por eso dará ley a los que pecan en el camino.",
+  "Guiará a los mansos en la justicia, enseñará a los humildes sus caminos.",
+  "Compasivo y misericordioso es el Señor, paciente y muy misericordioso.",
+  "No estará siempre airado, ni amenazará eternamente.",
+  "No nos ha tratado según nuestros pecados, ni nos ha pagado según nuestras iniquidades."
+ ],
+ "Commune/Propaganda [Tractus]": [
+  "Anunciad entre las naciones la gloria del Señor, sus maravillas entre todos los pueblos.",
+  "Porque grande es el Señor y digno de toda alabanza, temible sobre todos los dioses.",
+  "Porque todos los dioses de las naciones son demonios, pero el Señor hizo los cielos."
+ ],
+ "Commune/C8 [Tractus]": [
+  "Este lugar ha sido hecho por Dios, misterio inestimable; es irreprochable.",
+  "Oh Dios, ante quien está el coro de los Ángeles, escucha las súplicas de tus siervos.",
+  "Los que confían en el Señor son como el monte Sion; no vacilará jamás el que habita en Jerusalén.",
+  "Los montes la rodean, y el Señor rodea a su pueblo desde ahora y para siempre."
+ ],
+ "Commune/C4-1 [Tractus]": [
+  "Bienaventurado el varón que teme al Señor, y se complace mucho en sus mandamientos.",
+  "Poderosa será su descendencia sobre la tierra; la generación de los justos será bendecida.",
+  "Gloria y riquezas hay en su casa, y su justicia permanece por los siglos de los siglos."
+ ],
+ "Commune/PetrusPaulus [OffertoriumP]": [
+  "Los cielos alabarán tus maravillas, Señor, y tu verdad en la asamblea de los santos, aleluya, aleluya."
+ ],
+ "Commune/Crux [OratioP]": [
+  "Oh Dios, que quisiste que tu Hijo sufriera por nosotros el suplicio de la Cruz para arrojar de nosotros el poder del enemigo, concede a tus siervos alcanzar la gracia de la resurrección."
+ ],
+ "Commune/CorJesu [GradualeP]": [
+  "Aleluya, aleluya. Tomad mi yugo sobre vosotros, y aprended de mí, que soy manso y humilde de Corazón, y hallaréis descanso para vuestras almas. Aleluya.",
+  "Venid a mí todos los que estáis fatigados y agobiados, y yo os aliviaré. Aleluya."
+ ],
+ "Commune/AnniversariumEpiscopi [GradualeP]": [
+  "Aleluya, aleluya.",
+  "Juró el Señor, y no se arrepentirá: Tú eres sacerdote eternamente, según el orden de Melquisedec. Aleluya.",
+  "El Señor lo amó y lo adornó; lo vistió con vestidura de gloria. Aleluya."
+ ],
+ "Commune/OrationesDiversae [Postcommunio12]": [
+  "Infunde en nosotros, Señor, el espíritu de tu caridad, para que hagas concordes por tu bondad a los que has saciado con un mismo pan celestial."
+ ],
+ "Commune/OrationesDiversae [Secreta20]": [
+  "Concédenos, Dios misericordioso, que esta ofrenda saludable nos libre sin cesar de nuestras propias culpas y nos defienda de toda adversidad."
+ ],
+ "Commune/OrationesDiversae [Oratio34]": [
+  "Tiende, Señor, a tus fieles la mano del socorro celestial, de modo que te busquen con todo el corazón y logren obtener lo que con justicia te piden."
+ ]
+}

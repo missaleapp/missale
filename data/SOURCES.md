@@ -80,8 +80,8 @@ The same comparison for the Propers DO translated (not those this missal filled 
   line agree, and these were translated from the Latin, not taken from a book. Scío's New Testament fills
   526 of the readings, the missals of Pulido y Espinosa (1851) and Romero Molinero (1846), read by OCR,
   206 prayers and chants, Gubianas's *El misal de los fieles* (1917) 112 more, and Torres Amat's Old Testament
-  124 readings; the rest show in English (no text of the calendar's days now, `docs/translation-gaps/es.md`; 65 of the Masses for occasions, `app/tool/occasion_gaps.dart`) until
-  translated anew. This missal's own Spanish (`tools/data/translations/es.json`) is measured against the
+  124 readings; the rest are this missal's own translations from the Latin (812 texts, 2026-11), so that
+  no Spanish text shows in Latin. This missal's own Spanish (`tools/data/translations/es.json`) is measured against the
   protected missals too (`tools/ocr/overlap_check.py`, `docs/checks/spanish-overlap.md`): 75 of its
   texts, composed from DO's renderings of the same Latin elsewhere (Lefebvre's), shared half their wording
   with them and were translated anew from the Latin (2026-11-20); wording the public-domain books or DO's

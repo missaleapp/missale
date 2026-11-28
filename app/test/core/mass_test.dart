@@ -362,10 +362,7 @@ void main() {
     });
 
     test('every added prayer has its three prayers in every language', () {
-      // Not Spanish for now: DO's Spanish taken from Lefebvre's missals is
-      // left out (tools/data/excluded/es.txt), so some of these show in Latin
-      // until they are translated (see the to-do list in docs/).
-      for (final lang in ['la', 'en', 'pt', 'fr', 'de']) {
+      for (final lang in ['la', 'en', 'pt', 'es', 'fr', 'de']) {
         final book = books[lang] ?? readPropers(lang);
         for (final a in [...joinedPrayers, ...votivePrayers]) {
           for (final s in ['Oratio', 'Secreta', 'Postcommunio']) {

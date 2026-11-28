@@ -25,20 +25,20 @@ What is left before the first release, and after. Strike an item when it is done
 - [x] Spanish Propers DO took from Lefebvre's Spanish missals left out (2026-11-17,
       `tools/data/excluded/es.txt`): 1,905 sections; Scío fills 505 readings; the 70 such lines in the
       ceremonies translated anew (`es-replace.json`, our own Vigil file), so they keep their Spanish.
-- [ ] Translate them anew: 746 Spanish texts show in Latin (`docs/translation-gaps/es.md`; 1,409 on
-      2026-11-17), among them prayers that can be added to a Mass (the Pope's, the votive Masses';
-      `mass_test.dart` exempts Spanish until then). Done: 206 prayers and chants from Pulido y Espinosa
-      (1851) and Romero Molinero's Eucologio (1846) by OCR (`tools/ocr/`), the five texts of the Ordinary
-      (the Prefaces of the Trinity, the Dead, the Sacred Heart and Christ the King, the Communicantes).
-      72 Old Testament Lessons from Torres Amat's Bible (1836, OCR; `--bible2`). Left: Genesis to
-      Numbers (the 1836 volumes 1–2 are not on archive.org: another edition's OCR), the chapters the
-      OCR could not give whole, readings that are no Bible's verses; Gubianas's *Misal de los fieles*
-      (1917) if a good scan is found; this missal's own translations for the rest, most used first, in batches
+- [x] Translate them anew (done 2026-11-28; 1,409 Spanish texts showed in Latin on 2026-11-17, none now,
+      in the calendar or the Masses for occasions: `docs/translation-gaps/es.md`, `app/tool/occasion_gaps.dart`;
+      `mass_test.dart` no longer exempts Spanish from the added prayers). 206 prayers and chants from Pulido y
+      Espinosa (1851) and Romero Molinero's Eucologio (1846) by OCR (`tools/ocr/`), 112 from Gubianas's *Misal
+      de los fieles* (1917), the five texts of the Ordinary (the Prefaces of the Trinity, the Dead, the Sacred
+      Heart and Christ the King, the Communicantes), 124 Old Testament Lessons from Torres Amat's Bible (1836
+      and c. 1894, OCR; `--bible2`), the Holy Week Passions from Scío's New Testament (`es.scio1797.json`); the
+      rest, 812 texts, this missal's own translations from the Latin, in batches
       (`tools/data/translations/es_batches/`, `tools/ocr/gap_batch.py` lists the next, `merge_batch.py` checks
-      each entry's lines and its overlap with the protected missals before merging it into `es.json`; 752 done
-      by 2026-11-28; the Holy Week Passions from Scío's New Testament, `es.scio1797.json`). No one reads Spanish for this project: every new
-      text is read against its Latin by Claude and measured by `tools/ocr/overlap_check.py` (no text may
-      share half its six-word runs with a protected missal). Then report it to DO.
+      each entry's lines, its rubrics in `_rubrics` and its overlap with the protected missals before merging
+      it into `es.json`). No one reads Spanish for this project: every new text is read against its Latin by
+      Claude and measured by `tools/ocr/overlap_check.py` (no text may share half its six-word runs with a
+      protected missal).
+- [ ] Report the Spanish that DO took from Lefebvre's missals to DO, with this missal's texts in their place.
 - [x] This missal's own Spanish measured against the protected missals (2026-11-20,
       `tools/ocr/overlap_check.py`, `docs/checks/spanish-overlap.md`): 75 texts of `es.json` shared half
       their wording or more with Lefebvre's, Prado's, Ribera's or Pérez de Urbel's missals (composed from
