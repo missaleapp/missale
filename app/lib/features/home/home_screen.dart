@@ -206,14 +206,6 @@ class _TodayCard extends StatelessWidget {
         FontWeight.w600,
       ),
     );
-    final titleHeight = (TextPainter(
-      text: TextSpan(text: title.data, style: title.style),
-      textScaler: MediaQuery.textScalerOf(context),
-      textDirection: TextDirection.ltr,
-    )..layout()).height;
-    // The rules run through the middle of the title's row (a Divider is
-    // 16 high, its line in the middle).
-    final ruleY = _padding + (titleHeight > 16 ? titleHeight : 16) / 2;
     final rule = Expanded(
       child: Divider(color: p.ornament.withValues(alpha: 0.8)),
     );
@@ -222,98 +214,111 @@ class _TodayCard extends StatelessWidget {
       type: MaterialType.transparency,
       child: InkWell(
         onTap: onTap,
-        child: Stack(
-          children: [
-            Padding(
-              padding: const EdgeInsets.symmetric(vertical: _padding),
-              child: Column(
-                children: [
-                  // Long titles wrap (large text), the rules stay visible.
-                  LayoutBuilder(
-                    builder: (context, box) => Row(
-                      children: [
-                        rule,
-                        ConstrainedBox(
-                          constraints: BoxConstraints(
-                            maxWidth: box.maxWidth * 0.75,
-                          ),
-                          child: Padding(
-                            padding: const EdgeInsets.symmetric(horizontal: 12),
-                            child: title,
-                          ),
-                        ),
-                        rule,
-                      ],
-                    ),
-                  ),
-                  const SizedBox(height: 4),
-                  Row(
+        child: LayoutBuilder(
+          builder: (context, box) {
+            // The title at most three quarters of the width (long titles wrap,
+            // the rules stay visible); measured as it will be laid out, so the
+            // ribbon starts at the rules, which run through its middle (a
+            // Divider is 16 high, its line in the middle).
+            final titleWidth = box.maxWidth * 0.75;
+            final titleHeight = (TextPainter(
+              text: TextSpan(text: title.data, style: title.style),
+              textAlign: TextAlign.center,
+              textScaler: MediaQuery.textScalerOf(context),
+              textDirection: TextDirection.ltr,
+            )..layout(maxWidth: titleWidth - 24)).height;
+            final ruleY = _padding + (titleHeight > 16 ? titleHeight : 16) / 2;
+            return Stack(
+              children: [
+                Padding(
+                  padding: const EdgeInsets.symmetric(vertical: _padding),
+                  child: Column(
                     children: [
-                      // Clear of the ribbon.
-                      const SizedBox(width: 36),
-                      Expanded(
-                        child: Column(
-                          children: [
-                            Text(
-                              MaterialLocalizations.of(context)
-                                  .formatFullDate(today),
-                              textAlign: TextAlign.center,
-                              style: centred?.copyWith(
-                                fontStyle: FontStyle.italic,
+                      Row(
+                        children: [
+                          rule,
+                          ConstrainedBox(
+                            constraints: BoxConstraints(maxWidth: titleWidth),
+                            child: Padding(
+                              padding: const EdgeInsets.symmetric(
+                                horizontal: 12,
                               ),
+                              child: title,
                             ),
-                            FutureBuilder(
-                              future: repository.loadCalendar(),
-                              builder: (context, snap) {
-                                final day = snap.data?.day(today);
-                                final masses = day == null
-                                    ? const <MassDay>[]
-                                    : [day, ...day.otherMasses];
-                                return day == null
-                                    ? const SizedBox.shrink()
-                                    : Text(
-                                        masses[defaultMass(masses)].title,
-                                        textAlign: TextAlign.center,
-                                        style: t.titleMedium?.copyWith(
-                                          color: p.ink,
-                                        ),
-                                      );
-                              },
+                          ),
+                          rule,
+                        ],
+                      ),
+                      const SizedBox(height: 4),
+                      Row(
+                        children: [
+                          // Clear of the ribbon.
+                          const SizedBox(width: 36),
+                          Expanded(
+                            child: Column(
+                              children: [
+                                Text(
+                                  MaterialLocalizations.of(context)
+                                      .formatFullDate(today),
+                                  textAlign: TextAlign.center,
+                                  style: centred?.copyWith(
+                                    fontStyle: FontStyle.italic,
+                                  ),
+                                ),
+                                FutureBuilder(
+                                  future: repository.loadCalendar(),
+                                  builder: (context, snap) {
+                                    final day = snap.data?.day(today);
+                                    final masses = day == null
+                                        ? const <MassDay>[]
+                                        : [day, ...day.otherMasses];
+                                    return day == null
+                                        ? const SizedBox.shrink()
+                                        : Text(
+                                            masses[defaultMass(masses)].title,
+                                            textAlign: TextAlign.center,
+                                            style: t.titleMedium?.copyWith(
+                                              color: p.ink,
+                                            ),
+                                          );
+                                  },
+                                ),
+                                const SizedBox(height: 6),
+                                Text(
+                                  subtitle,
+                                  textAlign: TextAlign.center,
+                                  style: t.bodyMedium?.copyWith(
+                                    color: p.muted,
+                                    fontStyle: FontStyle.italic,
+                                  ),
+                                ),
+                              ],
                             ),
-                            const SizedBox(height: 6),
-                            Text(
-                              subtitle,
-                              textAlign: TextAlign.center,
-                              style: t.bodyMedium?.copyWith(
-                                color: p.muted,
-                                fontStyle: FontStyle.italic,
-                              ),
-                            ),
-                          ],
+                          ),
+                          Icon(Icons.chevron_right, color: p.rubric),
+                        ],
+                      ),
+                      const SizedBox(height: 6),
+                      Text(
+                        '· ✠ ·',
+                        style: TextStyle(
+                          color: p.ornament,
+                          fontFamilyFallback: glyphFallback,
                         ),
                       ),
-                      Icon(Icons.chevron_right, color: p.rubric),
                     ],
                   ),
-                  const SizedBox(height: 6),
-                  Text(
-                    '· ✠ ·',
-                    style: TextStyle(
-                      color: p.ornament,
-                      fontFamilyFallback: glyphFallback,
-                    ),
-                  ),
-                ],
-              ),
-            ),
-            Positioned(
-              left: 12,
-              top: ruleY,
-              bottom: 22,
-              width: 13,
-              child: CustomPaint(painter: _Ribbon(p.rubric)),
-            ),
-          ],
+                ),
+                Positioned(
+                  left: 12,
+                  top: ruleY,
+                  bottom: 22,
+                  width: 13,
+                  child: CustomPaint(painter: _Ribbon(p.rubric)),
+                ),
+              ],
+            );
+          },
         ),
       ),
     );
