@@ -228,15 +228,23 @@ class _TodayCard extends StatelessWidget {
               padding: const EdgeInsets.symmetric(vertical: _padding),
               child: Column(
                 children: [
-                  Row(
-                    children: [
-                      rule,
-                      Padding(
-                        padding: const EdgeInsets.symmetric(horizontal: 12),
-                        child: title,
-                      ),
-                      rule,
-                    ],
+                  // Long titles wrap (large text), the rules stay visible.
+                  LayoutBuilder(
+                    builder: (context, box) => Row(
+                      children: [
+                        rule,
+                        ConstrainedBox(
+                          constraints: BoxConstraints(
+                            maxWidth: box.maxWidth * 0.75,
+                          ),
+                          child: Padding(
+                            padding: const EdgeInsets.symmetric(horizontal: 12),
+                            child: title,
+                          ),
+                        ),
+                        rule,
+                      ],
+                    ),
                   ),
                   const SizedBox(height: 4),
                   Row(
