@@ -310,7 +310,7 @@ class MassPropers {
         final t = ref == null ? null : _text(ref);
         if (t == null) return null;
         t.takeFirstSpoken(); // shown by the Ordinary, see gospelAnnouncement
-        add(_rows(t, slot, _note(ref!)));
+        add(_rows(t, slot, ref!));
       case 'offertorium':
         add(_pieceOf('Offertorium', slot));
       case 'secreta':
@@ -328,7 +328,7 @@ class MassPropers {
             (m) => latin ? day.prefaceInsert ?? m[1]! : m[1]!,
           ),
         );
-        add(_rows(t, slot, _note(ProperRef(_ordo, day.preface))));
+        add(_rows(t, slot, ProperRef(_ordo, day.preface)));
       case 'communicantes':
         add(_prayer(_ordo, 'C-${day.communicantes}1962', slot));
       case 'hancigitur':
@@ -366,10 +366,10 @@ class MassPropers {
     final split = t.splitAt(
       (l) => l.kind == LineKind.include && l.text == 'Gloria',
     );
-    if (split == null) return _rows(t, slot, _note(ref!));
+    if (split == null) return _rows(t, slot, ref!);
     final (head, tail) = split;
     return [
-      ..._rows(head, slot, _note(ref!)),
+      ..._rows(head, slot, ref!),
       if (!day.passiontide || day.requiem)
         ..._prayer(_prayers, day.requiem ? 'Requiem' : 'Gloria', slot),
       ..._rows(tail, slot, null),
@@ -416,15 +416,15 @@ class MassPropers {
     if (t == null) return const [];
     final j = joined;
     final added = j == null ? null : _text(j.ref(section), nameOf: j.file);
-    if (j == null || added == null) return _rows(t, slot, _note(ref));
+    if (j == null || added == null) return _rows(t, slot, ref);
     t.dropLast(
       latin.block(ref)?.conclusion ?? 0,
       _translationBlock(ref)?.conclusion ?? 0,
     );
     return [
-      ..._rows(t, slot, _note(ref)),
+      ..._rows(t, slot, ref),
       _heading(_addedTitle(j), slot),
-      ..._rows(added, slot, _note(j.ref(section))),
+      ..._rows(added, slot, j.ref(section)),
     ];
   }
 
@@ -483,7 +483,7 @@ class MassPropers {
           _translationBlock(c.text)?.conclusion ?? 0,
         );
       }
-      out.addAll(_rows(t, slot, _note(c.text)));
+      out.addAll(_rows(t, slot, c.text));
     }
     return out;
   }
@@ -513,7 +513,7 @@ class MassPropers {
 
   List<ReaderRow> _piece(ProperRef ref, OrdoLine slot) {
     final t = _text(ref);
-    return t == null ? const [] : _rows(t, slot, _note(ref));
+    return t == null ? const [] : _rows(t, slot, ref);
   }
 
   /// A prayer of the Ordinary in the Propers' files (Orémus, Gloria Patri,
@@ -527,22 +527,29 @@ class MassPropers {
   OrdoBlock? _translationBlock(ProperRef ref) =>
       other?.block(ref) ?? fallback?.block(ref);
 
-  /// A note when the translation of [ref] is missing, in English, or taken
-  /// from a Bible rather than from Divinum Officium.
+  /// A note when the translation of [ref] is missing or in English (where
+  /// a translation comes from otherwise: [_source]).
   String? _note(ProperRef ref) {
     if (other == null || !translateSpoken) return null;
     String source(OrdoBlock b) => b.source == null
         ? ''
         : ' ${massLabel('source', other!.lang)} ${b.source}.';
-    final own = other!.block(ref);
-    if (own != null) {
-      return own.source == null ? null : source(own).trim();
-    }
+    if (other!.block(ref) != null) return null;
     final english = fallback?.block(ref);
     if (english != null) {
       return '${massLabel('fallback', other!.lang)}${source(english)}';
     }
     return massLabel('untranslated', other!.lang);
+  }
+
+  /// Where the translation of [ref] comes from, when not from Divinum
+  /// Officium ("Source: Douay-Rheims Bible (1899)."), shown as a mark.
+  String? _source(ProperRef ref) {
+    if (other == null || !translateSpoken) return null;
+    final source = other!.block(ref)?.source;
+    return source == null
+        ? null
+        : '${massLabel('source', other!.lang)} $source.';
   }
 
   /// The language the translation of [ref] is shown in.
@@ -580,7 +587,10 @@ class MassPropers {
     return t;
   }
 
-  List<ReaderRow> _rows(_Text t, OrdoLine slot, String? note) {
+  /// [t]'s rows, with the note on its translation ([ref]'s).
+  List<ReaderRow> _rows(_Text t, OrdoLine slot, ProperRef? ref) {
+    final note = ref == null ? null : _note(ref);
+    final source = ref == null ? null : _source(ref);
     final otherLang = t.tr == null ? null : other?.lang;
     final rows = buildRows(
       OrdoBlock(null, t.la),
@@ -589,14 +599,20 @@ class MassPropers {
       showRubrics: showRubrics,
       translateSpoken: translateSpoken,
     );
+    // The source's mark after the last translated row.
+    final marked = source == null
+        ? -1
+        : rows.lastIndexWhere((r) => r is PairRow && r.other.isNotEmpty);
     return [
       if (note != null) _heading(note, slot),
-      for (final r in rows)
+      if (source != null && marked < 0) _heading(source, slot),
+      for (final (i, r) in rows.indexed)
         switch (r) {
           PairRow(:final latin, :final other) => PairRow(
             latin,
             other,
             anchor: slot,
+            source: i == marked ? source : null,
           ),
           SingleRow(:final line, :final lang) => SingleRow(
             line,

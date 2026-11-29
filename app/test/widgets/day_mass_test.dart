@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
+import 'package:missale/ui/widgets/row_view.dart';
+
 import '../helpers.dart';
 
 void main() {
@@ -23,6 +25,31 @@ void main() {
     expect(find.text('Quarta-feira, 4 de dezembro de 2024'), findsOneWidget);
     expect(textContaining('Petrum Chrysólogum'), findsOneWidget);
     expect(textContaining('Comemoração de'), findsWidgets);
+  });
+
+  testWidgets('a text not from DO is marked, and the mark names its source', (
+    tester,
+  ) async {
+    // Advent I: the Portuguese Preface is this missal's own.
+    await openDayMass(
+      tester,
+      await testSettings({'appLanguage': 'pt'}),
+      DateTime(2024, 12, 1),
+    );
+    // No note in the text...
+    expect(textContaining('Fonte: Tradução deste missal.'), findsNothing);
+    // ...but a mark, which names it when touched.
+    final mark = find.byWidgetPredicate(
+      (w) => w is SourceMark && w.source == 'Fonte: Tradução deste missal.',
+      skipOffstage: false,
+    );
+    expect(mark, findsWidgets);
+    await tester.ensureVisible(mark.first);
+    await tester.pumpAndSettle();
+    await tester.tap(mark.first);
+    await tester.pump(const Duration(milliseconds: 300));
+    expect(find.text('Fonte: Tradução deste missal.'), findsOneWidget);
+    await tester.pump(const Duration(seconds: 5));
   });
 
   testWidgets('the next day, and back to the chosen date', (tester) async {

@@ -48,9 +48,13 @@ void main() {
       (out[la.sections[i].title] ??= []).addAll([
         for (final d in displays[i])
           switch (d.row) {
-            PairRow(:final latin, :final other) => (
+            // The source's mark after the translation, as "*Source: …".
+            PairRow(:final latin, :final other, :final source) => (
               latin.map((l) => l.text).join(' '),
-              other.map((l) => l.text).join(' '),
+              [
+                for (final l in other) l.text,
+                if (source != null) '*$source',
+              ].join(' '),
             ),
             SingleRow(:final line) => ('', line.text),
             null => ('', '…'),
@@ -81,7 +85,7 @@ void main() {
     expect(latinOf(m['Credo']!), contains('Credo in unum Deum'));
     // DO's Portuguese lacks the Advent Preface: the missal's own
     // translation, which says so.
-    expect(otherOf(m['Præfatio']!), contains('Fonte: Tradução deste missal.'));
+    expect(otherOf(m['Præfatio']!), contains('*Fonte: Tradução deste missal.'));
     expect(otherOf(m['Præfatio']!), contains('prometestes como Salvador'));
   });
 
@@ -159,11 +163,11 @@ void main() {
       return null;
     }
 
-    expect(find('en', 'Source: New Roman Missal (Lasance, 1945).'), isNotNull);
-    expect(find('pt', 'Fonte: Tradução deste missal.'), isNotNull);
+    expect(find('en', '*Source: New Roman Missal (Lasance, 1945).'), isNotNull);
+    expect(find('pt', '*Fonte: Tradução deste missal.'), isNotNull);
     // No Portuguese text is shown in English any more.
     expect(find('pt', 'em inglês.'), isNull);
-    expect(find('es', 'Fuente: Traducción de este misal.'), isNotNull);
+    expect(find('es', '*Fuente: Traducción de este misal.'), isNotNull);
   });
   test('Latin only shows no translation notes', () {
     final m = mass(DateTime(2024, 12, 1), lang: null);

@@ -152,7 +152,7 @@ void main() {
       }, hideWords: hideWords);
       final scores = <Widget>[];
       final kept = <Object>[];
-      Widget unit(Widget w, {bool keepWithNext = false}) => w;
+      Widget unit(Widget w, {bool keepWithNext = false, String? anchor}) => w;
       for (final d in rows) {
         final before = chant.before(d, unit, context);
         scores.addAll(before);
@@ -272,7 +272,7 @@ void main() {
           home: Scaffold(
             body: SingleChildScrollView(
               child: Builder(
-                builder: (_) => view((w, {keepWithNext = false}) => w),
+                builder: (_) => view((w, {keepWithNext = false, anchor}) => w),
               ),
             ),
           ),

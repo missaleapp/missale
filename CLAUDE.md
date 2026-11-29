@@ -156,7 +156,7 @@ e-ink readers first; iOS later. Goals and requirements: `docs/quickstart.md`.
   (hand-written, reviewed 2026-11 in the review artifact: "file [section]" → the Latin block's lines in order, without the
   conclusion, which is DO's; either every line with references and rubrics as the translation writes
   them (pt), or only the spoken lines, references then as the Latin writes them and other rubrics from
-  the file's `_rubrics` (es, de)); shown with "Tradução deste missal" / "Traducción de este misal" / "Translation for this missal".
+  the file's `_rubrics` (es, de)); shown with "Tradução deste missal" / "Traducción de este misal" / "Translation for this missal" (like every source other than DO's, a small "*" after the text's last translated line, `PairRow.source`, which names it when touched: `SourceMark` in `row_view.dart`; only "shown in English" and "no translation" stay notes in the text).
   Every line of the Latin is matched against the Prayers' conclusions first, "Orémus." too: a block
   that has it among its lines (the Lenten Prayer over the people) gives one line fewer.
   `bin/translation_review.dart` writes each beside its Latin (`docs/translations/`).
@@ -274,6 +274,9 @@ e-ink readers first; iOS later. Goals and requirements: `docs/quickstart.md`.
   between lines (side by side both columns share a line grid, `ReadingStyles.lineGrid`, so clean
   points exist); both page edges are masked, and a blank screen after the text lets the last page
   start at the top;
+  the reading position (`PagedReader`: the unit at the top of the screen, by its `anchor`, a section and
+  its first Latin line, else the units before it) is kept through any change of layout (a setting, a
+  score loaded, page mode on or off) and taken again on each scroll or page turn;
   Android volume/page keys are caught in `MainActivity.kt` (channel `missale/page_keys`).
 - Reading options (Settings › Reading, `ReadingOptions`): `boldResponses` (the Latin line's kind decides, `LineKind.isPeople`: the translations' speakers vary); `compactText` (`compactRows`: a line repeated word for word in one block becomes one row with `times`, and `alternate` when said in turns: "S./M. (3×) Kýrie"; the third Agnus Dei differs, so "(2×)" and its own row); `rubricsOnly` (with the translation on, only its rubrics, headings and the guide: the prayers in Latin alone, `translateSpoken` in `buildRows`, `ReadingOptions`, `MassPropers`; never side by side); `justifyText` (`ReadingStyles.justify`); `propersOnly` (day's Mass only: the rows the day's Propers fill, a heading naming one, the Gospel's announcement; not the common Communicantes; `sectionShowsTitle` hides what is left empty).
 - Text size (`textScale`) also scales the interface (`ScreenMetrics.interfaceScale`, 0.8–2; Interface size is an adjustment on top) and the reader's titles (`ReadingScale`). Settings' sample (lorem ipsum, as the reader draws it) follows the slider while dragged; the rest changes when it is let go.

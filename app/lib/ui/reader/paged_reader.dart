@@ -11,8 +11,14 @@ import '../theme.dart';
 
 /// Wraps one unit of text (a sentence with its translation, a heading...)
 /// so page breaks fall around it. [keepWithNext] marks headings, rubrics
-/// and explanations: a page never ends on one.
-typedef ReaderUnit = Widget Function(Widget child, {bool keepWithNext});
+/// and explanations: a page never ends on one. [anchor] names the unit by
+/// its text (a section and a Latin line), so that the reader comes back to
+/// it when a setting changes what is shown around it.
+typedef ReaderUnit = Widget Function(
+  Widget child, {
+  bool keepWithNext,
+  String? anchor,
+});
 
 /// Keyboard keys that turn pages in page mode (hardware buttons on Android
 /// arrive through [PageKeys] instead).
@@ -68,6 +74,27 @@ class PagedReaderState extends State<PagedReader> {
   final _unitGlue = <bool>[];
   var _unitCount = 0;
 
+  /// Each unit's name: its anchor (with "#2", "#3" for a repeat), or for a
+  /// unit without one, the last anchor before it and how many units after.
+  final _unitIds = <String>[];
+  final _idCount = <String, int>{};
+  final _unitById = <String, int>{};
+  String _lastAnchor = '';
+  var _sinceAnchor = 0;
+
+  /// The reading position: the unit read at the top of the screen, then
+  /// the units before it (taken when it is no longer shown), and where the
+  /// screen starts: [_above] pixels above the unit's top (the first unit
+  /// starting on the screen), else [_into] its height (a unit taller than
+  /// the screen). Kept through every change of layout (text size, form,
+  /// translation, page mode), and taken again when the reader scrolls or
+  /// turns a page.
+  List<String> _trail = const [];
+  double _into = 0;
+  double? _above;
+  var _userScrolling = false;
+  var _restoreScheduled = false;
+
   /// Blank space after the text: a full screen in page mode, so the last
   /// page can start at the top like the others.
   double _tailSpace = 48;
@@ -117,12 +144,15 @@ class PagedReaderState extends State<PagedReader> {
   void showKey(GlobalKey key) {
     final box = key.currentContext?.findRenderObject() as RenderBox?;
     if (box == null) return;
+    // The place left is forgotten (scrolling there remembers the new one).
+    _trail = const [];
     if (widget.pageMode) {
       final content = _contentBox;
       if (content == null || _pages.isEmpty) return;
       final top = box.localToGlobal(Offset.zero, ancestor: content).dy;
       setState(() => _page = pageAt(_pages, top));
       _scroll.jumpTo(_pages[_page].offset);
+      _remember(_pages[_page].start);
       return;
     }
     final animate = MissalPalette.of(context).animations;
@@ -138,6 +168,7 @@ class PagedReaderState extends State<PagedReader> {
     if (next == _page) return;
     setState(() => _page = next);
     _scroll.jumpTo(_pages[next].offset);
+    _remember(_pages[next].start);
   }
 
   bool get _isCurrent => mounted && ModalRoute.of(context)?.isCurrent == true;
@@ -158,18 +189,120 @@ class PagedReaderState extends State<PagedReader> {
     return true;
   }
 
-  Widget _unit(Widget child, {bool keepWithNext = false}) {
+  Widget _unit(Widget child, {bool keepWithNext = false, String? anchor}) {
     if (_unitCount == _unitKeys.length) {
       _unitKeys.add(GlobalKey());
       _unitGlue.add(false);
+      _unitIds.add('');
     }
     _unitGlue[_unitCount] = keepWithNext;
+    final String id;
+    if (anchor != null) {
+      final n = _idCount[anchor] = (_idCount[anchor] ?? 0) + 1;
+      id = _lastAnchor = n == 1 ? anchor : '$anchor#$n';
+      _sinceAnchor = 0;
+    } else {
+      id = '$_lastAnchor+${_sinceAnchor++}';
+    }
+    _unitIds[_unitCount] = id;
+    _unitById[id] = _unitCount;
     // Each unit painted once and kept as a layer: scrolling moves layers
     // instead of repainting the whole Mass every frame.
     return KeyedSubtree(
       key: _unitKeys[_unitCount++],
       child: RepaintBoundary(child: child),
     );
+  }
+
+  /// The unit [i]'s top and height in the content, if laid out and shown.
+  (double, double)? _unitExtent(int i, RenderBox content) {
+    final box = _unitKeys[i].currentContext?.findRenderObject() as RenderBox?;
+    if (box == null || !box.hasSize || box.size.height == 0) return null;
+    return (
+      box.localToGlobal(Offset.zero, ancestor: content).dy,
+      box.size.height,
+    );
+  }
+
+  /// Remembers the unit at [top] (in the content) as the reading position:
+  /// the first starting at or below it, if near, else the one it is in.
+  void _remember(double top) {
+    final content = _contentBox;
+    if (content == null || !_scroll.hasClients) return;
+    final near = top + _scroll.position.viewportDimension / 3;
+    int? within;
+    for (var i = 0; i < _unitCount; i++) {
+      final extent = _unitExtent(i, content);
+      if (extent == null) continue;
+      final (t, h) = extent;
+      if (t + h <= top) continue;
+      if (t >= top - 0.5 && t < near) {
+        _trail = [for (var j = i; j >= 0; j--) _unitIds[j]];
+        _above = t - top;
+        return;
+      }
+      if (within != null || t >= near) {
+        final w = within ?? i;
+        final (wt, wh) = _unitExtent(w, content)!;
+        _trail = [for (var j = w; j >= 0; j--) _unitIds[j]];
+        _above = null;
+        _into = (top - wt) / wh;
+        return;
+      }
+      within = i;
+    }
+  }
+
+  /// Where the reading position is now in the content: the remembered
+  /// unit, else the end of the nearest unit before it still shown.
+  double? _rememberedTop() {
+    final content = _contentBox;
+    if (content == null) return null;
+    for (var k = 0; k < _trail.length; k++) {
+      final i = _unitById[_trail[k]];
+      if (i == null || i >= _unitCount) continue;
+      final extent = _unitExtent(i, content);
+      if (extent == null) continue;
+      final (t, h) = extent;
+      if (k > 0) return t + h;
+      return _above != null ? t - _above! : t + _into * h;
+    }
+    return null;
+  }
+
+  /// After the content is laid out again (a setting changed, a score was
+  /// loaded): back to the reading position.
+  void _laidOut() {
+    if (_restoreScheduled) return;
+    _restoreScheduled = true;
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      _restoreScheduled = false;
+      if (!mounted) return;
+      if (widget.pageMode) {
+        _repaginate();
+      } else {
+        _restore();
+      }
+    });
+  }
+
+  void _restore() {
+    if (widget.pageMode || _userScrolling || !_scroll.hasClients) return;
+    final top = _rememberedTop();
+    if (top == null) return;
+    final to = top.clamp(0.0, _scroll.position.maxScrollExtent);
+    if ((to - _scroll.offset).abs() > 0.5) _scroll.jumpTo(to);
+  }
+
+  bool _onScroll(ScrollNotification n) {
+    if (n.depth != 0 || widget.pageMode) return false;
+    if (n is ScrollStartNotification && n.dragDetails != null) {
+      _userScrolling = true;
+    } else if (n is ScrollEndNotification) {
+      _userScrolling = false;
+      _remember(n.metrics.pixels);
+    }
+    return false;
   }
 
   RenderBox? get _contentBox {
@@ -216,7 +349,8 @@ class PagedReaderState extends State<PagedReader> {
       contentHeight: content.size.height - _tailSpace,
       maxOffset: _scroll.position.maxScrollExtent,
     );
-    final position = _pages.isEmpty ? 0.0 : _pages[_page].start;
+    final position =
+        _rememberedTop() ?? (_pages.isEmpty ? 0.0 : _pages[_page].start);
     final page = pageAt(pages, position);
     if (_samePages(pages, _pages) && page == _page) return;
     setState(() {
@@ -274,6 +408,10 @@ class PagedReaderState extends State<PagedReader> {
 
   Widget _build(BuildContext context, BoxConstraints box) {
     _unitCount = 0;
+    _idCount.clear();
+    _unitById.clear();
+    _lastAnchor = '';
+    _sinceAnchor = 0;
     final pageMode = widget.pageMode;
     // The reader's text keeps its own size (Settings › Text size), not the
     // interface's ([ScreenMetrics.uiScale]).
@@ -289,24 +427,32 @@ class PagedReaderState extends State<PagedReader> {
   }
 
   Widget _scrollView(bool pageMode, BoxConstraints box) {
-    return SingleChildScrollView(
-      controller: _scroll,
-      physics: pageMode ? const NeverScrollableScrollPhysics() : null,
-      child: Padding(
-        key: _contentKey,
-        padding: EdgeInsets.symmetric(
-          horizontal: box.maxWidth < 500 ? 18 : 32,
-          vertical: 16,
-        ),
-        child: Center(
-          child: ConstrainedBox(
-            constraints: BoxConstraints(maxWidth: widget.maxWidth),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.stretch,
-              children: [
-                ...widget.builder(_unit),
-                SizedBox(height: _tailSpace = pageMode ? box.maxHeight : 48),
-              ],
+    return NotificationListener<ScrollNotification>(
+      onNotification: _onScroll,
+      child: SingleChildScrollView(
+        controller: _scroll,
+        physics: pageMode ? const NeverScrollableScrollPhysics() : null,
+        child: _OnLayout(
+          onLayout: _laidOut,
+          child: Padding(
+            key: _contentKey,
+            padding: EdgeInsets.symmetric(
+              horizontal: box.maxWidth < 500 ? 18 : 32,
+              vertical: 16,
+            ),
+            child: Center(
+              child: ConstrainedBox(
+                constraints: BoxConstraints(maxWidth: widget.maxWidth),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  children: [
+                    ...widget.builder(_unit),
+                    SizedBox(
+                      height: _tailSpace = pageMode ? box.maxHeight : 48,
+                    ),
+                  ],
+                ),
+              ),
             ),
           ),
         ),
@@ -371,5 +517,32 @@ class PagedReaderState extends State<PagedReader> {
         ),
       ],
     );
+  }
+}
+
+/// Calls [onLayout] each time its child is laid out.
+class _OnLayout extends SingleChildRenderObjectWidget {
+  const _OnLayout({required this.onLayout, super.child});
+
+  final VoidCallback onLayout;
+
+  @override
+  RenderObject createRenderObject(BuildContext context) =>
+      _RenderOnLayout(onLayout);
+
+  @override
+  void updateRenderObject(BuildContext context, _RenderOnLayout renderObject) =>
+      renderObject.onLayout = onLayout;
+}
+
+class _RenderOnLayout extends RenderProxyBox {
+  _RenderOnLayout(this.onLayout);
+
+  VoidCallback onLayout;
+
+  @override
+  void performLayout() {
+    super.performLayout();
+    onLayout();
   }
 }

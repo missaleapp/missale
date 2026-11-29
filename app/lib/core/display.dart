@@ -75,6 +75,7 @@ List<(ReaderRow, bool)> compactRows(List<(ReaderRow, bool)> rows) {
           last.other,
           anchor: last.anchor,
           times: last.times + 1,
+          source: row.source ?? last.source,
           alternate:
               last.alternate ?? (kind == last.latin.first.kind ? null : kind),
         ),

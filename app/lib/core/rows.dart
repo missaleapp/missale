@@ -39,8 +39,15 @@ class PairRow extends ReaderRow {
     this.anchor,
     this.times = 1,
     this.alternate,
+    this.source,
   });
   final List<OrdoLine> latin, other;
+
+  /// Where the translation comes from when not from Divinum Officium (a
+  /// Bible, a hand missal, this missal's own), on the last row of its text:
+  /// shown as a small mark after the translation, which names it when
+  /// touched.
+  final String? source;
 
   /// How many times the row is said (compact text: see `compactRows`).
   final int times;

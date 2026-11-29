@@ -69,11 +69,13 @@ class SectionView extends StatelessWidget {
               child: SectionTitle(latin.title, other?.title),
             ),
             keepWithNext: true,
+            anchor: '${latin.title}|',
           ),
         if (explanation != null)
           unit(
             ExplanationCard(explanation, styles: styles),
             keepWithNext: true,
+            anchor: '${latin.title}|explanation',
           ),
         for (var i = 0; i < display.length; i++)
           ..._row(display[i], i, context),
@@ -129,6 +131,10 @@ class SectionView extends StatelessWidget {
             ),
           ),
           keepWithNext: _introduces(shown.row),
+          anchor: switch (_anchorText(shown.row)) {
+            final text? => '${latin.title}|$text',
+            null => null,
+          },
         ),
     ];
   }
@@ -143,6 +149,16 @@ class SectionView extends StatelessWidget {
     ))
       (i, [for (final a in actions) ?guide.actionSymbol(a)]),
   ];
+
+  /// A row's name for the reading position: its first Latin line, which
+  /// stays the same whatever the translation, form or options shown.
+  static String? _anchorText(ReaderRow? row) => switch (row) {
+    PairRow(:final latin) when latin.isNotEmpty => latin.first.text,
+    PairRow(:final other) when other.isNotEmpty => other.first.text,
+    SingleRow(latin: final latin?) => latin.text,
+    SingleRow(:final line) => line.text,
+    _ => null,
+  };
 
   /// Headings and rubrics introduce what follows; they never end a page.
   static bool _introduces(ReaderRow? row) =>

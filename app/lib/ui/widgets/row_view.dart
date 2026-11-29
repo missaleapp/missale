@@ -114,6 +114,7 @@ class RowView extends StatelessWidget {
           labelKind: labelKind,
           hideInlineRubrics: true,
           strut: sideBySide ? styles.lineGrid : null,
+          source: i == other.length - 1 ? row.source : null,
         ),
     ], gap: sideBySide ? 0 : 4);
     if (sideBySide) {
@@ -188,6 +189,7 @@ class SpokenText extends StatelessWidget {
     this.times = 1,
     this.alternate,
     this.marks = const [],
+    this.source,
   });
 
   final OrdoLine line;
@@ -219,6 +221,9 @@ class SpokenText extends StatelessWidget {
 
   /// The people's actions at places in the text: index, labels.
   final List<(int, List<String>)> marks;
+
+  /// Where the text comes from ([PairRow.source]): a mark after it.
+  final String? source;
 
   @override
   Widget build(BuildContext context) {
@@ -279,10 +284,53 @@ class SpokenText extends StatelessWidget {
             cross: styles.label.copyWith(fontSize: style.fontSize),
             rubricText: hideInlineRubrics ? null : (rubricText ?? (r) => r),
           ),
+          if (source != null)
+            WidgetSpan(
+              alignment: PlaceholderAlignment.top,
+              child: SourceMark(source!, style: style, palette: p),
+            ),
         ],
       ),
     );
   }
+}
+
+/// A small asterisk after a text not from Divinum Officium, which names
+/// its source when touched (a note before each such text drew the eye in
+/// the middle of the Mass).
+class SourceMark extends StatelessWidget {
+  const SourceMark(
+    this.source, {
+    super.key,
+    required this.style,
+    required this.palette,
+  });
+
+  final String source;
+  final TextStyle style;
+  final MissalPalette palette;
+
+  @override
+  Widget build(BuildContext context) => Tooltip(
+    message: source,
+    triggerMode: TooltipTriggerMode.tap,
+    showDuration: const Duration(seconds: 4),
+    child: Padding(
+      // A larger target than the mark itself.
+      padding: const EdgeInsets.fromLTRB(3, 0, 8, 6),
+      child: Text(
+        '*',
+        semanticsLabel: source,
+        style: style.copyWith(
+          fontSize: style.fontSize! * 0.8,
+          fontStyle: FontStyle.normal,
+          fontWeight: FontWeight.w400,
+          color: palette.monochrome ? palette.ink : palette.muted,
+          height: 1,
+        ),
+      ),
+    ),
+  );
 }
 
 final _inline = RegExp('⟦([^⟧]*)⟧|✠|$_markOpen([^$_markClose]*)$_markClose');
