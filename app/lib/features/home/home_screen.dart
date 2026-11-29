@@ -174,7 +174,9 @@ class _Entry extends StatelessWidget {
   }
 }
 
-/// The day's Mass, set apart: today's date and the Mass the calendar gives.
+/// The day's Mass, set apart: today's date and the Mass the calendar gives,
+/// set as the reader's section headings (the title between rules) with a
+/// red ribbon hanging from the rule, as a missal's ribbon marks the day.
 class _TodayCard extends StatelessWidget {
   const _TodayCard({
     required this.repository,
@@ -192,70 +194,147 @@ class _TodayCard extends StatelessWidget {
     final t = Theme.of(context).textTheme;
     final now = DateTime.now();
     final today = DateTime(now.year, now.month, now.day);
-    return Material(
-      color: p.rubric.withValues(alpha: 0.06),
-      shape: RoundedRectangleBorder(
-        side: BorderSide(color: p.rubric, width: 1.5),
-        borderRadius: BorderRadius.circular(6),
+    final title = Text(
+      'Missa hodierna',
+      textAlign: TextAlign.center,
+      style: withWeight(
+        t.titleLarge!.copyWith(
+          color: p.rubric,
+          letterSpacing: 2,
+          fontFeatures: smallCaps,
+        ),
+        FontWeight.w600,
       ),
+    );
+    final titleHeight = (TextPainter(
+      text: TextSpan(text: title.data, style: title.style),
+      textScaler: MediaQuery.textScalerOf(context),
+      textDirection: TextDirection.ltr,
+    )..layout()).height;
+    // The rules run through the middle of the title's row (a Divider is
+    // 16 high, its line in the middle).
+    final ruleY = _padding + (titleHeight > 16 ? titleHeight : 16) / 2;
+    final rule = Expanded(
+      child: Divider(color: p.ornament.withValues(alpha: 0.8)),
+    );
+    final centred = t.bodyMedium?.copyWith(color: p.ink);
+    return Material(
+      type: MaterialType.transparency,
       child: InkWell(
         onTap: onTap,
-        borderRadius: BorderRadius.circular(6),
-        child: Padding(
-          padding: const EdgeInsets.fromLTRB(18, 16, 10, 16),
-          child: Row(
-            children: [
-              Expanded(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text(
-                      'Missa hodierna',
-                      style: withWeight(
-                        t.titleLarge!.copyWith(
-                          color: p.rubric,
-                          letterSpacing: 1,
-                          fontFeatures: smallCaps,
+        child: Stack(
+          children: [
+            Padding(
+              padding: const EdgeInsets.symmetric(vertical: _padding),
+              child: Column(
+                children: [
+                  Row(
+                    children: [
+                      rule,
+                      Padding(
+                        padding: const EdgeInsets.symmetric(horizontal: 12),
+                        child: title,
+                      ),
+                      rule,
+                    ],
+                  ),
+                  const SizedBox(height: 4),
+                  Row(
+                    children: [
+                      // Clear of the ribbon.
+                      const SizedBox(width: 36),
+                      Expanded(
+                        child: Column(
+                          children: [
+                            Text(
+                              MaterialLocalizations.of(context)
+                                  .formatFullDate(today),
+                              textAlign: TextAlign.center,
+                              style: centred?.copyWith(
+                                fontStyle: FontStyle.italic,
+                              ),
+                            ),
+                            FutureBuilder(
+                              future: repository.loadCalendar(),
+                              builder: (context, snap) {
+                                final day = snap.data?.day(today);
+                                final masses = day == null
+                                    ? const <MassDay>[]
+                                    : [day, ...day.otherMasses];
+                                return day == null
+                                    ? const SizedBox.shrink()
+                                    : Text(
+                                        masses[defaultMass(masses)].title,
+                                        textAlign: TextAlign.center,
+                                        style: t.titleMedium?.copyWith(
+                                          color: p.ink,
+                                        ),
+                                      );
+                              },
+                            ),
+                            const SizedBox(height: 6),
+                            Text(
+                              subtitle,
+                              textAlign: TextAlign.center,
+                              style: t.bodyMedium?.copyWith(
+                                color: p.muted,
+                                fontStyle: FontStyle.italic,
+                              ),
+                            ),
+                          ],
                         ),
-                        FontWeight.w600,
                       ),
+                      Icon(Icons.chevron_right, color: p.rubric),
+                    ],
+                  ),
+                  const SizedBox(height: 6),
+                  Text(
+                    '· ✠ ·',
+                    style: TextStyle(
+                      color: p.ornament,
+                      fontFamilyFallback: glyphFallback,
                     ),
-                    const SizedBox(height: 4),
-                    Text(
-                      MaterialLocalizations.of(context).formatFullDate(today),
-                      style: t.bodyMedium?.copyWith(color: p.ink),
-                    ),
-                    FutureBuilder(
-                      future: repository.loadCalendar(),
-                      builder: (context, snap) {
-                        final day = snap.data?.day(today);
-                        final masses = day == null
-                            ? const <MassDay>[]
-                            : [day, ...day.otherMasses];
-                        return day == null
-                            ? const SizedBox.shrink()
-                            : Text(
-                                masses[defaultMass(masses)].title,
-                                style: t.titleMedium?.copyWith(color: p.ink),
-                              );
-                      },
-                    ),
-                    const SizedBox(height: 6),
-                    Text(
-                      subtitle,
-                      style: t.bodyMedium?.copyWith(
-                        color: p.muted,
-                        fontStyle: FontStyle.italic,
-                      ),
-                    ),
-                  ],
-                ),
+                  ),
+                ],
               ),
-              Icon(Icons.chevron_right, color: p.rubric),
-            ],
-          ),
+            ),
+            Positioned(
+              left: 12,
+              top: ruleY,
+              bottom: 22,
+              width: 13,
+              child: CustomPaint(painter: _Ribbon(p.rubric)),
+            ),
+          ],
         ),
       ),
     );
   }
+
+  static const _padding = 8.0;
+}
+
+/// A bookmark ribbon filling its box, its end cut in a notch.
+class _Ribbon extends CustomPainter {
+  const _Ribbon(this.color);
+
+  final Color color;
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final (w, h) = (size.width, size.height);
+    canvas.drawPath(
+      Path()
+        ..moveTo(0, 0)
+        ..lineTo(w, 0)
+        ..lineTo(w, h)
+        ..lineTo(w / 2, h - 7)
+        ..lineTo(0, h)
+        ..close(),
+      Paint()..color = color,
+    );
+  }
+
+  @override
+  bool shouldRepaint(_Ribbon old) => old.color != color;
 }
