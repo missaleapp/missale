@@ -349,4 +349,25 @@ class AppLocalizationsPt extends AppLocalizations {
   @override
   String get aboutOwnLicence =>
       'O código do aplicativo está sob a Licença MIT; os textos escritos para este missal, sob a licença Creative Commons Atribuição 4.0 (CC BY 4.0).';
+
+  @override
+  String get feedback => 'Relatar um problema ou sugerir uma melhoria';
+
+  @override
+  String get feedbackNote =>
+      'Abre um formulário; os dados do app são copiados para você colá-los lá';
+
+  @override
+  String get feedbackCopied =>
+      'Os dados do app foram copiados: cole-os no formulário.';
+
+  @override
+  String feedbackByEmail(String email) {
+    return 'Os dados do app foram copiados. Escreva para $email e cole-os na mensagem.';
+  }
+
+  @override
+  String feedbackNoBrowser(String url, String email) {
+    return 'Não foi possível abrir o navegador. Acesse $url ou escreva para $email e cole os dados copiados.';
+  }
 }

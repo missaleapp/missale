@@ -126,6 +126,13 @@ class PagedReaderState extends State<PagedReader> {
     super.dispose();
   }
 
+  /// The unit read at the top of the screen (its anchor: a section and its
+  /// first Latin line), for a problem report.
+  String? get position => _trail.isEmpty ? null : _trail.first;
+
+  /// The page shown (from 1), in page mode.
+  int? get pageNumber => widget.pageMode ? _page + 1 : null;
+
   /// Runs [action] (e.g. opening another screen) with the hardware page
   /// keys released, so they work normally there. A reader opened meanwhile
   /// (a chant's score) claims them for itself, and gives them back when it

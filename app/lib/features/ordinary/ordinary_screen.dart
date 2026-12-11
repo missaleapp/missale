@@ -14,6 +14,7 @@ import '../../ui/reader/paged_reader.dart';
 import '../../ui/screen_metrics.dart';
 import '../../ui/widgets/reading_styles.dart';
 import '../mass/day_masthead.dart';
+import '../feedback/feedback.dart';
 import '../settings/settings.dart';
 import '../../l10n/app_localizations.dart';
 import '../chant/chant_in_mass.dart';
@@ -78,6 +79,40 @@ class _OrdinaryScreenState extends State<OrdinaryScreen> {
   /// Prayers added to the Mass shown, chosen for it alone: cleared when
   /// another date or Mass is shown (`added_prayers.dart`).
   AddedPrayer? _joined, _votivePrayer;
+
+  /// The Mass shown and its form, as last built, for a problem report.
+  MassDay? _shownDay;
+  MassForm? _shownForm;
+  var _shownMasses = 0;
+
+  Map<String, Object?> _readingReport() {
+    final day = _shownDay;
+    final reader = _reader.currentState;
+    return {
+      'screen': widget.occasion != null
+          ? 'occasion'
+          : widget.dayMass
+          ? 'dayMass'
+          : 'ordinary',
+      if (widget.occasion == null && widget.dayMass) 'date': reportDate(_date),
+      if (day != null)
+        'mass': {
+          'file': day.winner,
+          'title': day.title,
+          'rank': day.rank,
+          'color': day.color.name,
+          if (day.votive != null) 'votive': day.votive,
+          if (_shownMasses > 1) 'of': _shownMasses,
+          if (_mass != null) 'chosen': _mass,
+        },
+      if (_shownForm != null) 'form': _shownForm!.name,
+      if (_joined != null) 'joined': '${_joined!.file}:${_joined!.variant}',
+      if (_votivePrayer != null)
+        'votivePrayer': '${_votivePrayer!.file}:${_votivePrayer!.variant}',
+      if (reader?.position != null) 'position': reader!.position,
+      if (reader?.pageNumber != null) 'page': reader!.pageNumber,
+    };
+  }
 
   /// The scores' drawings loaded for inline chant (file → SVG).
   final _drawings = <String, List<String>>{};
@@ -161,7 +196,10 @@ class _OrdinaryScreenState extends State<OrdinaryScreen> {
     await _reader.currentState?.withoutPageKeys(
       () => Navigator.of(context).push(
         MaterialPageRoute(
-          builder: (_) => SettingsScreen(settings: widget.settings),
+          builder: (_) => SettingsScreen(
+            settings: widget.settings,
+            reading: _readingReport,
+          ),
         ),
       ),
     );
@@ -266,6 +304,9 @@ class _OrdinaryScreenState extends State<OrdinaryScreen> {
               : s.massForm == MassForm.requiem
               ? MassForm.low
               : s.massForm;
+          _shownDay = day;
+          _shownForm = form;
+          _shownMasses = masses.length;
           final base = s.readingOptions;
           final options = ReadingOptions(
             form: form,

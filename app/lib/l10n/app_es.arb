@@ -100,5 +100,10 @@
   "aboutFontList": "Los tipos de lectura; Junicode también para ℣ ℟ ✠",
   "publicDomain": "Dominio público",
   "aboutLicences": "Licencias",
-  "aboutOwnLicence": "El código de la aplicación está bajo la Licencia MIT; los textos escritos para este misal, bajo la licencia Creative Commons Atribución 4.0 (CC BY 4.0)."
+  "aboutOwnLicence": "El código de la aplicación está bajo la Licencia MIT; los textos escritos para este misal, bajo la licencia Creative Commons Atribución 4.0 (CC BY 4.0).",
+  "feedback": "Informar de un problema o sugerir una mejora",
+  "feedbackNote": "Abre un formulario; los datos de la aplicación se copian para que los pegue allí",
+  "feedbackCopied": "Se copiaron los datos de la aplicación: péguelos en el formulario.",
+  "feedbackByEmail": "Se copiaron los datos de la aplicación. Escriba a {email} y péguelos en el mensaje.",
+  "feedbackNoBrowser": "No se pudo abrir el navegador. Visite {url} o escriba a {email} y pegue los datos copiados."
 }

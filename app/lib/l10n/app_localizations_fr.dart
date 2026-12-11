@@ -350,4 +350,25 @@ class AppLocalizationsFr extends AppLocalizations {
   @override
   String get aboutOwnLicence =>
       'Le code de l’application est sous licence MIT ; les textes écrits pour ce missel, sous licence Creative Commons Attribution 4.0 (CC BY 4.0).';
+
+  @override
+  String get feedback => 'Signaler un problème ou suggérer une amélioration';
+
+  @override
+  String get feedbackNote =>
+      'Ouvre un formulaire ; les informations de l’application sont copiées pour que vous les y colliez';
+
+  @override
+  String get feedbackCopied =>
+      'Les informations de l’application sont copiées : collez-les dans le formulaire.';
+
+  @override
+  String feedbackByEmail(String email) {
+    return 'Les informations de l’application sont copiées. Écrivez à $email et collez-les dans votre message.';
+  }
+
+  @override
+  String feedbackNoBrowser(String url, String email) {
+    return 'Aucun navigateur n’a pu s’ouvrir. Allez sur $url ou écrivez à $email, et collez les informations copiées.';
+  }
 }
