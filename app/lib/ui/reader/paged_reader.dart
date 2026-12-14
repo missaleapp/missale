@@ -230,26 +230,41 @@ class PagedReaderState extends State<PagedReader> {
     final content = _contentBox;
     if (content == null || !_scroll.hasClients) return;
     final near = top + _scroll.position.viewportDimension / 3;
-    int? within;
+    void into(int w) {
+      final (wt, wh) = _unitExtent(w, content)!;
+      _trail = [for (var j = w; j >= 0; j--) _unitIds[j]];
+      _above = null;
+      _into = (top - wt) / wh;
+    }
+
+    int? within, before;
     for (var i = 0; i < _unitCount; i++) {
       final extent = _unitExtent(i, content);
       if (extent == null) continue;
       final (t, h) = extent;
-      if (t + h <= top) continue;
+      if (t + h <= top) {
+        before = i;
+        continue;
+      }
       if (t >= top - 0.5 && t < near) {
         _trail = [for (var j = i; j >= 0; j--) _unitIds[j]];
         _above = t - top;
         return;
       }
       if (within != null || t >= near) {
-        final w = within ?? i;
-        final (wt, wh) = _unitExtent(w, content)!;
-        _trail = [for (var j = w; j >= 0; j--) _unitIds[j]];
-        _above = null;
-        _into = (top - wt) / wh;
+        into(within ?? i);
         return;
       }
       within = i;
+    }
+    // The last unit, or none past [top]: a position must still be taken,
+    // else the old one would bring the reader back from the last page.
+    if (within != null) {
+      into(within);
+    } else if (before != null) {
+      final (t, _) = _unitExtent(before, content)!;
+      _trail = [for (var j = before; j >= 0; j--) _unitIds[j]];
+      _above = t - top;
     }
   }
 

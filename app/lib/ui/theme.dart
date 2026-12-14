@@ -102,15 +102,26 @@ ThemeData buildTheme(AppTheme kind, String font) {
   final brightness = kind == AppTheme.dark || kind == AppTheme.oled
       ? Brightness.dark
       : Brightness.light;
-  final scheme = ColorScheme.fromSeed(
-    seedColor: p.rubric,
-    brightness: brightness,
-    surface: p.page,
-    onSurface: p.ink,
-    primary: kind == AppTheme.eink ? Colors.black : p.rubric,
-    onPrimary: kind == AppTheme.eink ? Colors.white : null,
-    secondary: p.ornament,
-    outline: kind == AppTheme.eink ? Colors.black : p.muted,
+  final eink = kind == AppTheme.eink;
+  // E-ink: black and white only. A scheme from a seed fills the selected
+  // chip, the switch's track and the sheets with greys a monochrome screen
+  // shows as a faint, uneven shade.
+  final scheme = eink
+      ? _einkScheme
+      : ColorScheme.fromSeed(
+          seedColor: p.rubric,
+          brightness: brightness,
+          surface: p.page,
+          onSurface: p.ink,
+          primary: kind == AppTheme.eink ? Colors.black : p.rubric,
+          onPrimary: kind == AppTheme.eink ? Colors.white : null,
+          secondary: p.ornament,
+          outline: kind == AppTheme.eink ? Colors.black : p.muted,
+        );
+  final einkSide = const BorderSide(color: Colors.black, width: 1.5);
+  final einkShape = RoundedRectangleBorder(
+    borderRadius: BorderRadius.circular(6),
+    side: einkSide,
   );
   final base = ThemeData(
     colorScheme: scheme,
@@ -162,6 +173,118 @@ ThemeData buildTheme(AppTheme kind, String font) {
         ),
       ),
     ),
+    // E-ink: every control framed, the selected one black with white text.
+    chipTheme: eink
+        ? ChipThemeData(
+            side: einkSide,
+            shape: RoundedRectangleBorder(
+              borderRadius: BorderRadius.circular(6),
+            ),
+            color: WidgetStateProperty.resolveWith(
+              (s) => s.contains(WidgetState.selected)
+                  ? Colors.black
+                  : Colors.white,
+            ),
+            checkmarkColor: Colors.white,
+            labelStyle: WidgetStateTextStyle.resolveWith(
+              (s) => TextStyle(
+                color: s.contains(WidgetState.selected)
+                    ? Colors.white
+                    : Colors.black,
+                fontWeight: s.contains(WidgetState.selected)
+                    ? FontWeight.bold
+                    : null,
+              ),
+            ),
+          )
+        : null,
+    textButtonTheme: eink
+        ? TextButtonThemeData(
+            style: TextButton.styleFrom(
+              foregroundColor: Colors.black,
+              shape: einkShape,
+              padding: const EdgeInsets.symmetric(horizontal: 14),
+            ),
+          )
+        : null,
+    outlinedButtonTheme: eink
+        ? OutlinedButtonThemeData(
+            style: OutlinedButton.styleFrom(
+              foregroundColor: Colors.black,
+              side: einkSide,
+              shape: einkShape,
+            ),
+          )
+        : null,
+    filledButtonTheme: eink
+        ? FilledButtonThemeData(style: FilledButton.styleFrom(shape: einkShape))
+        : null,
+    iconButtonTheme: eink
+        ? IconButtonThemeData(
+            style: IconButton.styleFrom(
+              foregroundColor: Colors.black,
+              side: const BorderSide(color: Colors.black),
+              shape: RoundedRectangleBorder(
+                borderRadius: BorderRadius.circular(6),
+              ),
+            ),
+          )
+        : null,
+    switchTheme: eink
+        ? SwitchThemeData(
+            thumbColor: WidgetStateProperty.resolveWith(
+              (s) => s.contains(WidgetState.selected)
+                  ? Colors.white
+                  : Colors.black,
+            ),
+            trackColor: WidgetStateProperty.resolveWith(
+              (s) => s.contains(WidgetState.selected)
+                  ? Colors.black
+                  : Colors.white,
+            ),
+            trackOutlineColor: const WidgetStatePropertyAll(Colors.black),
+            trackOutlineWidth: const WidgetStatePropertyAll(1.5),
+          )
+        : null,
+    sliderTheme: eink
+        ? const SliderThemeData(
+            activeTrackColor: Colors.black,
+            inactiveTrackColor: Colors.black,
+            thumbColor: Colors.black,
+            trackHeight: 2,
+            overlayColor: Colors.transparent,
+          )
+        : null,
+    listTileTheme: eink
+        ? const ListTileThemeData(
+            selectedColor: Colors.black,
+            selectedTileColor: Colors.white,
+          )
+        : null,
+    bottomSheetTheme: eink
+        ? const BottomSheetThemeData(
+            backgroundColor: Colors.white,
+            surfaceTintColor: Colors.transparent,
+            dragHandleColor: Colors.black,
+            shape: RoundedRectangleBorder(
+              borderRadius: BorderRadius.vertical(top: Radius.circular(12)),
+              side: BorderSide(color: Colors.black, width: 1.5),
+            ),
+          )
+        : null,
+    dialogTheme: eink
+        ? DialogThemeData(
+            backgroundColor: Colors.white,
+            surfaceTintColor: Colors.transparent,
+            shape: einkShape,
+          )
+        : null,
+    expansionTileTheme: eink
+        ? const ExpansionTileThemeData(
+            iconColor: Colors.black,
+            collapsedIconColor: Colors.black,
+          )
+        : null,
     splashFactory: p.animations ? base.splashFactory : NoSplash.splashFactory,
     highlightColor: p.animations ? null : Colors.transparent,
     pageTransitionsTheme: p.animations
@@ -174,6 +297,42 @@ ThemeData buildTheme(AppTheme kind, String font) {
           ),
   );
 }
+
+/// Black and white only, for e-ink: containers white, what is selected or
+/// on black with white on it.
+const _einkScheme = ColorScheme(
+  brightness: Brightness.light,
+  primary: Colors.black,
+  onPrimary: Colors.white,
+  primaryContainer: Colors.black,
+  onPrimaryContainer: Colors.white,
+  secondary: Colors.black,
+  onSecondary: Colors.white,
+  secondaryContainer: Colors.black,
+  onSecondaryContainer: Colors.white,
+  tertiary: Colors.black,
+  onTertiary: Colors.white,
+  tertiaryContainer: Colors.black,
+  onTertiaryContainer: Colors.white,
+  error: Colors.black,
+  onError: Colors.white,
+  surface: Colors.white,
+  onSurface: Colors.black,
+  onSurfaceVariant: Colors.black,
+  surfaceContainerLowest: Colors.white,
+  surfaceContainerLow: Colors.white,
+  surfaceContainer: Colors.white,
+  surfaceContainerHigh: Colors.white,
+  surfaceContainerHighest: Colors.white,
+  outline: Colors.black,
+  outlineVariant: Colors.black,
+  inverseSurface: Colors.black,
+  onInverseSurface: Colors.white,
+  inversePrimary: Colors.white,
+  shadow: Colors.transparent,
+  scrim: Colors.black54,
+  surfaceTint: Colors.transparent,
+);
 
 /// Instant page changes: transitions ghost and flash on e-ink screens.
 class _NoTransition extends PageTransitionsBuilder {

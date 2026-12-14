@@ -1575,7 +1575,6 @@ const _misreadings = <String, List<(String, String)>>{
     ('illmination', 'illumination'),
     ('est immmolé', 'est immolé'),
     ('bureau des impots', 'bureau des impôts'),
-    ('suivant inclu,', 'suivant inclus,'),
     ('scribe inité', 'scribe initié'),
     ('les mains innoncentes', 'les mains innocentes'),
     ('mérites qui intercédent', 'mérites qui intercèdent'),

@@ -69,4 +69,20 @@ void main() {
     expect(out, contains('[D]\nv. new'));
     expect(out.indexOf('[B]'), lessThan(out.indexOf('[C]')));
   });
+
+  test("the French Ordinary is this missal's, in place of DO's", () {
+    // A file without [Section]s replaces DO's whole.
+    final ordo = readDo(
+      '../.cache/divinum-officium/web/www',
+      'missa/Francais/Ordo/Ordo.txt',
+    );
+    if (ordo == null) return; // no DO checkout
+    expect(ordo, contains('Je m’approcherai de l’autel de Dieu.'));
+    expect(ordo, isNot(contains("J'entrerai à l'autel de Dieu")));
+    final prayers = readDo(
+      '../.cache/divinum-officium/web/www',
+      'missa/Francais/Ordo/Prayers.txt',
+    )!;
+    expect(prayers, contains('qui, étant Dieu, vit et règne avec vous'));
+  });
 }

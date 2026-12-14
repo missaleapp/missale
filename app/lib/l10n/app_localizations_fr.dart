@@ -271,6 +271,25 @@ class AppLocalizationsFr extends AppLocalizations {
   String get addedNone => 'Aucune';
 
   @override
+  String get chantChoice => 'Chants de la messe';
+
+  @override
+  String get chantChoiceNote =>
+      'Le choix du Kyriale est une coutume, non une rubrique : choisissez ce que chante votre chœur. Par tradition, la messe I est propre au temps pascal, la XVII aux dimanches de l’Avent et du Carême, la IX et la X à Notre-Dame ; la IV se chante souvent aux fêtes des Apôtres.';
+
+  @override
+  String chantByRubrics(String mass) {
+    return 'Selon le Kyriale ($mass)';
+  }
+
+  @override
+  String get knowledge => 'À propos de la messe';
+
+  @override
+  String get homeKnowledge =>
+      'Les formes de la messe, les attitudes des fidèles, l’année liturgique, les servants, le chant';
+
+  @override
   String get addedVotiveNotAllowed =>
       'Seulement à une Messe basse, un jour de IVe classe.';
 
@@ -319,6 +338,13 @@ class AppLocalizationsFr extends AppLocalizations {
   @override
   String get aboutSpanishMissals =>
       'Prières et chants espagnols absents de Divinum Officium, lus sur des numérisations des livres';
+
+  @override
+  String get aboutGueranger =>
+      'Prières et chants français absents de Divinum Officium';
+
+  @override
+  String get aboutGlaire => 'Lectures françaises absentes de Divinum Officium';
 
   @override
   String get aboutAllioli => 'Lectures allemandes';

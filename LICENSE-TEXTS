@@ -20,6 +20,11 @@ Not covered: the texts and scores taken from others, each under its own terms
 (data/SOURCES.md): Divinum Officium (MIT), the public-domain missals and
 Bibles (transcribing them adds no rights: they stay public domain), the Latin
 of the Missale Romanum, GregoBase's transcriptions (CC0), the fonts (SIL OFL).
+Nor the French translation of the Propers in app/assets/data/propers.fr.jsonl
+that comes from Divinum Officium: "Traduction française du Propre © Abbaye
+Sainte-Madeleine du Barroux, avec son aimable autorisation. Tous droits
+réservés." The abbey allows it in this app only; any other use needs its
+written permission (Éditions Sainte-Madeleine, 84330 Le Barroux, France).
 The code is under the MIT License (LICENSE).
 
 =======================================================================

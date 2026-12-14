@@ -1,0 +1,261 @@
+[Pater noster]
+v. Notre Père, qui êtes aux cieux, que votre nom soit sanctifié ; que votre règne arrive ; que votre volonté soit faite sur la terre comme au ciel. Donnez-nous aujourd’hui notre pain quotidien ; pardonnez-nous nos offenses, comme nous pardonnons à ceux qui nous ont offensés ; et ne nous laissez pas succomber à la tentation ; mais délivrez-nous du mal. Ainsi soit-il.
+
+[Ave Maria]
+v. Je vous salue, Marie, pleine de grâce ; le Seigneur est avec vous ; vous êtes bénie entre les femmes, et Jésus, le fruit de vos entrailles, est béni. Sainte Marie, Mère de Dieu, priez pour nous, pécheurs, maintenant et à l’heure de notre mort. Ainsi soit-il.
+
+[Credo]
+v. Je crois en Dieu, le Père tout-puissant, Créateur du ciel et de la terre.
+Et en Jésus-Christ, son Fils unique, notre Seigneur, qui a été conçu du Saint-Esprit, est né de la Vierge Marie, a souffert sous Ponce Pilate, a été crucifié, est mort et a été enseveli ; est descendu aux enfers ; le troisième jour est ressuscité des morts ; est monté aux cieux, est assis à la droite de Dieu le Père tout-puissant, d’où il viendra juger les vivants et les morts.
+Je crois au Saint-Esprit, à la sainte Église catholique, à la communion des Saints, à la rémission des péchés, à la résurrection de la chair, à la vie éternelle. Ainsi soit-il.
+
+[Gloria]
+V. Gloire au Père, et au Fils, et au Saint-Esprit.
+R. Comme il était au commencement, maintenant et toujours, et dans les siècles des siècles. Ainsi soit-il.
+
+[Gloria1]
+V. Gloire au Père, et au Fils, * et au Saint-Esprit.
+
+[Requiem]
+V. Donnez-leur, Seigneur, le repos éternel.
+R. Et que la lumière sans fin brille pour eux.
+
+[Alleluia]
+v. Alléluia.
+v. Louange à vous, Seigneur, Roi d’éternelle gloire.
+
+[Dominus]
+V. Le Seigneur soit avec vous.
+R. Et avec votre esprit.
+V. Seigneur, exaucez ma prière.
+R. Et que mon cri parvienne jusqu’à vous.
+!on omet le second Dómine, exáudi
+
+[Flectamus]
+V. Fléchissons les genoux.
+R. Levez-vous.
+
+[Dominus vobiscum]
+V. Le Seigneur soit avec vous.
+R. Et avec votre esprit.
+
+[IteMissa]
+V. Allez, la Messe est dite.
+R. Rendons grâces à Dieu.
+V. Allez, la Messe est dite, alléluia, alléluia.
+R. Rendons grâces à Dieu, alléluia, alléluia.
+V. Bénissons le Seigneur.
+R. Rendons grâces à Dieu.
+V. Qu’ils reposent en paix.
+R. Ainsi soit-il.
+
+[Confiteor]
+v. Je confesse à Dieu tout-puissant, à la bienheureuse Marie toujours Vierge, à saint Michel Archange, à saint Jean-Baptiste, aux saints Apôtres Pierre et Paul, et à tous les Saints, que j’ai beaucoup péché, en pensée, en parole et en action : /:on se frappe la poitrine:/ c’est ma faute, c’est ma faute, c’est ma très grande faute. C’est pourquoi je supplie la bienheureuse Marie toujours Vierge, saint Michel Archange, saint Jean-Baptiste, les saints Apôtres Pierre et Paul, et tous les Saints, de prier pour moi le Seigneur notre Dieu.
+
+[Misereatur]
+v. Que le Dieu tout-puissant ait pitié de nous, qu’il nous pardonne nos péchés et nous conduise à la vie éternelle. Ainsi soit-il.
+
+[Indulgentiam]
+v. Que le Seigneur tout-puissant et miséricordieux nous accorde + l’indulgence, l’absolution et la rémission de nos péchés. Ainsi soit-il.
+
+[Domine labia]
+V. Seigneur, ++ ouvrez mes lèvres.
+R. Et ma bouche annoncera votre louange.
+
+[Deus in adjutorium]
+V. Ô Dieu, + venez à mon aide.
+R. Seigneur, hâtez-vous de me secourir.
+
+[Tu autem]
+V. Et vous, Seigneur, ayez pitié de nous.
+R. Rendons grâces à Dieu.
+
+[Benedicamus Domino]
+V. Bénissons le Seigneur.
+R. Rendons grâces à Dieu.
+
+[Benedicamus Domino1]
+V. Bénissons le Seigneur, alléluia, alléluia.
+R. Rendons grâces à Dieu, alléluia, alléluia.
+
+[Deo gratias]
+R. Rendons grâces à Dieu.
+
+[Gloria tibi]
+R. Gloire à vous, Seigneur.
+
+[Laus tibi]
+R. Louange à vous, ô Christ.
+S. Que par les paroles de l’Évangile nos péchés soient effacés.
+
+[Fidelium animae]
+V. Que les âmes des fidèles reposent en paix par la miséricorde de Dieu.
+R. Ainsi soit-il.
+
+[Per Dominum]
+r. Par notre Seigneur Jésus-Christ, votre Fils, qui, étant Dieu, vit et règne avec vous en l’unité du Saint-Esprit, dans tous les siècles des siècles.
+R. Ainsi soit-il.
+
+[Per Dominum eiusdem]
+r. Par notre Seigneur Jésus-Christ, votre Fils, qui, étant Dieu, vit et règne avec vous en l’unité du même Saint-Esprit, dans tous les siècles des siècles.
+R. Ainsi soit-il.
+
+[Qui cum Patre]
+r. Vous qui, étant Dieu, vivez et régnez avec le Père et le Saint-Esprit, dans tous les siècles des siècles.
+R. Ainsi soit-il.
+
+[Per eumdem]
+r. Par le même Jésus-Christ, votre Fils, notre Seigneur, qui, étant Dieu, vit et règne avec vous en l’unité du Saint-Esprit, dans tous les siècles des siècles.
+R. Ainsi soit-il.
+
+[Per eundem]
+r. Par le même Jésus-Christ, votre Fils, notre Seigneur, qui, étant Dieu, vit et règne avec vous en l’unité du Saint-Esprit, dans tous les siècles des siècles.
+R. Ainsi soit-il.
+
+[Qui vivis]
+r. Vous qui, étant Dieu, vivez et régnez avec Dieu le Père en l’unité du Saint-Esprit, dans tous les siècles des siècles.
+R. Ainsi soit-il.
+
+[Qui tecum]
+r. Qui, étant Dieu, vit et règne avec vous en l’unité du Saint-Esprit, dans tous les siècles des siècles.
+R. Ainsi soit-il.
+
+[Qui tecum eiusdem]
+r. Qui, étant Dieu, vit et règne avec vous en l’unité du même Saint-Esprit, dans tous les siècles des siècles.
+R. Ainsi soit-il.
+
+[Te Deum]
+v. Nous vous louons, ô Dieu : * nous vous reconnaissons pour le Seigneur.
+Père éternel, * toute la terre vous révère.
+Tous les Anges, * les cieux et toutes les Puissances,
+Les Chérubins et les Séraphins * vous proclament sans cesse :
+_
+/:(On s’incline):/ Saint, Saint, Saint * le Seigneur, le Dieu des armées.
+_
+Les cieux et la terre sont remplis * de la majesté de votre gloire.
+Le chœur glorieux * des Apôtres,
+La troupe vénérable * des Prophètes,
+L’armée éclatante des Martyrs * célèbre vos louanges.
+Par toute la terre * la sainte Église vous confesse,
+Père * d’une majesté infinie,
+Et votre Fils adorable, * véritable et unique,
+Et l’Esprit-Saint * Consolateur.
+Vous êtes le Roi de gloire, * ô Christ.
+Vous êtes * le Fils éternel du Père.
+_
+!On s’incline
+Pour délivrer l’homme, vous avez pris notre nature : * vous n’avez pas eu horreur du sein d’une Vierge.
+_
+Vous avez vaincu l’aiguillon de la mort, * et ouvert aux croyants le royaume des cieux.
+Vous êtes assis à la droite de Dieu, * dans la gloire du Père.
+Nous croyons * que vous viendrez nous juger.
+_
+!Le verset suivant se dit à genoux
+Nous vous prions donc de secourir vos serviteurs, * que vous avez rachetés de votre précieux sang.
+_
+Mettez-les au nombre de vos Saints, * dans la gloire éternelle.
+Sauvez votre peuple, Seigneur, * et bénissez votre héritage.
+Gouvernez-les, * et élevez-les jusque dans l’éternité.
+Chaque jour * nous vous bénissons.
+_
+!On s’incline, selon la coutume
+Et nous louons votre nom dans les siècles, * et dans les siècles des siècles.
+_
+Daignez, Seigneur, en ce jour, * nous garder du péché.
+Ayez pitié de nous, Seigneur, * ayez pitié de nous.
+Que votre miséricorde, Seigneur, soit sur nous, * selon l’espérance que nous avons mise en vous.
+En vous, Seigneur, j’ai espéré : * je ne serai pas confondu à jamais.
+
+[Ante]
+/:à genoux:/
+v. Ouvrez, Seigneur, ma bouche pour bénir votre saint nom ; purifiez aussi mon cœur de toutes les pensées vaines, mauvaises et étrangères ; éclairez mon intelligence, enflammez mon cœur, afin que je puisse réciter cet Office dignement, attentivement et pieusement, et mériter d’être exaucé en présence de votre divine majesté. Par le Christ notre Seigneur.
+R. Ainsi soit-il.
+v. Seigneur, en union avec cette divine intention dans laquelle vous-même avez rendu vos louanges à Dieu sur la terre, je vous offre ces Heures (ou : cette Heure).
+
+[Post]
+v. À la très sainte et indivisible Trinité, à l’humanité de notre Seigneur Jésus-Christ crucifié, à la féconde intégrité de la bienheureuse et très glorieuse Marie toujours Vierge, et à l’assemblée de tous les Saints, soient louange éternelle, honneur, puissance et gloire de la part de toute créature, et à nous la rémission de tous les péchés, dans les siècles infinis des siècles.
+R. Ainsi soit-il.
+_
+V. Bienheureux le sein de la Vierge Marie, qui a porté le Fils du Père éternel.
+R. Et bienheureuses les mamelles qui ont allaité le Christ Seigneur.
+_
+r. Notre Père.
+r. Je vous salue, Marie.
+
+[Conclmart]
+V. Et ailleurs, de beaucoup d’autres saints Martyrs et Confesseurs, et de saintes Vierges.
+$Deo gratias
+
+[DefunctV]
+&Dominus_vobiscum
+&Benedicamus_Domino
+! %Vespera defunctorum% recitata est, omittuntur Pater, Ave
+$Fidelium animae
+$Pater noster
+
+[DefunctM]
+! %Officium defunctorum% recitatum est
+
+[Oremus]
+v. Prions.
+
+[Papa]
+!Pour le Pape
+
+[Te decet]
+v. À vous la louange, + à vous l’hymne : à vous la gloire, Dieu le Père, et le Fils, avec le Saint-Esprit, dans les siècles des siècles. Ainsi soit-il.
+
+[MLitany]
+v. Seigneur, ayez pitié. Christ, ayez pitié. Seigneur, ayez pitié.
+&pater_noster
+
+[Incipit]
+Prières au pied de l’autel
+
+[Credo]
+Credo
+
+[Commemoratio]
+Commémoraison
+
+[Vidi aquam]
+#Vidi aquam
+Ant. J’ai vu l’eau sortir du temple, du côté droit, alléluia ; et tous ceux à qui cette eau est parvenue ont été sauvés, et ils diront : alléluia, alléluia. 	_
+Ps. Louez le Seigneur, car il est bon ; car sa miséricorde est éternelle.
+&Gloria
+Ant. J’ai vu l’eau sortir du temple, du côté droit, alléluia ; et tous ceux à qui cette eau est parvenue ont été sauvés, et ils diront : alléluia, alléluia. 	_
+_
+V. Montrez-nous, Seigneur, votre miséricorde, alléluia.
+R. Et accordez-nous votre salut, alléluia.
+V. Seigneur, exaucez ma prière.
+R. Et que mon cri parvienne jusqu’à vous.
+V. Le Seigneur soit avec vous.
+R. Et avec votre esprit.
+_
+v. Prions.
+Exaucez-nous, Seigneur saint, Père tout-puissant, Dieu éternel, et daignez envoyer du ciel votre saint Ange, pour qu’il garde, soutienne, protège, visite et défende tous ceux qui sont réunis en ce lieu. Par le Christ notre Seigneur. Ainsi soit-il.
+
+[Asperges me]
+# Asperges me
+Ant. Vous m’aspergerez, Seigneur, avec l’hysope, et je serai purifié ; vous me laverez, et je deviendrai plus blanc que la neige.
+Ps. Ayez pitié de moi, ô Dieu, selon votre grande miséricorde.
+&Gloria
+Ant. Vous m’aspergerez, Seigneur, avec l’hysope, et je serai purifié ; vous me laverez, et je deviendrai plus blanc que la neige.
+_
+V. Montrez-nous, Seigneur, votre miséricorde.
+R. Et accordez-nous votre salut.
+V. Seigneur, exaucez ma prière.
+R. Et que mon cri parvienne jusqu’à vous.
+V. Le Seigneur soit avec vous.
+R. Et avec votre esprit.
+_
+v. Prions.
+Exaucez-nous, Seigneur saint, Père tout-puissant, Dieu éternel, et daignez envoyer du ciel votre saint Ange, pour qu’il garde, soutienne, protège, visite et défende tous ceux qui sont réunis en ce lieu. Par le Christ notre Seigneur. Ainsi soit-il.
+
+[Ultima Evangelium]
+V. Commencement ++ du saint Évangile selon saint Jean.
+!Jean 1, 1-14
+!Les mains jointes, il continue :
+v. Au commencement était le Verbe, et le Verbe était en Dieu, et le Verbe était Dieu. Il était au commencement en Dieu. Toutes choses ont été faites par lui, et rien de ce qui a été fait n’a été fait sans lui. En lui était la vie, et la vie était la lumière des hommes ; et la lumière luit dans les ténèbres, et les ténèbres ne l’ont point comprise.
+Il y eut un homme envoyé de Dieu, dont le nom était Jean. Il vint pour servir de témoin, pour rendre témoignage à la lumière, afin que tous crussent par lui. Il n’était pas la lumière, mais il vint pour rendre témoignage à la lumière.
+C’était la vraie lumière, qui éclaire tout homme venant en ce monde. Il était dans le monde, et le monde a été fait par lui, et le monde ne l’a point connu. Il est venu chez lui, et les siens ne l’ont point reçu. Mais à tous ceux qui l’ont reçu, il a donné le pouvoir de devenir enfants de Dieu, à ceux qui croient en son nom, qui ne sont point nés du sang, ni de la volonté de la chair, ni de la volonté de l’homme, mais de Dieu. (Il fait la génuflexion, en disant :) Et le Verbe s’est fait chair, (Et, se relevant, il continue :) et il a habité parmi nous ; et nous avons vu sa gloire, gloire comme celle du Fils unique du Père, plein de grâce et de vérité.

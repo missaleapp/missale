@@ -572,6 +572,36 @@ abstract class AppLocalizations {
   /// **'None'**
   String get addedNone;
 
+  /// No description provided for @chantChoice.
+  ///
+  /// In en, this message translates to:
+  /// **'Chants of the Mass'**
+  String get chantChoice;
+
+  /// No description provided for @chantChoiceNote.
+  ///
+  /// In en, this message translates to:
+  /// **'The Kyriale\'s choice is a custom, not a rubric: choose what your choir sings. By custom Mass I belongs to Paschaltide, XVII to the Sundays of Advent and Lent, IX and X to Our Lady; IV is often sung for the Apostles.'**
+  String get chantChoiceNote;
+
+  /// No description provided for @chantByRubrics.
+  ///
+  /// In en, this message translates to:
+  /// **'As the Kyriale assigns ({mass})'**
+  String chantByRubrics(String mass);
+
+  /// No description provided for @knowledge.
+  ///
+  /// In en, this message translates to:
+  /// **'About the Mass'**
+  String get knowledge;
+
+  /// No description provided for @homeKnowledge.
+  ///
+  /// In en, this message translates to:
+  /// **'The forms of the Mass, the people\'s postures, the liturgical year, the servers, the chant'**
+  String get homeKnowledge;
+
   /// No description provided for @addedVotiveNotAllowed.
   ///
   /// In en, this message translates to:
@@ -655,6 +685,18 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Spanish prayers and chants Divinum Officium lacks, read from scans of the books'**
   String get aboutSpanishMissals;
+
+  /// No description provided for @aboutGueranger.
+  ///
+  /// In en, this message translates to:
+  /// **'French prayers and chants Divinum Officium lacks'**
+  String get aboutGueranger;
+
+  /// No description provided for @aboutGlaire.
+  ///
+  /// In en, this message translates to:
+  /// **'French readings Divinum Officium lacks'**
+  String get aboutGlaire;
 
   /// No description provided for @aboutAllioli.
   ///

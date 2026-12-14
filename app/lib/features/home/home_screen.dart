@@ -6,6 +6,7 @@ import '../../data/missal_repository.dart';
 import '../../l10n/app_localizations.dart';
 import '../../ui/theme.dart';
 import '../chant/chant_screens.dart';
+import '../knowledge/knowledge_screen.dart';
 import '../occasions/occasions_screen.dart';
 import '../ordinary/ordinary_screen.dart';
 import '../settings/settings.dart';
@@ -110,6 +111,13 @@ class HomeScreen extends StatelessWidget {
                       settings: settings,
                       repository: repository,
                     ),
+                  ),
+                ),
+                _Entry(
+                  title: 'De Missa',
+                  subtitle: l.homeKnowledge,
+                  onTap: () => open(
+                    KnowledgeScreen(settings: settings, repository: repository),
                   ),
                 ),
                 _Entry(

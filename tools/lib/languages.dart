@@ -18,6 +18,7 @@ class DoLanguage {
     this.spelling,
     this.bible,
     this.secondBible,
+    this.booksBeforeOwn = false,
     this.missal,
     this.ownTranslation = 'Translation for this missal',
     this.fromLatin,
@@ -50,6 +51,11 @@ class DoLanguage {
   /// name to the reader. Spanish: Torres Amat's Old Testament, where Scío's
   /// is only the New.
   final String? secondBible;
+
+  /// Whether the public-domain books of `tools/data/translations/LANG.NAME.json`
+  /// fill a section DO lacks before this missal's own translation does: a
+  /// translator's work of the time before ours. French: Guéranger's.
+  final bool booksBeforeOwn;
 
   /// How the reader names the public-domain hand missal that fills the
   /// texts DO lacks (`--missal`, `--missal-ocr`), if one is known.
@@ -138,6 +144,8 @@ const doLanguages = [
       'O': Kind.all,
     },
     gospelAnnouncement: 'Suite ✠ du saint Évangile selon N.',
+    bible: 'Bible de Glaire',
+    booksBeforeOwn: true,
     ownTranslation: 'Traduction de ce missel',
     fromLatin: frenchLine,
     spelling: frenchTypography,

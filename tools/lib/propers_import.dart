@@ -255,6 +255,14 @@ PropersImport importPropers(
   /// New wording for some of those lines, by language: the old line's hash →
   /// the new text (`tools/data/excluded/LANG-replace.json`, [readReplaced]).
   Map<String, Map<String, String>> replaced = const {},
+
+  /// Languages whose DO Propers are not to be used where a public-domain
+  /// source gives them (`--public-domain-first`): the Bible's readings
+  /// (`--bible`) and the books' prayers and chants
+  /// (`data/translations/LANG.NAME.json`) in place of DO's, DO's kept only
+  /// where they cannot fill. French: DO's are the Abbaye du Barroux's, given
+  /// for this app only; this builds the French without them.
+  Set<String> publicDomainFirst = const {},
 }) {
   final warnings = <String>[];
   final holyWeekTrusted = <String>{};
@@ -360,11 +368,45 @@ PropersImport importPropers(
         warnings.add('de: Holy Week line without German: "$m"');
       }
     }
-    assemble(files.name, files.texts, files.rubrics, 'own translation');
-    // Then a book's texts (a public-domain missal read by OCR), where the own
-    // translation leaves a section empty.
+    final booksFirst = languageByCode(lang).booksBeforeOwn;
+    if (!booksFirst) {
+      assemble(files.name, files.texts, files.rubrics, 'own translation');
+    }
+    // Then (or first: [DoLanguage.booksBeforeOwn]) a book's texts (a public-domain missal read by OCR), where the own
+    // translation leaves a section empty; in a language whose DO texts are
+    // not to be used where a book gives them ([publicDomainFirst]), DO's
+    // texts of the same Latin are set aside first, kept where the book's does
+    // not fit.
     for (final (source, texts) in files.books) {
+      final aside = <(String, String), Block>{};
+      if (publicDomainFirst.contains(lang)) {
+        String spoken(Block b) => [
+          for (final l in b.lines)
+            if (l.kind.isSpoken) l.text,
+        ].join('\n');
+        final wanted = <String>{
+          for (final key in texts.keys)
+            if (RegExp(r'^(\S+) \[(.+)\]$').firstMatch(key) case final m?)
+              if (latin[m[1]]?.sections[m[2]] case final la?) spoken(la),
+        };
+        for (final MapEntry(key: id, value: f) in out[lang]!.entries) {
+          for (final name in f.sections.keys.toList()) {
+            final la = latin[id]?.sections[name];
+            if (f.sections[name]!.source == null &&
+                la != null &&
+                wanted.contains(spoken(la))) {
+              aside[(id, name)] = f.sections.remove(name)!;
+            }
+          }
+        }
+      }
       assemble(source, texts, files.rubrics, source);
+      for (final MapEntry(key: (id, name), value: block) in aside.entries) {
+        out[lang]![id]!.sections[name] ??= block;
+      }
+    }
+    if (booksFirst) {
+      assemble(files.name, files.texts, files.rubrics, 'own translation');
     }
     // A heading the own translation takes from the Latin ("De lotione
     // pedum"), in the language where [DoLanguage.fromLatin] knows it.
@@ -431,7 +473,25 @@ PropersImport importPropers(
     }
   }
 
-  // 5: a Bible for the readings still missing.
+  // 5: a Bible for the readings still missing. In a language whose DO
+  // readings are not to be used where a Bible can give them
+  // ([publicDomainFirst]), they are set aside first and kept only where it cannot.
+  final setAside = <String, Map<(String, String), Block>>{};
+  final learnedTitles = <String, String? Function(Block, String)>{};
+  for (final lang in bibles.keys) {
+    if (!translations.containsKey(lang) || !publicDomainFirst.contains(lang)) {
+      continue;
+    }
+    learnedTitles[lang] = readingTitles(latin, out[lang]!);
+    final aside = setAside[lang] = {};
+    for (final MapEntry(key: id, value: f) in out[lang]!.entries) {
+      for (final name in f.sections.keys.toList()) {
+        if (readingSection.hasMatch(name) && f.sections[name]!.source == null) {
+          aside[(id, name)] = f.sections.remove(name)!;
+        }
+      }
+    }
+  }
   final fills = {
     for (final MapEntry(key: lang, value: bible) in bibles.entries)
       if (translations.containsKey(lang))
@@ -443,6 +503,7 @@ PropersImport importPropers(
           // The Vulgate a Bible comes with (Allioli's) also serves the
           // others, whose verses follow it, to find where a reading ends.
           vulgate: bibles.values.map((b) => b.latin).nonNulls.firstOrNull,
+          titles: learnedTitles[lang],
         ),
   };
   // Then the second Bible, for the readings the first could not give.
@@ -457,6 +518,15 @@ PropersImport importPropers(
           vulgate: bibles.values.map((b) => b.latin).nonNulls.firstOrNull,
         ),
   };
+  // DO's readings back where no Bible could give them.
+  for (final MapEntry(key: lang, value: aside) in setAside.entries) {
+    for (final MapEntry(key: (id, name), value: block) in aside.entries) {
+      final f = out[lang]![id]!;
+      if (f.sections[name] != null) continue;
+      f.sections[name] = block;
+      fills[lang]!.keptDo.add('$id [$name]');
+    }
+  }
 
   _keepParentheses(out);
   // The Propers' genuflection ("Hic genuflectitur" at the Word made flesh,

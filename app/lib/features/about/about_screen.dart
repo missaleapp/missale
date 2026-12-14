@@ -9,6 +9,11 @@ const appVersion = '0.1.0';
 
 /// A source of the app's texts, scores or fonts: its name, what it gives,
 /// and its licence.
+/// How the French Propers' translators asked to be credited.
+const barrouxCredit =
+    'Traduction française du Propre © Abbaye Sainte-Madeleine du Barroux, '
+    'avec son aimable autorisation. Tous droits réservés.';
+
 typedef _Source = ({String name, String what, String licence});
 
 /// What the app is, where each of its texts comes from (as
@@ -48,6 +53,24 @@ class AboutScreen extends StatelessWidget {
               'J. Pulido y Espinosa, Misal romano (1851); '
               'A. Romero Molinero, Nuevo Eucologio romano (1846)',
           what: l.aboutSpanishMissals,
+          licence: pd,
+        ),
+        (
+          name: 'Abbaye Sainte-Madeleine du Barroux',
+          // The wording the abbey asked for (2026-12-11), in French in
+          // every language: `docs/permissions/barroux.md`.
+          what: barrouxCredit,
+          licence: '',
+        ),
+        (
+          name:
+              'P. Guéranger, L. Fromage, L’Année liturgique (1841–1901)',
+          what: l.aboutGueranger,
+          licence: pd,
+        ),
+        (
+          name: 'J.-B. Glaire, La Sainte Bible',
+          what: l.aboutGlaire,
           licence: pd,
         ),
         (

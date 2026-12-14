@@ -10,10 +10,32 @@ import 'dart:convert';
 /// words, so a line hashes alike as DO writes it and as the app stores it.
 String lineWords(String text) {
   const plain = {
-    'á': 'a', 'à': 'a', 'â': 'a', 'ä': 'a', 'é': 'e', 'è': 'e', 'ê': 'e',
-    'ë': 'e', 'í': 'i', 'ì': 'i', 'î': 'i', 'ï': 'i', 'ó': 'o', 'ò': 'o',
-    'ô': 'o', 'ö': 'o', 'ú': 'u', 'ù': 'u', 'û': 'u', 'ü': 'u', 'ñ': 'n',
-    'ç': 'c', 'æ': 'ae', 'ǽ': 'ae', 'œ': 'oe', 'ý': 'y',
+    'á': 'a',
+    'à': 'a',
+    'â': 'a',
+    'ä': 'a',
+    'é': 'e',
+    'è': 'e',
+    'ê': 'e',
+    'ë': 'e',
+    'í': 'i',
+    'ì': 'i',
+    'î': 'i',
+    'ï': 'i',
+    'ó': 'o',
+    'ò': 'o',
+    'ô': 'o',
+    'ö': 'o',
+    'ú': 'u',
+    'ù': 'u',
+    'û': 'u',
+    'ü': 'u',
+    'ñ': 'n',
+    'ç': 'c',
+    'æ': 'ae',
+    'ǽ': 'ae',
+    'œ': 'oe',
+    'ý': 'y',
   };
   final s = text
       .toLowerCase()

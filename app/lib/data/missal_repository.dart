@@ -6,6 +6,7 @@ import 'package:flutter/services.dart';
 import '../core/calendar.dart';
 import '../core/chant.dart';
 import '../core/guide.dart';
+import '../core/knowledge.dart';
 import '../core/line_store.dart';
 import '../core/mass.dart';
 import '../core/ordo.dart';
@@ -77,6 +78,14 @@ class MissalRepository {
       file,
     ),
   );
+
+  /// The articles about the Mass (`knowledge.json`).
+  Future<Knowledge> loadKnowledge() => _knowledge ??= _bundle
+      .loadString('assets/guide/knowledge.json')
+      .then(
+        (raw) => Knowledge.fromJson(jsonDecode(raw) as Map<String, dynamic>),
+      );
+  Future<Knowledge>? _knowledge;
 
   Future<Guide> loadGuide() => _guide ??= _bundle
       .loadString('assets/guide/guide.json')

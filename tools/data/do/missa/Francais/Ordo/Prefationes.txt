@@ -1,0 +1,151 @@
+[Adv]
+!de l’Avent
+v. Il est vraiment digne et juste, équitable et salutaire, de vous rendre grâces toujours et partout, Seigneur saint, Père tout-puissant, Dieu éternel, par le Christ notre Seigneur. Vous l’avez promis, miséricordieux et fidèle, comme Sauveur au genre humain perdu : sa vérité devait instruire les ignorants, sa sainteté justifier les impies, sa force secourir les faibles. Maintenant donc qu’approche la venue de celui que vous allez envoyer, et que va luire le jour de notre délivrance, dans la foi en vos promesses nous tressaillons d’une sainte joie. C’est pourquoi, avec les Anges et les Archanges, avec les Trônes et les Dominations, et avec toute la milice de l’armée céleste, nous chantons l’hymne de votre gloire, disant sans fin :
+
+[Nat]
+!de la Nativité du Seigneur
+v. Il est vraiment digne et juste, équitable et salutaire, de vous rendre grâces toujours et partout, Seigneur saint, Père tout-puissant, Dieu éternel : car, par le mystère du Verbe incarné, la lumière de votre gloire a brillé d’un éclat nouveau aux yeux de notre âme, afin que, connaissant Dieu sous une forme visible, nous soyons ravis par lui à l’amour des choses invisibles. C’est pourquoi, avec les Anges et les Archanges, avec les Trônes et les Dominations, et avec toute la milice de l’armée céleste, nous chantons l’hymne de votre gloire, disant sans fin :
+
+[Epi]
+!de l’Épiphanie du Seigneur
+v. Il est vraiment digne et juste, équitable et salutaire, de vous rendre grâces toujours et partout, Seigneur saint, Père tout-puissant, Dieu éternel : car votre Fils unique, en apparaissant dans la substance de notre chair mortelle, nous a renouvelés par la lumière nouvelle de son immortalité. C’est pourquoi, avec les Anges et les Archanges, avec les Trônes et les Dominations, et avec toute la milice de l’armée céleste, nous chantons l’hymne de votre gloire, disant sans fin :
+
+[Quad]
+!du Carême
+v. Il est vraiment digne et juste, équitable et salutaire, de vous rendre grâces toujours et partout, Seigneur saint, Père tout-puissant, Dieu éternel : qui, par le jeûne corporel, réprimez les vices, élevez l’esprit, donnez la vertu et la récompense, par le Christ notre Seigneur. Par lui les Anges louent votre majesté, les Dominations l’adorent, les Puissances la révèrent en tremblant. Les Cieux, les Vertus des cieux et les bienheureux Séraphins la célèbrent ensemble dans une même allégresse. Daignez permettre que nos voix s’unissent aux leurs, pour dire avec une humble louange :
+
+[Sacramento]
+!du très saint Sacrement
+v. Il est vraiment digne et juste, équitable et salutaire, de vous rendre grâces toujours et partout, Seigneur saint, Père tout-puissant, Dieu éternel, par le Christ notre Seigneur. Ayant écarté les vaines ombres des victimes charnelles, il nous a confié son Corps et son Sang en sacrifice, afin qu’en tout lieu soit offerte à votre nom l’oblation pure, la seule qui vous ait plu. Dans ce mystère d’une sagesse insondable et d’une immense charité, ce qu’il a accompli une fois sur la croix, il ne cesse de l’opérer d’une manière admirable, lui-même offrant, lui-même offert. Et nous, devenus avec lui une seule hostie, il nous invite au banquet sacré où il est lui-même notre nourriture, où l’on rappelle le souvenir de sa Passion, où l’âme est remplie de grâce, et où nous est donné le gage de la gloire future. C’est pourquoi, avec les Anges et les Archanges, avec les Trônes et les Dominations, et avec toute la milice de l’armée céleste, nous chantons l’hymne de votre gloire, disant sans fin :
+
+[Quad5]
+!de la sainte Croix
+v. Il est vraiment digne et juste, équitable et salutaire, de vous rendre grâces toujours et partout, Seigneur saint, Père tout-puissant, Dieu éternel : qui avez établi le salut du genre humain sur le bois de la croix, afin que la vie ressuscitât d’où la mort était venue, et que celui qui avait vaincu par le bois fût aussi vaincu par le bois, par le Christ notre Seigneur. Par lui les Anges louent votre majesté, les Dominations l’adorent, les Puissances la révèrent en tremblant. Les Cieux, les Vertus des cieux et les bienheureux Séraphins la célèbrent ensemble dans une même allégresse. Daignez permettre que nos voix s’unissent aux leurs, pour dire avec une humble louange :
+
+[Pasch]
+!de Pâques
+v. Il est vraiment digne et juste, équitable et salutaire, de vous glorifier, Seigneur, en tout temps, mais plus glorieusement encore~
+en ce temps~
+(sed tempore Passionis)
+en cette nuit~
+(sed octava Paschæ)
+en ce jour~
+où le Christ, notre Pâque, a été immolé. Car il est le véritable Agneau qui a ôté les péchés du monde ; en mourant il a détruit notre mort, et en ressuscitant il nous a rendu la vie. C’est pourquoi, avec les Anges et les Archanges, avec les Trônes et les Dominations, et avec toute la milice de l’armée céleste, nous chantons l’hymne de votre gloire, disant sans fin :
+
+[Asc]
+!de l’Ascension du Seigneur
+v. Il est vraiment digne et juste, équitable et salutaire, de vous rendre grâces toujours et partout, Seigneur saint, Père tout-puissant, Dieu éternel, par le Christ notre Seigneur. Après sa résurrection, il est apparu clairement à tous ses disciples et, sous leurs yeux, il s’est élevé au ciel, pour nous faire participer à sa divinité. C’est pourquoi, avec les Anges et les Archanges, avec les Trônes et les Dominations, et avec toute la milice de l’armée céleste, nous chantons l’hymne de votre gloire, disant sans fin :
+
+[Cord]
+!du très saint Cœur de Jésus
+v. Il est vraiment digne et juste, équitable et salutaire, de vous rendre grâces toujours et partout, Seigneur saint, Père tout-puissant, Dieu éternel : qui avez voulu que votre Fils unique, suspendu à la croix, fût transpercé par la lance du soldat, afin que son Cœur ouvert, sanctuaire de la libéralité divine, répandît sur nous des torrents de miséricorde et de grâce ; et que ce Cœur, qui n’a jamais cessé de brûler d’amour pour nous, fût pour les âmes pieuses un lieu de repos, et offrît aux pénitents un refuge de salut. C’est pourquoi, avec les Anges et les Archanges, avec les Trônes et les Dominations, et avec toute la milice de l’armée céleste, nous chantons l’hymne de votre gloire, disant sans fin :
+
+[Regis]
+!de notre Seigneur Jésus-Christ Roi
+v. Il est vraiment digne et juste, équitable et salutaire, de vous rendre grâces toujours et partout, Seigneur saint, Père tout-puissant, Dieu éternel : qui avez oint de l’huile d’allégresse votre Fils unique, notre Seigneur Jésus-Christ, Prêtre éternel et Roi de l’univers, afin que, s’offrant lui-même sur l’autel de la croix comme une hostie sans tache et pacifique, il accomplît les mystères de la rédemption humaine, et que, toutes les créatures étant soumises à son empire, il remît à votre immense majesté un règne éternel et universel : règne de vérité et de vie, règne de sainteté et de grâce, règne de justice, d’amour et de paix. C’est pourquoi, avec les Anges et les Archanges, avec les Trônes et les Dominations, et avec toute la milice de l’armée céleste, nous chantons l’hymne de votre gloire, disant sans fin :
+
+[Spiritu]
+!du Saint-Esprit
+v. Il est vraiment digne et juste, équitable et salutaire, de vous rendre grâces toujours et partout, Seigneur saint, Père tout-puissant, Dieu éternel, par le Christ notre Seigneur. Montant au-dessus de tous les cieux et s’asseyant à votre droite, il a répandu sur les fils d’adoption le Saint-Esprit promis * *. C’est pourquoi le monde entier, par toute la terre, tressaille d’une joie débordante. Et les Vertus d’en haut et les Puissances angéliques chantent aussi l’hymne de votre gloire, disant sans fin :
+
+[Trinitate]
+!de la très sainte Trinité
+v. Il est vraiment digne et juste, équitable et salutaire, de vous rendre grâces toujours et partout, Seigneur saint, Père tout-puissant, Dieu éternel : qui, avec votre Fils unique et le Saint-Esprit, êtes un seul Dieu, un seul Seigneur, non dans l’unité d’une seule personne, mais dans la Trinité d’une seule substance. Car ce que nous croyons de votre gloire, sur votre révélation, nous le croyons aussi de votre Fils et du Saint-Esprit, sans différence ni distinction ; en sorte que, dans la confession de la vraie et éternelle Divinité, nous adorons la propriété dans les personnes, l’unité dans l’essence et l’égalité dans la majesté. C’est elle que louent les Anges et les Archanges, les Chérubins aussi et les Séraphins, qui ne cessent de chanter chaque jour, disant d’une seule voix :
+
+[Maria]
+!de la bienheureuse Vierge Marie
+v. Il est vraiment digne et juste, équitable et salutaire, de vous rendre grâces toujours et partout, Seigneur saint, Père tout-puissant, Dieu éternel, et de vous louer, de vous bénir et de vous célébrer en la *Fête* de la bienheureuse Marie toujours Vierge. Par l’ombre du Saint-Esprit elle a conçu votre Fils unique, et, la gloire de sa virginité demeurant, elle a donné au monde la lumière éternelle, Jésus-Christ notre Seigneur. Par lui les Anges louent votre majesté, les Dominations l’adorent, les Puissances la révèrent en tremblant. Les Cieux, les Vertus des cieux et les bienheureux Séraphins la célèbrent ensemble dans une même allégresse. Daignez permettre que nos voix s’unissent aux leurs, pour dire avec une humble louange :
+
+[Joseph]
+!de saint Joseph
+v. Il est vraiment digne et juste, équitable et salutaire, de vous rendre grâces toujours et partout, Seigneur saint, Père tout-puissant, Dieu éternel, et de vous glorifier par les louanges qui vous sont dues, de vous bénir et de vous célébrer en la *Vénération* de saint Joseph. Homme juste, il a été donné par vous pour époux à la Vierge Mère de Dieu ; serviteur fidèle et prudent, il a été établi sur votre famille, afin de garder, en tenant lieu de père, votre Fils unique, conçu par l’ombre du Saint-Esprit, Jésus-Christ notre Seigneur. Par lui les Anges louent votre majesté, les Dominations l’adorent, les Puissances la révèrent en tremblant. Les Cieux, les Vertus des cieux et les bienheureux Séraphins la célèbrent ensemble dans une même allégresse. Daignez permettre que nos voix s’unissent aux leurs, pour dire avec une humble louange :
+
+[Apostolis]
+!des Apôtres
+v. Il est vraiment digne et juste, équitable et salutaire, de vous supplier humblement, Seigneur, Pasteur éternel, de ne pas abandonner votre troupeau, mais de le garder sous votre constante protection par vos bienheureux Apôtres, afin qu’il soit gouverné par ces mêmes chefs que vous lui avez donnés pour pasteurs, comme vicaires de votre œuvre. C’est pourquoi, avec les Anges et les Archanges, avec les Trônes et les Dominations, et avec toute la milice de l’armée céleste, nous chantons l’hymne de votre gloire, disant sans fin :
+
+[Communis]
+!Commune
+v. Il est vraiment digne et juste, équitable et salutaire, de vous rendre grâces toujours et partout, Seigneur saint, Père tout-puissant, Dieu éternel, par le Christ notre Seigneur. Par lui les Anges louent votre majesté, les Dominations l’adorent, les Puissances la révèrent en tremblant. Les Cieux, les Vertus des cieux et les bienheureux Séraphins la célèbrent ensemble dans une même allégresse. Daignez permettre que nos voix s’unissent aux leurs, pour dire avec une humble louange :
+
+[Defunctorum]
+!des Défunts
+v. Il est vraiment digne et juste, équitable et salutaire, de vous rendre grâces toujours et partout, Seigneur saint, Père tout-puissant, Dieu éternel, par le Christ notre Seigneur. En lui a brillé pour nous l’espérance de la bienheureuse résurrection, afin que ceux qu’attriste la certitude de devoir mourir soient consolés par la promesse de l’immortalité future. Car pour vos fidèles, Seigneur, la vie est changée, elle n’est pas enlevée ; et lorsque se dissout la demeure de cet exil terrestre, une demeure éternelle leur est préparée dans les cieux. C’est pourquoi, avec les Anges et les Archanges, avec les Trônes et les Dominations, et avec toute la milice de l’armée céleste, nous chantons l’hymne de votre gloire, disant sans fin :
+
+[Sanctis]
+!de tous les Saints et des saints Patrons
+v. Il est vraiment digne et juste, équitable et salutaire, de vous rendre grâces toujours et partout, Seigneur saint, Père tout-puissant, Dieu éternel : vous qui êtes glorifié dans l’assemblée des Saints, et qui, en couronnant leurs mérites, couronnez vos propres dons ; vous qui nous donnez en eux l’exemple dans leur vie, une société dans leur communion, un secours dans leur intercession, afin qu’environnés d’une si grande nuée de témoins, nous courions avec patience au combat qui nous est proposé, et recevions avec eux l’incorruptible couronne de gloire. Par Jésus-Christ notre Seigneur, dont le sang nous ouvre l’entrée du royaume éternel. Par lui les Anges adorent en tremblant votre majesté, et tous les chœurs des esprits célestes la célèbrent ensemble dans une même allégresse. Daignez permettre que nos voix s’unissent aux leurs, pour dire avec une humble louange :
+
+[Dedicatio]
+!de la Dédicace d’une église
+v. Il est vraiment digne et juste, équitable et salutaire, de vous rendre grâces toujours et partout,~
+Seigneur saint, Père tout-puissant, Dieu éternel : vous qui, dispensateur de tous les biens, habitez~
+cette maison de prière que nous avons bâtie, et qui sanctifiez sans cesse par votre action l’Église~
+que vous avez vous-même fondée. Car elle est vraiment la maison de prière, figurée par les édifices~
+visibles, le temple où habite votre gloire,~
+le siège de l’immuable vérité, le sanctuaire de l’éternelle charité. Elle est l’arche~
+qui, nous ayant arrachés au déluge du monde, nous conduit au port du salut. Elle est l’épouse bien-aimée et~
+unique, que le Christ a acquise par son sang, qu’il vivifie par son Esprit,~
+dans le sein de laquelle, nés de nouveau par votre grâce, nous sommes nourris du lait de la parole, fortifiés par le pain de vie,~
+réconfortés par les secours de votre miséricorde. Fidèlement, sur la terre, avec l’aide de l’Époux,~
+elle combat, et éternellement, dans les cieux, couronnée par lui, elle triomphe. C’est pourquoi, avec les Anges et~
+les Archanges, avec les Trônes et les Dominations, et avec toute la milice de l’armée céleste,~
+nous chantons l’hymne de votre gloire, disant sans fin :
+
+[Baptista]
+!de saint Jean-Baptiste
+v. Il est vraiment digne et juste, équitable et salutaire, de vous rendre grâces toujours et partout, Seigneur saint, Père tout-puissant, Dieu éternel, et de louer votre magnificence en saint Jean-Baptiste, le Précurseur : avant de naître, il a perçu la voix de la Mère du Seigneur, et, encore enfermé dans le sein de sa mère, il a annoncé par un tressaillement prophétique la venue du salut des hommes. Conçu, il a ôté la stérilité de sa mère ; né, il a délié la langue de son père ; et seul de tous les prophètes, il a montré le Rédempteur du monde qu’il avait annoncé. Et pour que les eaux reçussent la vertu de purifier saintement, en sanctifiant les flots du Jourdain, il a lavé dans le baptême l’auteur même du baptême. C’est pourquoi, avec les Anges et les Archanges, avec les Trônes et les Dominations, et avec toute la milice de l’armée céleste, nous chantons l’hymne de votre gloire, disant sans fin :
+
+[Chrismatis]
+!special
+v. Il est vraiment digne et juste, équitable et salutaire, de supplier humblement votre clémence de confirmer cette créature du chrême, pour ceux qui seront renouvelés par le baptême du bain spirituel, en sacrement d’un salut parfait et de la vie ; afin que, la sanctification de l’onction étant répandue en eux et la corruption de la première naissance effacée, le saint temple de chacun exhale le parfum d’une vie innocente et agréable ; afin que, selon le mystère que vous avez institué, revêtus de l’honneur royal, sacerdotal et prophétique, ils soient vêtus du vêtement d’un don incorruptible : par le Christ notre Seigneur. Par lui les Anges louent votre majesté, les Dominations l’adorent, les Puissances la révèrent en tremblant. Les Cieux, les Vertus des cieux et les bienheureux Séraphins la célèbrent ensemble dans une même allégresse. Daignez permettre que nos voix s’unissent aux leurs, pour dire avec une humble louange :
+
+[C-common]
+v. Unis dans une même communion, et honorant la mémoire, en premier lieu, de la glorieuse Marie toujours Vierge, Mère de notre Dieu et Seigneur Jésus-Christ, et aussi
+
+[C-Nat]
+!En la Nativité du Seigneur et pendant l’octave, on dit :
+v. Unis dans une même communion, et célébrant le jour très saint où la virginité inviolée de la bienheureuse Marie a donné au monde le Sauveur, et honorant la mémoire, en premier lieu, de la même glorieuse Marie toujours Vierge, Mère de ce même Dieu et Seigneur Jésus-Christ, et aussi
+
+[C-Epi]
+!En l’Épiphanie du Seigneur et pendant l’octave, on dit :
+v. Unis dans une même communion, et célébrant le jour très saint où votre Fils unique, éternel avec vous dans votre gloire, est apparu visiblement dans la vérité de notre chair, et honorant la mémoire, en premier lieu, de la glorieuse Marie toujours Vierge, Mère de ce même Dieu et Seigneur Jésus-Christ, et aussi
+
+[C-Pasc]
+!Du Samedi saint au samedi in Albis, on dit :
+v. Unis dans une même communion, et célébrant le jour très saint de la Résurrection de notre Seigneur Jésus-Christ selon la chair, et honorant la mémoire, en premier lieu, de la glorieuse Marie toujours Vierge, Mère de ce même Dieu et Seigneur Jésus-Christ, et aussi
+
+[C-Asc]
+!En l’Ascension du Seigneur et pendant l’octave, on dit :
+v. Unis dans une même communion, et célébrant le jour très saint où notre Seigneur, votre Fils unique, a placé à la droite de votre gloire la substance de notre fragilité, qu’il s’était unie, et honorant la mémoire, en premier lieu, de la glorieuse Marie toujours Vierge, Mère de ce même Dieu et Seigneur Jésus-Christ, et aussi
+
+[C-Pent]
+!De la Vigile de la Pentecôte au samedi suivant inclusivement, on dit :
+v. Unis dans une même communion, et célébrant le jour très saint de la Pentecôte, où le Saint-Esprit apparut aux Apôtres sous la forme de langues innombrables, et honorant la mémoire, en premier lieu, de la glorieuse Marie toujours Vierge, Mère de notre Dieu et Seigneur Jésus-Christ, et aussi
+
+[H-Pent]
+!Du Samedi saint au samedi in Albis inclusivement, et de la Vigile de la Pentecôte au samedi suivant inclusivement, on ajoute :
+que nous vous offrons aussi pour ceux que vous avez daigné régénérer par l’eau et l’Esprit-Saint, en leur accordant la rémission de tous leurs péchés,
+
+[C-common1962]
+v. Unis dans une même communion, et honorant la mémoire, en premier lieu, de la glorieuse Marie toujours Vierge, Mère de notre Dieu et Seigneur Jésus-Christ, et aussi de saint Joseph, Époux de la même Vierge,
+
+[C-Nat1962]
+!En la Nativité du Seigneur et pendant l’octave, on dit :
+v. Unis dans une même communion, et célébrant le jour très saint où la virginité inviolée de la bienheureuse Marie a donné au monde le Sauveur, et honorant la mémoire, en premier lieu, de la même glorieuse Marie toujours Vierge, Mère de ce même Dieu et Seigneur Jésus-Christ, et aussi de saint Joseph, Époux de la même Vierge,
+
+[C-Epi1962]
+!En l’Épiphanie du Seigneur, on dit :
+v. Unis dans une même communion, et célébrant le jour très saint où votre Fils unique, éternel avec vous dans votre gloire, est apparu visiblement dans la vérité de notre chair, et honorant la mémoire, en premier lieu, de la glorieuse Marie toujours Vierge, Mère de ce même Dieu et Seigneur Jésus-Christ, et aussi de saint Joseph, Époux de la même Vierge,
+
+[C-Pasc1962]
+!Du Samedi saint au samedi in Albis, on dit :
+v. Unis dans une même communion, et célébrant le jour très saint de la Résurrection de notre Seigneur Jésus-Christ selon la chair, et honorant la mémoire, en premier lieu, de la glorieuse Marie toujours Vierge, Mère de ce même Dieu et Seigneur Jésus-Christ, et aussi de saint Joseph, Époux de la même Vierge,
+
+[C-Asc1962]
+!En l’Ascension du Seigneur, on dit :
+v. Unis dans une même communion, et célébrant le jour très saint où notre Seigneur, votre Fils unique, a placé à la droite de votre gloire la substance de notre fragilité, qu’il s’était unie, et honorant la mémoire, en premier lieu, de la glorieuse Marie toujours Vierge, Mère de ce même Dieu et Seigneur Jésus-Christ, et aussi de saint Joseph, Époux de la même Vierge,
+
+[C-Pent1962]
+!De la Vigile de la Pentecôte au samedi suivant inclusivement, on dit :
+v. Unis dans une même communion, et célébrant le jour très saint de la Pentecôte, où le Saint-Esprit apparut aux Apôtres sous la forme de langues innombrables, et honorant la mémoire, en premier lieu, de la glorieuse Marie toujours Vierge, Mère de notre Dieu et Seigneur Jésus-Christ, et aussi de saint Joseph, Époux de la même Vierge,

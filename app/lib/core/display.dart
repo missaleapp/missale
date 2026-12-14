@@ -187,23 +187,31 @@ List<List<DisplayRow>> sectionDisplay(
     if (guide.sermon case final sermon?
         when la.title == sermon.section && display.isNotEmpty && !propersOnly) {
       final lang = other?.lang ?? 'la';
-      display
-        ..add((
-          row: SingleRow(
-            OrdoLine(LineKind.heading, sermon.title(o.guideLang)),
-            lang,
-          ),
-          cues: <Cue>[],
-          blockStart: true,
-        ))
-        ..add((
-          row: SingleRow(
-            OrdoLine(LineKind.rubric, sermon.note(o.guideLang)),
-            lang,
-          ),
-          cues: [if (o.showActions) sermon.cue],
-          blockStart: false,
-        ));
+      // The people's action (sit) at the first of them.
+      var cue = o.showActions;
+      void part(String title, String note) {
+        display
+          ..add((
+            row: SingleRow(OrdoLine(LineKind.heading, title), lang),
+            cues: <Cue>[],
+            blockStart: true,
+          ))
+          ..add((
+            row: SingleRow(OrdoLine(LineKind.rubric, note), lang),
+            cues: [if (cue) sermon.cue],
+            blockStart: false,
+          ));
+        cue = false;
+      }
+
+      // The Epistle and Gospel read in the vernacular, then the sermon.
+      if (sermon.hasReadings) {
+        part(
+          sermon.readingsTitle(o.guideLang),
+          sermon.readingsNote(o.guideLang),
+        );
+      }
+      part(sermon.title(o.guideLang), sermon.note(o.guideLang));
     }
     out.add(display);
     if (display.isNotEmpty || sectionHasHeading(la, o.form)) previous = display;

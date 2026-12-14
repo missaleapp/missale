@@ -94,6 +94,38 @@ void main() {
     for (final lang in guideLangs) {
       expect(guide.sermon!.title(lang), isNotEmpty);
       expect(guide.sermon!.note(lang), isNotEmpty);
+      expect(guide.sermon!.readingsTitle(lang), isNotEmpty);
+      expect(guide.sermon!.readingsNote(lang), isNotEmpty);
+    }
+  });
+
+  test("the breast is struck at the people's Domine, non sum dignus only, "
+      'and the sign of the cross made at In nomine Patris', () {
+    final guide = readGuide();
+    final la = readOrdo('la');
+    final lines = [
+      for (final s in la.sections)
+        if (s.title == 'Preparatio Communionis')
+          for (final b in s.blocks)
+            for (final l in b.lines)
+              if (l.text.contains('non sum dignus')) l.text,
+    ];
+    expect(lines, hasLength(6));
+    final marked = [
+      for (final t in lines)
+        guide
+            .marksIn('Preparatio Communionis', t, MassForm.dialogue)
+            .isNotEmpty,
+    ];
+    // The priest's three (said for himself), then the people's three.
+    expect(marked, [false, false, false, true, true, true]);
+    final incipit = la.sections
+        .firstWhere((s) => s.title == 'Incipit')
+        .blocks
+        .expand((b) => b.lines)
+        .firstWhere((l) => l.text.contains('In nómine Patris'));
+    for (final form in MassForm.values) {
+      expect(guide.marksIn('Incipit', incipit.text, form), hasLength(1));
     }
   });
 
@@ -160,6 +192,8 @@ void main() {
                 if (a == 'kneel' || a == 'stand' || a == 'sit')
                   '${s.title}: $a',
     ];
+    // As the table "A posição dos fiéis na Missa" (data/references/
+    // mass_stands.jpeg); the Requiem as a low Mass.
     expect(postures(MassForm.low), [
       'Incipit: kneel', // prayers at the foot of the altar
       'Kyrie: kneel',
@@ -167,36 +201,77 @@ void main() {
       'Lectio: sit',
       'Evangelium: stand',
       'Credo: stand',
+      'Credo: kneel', // Et incarnatus est
+      'Offertorium: stand', // Dominus vobiscum
       'Offertorium: sit',
-      'Præfatio: kneel', // Sanctus
+      'Incensatio: stand', // Orate, fratres
+      'Præfatio: stand',
+      'Præfatio: stand', // Sanctus
+      'Canon: kneel',
       'Conclusio: kneel', // blessing
       'Conclusio: stand', // Last Gospel
       'Orationes Leonis XIII: kneel',
     ]);
-    expect(postures(MassForm.solemn), [
-      ': stand', // Asperges
+    expect(postures(MassForm.dialogue), [
       'Incipit: kneel',
+      'Incipit: stand', // the priest goes up to the altar
       'Kyrie: stand',
       'Oratio: stand',
       'Lectio: sit',
       'Evangelium: stand',
       'Credo: stand',
+      'Credo: kneel',
+      'Offertorium: stand',
       'Offertorium: sit',
-      'Incensatio: stand', // the people are incensed
+      'Incensatio: stand',
       'Præfatio: stand',
-      'Præfatio: kneel', // Sanctus
+      'Præfatio: stand',
+      'Canon: kneel',
+      'Preparatio Communionis: stand', // Pater noster
+      'Preparatio Communionis: kneel', // Agnus Dei
       'Postcommunio: stand',
       'Conclusio: kneel',
       'Conclusio: stand',
+      'Orationes Leonis XIII: kneel',
     ]);
+    const sung = [
+      ': stand', // Asperges
+      'Incipit: stand',
+      'Kyrie: stand',
+      'Oratio: stand',
+      'Lectio: sit',
+      'Evangelium: stand',
+      'Credo: stand',
+      'Credo: kneel',
+      'Offertorium: stand',
+      'Offertorium: sit',
+      'Incensatio: stand', // the people are incensed
+      'Incensatio: stand', // Orate, fratres
+      'Præfatio: stand',
+      'Præfatio: stand',
+      'Canon: kneel',
+      'Preparatio Communionis: stand', // Pater noster
+      'Preparatio Communionis: stand', // Agnus Dei
+      'Preparatio Communionis: kneel', // Communion
+      'Preparatio Communionis: stand', // ablutions
+      'Postcommunio: stand',
+      'Conclusio: kneel',
+      'Conclusio: stand',
+    ];
+    expect(postures(MassForm.sung), sung);
+    expect(postures(MassForm.solemn), sung);
     expect(postures(MassForm.requiem), [
       'Incipit: kneel',
       'Kyrie: kneel',
       'Oratio: kneel',
       'Lectio: sit',
       'Evangelium: stand',
+      'Offertorium: stand',
       'Offertorium: sit',
-      'Præfatio: kneel',
+      'Incensatio: stand',
+      'Præfatio: stand',
+      'Præfatio: stand',
+      'Canon: kneel',
       'Conclusio: stand', // no blessing at a Requiem
       'Orationes Leonis XIII: kneel',
     ]);

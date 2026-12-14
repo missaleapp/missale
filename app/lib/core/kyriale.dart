@@ -84,8 +84,18 @@ String kyrialeMassFor(MassDay day) {
   };
 }
 
-/// The scores [day] sings, from [book] in its parts' order.
-DayChants dayChants(MassDay day, ChantBook book) {
+/// The Credo the Kyriale gives every day that has one.
+const defaultCredo = 'III';
+
+/// The scores [day] sings, from [book] in its parts' order. The Kyriale's
+/// assignments are customary, not binding: a choir may sing another Mass
+/// ([kyriale], `I` … `XVIII`) or Credo ([credo], `I` … `VI`).
+DayChants dayChants(
+  MassDay day,
+  ChantBook book, {
+  String? kyriale,
+  String? credo,
+}) {
   final sunday = day.date.weekday == DateTime.sunday;
   final scores = <String, int>{};
   // The solemn tones on Sundays and feasts, the ferial ones on ferias.
@@ -112,7 +122,8 @@ DayChants dayChants(MassDay day, ChantBook book) {
     });
   }
 
-  final mass = book.mass(kyrialeMassFor(day));
+  final byRubrics = book.mass(kyrialeMassFor(day));
+  final mass = (kyriale == null ? null : book.mass(kyriale)) ?? byRubrics;
   if (sunday) {
     scores['asperges'] =
         libraryChant(day.paschaltide ? 'vidi-aquam' : 'asperges') ?? 0;
@@ -127,9 +138,15 @@ DayChants dayChants(MassDay day, ChantBook book) {
     }
     if (mass.parts['sanctus'] case final id?) scores['sanctus'] = id;
     if (mass.parts['agnus'] case final id?) scores['agnus'] = id;
+    // The dismissal with its alleluias has one tone, Mass I's; a Mass
+    // without a Benedicamus takes the day's.
     final ite = switch (day.dismissal) {
-      'alleluia' => mass.parts['iteAlleluia'] ?? mass.parts['ite'],
-      'benedicamus' => mass.parts['benedicamus'],
+      'alleluia' =>
+        mass.parts['iteAlleluia'] ??
+            book.mass('I')?.parts['iteAlleluia'] ??
+            mass.parts['ite'],
+      'benedicamus' =>
+        mass.parts['benedicamus'] ?? byRubrics?.parts['benedicamus'],
       _ => mass.parts['ite'],
     };
     if (ite != null) scores['ite'] = ite;
@@ -141,9 +158,9 @@ DayChants dayChants(MassDay day, ChantBook book) {
     _ => null,
   };
   if (sequence != null) scores['sequentia'] = sequence;
-  const credo = 'III';
-  if (day.credo && book.credos[credo] != null) {
-    scores['credo'] = book.credos[credo]!;
+  final credoSung = book.credos[credo] != null ? credo! : defaultCredo;
+  if (day.credo && book.credos[credoSung] != null) {
+    scores['credo'] = book.credos[credoSung]!;
   }
   final tones = book.prefaces[day.preface];
   if (tones != null) {
@@ -156,5 +173,5 @@ DayChants dayChants(MassDay day, ChantBook book) {
   return DayChants(mass, {
     for (final p in chantParts)
       if (scores[p] != null) p: scores[p]!,
-  }, credo: day.credo ? credo : null);
+  }, credo: day.credo ? credoSung : null);
 }

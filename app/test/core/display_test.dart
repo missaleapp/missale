@@ -237,11 +237,16 @@ void main() {
             displays[i],
       ];
       expect(shown, hasLength(1), reason: form.name);
-      final last = shown.single.last;
-      expect((last.row! as SingleRow).line.text, contains('sermon'));
-      expect(last.cues.single.actions, ['sit']);
-      final heading = shown.single[shown.single.length - 2].row! as SingleRow;
-      expect(heading.line.text, 'Sermon');
+      // The readings in the vernacular, then the sermon; the people sit
+      // at the first.
+      final rows = shown.single.sublist(shown.single.length - 4);
+      String text(int i) => (rows[i].row! as SingleRow).line.text;
+      expect(text(0), 'The readings in the vernacular');
+      expect(text(1), contains('Epistle and Gospel'));
+      expect(rows[1].cues.single.actions, ['sit']);
+      expect(text(2), 'Sermon');
+      expect(text(3), contains('sermon'));
+      expect(rows[3].cues, isEmpty);
     }
   });
 }

@@ -108,6 +108,18 @@
   "addedJoined": "Under one conclusion with the Mass's prayer",
   "addedVotive": "A votive prayer, after the commemorations",
   "addedNone": "None",
+  "chantChoice": "Chants of the Mass",
+  "chantChoiceNote": "The Kyriale's choice is a custom, not a rubric: choose what your choir sings. By custom Mass I belongs to Paschaltide, XVII to the Sundays of Advent and Lent, IX and X to Our Lady; IV is often sung for the Apostles.",
+  "chantByRubrics": "As the Kyriale assigns ({mass})",
+  "knowledge": "About the Mass",
+  "homeKnowledge": "The forms of the Mass, the people's postures, the liturgical year, the servers, the chant",
+  "@chantByRubrics": {
+    "placeholders": {
+      "mass": {
+        "type": "String"
+      }
+    }
+  },
   "addedVotiveNotAllowed": "Only at a low Mass on a day of the IV class.",
   "about": "About",
   "aboutNote": "Sources, licences, version",
@@ -129,6 +141,8 @@
   "aboutScio": "Spanish readings (New Testament) Divinum Officium lacks",
   "aboutTorresAmat": "Spanish Old Testament readings Divinum Officium lacks",
   "aboutSpanishMissals": "Spanish prayers and chants Divinum Officium lacks, read from scans of the books",
+  "aboutGueranger": "French prayers and chants Divinum Officium lacks",
+  "aboutGlaire": "French readings Divinum Officium lacks",
   "aboutAllioli": "German readings",
   "aboutGermanMissals": "German prayers and chants",
   "aboutOwn": "What no source translates, the people's actions and the explanations",

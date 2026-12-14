@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../../core/citations.dart';
 import '../../core/labels.dart';
 import '../../core/ordo.dart';
 import '../../core/rows.dart';
@@ -38,7 +39,7 @@ class RowView extends StatelessWidget {
   };
 
   Widget _single(OrdoLine line, String lang) => switch (line.kind) {
-    LineKind.rubric => RubricText(line.text, styles: styles),
+    LineKind.rubric => RubricText(citations(line.text, lang), styles: styles),
     LineKind.separator => Center(
       child: Text(
         '· ✠ ·',
@@ -48,7 +49,7 @@ class RowView extends StatelessWidget {
     LineKind.heading => Padding(
       padding: const EdgeInsets.only(top: 6),
       child: Text(
-        line.text,
+        citations(line.text, lang),
         textAlign: TextAlign.center,
         style: styles.rubric.copyWith(
           fontSize: styles.body.fontSize! * 0.95,
@@ -90,7 +91,8 @@ class RowView extends StatelessWidget {
           strut: bilingual && sideBySide ? styles.lineGrid : null,
           // In the translation's language whenever there is one, also
           // when only its rubrics are shown.
-          rubricText: (r) => translateRubric?.call(r) ?? r,
+          rubricText: (r) =>
+              citations(translateRubric?.call(r) ?? r, otherLang ?? 'la'),
           marks: marks?.call(l) ?? const [],
         ),
     ], gap: bilingual && sideBySide ? 0 : 4);
@@ -282,7 +284,9 @@ class SpokenText extends StatelessWidget {
             mark: mark,
             rubric: inlineRubric,
             cross: styles.label.copyWith(fontSize: style.fontSize),
-            rubricText: hideInlineRubrics ? null : (rubricText ?? (r) => r),
+            rubricText: hideInlineRubrics
+                ? null
+                : (rubricText ?? (r) => citations(r, lang)),
           ),
           if (source != null)
             WidgetSpan(

@@ -170,7 +170,9 @@ String? versesFromBible(
     final breaks = <(int, double)>[
       for (final m in RegExp(r'([;:!?.]|(,))(?= )').allMatches(text))
         (m.end, m[2] != null ? 0.08 : 0.0),
-      for (final m in RegExp(r' (?:(?=(und|aber|denn|doch)\b)|)').allMatches(text))
+      for (final m in RegExp(
+        r' (?:(?=(und|aber|denn|doch)\b)|)',
+      ).allMatches(text))
         (m.start, m[1] != null ? 0.05 : 0.25),
     ];
     int? i;

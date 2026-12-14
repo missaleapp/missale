@@ -46,11 +46,20 @@ void main() {
     final s = await testSettings({'appLanguage': 'en', 'pageMode': true});
     await openOrdinary(tester, s);
     final reader = find.byType(Scrollable).last;
-    for (var i = 0; i < 145 && _onPage(tester, prayer, reader) == null; i++) {
+    // The page keeps the unit at its top: here the Credo's heading, which
+    // starts a page (the prayer itself may move to the next page as the
+    // text grows).
+    final heading = find.text('Credo', findRichText: true);
+    bool atTop() {
+      final y = _onPage(tester, heading, reader);
+      return y != null && y < 200;
+    }
+
+    for (var i = 0; i < 145 && !atTop(); i++) {
       await tester.tapAt(const Offset(350, 400));
       await tester.pump();
     }
-    expect(_onPage(tester, prayer, reader), isNotNull);
+    expect(atTop(), isTrue);
 
     for (final change in <void Function()>[
       () => s.textScale = 1.4,
@@ -60,7 +69,7 @@ void main() {
       change();
       await tester.runAsync(() async {});
       await tester.pumpAndSettle();
-      expect(_onPage(tester, prayer, reader), isNotNull, reason: '$change');
+      expect(atTop(), isTrue, reason: '$change');
     }
   });
 }

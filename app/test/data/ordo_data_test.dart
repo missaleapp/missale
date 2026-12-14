@@ -7,6 +7,34 @@ import 'package:missale/core/rows.dart';
 import '../helpers.dart';
 
 void main() {
+  test("every Dominus vobiscum is the priest's ℣., its answer ℟.", () {
+    // The Collect's section, by its place in the Latin (the translations
+    // name it in their language).
+    final collect = readOrdo('la').sections
+        .indexWhere((s) => s.title == 'Oratio');
+    for (final lang in ['la', ...translationLangs]) {
+      final ordo = readOrdo(lang);
+      final greeting = ordo.sections[collect].blocks
+          .expand((b) => b.lines)
+          .firstWhere((l) => l.kind == LineKind.versicle)
+          .text;
+      for (final b in ordo.sections.expand((s) => s.blocks)) {
+        for (final (i, l) in b.lines.indexed) {
+          if (l.text != greeting) continue;
+          expect(l.kind, LineKind.versicle, reason: lang);
+          final answer = b.lines
+              .skip(i + 1)
+              .firstWhere((a) => a.kind != LineKind.rubric);
+          expect(
+            answer.kind,
+            LineKind.response,
+            reason: '$lang: ${answer.text}',
+          );
+        }
+      }
+    }
+  });
+
   test('every Latin and translated sentence appears exactly once', () {
     final la = readOrdo('la');
     for (final lang in translationLangs) {

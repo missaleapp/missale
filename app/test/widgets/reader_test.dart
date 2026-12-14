@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:missale/core/ordo.dart';
+import 'package:missale/features/ordinary/ordinary_screen.dart';
 
 import '../helpers.dart';
 
@@ -53,10 +54,11 @@ void main() {
     tester,
   ) async {
     await openOrdinary(tester, await testSettings({'appLanguage': 'en'}));
-    expect(textContaining('↓ Glória Patri'), findsWidgets);
     expect(textContaining('● mea culpa'), findsWidgets);
-    // Standing again after the genuflection.
-    expect(textContaining('▽ Et incarnátus est'), findsWidgets);
+    // Kneeling is the reverence at the foot of the altar: no bow added.
+    expect(textContaining('↓ Glória Patri'), findsNothing);
+    // Kneeling at Et incarnatus, standing again at Crucifixus.
+    expect(textContaining('▼ Et incarnátus est'), findsWidgets);
     expect(textContaining('▲ Crucifíxus'), findsWidgets);
   });
 
@@ -131,9 +133,10 @@ void main() {
     // The app bar has one too (`screen_fit_test.dart`); this is the menu's.
     await tester.tap(find.byTooltip('Home').last);
     await tester.pumpAndSettle();
-    // Back on the home screen (scrolled as it was left: the title may be
-    // above the fold).
-    expect(find.text('MISSALE ROMANUM', skipOffstage: false), findsOneWidget);
+    // Back on the home screen, scrolled as it was left: at the entry that
+    // opened the Ordinary (the title may be above the fold, not even built).
+    expect(find.text('Ordo Missæ'), findsOneWidget);
+    expect(find.byType(OrdinaryScreen), findsNothing);
   });
 
   testWidgets('silent prayers can be hidden', (tester) async {

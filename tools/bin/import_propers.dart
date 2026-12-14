@@ -4,6 +4,7 @@
 ///   dart run bin/import_propers.dart DO_ROOT/web/www ../app/assets/data [REPORT]
 ///       [--missal LANG=MISSAL.txt ...] [--missal-ocr LANG=SCAN.txt ...]
 ///       [--witness LANG=SECOND_OCR ...] [--bible LANG=USFM_DIR ...]
+///       [--public-domain-first LANG ...]
 ///
 /// Writes `propers.LANG.jsonl` per language (see `lib/propers_import.dart`,
 /// `lib/line_store.dart`). The optional REPORT file lists every alignment
@@ -55,6 +56,7 @@ void main(List<String> argv) {
     'do',
   );
   final args = <String>[];
+  final publicDomainFirst = <String>{};
   final bibles = <String, Bible>{};
   final secondBibles = <String, Bible>{};
   final missals = <String, (String, List<MissalEntry>)>{};
@@ -97,6 +99,10 @@ void main(List<String> argv) {
       germanMissals.add((argv[++i], wickelBook));
     } else if (argv[i] == '--german-report' && i + 1 < argv.length) {
       germanReport = argv[++i];
+    } else if (argv[i] == '--public-domain-first' && i + 1 < argv.length) {
+      // DO's Propers of that language replaced wherever a public-domain
+      // source gives them (importPropers' publicDomainFirst).
+      publicDomainFirst.add(argv[++i]);
     } else if (argv[i] == '--witness' && i + 1 < argv.length) {
       // A second OCR of a --missal-ocr book (a file, or a folder of pages):
       // a word both OCRs read is a real word, not a misreading.
@@ -206,6 +212,7 @@ void main(List<String> argv) {
         'excluded',
       ),
     ),
+    publicDomainFirst: publicDomainFirst,
   );
   // The German Holy Week lines taken whole from the Bible or the Ordinary,
   // for app/tool/review_data.dart (which leaves them out of the review).
@@ -308,6 +315,8 @@ void main(List<String> argv) {
       fill.ended.forEach(report.writeln);
       report.writeln('==== $lang: readings that could not be filled');
       fill.skipped.forEach(report.writeln);
+      report.writeln("==== $lang: DO's readings kept, the Bible lacking them");
+      fill.keptDo.forEach(report.writeln);
     }
     File(args[2]).writeAsStringSync(report.toString());
   }
@@ -410,7 +419,8 @@ void main(List<String> argv) {
   for (final MapEntry(key: lang, value: fill) in result.fills.entries) {
     stdout.writeln(
       '$lang: ${fill.filled.length} readings filled from '
-      '${bibles[lang]!.name}, ${fill.skipped.length} could not be.',
+      '${bibles[lang]!.name}, ${fill.skipped.length} could not be'
+      '${fill.keptDo.isEmpty ? '' : ' (${fill.keptDo.length} of them DO\'s, kept)'}.',
     );
   }
   for (final MapEntry(key: lang, value: fill) in result.secondFills.entries) {

@@ -270,6 +270,25 @@ class AppLocalizationsDe extends AppLocalizations {
   String get addedNone => 'Keines';
 
   @override
+  String get chantChoice => 'Gesänge der Messe';
+
+  @override
+  String get chantChoiceNote =>
+      'Die Zuordnung des Kyriale ist ein Brauch, keine Rubrik: wählen Sie, was Ihr Chor singt. Herkömmlich gehört die Messe I zur Osterzeit, die XVII zu den Sonntagen im Advent und in der Fastenzeit, IX und X zu Unserer Lieben Frau; die IV wird oft an Apostelfesten gesungen.';
+
+  @override
+  String chantByRubrics(String mass) {
+    return 'Nach dem Kyriale ($mass)';
+  }
+
+  @override
+  String get knowledge => 'Über die Messe';
+
+  @override
+  String get homeKnowledge =>
+      'Die Formen der Messe, die Haltungen der Gläubigen, das Kirchenjahr, die Ministranten, der Gesang';
+
+  @override
   String get addedVotiveNotAllowed =>
       'Nur in einer stillen Messe an einem Tag der IV. Klasse.';
 
@@ -319,6 +338,14 @@ class AppLocalizationsDe extends AppLocalizations {
   @override
   String get aboutSpanishMissals =>
       'Spanische Gebete und Gesänge, die Divinum Officium fehlen, aus Scans der Bücher gelesen';
+
+  @override
+  String get aboutGueranger =>
+      'Französische Gebete und Gesänge, die Divinum Officium fehlen';
+
+  @override
+  String get aboutGlaire =>
+      'Französische Lesungen, die Divinum Officium fehlen';
 
   @override
   String get aboutAllioli => 'Deutsche Lesungen';

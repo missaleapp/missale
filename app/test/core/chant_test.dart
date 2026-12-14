@@ -87,6 +87,25 @@ void main() {
     },
   );
 
+  test(
+    "the choir's own Mass of the Kyriale and Credo replace the Kyriale's",
+    () {
+      final sunday = calendar.day(DateTime(2026, 7, 12));
+      final c = dayChants(sunday, book, kyriale: 'VIII', credo: 'I');
+      expect(c.mass!.number, 'VIII');
+      expect(c.scores['kyrie'], book.mass('VIII')!.parts['kyrie']);
+      expect(c.scores['ite'], book.mass('VIII')!.parts['ite']);
+      expect(c.credo, 'I');
+      expect(c.scores['credo'], book.credos['I']);
+      // In the Easter octave the dismissal keeps its alleluias, Mass I's tone.
+      final easter = calendar.day(DateTime(2026, 4, 6));
+      expect(
+        dayChants(easter, book, kyriale: 'VIII').scores['ite'],
+        book.mass('I')!.parts['iteAlleluia'],
+      );
+    },
+  );
+
   test('the absolution sings the Libera me, and In paradisum at a burial', () {
     final latin = readPropers('la');
     final dead = occasionMasses(

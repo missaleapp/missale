@@ -655,10 +655,10 @@
   },
   {
    "title": "Evangelium",
-   "when": "SnD",
+   "when": "MnD",
    "blocks": [
     {
-     "when": "SnD",
+     "when": "MnD",
      "lines": [
       {
        "k": "rubric",
@@ -768,10 +768,10 @@
   },
   {
    "title": "Evangelium",
-   "when": "RnD",
+   "when": "nMnD",
    "blocks": [
     {
-     "when": "RnD",
+     "when": "nMnD",
      "lines": [
       {
        "k": "rubric",
@@ -2295,11 +2295,11 @@
        "t": "Er küsst den Altar und spricht, zum Volk gewandt:"
       },
       {
-       "k": "priest",
+       "k": "versicle",
        "t": "Der Herr sei mit euch."
       },
       {
-       "k": "server",
+       "k": "response",
        "t": "Und mit deinem Geiste."
       },
       {
@@ -2330,11 +2330,11 @@
        "t": "Nach dem letzten Gebet"
       },
       {
-       "k": "priest",
+       "k": "versicle",
        "t": "Der Herr sei mit euch."
       },
       {
-       "k": "server",
+       "k": "response",
        "t": "Und mit deinem Geiste."
       },
       {
@@ -2481,11 +2481,11 @@
        "t": "Dann spricht der Priester auf der Evangelienseite mit gefalteten Händen:"
       },
       {
-       "k": "priest",
+       "k": "versicle",
        "t": "Der Herr sei mit euch."
       },
       {
-       "k": "server",
+       "k": "response",
        "t": "Und mit deinem Geiste,"
       },
       {

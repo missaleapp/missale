@@ -269,6 +269,25 @@ class AppLocalizationsEn extends AppLocalizations {
   String get addedNone => 'None';
 
   @override
+  String get chantChoice => 'Chants of the Mass';
+
+  @override
+  String get chantChoiceNote =>
+      'The Kyriale\'s choice is a custom, not a rubric: choose what your choir sings. By custom Mass I belongs to Paschaltide, XVII to the Sundays of Advent and Lent, IX and X to Our Lady; IV is often sung for the Apostles.';
+
+  @override
+  String chantByRubrics(String mass) {
+    return 'As the Kyriale assigns ($mass)';
+  }
+
+  @override
+  String get knowledge => 'About the Mass';
+
+  @override
+  String get homeKnowledge =>
+      'The forms of the Mass, the people\'s postures, the liturgical year, the servers, the chant';
+
+  @override
   String get addedVotiveNotAllowed =>
       'Only at a low Mass on a day of the IV class.';
 
@@ -317,6 +336,13 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get aboutSpanishMissals =>
       'Spanish prayers and chants Divinum Officium lacks, read from scans of the books';
+
+  @override
+  String get aboutGueranger =>
+      'French prayers and chants Divinum Officium lacks';
+
+  @override
+  String get aboutGlaire => 'French readings Divinum Officium lacks';
 
   @override
   String get aboutAllioli => 'German readings';

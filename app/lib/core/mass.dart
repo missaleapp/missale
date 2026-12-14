@@ -255,7 +255,14 @@ class MassPropers {
     final t = _text(ref);
     if (t == null) return null;
     final (a, b) = t.takeFirstSpoken();
-    return a == null ? null : PairRow([a], [if (translateSpoken) ?b]);
+    // Said by the priest (or the deacon) as a versicle, as in the Ordinary
+    // it replaces: the people answer Glória tibi, Dómine. The Propers keep
+    // it as plain text, which has no speaker's sign.
+    OrdoLine? versicle(OrdoLine? l) =>
+        l == null ? null : OrdoLine(LineKind.versicle, l.text);
+    return a == null
+        ? null
+        : PairRow([versicle(a)!], [if (translateSpoken) ?versicle(b)]);
   }
 
   /// The Ordinary's slots the day's Propers fill.
@@ -584,7 +591,41 @@ class MassPropers {
       }
       return out.trim();
     });
+    t.la = _speakers(ref.section, t.la);
     return t;
+  }
+
+  /// The verses of the Gradual, Alleluia and Tract are ℣. in the Missal;
+  /// Divinum Officium leaves out its `V.` where a verse follows its own
+  /// reference. A line is a verse when it comes after its reference (a
+  /// rubric with a number) or after the alleluias, not when it continues
+  /// a verse or opens the chant. On Good Friday "Ecce lignum Crucis" is
+  /// the celebrant's ℣. to the people's ℟. "Veníte, adorémus".
+  static List<OrdoLine> _speakers(String section, List<OrdoLine> la) {
+    final chant = const {'Graduale', 'GradualeP', 'Tractus'}.contains(section);
+    final out = [...la];
+    var spoken = 0;
+    for (var i = 0; i < out.length; i++) {
+      final l = out[i];
+      if (!l.kind.isSpoken) continue;
+      final first = spoken++ == 0;
+      if (l.kind != LineKind.text) continue;
+      final before = i > 0 ? out[i - 1] : null;
+      final after = i + 1 < out.length ? out[i + 1] : null;
+      final verse =
+          chant &&
+          !first &&
+          !l.text.startsWith('Allel') &&
+          ((before?.kind == LineKind.rubric &&
+                  before!.text.contains(RegExp(r'\d'))) ||
+              (before?.kind.isSpoken == true &&
+                  before!.text.startsWith('Allel')));
+      final ecce =
+          l.text.startsWith('Ecce lignum Crucis') &&
+          after?.kind == LineKind.response;
+      if (verse || ecce) out[i] = OrdoLine(LineKind.versicle, l.text);
+    }
+    return out;
   }
 
   /// [t]'s rows, with the note on its translation ([ref]'s).

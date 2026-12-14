@@ -3,6 +3,8 @@
 /// identical across languages and aligns translations with the Latin.
 library;
 
+import 'dart:io';
+
 import 'do_parser.dart';
 import 'do_source.dart';
 import 'languages.dart';
@@ -168,43 +170,6 @@ const phraseFixes = <String, List<(String, String)>>{
     ('dos séculos. Amen.', 'dos séculos. Amém.'),
     ('para a vida eterna. Amen.', 'para a vida eterna. Amém.'),
   ],
-  'fr': [
-    ('Je crois en un seul Dieu. Le Père', 'Je crois en un seul Dieu, le Père'),
-    ('Je crois l’Église', 'Je crois en l’Église'),
-    (
-      'pour chercher des excuses au péché,',
-      'pour chercher des excuses au péché.',
-    ),
-    // The Indulgentiam over the communicants: vobis, vestrórum.
-    (
-      "nous accorde ✠ le pardon, ✠ l'absolution et la rémission de nos péchés",
-      'vous accorde ✠ le pardon, ✠ l’absolution et la rémission de vos péchés',
-    ),
-    // The Amens of the Leonine prayers, each at its own prayer's end.
-    (
-      'notre Sainte Mère l’Église. Par le même Christ notre Seigneur.',
-      'notre Sainte Mère l’Église. Par le même Christ notre Seigneur. Ainsi soit-il.',
-    ),
-    (
-      'Ainsi soit-il. Saint Michel Archange, défendez nous',
-      'Saint Michel Archange, défendez-nous',
-    ),
-    (
-      'les autre esprits mauvais qui rodent',
-      'les autres esprits mauvais qui rôdent',
-    ),
-    ('en vue de perdre les âmes.', 'en vue de perdre les âmes. Ainsi soit-il.'),
-    ('Ainsi soit-il. Cœur Sacré de Jésus,', 'Cœur Sacré de Jésus,'),
-    ('sur le milieur de', 'sur le milieu de'),
-    ('Au messes des défunts', 'Aux messes des défunts'),
-    ('à la Cène du Seigneur inclu,', 'à la Cène du Seigneur inclus,'),
-    ('Il les joints devant', 'Il les joint devant'),
-    ('pour lequels il', 'pour lesquels il'),
-    ('les index et les pouves', 'les index et les pouces'),
-    ('aux messes pointificales', 'aux messes pontificales'),
-    ('un sur son froont', 'un sur son front'),
-    ('; ! les fidèles', '; les fidèles'),
-  ],
   'es': [
     (
       'padeció y fue sepultado bajo el poder de Poncio Pilato',
@@ -254,12 +219,6 @@ const pairedFixes = <String, Map<String, String>>{
         'Dios todopoderoso tenga misericordia de ti y, perdonados tus pecados, te lleve a la vida eterna.',
     'Pax tecum': 'La paz sea contigo.',
   },
-  // DO's French gives the priest's Confiteor ("à vous, mes frères") for the
-  // server's (tibi, pater).
-  'fr': {
-    'Confíteor Deo omnipoténti, beátæ Maríæ semper Vírgini, beáto Michaéli Archángelo, beáto Joánni Baptístæ, sanctis Apóstolis Petro et Paulo, ómnibus Sanctis, et tibi, pater':
-        'Je confesse à Dieu tout-puissant, à la bienheureuse Marie toujours vierge, à saint Michel Archange, à saint Jean-Baptiste, aux saints apôtres Pierre et Paul, à tous les saints, et à vous, mon Père, que j’ai beaucoup péché, en pensée, en parole et par action. ⟦On se frappe trois fois la poitrine en disant :⟧ C’est ma faute, c’est ma faute, c’est ma très grande faute. C’est pourquoi je supplie la bienheureuse Marie toujours vierge, saint Michel Archange, saint Jean-Baptiste, les saints apôtres Pierre et Paul, tous les saints et vous, mon Père, de prier pour moi le Seigneur notre Dieu.',
-  },
 };
 
 const textFixes = {
@@ -269,6 +228,9 @@ const textFixes = {
     'Pax Dómini sit semper vobíscum.': 'Pax ✠ Dómini sit ✠ semper vobís ✠ cum.',
   },
   'pt': {
+    // The answer to Dominus vobiscum, written without its full stop in most
+    // places.
+    'E com o teu espírito': 'E com o teu espírito.',
     // A heading DO's Portuguese leaves in English.
     'Psalm 25. 6-12': 'Salmo 25, 6-12',
     'Amen': 'Amém',
@@ -311,16 +273,14 @@ const textFixes = {
         'Después besa el altar en el medio y, vuelto hacia el pueblo, dice:',
     'hash:70bd67c4d2c79622':
         'Después, haciendo una cruz con la misma patena, deja la Hostia sobre el corporal. El diácono sirve el vino y el subdiácono el agua en el cáliz; o, si la Misa es rezada, el sacerdote echa uno y otra, y bendice con la señal de la cruz el agua que ha de mezclarse en el cáliz (en las Misas de difuntos no la bendice), diciendo:',
-    'hash:28336e32715b6e10':
-        'Después toma el cáliz y lo ofrece, diciendo:',
+    'hash:28336e32715b6e10': 'Después toma el cáliz y lo ofrece, diciendo:',
     'hash:6db59020aa7a3984':
         'Erguido, extiende las manos y, elevándolas, las junta; alza los ojos al cielo, los baja en seguida y dice:',
     'hash:7e83cf45ee2488d3':
         'Después besa el altar y, vuelto hacia el pueblo, extendiendo y juntando las manos, dice en voz un poco elevada:',
     'hash:ffd7986e2b6538e7':
         'Teniendo las manos extendidas sobre las ofrendas, dice:',
-    'hash:6e96adef1e02197d':
-        'Después, con las manos separadas, dice:',
+    'hash:6e96adef1e02197d': 'Después, con las manos separadas, dice:',
     'hash:1e68091d8ab4e882':
         'Deja la Hostia, cubre el cáliz con la palia, hace genuflexión, se levanta y dice en voz inteligible o canta:',
     'hash:4c3ea8e5003d167e':
@@ -337,24 +297,6 @@ const textFixes = {
         'Toma el cáliz con la mano derecha y, signándose con él, dice:',
     'hash:e0ddd899784f6c8c':
         'Entretanto presenta el cáliz al ministro, que echa en él un poco de vino, con el que se purifica; después prosigue:',
-  },
-  'fr': {
-    'Que le Seigneur soit dans mon cœur et sur mes lèvres, afin que j’annonce dignement et convenablement son Évangile. Ainsi soit-il. Au nom du Père, du Fils, ✠ et du Saint-Esprit. Ainsi soit-il.':
-        'Que le Seigneur soit dans ton cœur et sur tes lèvres, afin que tu annonces dignement et convenablement son Évangile : au nom du Père, du Fils, ✠ et du Saint-Esprit. Ainsi soit-il.',
-    // Rubrics DO's French leaves in Latin.
-    'Postea Sacerdos, junctis manibus, facit absolutionem, dicens:':
-        'Puis le prêtre, les mains jointes, donne l’absolution, en disant:',
-    'Et extendens ac jungens manus, clara voce dicit:':
-        'Puis, étendant et joignant les mains, il dit à voix haute:',
-    'Commemoratio pro vivis': 'Mémento des vivants',
-    'Joann. 1, 1-14': 'Jean 1, 1-14',
-    // The passages it names are in italics in DO, which the app does not
-    // keep (its italics mean "translation"): named instead.
-    'On incline la tête quand il dit les passages en italiques. Si la messe est lue, les fidèles peuvent le réciter avec le célébrant.':
-        'On incline la tête à « Dieu » au début, à « nous vous adorons », '
-        '« nous vous rendons grâces », « Jésus-Christ » et « accueillez notre '
-        'prière ». Si la messe est lue, les fidèles peuvent le réciter avec '
-        'le célébrant.',
   },
   // Prayers DO's German leaves in Latin (the Canon among them), translated
   // from the Latin for this missal (2026-11; to be reviewed), and typos in
@@ -798,18 +740,42 @@ const textFixes = {
 const kindFixes = {
   // A rubric written as spoken text.
   'es': {'Dicho de rodillas en las Misas ordinarias:': Kind.rubric},
-  // The French gives the Salve Regina's verses to priest and people in
-  // turn, and its versicle to the people: all say the antiphon, the
-  // priest the versicle.
-  'fr': {
-    'Enfants d’Ève exilés, nous crions vers vous.': Kind.all,
-    'Ô vous, notre avocate, tournez donc vers nous vos regards miséricordieux.':
-        Kind.all,
-    'Ô clémente, ô miséricordieuse, ô douce Vierge Marie.': Kind.all,
-    'Priez pour nous, sainte Mère de Dieu.': Kind.priest,
-    'Afin que nous soyons rendus dignes des promesses du Christ.': Kind.all,
-  },
 };
+
+/// DO's `S` means a sung Mass, with or without sacred ministers, except in
+/// the Gospel's two forms (`SnD`, `RnD`), which are with a deacon and
+/// without one: there a Missa cantata takes the priest's form. Those are
+/// written `MnD` and `nMnD` (`M`: deacon and subdeacon).
+String? ministersCode(String? when) => switch (when) {
+  'SnD' => 'MnD',
+  'RnD' => 'nMnD',
+  _ => when,
+};
+
+/// DO gives the priest's "Dóminus vobíscum" before the Postcommunion and
+/// the blessing as `S.`/`M.`, every other one as ℣./℟.: those two are made
+/// ℣./℟. too. The language's greeting is the first versicle of the
+/// Collect's section, [collect].
+void _greetingsAsVersicles(List<Section> secs, int collect) {
+  if (collect < 0 || collect >= secs.length) return;
+  final greeting = secs[collect].blocks
+      .expand((b) => b.lines)
+      .where((l) => l.kind == Kind.versicle)
+      .firstOrNull
+      ?.text;
+  if (greeting == null) return;
+  for (final b in secs.expand((s) => s.blocks)) {
+    final lines = b.lines;
+    for (var i = 0; i < lines.length; i++) {
+      if (lines[i].kind != Kind.priest || lines[i].text != greeting) continue;
+      lines[i] = Line(Kind.versicle, greeting);
+      final j = lines.indexWhere((l) => l.kind != Kind.rubric, i + 1);
+      if (j > 0 && const {Kind.server, Kind.all}.contains(lines[j].kind)) {
+        lines[j] = Line(Kind.response, lines[j].text);
+      }
+    }
+  }
+}
 
 /// The result of an import: sections per language, and what to review.
 class OrdoImport {
@@ -828,15 +794,24 @@ class OrdoImport {
   Map<String, Object?> toJson(String lang) {
     final latin = sections['la']!, secs = sections[lang]!;
     return {
+      // This missal's own Ordinary (`data/do/missa/LANG/Ordo/Ordo.txt`, the
+      // French), else DO's.
       'source':
-          'Divinum Officium (MIT) — missa/${languageByCode(lang).folder}/Ordo/Ordo.txt',
+          File(
+            '$ownDoDir/missa/${languageByCode(lang).folder}/Ordo/Ordo.txt',
+          ).existsSync()
+          ? '${languageByCode(lang).ownTranslation} (CC BY 4.0)'
+          : 'Divinum Officium (MIT) — missa/${languageByCode(lang).folder}/Ordo/Ordo.txt',
       'lang': lang,
       'sections': [
         for (var i = 0; i < secs.length; i++)
           {
             'title': secs[i].title,
-            if (latin[i].when != null) 'when': latin[i].when,
-            'blocks': [for (final b in secs[i].blocks) b.toJson()],
+            if (latin[i].when != null) 'when': ministersCode(latin[i].when),
+            'blocks': [
+              for (final b in secs[i].blocks)
+                {...b.toJson(), 'when': ?ministersCode(b.when)},
+            ],
           },
       ],
     };
@@ -880,6 +855,12 @@ OrdoImport importOrdo(DoSource source) {
   }
 
   final latin = parsed['la']!;
+  // The Collect's section, by its place in the Latin (the translations name
+  // it in their language).
+  final collect = latin.indexWhere((s) => s.title == 'Oratio');
+  for (final secs in parsed.values) {
+    _greetingsAsVersicles(secs, collect);
+  }
   for (final MapEntry(key: code, value: secs) in parsed.entries) {
     if (secs.length != latin.length) {
       warnings.add(

@@ -3,7 +3,16 @@
 To: contact@barroux.org (from tourism listings; check it on barroux.org before sending)
 Post: Abbaye Sainte-Madeleine, 1201 chemin des Rabassières, 84330 Le Barroux, France
 From: missale.app@gmail.com
-Status: draft, not sent
+Status: sent; answered 2026-12-11 (below)
+
+## Answer (2026-12-11, the Father Abbot's secretary, for the Éditions Sainte-Madeleine)
+
+Permission to reproduce the French translations of the Propers "dans l'application Divinum Officium"
+(sic), limited to this application; others must ask in writing. Credit to show:
+"Traduction française du Propre © Abbaye Sainte-Madeleine du Barroux, avec son aimable autorisation.
+Tous droits réservés." Not an open licence: these texts stay out of LICENSE-TEXTS. To confirm: the
+app's name (the letter names Divinum Officium's), and that the texts may sit in the public source
+repository with the code.
 
 Subject: Demande d'autorisation – traductions françaises du Propre de la Messe (application libre et gratuite)
 

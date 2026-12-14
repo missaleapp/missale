@@ -179,9 +179,10 @@ const osisToUsfm = {
     ];
   }
 
-  final vm = RegExp(r'int vm\w*\[\]\s*=\s*\{(.*?)\n\};', dotAll: true)
-      .firstMatch(src)![1]!
-      .replaceAll(RegExp(r'//.*'), '');
+  final vm = RegExp(
+    r'int vm\w*\[\]\s*=\s*\{(.*?)\n\};',
+    dotAll: true,
+  ).firstMatch(src)![1]!.replaceAll(RegExp(r'//.*'), '');
   final counts = [
     for (final n in RegExp(r'\d+').allMatches(vm)) int.parse(n[0]!),
   ];

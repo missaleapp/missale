@@ -116,7 +116,8 @@ class Settings extends ChangeNotifier {
   bool get hideChantText => _getBool('hideChantText', false);
   set hideChantText(bool v) => _setBool('hideChantText', v);
 
-  MassForm get massForm => _enum('massForm', MassForm.values, MassForm.low);
+  MassForm get massForm =>
+      _enum('massForm', MassForm.values, MassForm.dialogue);
   set massForm(MassForm v) => _set('massForm', v.name);
 
   bool get showRubrics => _getBool('showRubrics', true);

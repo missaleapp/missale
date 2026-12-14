@@ -127,6 +127,40 @@ class Bible {
     return books;
   }
 
+  /// Whether [word], written with a capital where a verse begins, is a word
+  /// written in lower case inside a sentence ("Disant", "Et"), not a name
+  /// ("Jésus", "Seigneur"): this Bible writes it in lower case far more often
+  /// than with a capital after a lower-case word.
+  bool isCommonWord(String word) {
+    final w = word.toLowerCase();
+    final (lower, capital) = _caseCounts[w] ?? (0, 0);
+    return lower > 0 && capital * 20 < lower;
+  }
+
+  /// Each word (lower case) → (written in lower case, written with a capital
+  /// after a lower-case word).
+  late final Map<String, (int, int)> _caseCounts = () {
+    final counts = <String, (int, int)>{};
+    final word = RegExp(r'(?<=(\p{Ll}) |)(\p{L}+)', unicode: true);
+    for (final book in _verses.values) {
+      for (final chapter in book.values) {
+        for (final text in chapter.values) {
+          for (final m in word.allMatches(text)) {
+            final w = m[2]!;
+            final key = w.toLowerCase();
+            final (l, c) = counts[key] ?? (0, 0);
+            if (w == key) {
+              counts[key] = (l + 1, c);
+            } else if (m[1] != null) {
+              counts[key] = (l, c + 1);
+            }
+          }
+        }
+      }
+    }
+    return counts;
+  }();
+
   /// The text of [passage], verses joined, or null if any verse is absent.
   String? text(Passage passage) => verses(passage)?.values.join(' ');
 

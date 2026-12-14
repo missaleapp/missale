@@ -430,10 +430,10 @@
   },
   {
    "title": "Evangelium",
-   "when": "SnD",
+   "when": "MnD",
    "blocks": [
     {
-     "when": "SnD",
+     "when": "MnD",
      "lines": [
       {
        "k": "rubric",
@@ -505,10 +505,10 @@
   },
   {
    "title": "Evangelium",
-   "when": "RnD",
+   "when": "nMnD",
    "blocks": [
     {
-     "when": "RnD",
+     "when": "nMnD",
      "lines": [
       {
        "k": "rubric",
@@ -1528,7 +1528,7 @@
        "t": "Dicta antiphona ad Communionem, osculatur altare, et versus ad populum dicit:"
       },
       {
-       "k": "priest",
+       "k": "versicle",
        "t": "Dóminus vobíscum."
       },
       {
@@ -1557,11 +1557,11 @@
        "t": "Dicto, post ultimam Orationem,"
       },
       {
-       "k": "priest",
+       "k": "versicle",
        "t": "Dóminus vobíscum."
       },
       {
-       "k": "server",
+       "k": "response",
        "t": "Et cum spíritu tuo."
       },
       {

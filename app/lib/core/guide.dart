@@ -79,14 +79,23 @@ class Mark {
   bool appliesTo(MassForm form) => forms.isEmpty || forms.contains(form);
 }
 
-/// The place for the sermon, after the Gospel: a heading and a note, with
-/// the people's action.
+/// The place for the sermon, after the Gospel: the Epistle and Gospel read
+/// in the vernacular, then the sermon, each a heading and a note; the
+/// people's action at the first.
 class Sermon {
-  const Sermon(this.section, this._title, this._note, this.cue);
+  const Sermon(
+    this.section,
+    this._title,
+    this._note,
+    this.cue, [
+    this._readingsTitle,
+    this._readingsNote,
+  ]);
 
   /// Latin title of the section it follows.
   final String section;
   final Map<String, dynamic> _title, _note;
+  final Map<String, dynamic>? _readingsTitle, _readingsNote;
 
   /// The people's action (sit).
   final Cue cue;
@@ -94,18 +103,29 @@ class Sermon {
   String title(String lang) => _pick(_title, lang);
   String note(String lang) => _pick(_note, lang);
 
-  factory Sermon.fromJson(Map<String, dynamic> j) => Sermon(
-    j['section'] as String,
-    j['title'] as Map<String, dynamic>,
-    j['note'] as Map<String, dynamic>,
-    Cue(
-      section: j['section'] as String,
-      match: '',
-      forms: const {},
-      actions: [for (final a in j['actions'] as List) a as String],
-      note: null,
-    ),
-  );
+  /// The readings in the vernacular before the sermon, if the guide has
+  /// them: their heading and note.
+  bool get hasReadings => _readingsTitle != null && _readingsNote != null;
+  String readingsTitle(String lang) => _pick(_readingsTitle!, lang);
+  String readingsNote(String lang) => _pick(_readingsNote!, lang);
+
+  factory Sermon.fromJson(Map<String, dynamic> j) {
+    final readings = j['readings'] as Map<String, dynamic>?;
+    return Sermon(
+      j['section'] as String,
+      j['title'] as Map<String, dynamic>,
+      j['note'] as Map<String, dynamic>,
+      Cue(
+        section: j['section'] as String,
+        match: '',
+        forms: const {},
+        actions: [for (final a in j['actions'] as List) a as String],
+        note: null,
+      ),
+      readings?['title'] as Map<String, dynamic>?,
+      readings?['note'] as Map<String, dynamic>?,
+    );
+  }
 }
 
 /// A row as displayed: a reader row, or the marker standing for a run of

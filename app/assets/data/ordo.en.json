@@ -314,11 +314,11 @@
        "t": "And let my cry come before Thee."
       },
       {
-       "k": "priest",
+       "k": "versicle",
        "t": "The Lord be with you."
       },
       {
-       "k": "server",
+       "k": "response",
        "t": "And with thy spirit."
       },
       {
@@ -631,10 +631,10 @@
   },
   {
    "title": "Evangelium",
-   "when": "SnD",
+   "when": "MnD",
    "blocks": [
     {
-     "when": "SnD",
+     "when": "MnD",
      "lines": [
       {
        "k": "rubric",
@@ -669,11 +669,11 @@
        "t": "Then, turning back to towards the book, with his hands joined, the priest -- at Solemn Masses the deacon -- says:"
       },
       {
-       "k": "priest",
+       "k": "versicle",
        "t": "The Lord be with you."
       },
       {
-       "k": "server",
+       "k": "response",
        "t": "And with thy spirit."
       },
       {
@@ -740,10 +740,10 @@
   },
   {
    "title": "Evangelium",
-   "when": "RnD",
+   "when": "nMnD",
    "blocks": [
     {
-     "when": "RnD",
+     "when": "nMnD",
      "lines": [
       {
        "k": "rubric",
@@ -758,11 +758,11 @@
        "t": "Give me Thy blessing, O Lord. The Lord be in my heart and on my lips, that I may worthily and in a becoming manner, proclaim His holy Gospel. Amen."
       },
       {
-       "k": "priest",
+       "k": "versicle",
        "t": "The Lord be with you."
       },
       {
-       "k": "server",
+       "k": "response",
        "t": "And with thy spirit."
       },
       {
@@ -843,11 +843,11 @@
        "t": ""
       },
       {
-       "k": "priest",
+       "k": "versicle",
        "t": "The Lord be with you."
       },
       {
-       "k": "server",
+       "k": "response",
        "t": "And with thy spirit."
       },
       {
@@ -946,11 +946,11 @@
        "t": "The priest kisses the altar, and turning to the people says:"
       },
       {
-       "k": "priest",
+       "k": "versicle",
        "t": "The Lord be with you."
       },
       {
-       "k": "server",
+       "k": "response",
        "t": "And with thy spirit."
       },
       {
@@ -1275,11 +1275,11 @@
        "t": "The priest begins the preface, a call to render thanks to God the Father, through Jesus Christ, in union with all the heavenly spirits. The prayer of thanksgiving and praise varies with important Feasts. The priest begins the Preface, holding his hands over the altar:"
       },
       {
-       "k": "priest",
+       "k": "versicle",
        "t": "The Lord be with you."
       },
       {
-       "k": "server",
+       "k": "response",
        "t": "And with thy spirit."
       },
       {
@@ -2255,11 +2255,11 @@
        "t": "The priest kisses the altar. Then he turns to the people, and says or sings:"
       },
       {
-       "k": "priest",
+       "k": "versicle",
        "t": "The Lord be with you."
       },
       {
-       "k": "server",
+       "k": "response",
        "t": "And with thy spirit."
       },
       {
@@ -2290,11 +2290,11 @@
        "t": "He turns to the people and says:"
       },
       {
-       "k": "priest",
+       "k": "versicle",
        "t": "The Lord be with you."
       },
       {
-       "k": "server",
+       "k": "response",
        "t": "And with thy spirit."
       }
      ],
@@ -2420,11 +2420,11 @@
        "t": "Then turning to the Gospel side of the altar, the priest says:"
       },
       {
-       "k": "priest",
+       "k": "versicle",
        "t": "The Lord be with you."
       },
       {
-       "k": "server",
+       "k": "response",
        "t": "And with thy spirit."
       },
       {

@@ -20,6 +20,7 @@ import '../chant/chant_in_mass.dart';
 import '../chant/chant_screens.dart';
 import '../settings/settings_screen.dart';
 import 'added_prayers_sheet.dart';
+import 'chant_choice_sheet.dart';
 import 'contents_drawer.dart';
 import 'section_view.dart';
 
@@ -78,6 +79,10 @@ class _OrdinaryScreenState extends State<OrdinaryScreen> {
   /// Prayers added to the Mass shown, chosen for it alone: cleared when
   /// another date or Mass is shown (`added_prayers.dart`).
   AddedPrayer? _joined, _votivePrayer;
+
+  /// The Kyriale's Mass and the Credo the choir sings at the Mass shown, if
+  /// not the Kyriale's own: cleared like the added prayers.
+  String? _kyriale, _credo;
 
   /// The scores' drawings loaded for inline chant (file → SVG).
   final _drawings = <String, List<String>>{};
@@ -173,6 +178,7 @@ class _OrdinaryScreenState extends State<OrdinaryScreen> {
       _date = _dateOnly(d);
       _mass = null;
       _joined = _votivePrayer = null;
+      _kyriale = _credo = null;
     });
     _toTop();
   }
@@ -181,6 +187,7 @@ class _OrdinaryScreenState extends State<OrdinaryScreen> {
     setState(() {
       _mass = i;
       _joined = _votivePrayer = null;
+      _kyriale = _credo = null;
     });
     _toTop();
   }
@@ -202,6 +209,24 @@ class _OrdinaryScreenState extends State<OrdinaryScreen> {
         onChanged: (joined, votive) => setState(() {
           _joined = joined;
           _votivePrayer = votive;
+        }),
+      ),
+    );
+  }
+
+  /// The Kyriale's Mass and the Credo sung at [day]'s Mass, chosen in a
+  /// sheet.
+  Future<void> _chooseChants(MassDay day, ChantBook book) async {
+    await _reader.currentState?.withoutPageKeys(
+      () => showChantChoiceSheet(
+        context,
+        day: day,
+        book: book,
+        kyriale: _kyriale,
+        credo: _credo,
+        onChanged: (kyriale, credo) => setState(() {
+          _kyriale = kyriale;
+          _credo = credo;
         }),
       ),
     );
@@ -264,7 +289,7 @@ class _OrdinaryScreenState extends State<OrdinaryScreen> {
               : day.requiem
               ? MassForm.requiem
               : s.massForm == MassForm.requiem
-              ? MassForm.low
+              ? MassForm.dialogue
               : s.massForm;
           final base = s.readingOptions;
           final options = ReadingOptions(
@@ -287,7 +312,7 @@ class _OrdinaryScreenState extends State<OrdinaryScreen> {
                   fallback: texts.propersEn,
                   showRubrics: s.showRubrics,
                   translateSpoken: base.translateSpoken,
-                  sung: form == MassForm.solemn,
+                  sung: form.isSung,
                   joined:
                       day.fullText ||
                           !allowsJoinedPrayer(day) ||
@@ -371,11 +396,16 @@ class _OrdinaryScreenState extends State<OrdinaryScreen> {
                         _chooseAddedPrayers(day, labelLang, texts.propersLa!),
                   ),
                 if (day == null || !day.requiem)
-                  PopupMenuButton<MassForm>(
+                  PopupMenuButton<Object>(
                     tooltip: AppLocalizations.of(context).massForm,
                     icon: const Icon(Icons.tune),
                     initialValue: form,
-                    onSelected: (f) => s.massForm = f,
+                    onSelected: (f) => switch (f) {
+                      final MassForm f => s.massForm = f,
+                      _ when day != null && texts.chant != null =>
+                        _chooseChants(day, texts.chant!),
+                      _ => null,
+                    },
                     itemBuilder: (_) => [
                       for (final f in MassForm.values)
                         // A day's Mass is a Requiem only by the calendar.
@@ -385,6 +415,21 @@ class _OrdinaryScreenState extends State<OrdinaryScreen> {
                             checked: f == form,
                             child: Text(formLabels[f]!),
                           ),
+                      // The Kyriale's Mass and the Credo, where scores are
+                      // shown.
+                      if (day != null && texts.chant != null) ...[
+                        const PopupMenuDivider(),
+                        PopupMenuItem(
+                          value: 'chants',
+                          child: ListTile(
+                            contentPadding: EdgeInsets.zero,
+                            leading: const Icon(Icons.music_note_outlined),
+                            title: Text(
+                              AppLocalizations.of(context).chantChoice,
+                            ),
+                          ),
+                        ),
+                      ],
                     ],
                   ),
                 IconButton(
@@ -426,7 +471,12 @@ class _OrdinaryScreenState extends State<OrdinaryScreen> {
                   // The day's chants, and the column they span.
                   final chants = day == null || texts.chant == null
                       ? null
-                      : dayChants(day, texts.chant!);
+                      : dayChants(
+                          day,
+                          texts.chant!,
+                          kyriale: _kyriale,
+                          credo: _credo,
+                        );
                   final margin = box.maxWidth < 500 ? 18.0 : 32.0;
                   final column = (box.maxWidth - 2 * margin).clamp(
                     0.0,

@@ -133,9 +133,23 @@ class Ordo {
   ]);
 }
 
-/// Which form of the Mass is being followed. Decides which conditional
-/// blocks of the Ordinary are shown.
-enum MassForm { low, solemn, requiem }
+/// Which form of the Mass is being followed (the Instruction *De musica
+/// sacra* of 1958, n. 3): read, with the people answering aloud, sung by the
+/// priest alone, or with deacon and subdeacon; or a Requiem. Decides which
+/// conditional blocks of the Ordinary are shown, and the people's postures.
+enum MassForm {
+  low,
+  dialogue,
+  sung,
+  solemn,
+  requiem;
+
+  /// A sung Mass (Missa cantata or solemnis): DO's `S`.
+  bool get isSung => this == sung || this == solemn;
+
+  /// With deacon and subdeacon: DO's `S` in the Gospel's forms, here `M`.
+  bool get hasMinisters => this == solemn;
+}
 
 /// What a day's Mass decides about the Ordinary (implemented by the
 /// calendar's `MassDay`).
@@ -153,8 +167,9 @@ abstract interface class DayRubrics {
 
 /// Evaluates a Divinum Officium condition code for [form].
 ///
-/// `D` Requiem, `S` solemn, `R` read (low) Mass, `n` negates the next
-/// letter (`nD` = not Requiem; `SnD` = solemn and not Requiem).
+/// `D` Requiem, `S` sung, `R` read (low or dialogue) Mass, `M` with deacon
+/// and subdeacon (the importer's, for the Gospel's two forms), `n` negates
+/// the next letter (`nD` = not Requiem; `MnD` = solemn and not Requiem).
 /// `&Name` blocks are *skipped* when the DO function returns true (see
 /// DO `missa/propers.pl`). Those functions depend on the day's Mass; without
 /// a [day] (the Ordinary read on its own) they follow [form] alone.
@@ -164,7 +179,7 @@ bool conditionHolds(String? when, MassForm form, [DayRubrics? day]) {
     return !_skipFunction(when.substring(1), form, day);
   }
   final requiem = form == MassForm.requiem;
-  final solemn = form == MassForm.solemn;
+  final sung = form.isSung;
   var negate = false;
   for (final c in when.split('')) {
     if (c == 'n') {
@@ -173,8 +188,9 @@ bool conditionHolds(String? when, MassForm form, [DayRubrics? day]) {
     }
     final v = switch (c) {
       'D' => requiem,
-      'S' => solemn,
-      'R' => !solemn,
+      'S' => sung,
+      'R' => !sung,
+      'M' => form.hasMinisters,
       _ => true,
     };
     if (v == negate) return false;
@@ -192,7 +208,7 @@ bool _skipFunction(String name, MassForm form, DayRubrics? day) {
     'Credo' => requiem || !(day?.credo ?? true),
     'CheckQuiDixisti' => requiem || omits('QuiDixisti'),
     'CheckBlessing' => requiem || omits('Blessing'),
-    'CheckPax' => form != MassForm.solemn || requiem || omits('Pax'),
+    'CheckPax' => !form.hasMinisters || requiem || omits('Pax'),
     'CheckUltimaEv' => omits('LastGospel'),
     _ => false, // placeattibi: never omitted
   };

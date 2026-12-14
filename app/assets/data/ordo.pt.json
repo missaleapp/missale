@@ -330,11 +330,11 @@
        "t": "E que o meu clamor chegue até Vós."
       },
       {
-       "k": "priest",
+       "k": "versicle",
        "t": "O Senhor esteja convosco."
       },
       {
-       "k": "server",
+       "k": "response",
        "t": "E com o teu espírito."
       },
       {
@@ -651,10 +651,10 @@
   },
   {
    "title": "Evangelium",
-   "when": "SnD",
+   "when": "MnD",
    "blocks": [
     {
-     "when": "SnD",
+     "when": "MnD",
      "lines": [
       {
        "k": "rubric",
@@ -689,12 +689,12 @@
        "t": "Virando-se para o livro, com as mãos juntas, o diácono diz:"
       },
       {
-       "k": "priest",
+       "k": "versicle",
        "t": "O Senhor esteja convosco."
       },
       {
-       "k": "server",
-       "t": "E com o teu espírito"
+       "k": "response",
+       "t": "E com o teu espírito."
       },
       {
        "k": "versicle",
@@ -760,10 +760,10 @@
   },
   {
    "title": "Evangelium",
-   "when": "RnD",
+   "when": "nMnD",
    "blocks": [
     {
-     "when": "RnD",
+     "when": "nMnD",
      "lines": [
       {
        "k": "rubric",
@@ -782,12 +782,12 @@
        "t": "Virando-se para o livro, com as mãos juntas diz:"
       },
       {
-       "k": "priest",
+       "k": "versicle",
        "t": "O Senhor esteja convosco."
       },
       {
-       "k": "server",
-       "t": "E com o teu espírito"
+       "k": "response",
+       "t": "E com o teu espírito."
       },
       {
        "k": "versicle",
@@ -867,12 +867,12 @@
        "t": "Virando-se para o livro, com as mãos juntas diz:"
       },
       {
-       "k": "priest",
+       "k": "versicle",
        "t": "O Senhor esteja convosco."
       },
       {
-       "k": "server",
-       "t": "E com o teu espírito"
+       "k": "response",
+       "t": "E com o teu espírito."
       },
       {
        "k": "versicle",
@@ -962,12 +962,12 @@
        "t": "O padre beija o altar, e virando-se para o povo diz:"
       },
       {
-       "k": "priest",
+       "k": "versicle",
        "t": "O Senhor esteja convosco."
       },
       {
-       "k": "server",
-       "t": "E com o teu espírito"
+       "k": "response",
+       "t": "E com o teu espírito."
       },
       {
        "k": "rubric",
@@ -1287,11 +1287,11 @@
        "t": "Com o Prefácio, começa a grande, a solene oração sacerdotal da Igreja e a oblação propriamente dita do Sacrifício. Curto diálogo introdutório entre o Sacerdote e os fiéis desperta nas almas os sentimentos de ação de graças que convêm à celebração dos santos mistérios."
       },
       {
-       "k": "priest",
+       "k": "versicle",
        "t": "O Senhor esteja convosco."
       },
       {
-       "k": "server",
+       "k": "response",
        "t": "E com o teu espírito."
       },
       {
@@ -1792,7 +1792,7 @@
       },
       {
        "k": "server",
-       "t": "E com o teu espírito"
+       "t": "E com o teu espírito."
       }
      ],
      "align": [
@@ -1955,7 +1955,7 @@
       },
       {
        "k": "server",
-       "t": "E com o teu espírito"
+       "t": "E com o teu espírito."
       }
      ],
      "align": [
@@ -2279,12 +2279,12 @@
        "t": "O Sacerdote volta ao meio do altar, beija-o, e, voltando-se para os fiéis saúda-os:"
       },
       {
-       "k": "priest",
+       "k": "versicle",
        "t": "O Senhor esteja convosco."
       },
       {
-       "k": "server",
-       "t": "E com o teu espírito"
+       "k": "response",
+       "t": "E com o teu espírito."
       },
       {
        "k": "proper",
@@ -2314,12 +2314,12 @@
        "t": "Vira-se para as pessoas e diz:"
       },
       {
-       "k": "priest",
+       "k": "versicle",
        "t": "O Senhor esteja convosco."
       },
       {
-       "k": "server",
-       "t": "E com o teu espírito"
+       "k": "response",
+       "t": "E com o teu espírito."
       }
      ],
      "align": [
@@ -2444,12 +2444,12 @@
        "t": "Indo depois para o lado do Evangelho, o padre diz:"
       },
       {
-       "k": "priest",
+       "k": "versicle",
        "t": "O Senhor esteja convosco."
       },
       {
-       "k": "server",
-       "t": "E com o teu espírito"
+       "k": "response",
+       "t": "E com o teu espírito."
       },
       {
        "k": "rubric",

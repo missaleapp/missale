@@ -34,7 +34,12 @@ String? readDo(String wwwDir, String relative) {
       : null;
   if (!own.existsSync()) return base;
   final mine = own.readAsStringSync();
-  return base == null ? mine : overlaySections(base, mine);
+  // A file without sections (the Ordinary's `Ordo.txt`) replaces DO's whole:
+  // the French Ordinary, translated for this missal.
+  final sectioned = mine
+      .split(RegExp(r'\r?\n'))
+      .any((l) => _header.hasMatch(l));
+  return base == null || !sectioned ? mine : overlaySections(base, mine);
 }
 
 /// Holy Tuesday's and Wednesday's Passions: before their last verses DO
@@ -76,7 +81,9 @@ String _fixSource(String relative, String text) {
   }
   var fixed = text.replaceFirst(_passionMundaCor, '\n');
   if (fixed == text) {
-    stderr.writeln('warning: the Passion fix no longer finds its text: $relative');
+    stderr.writeln(
+      'warning: the Passion fix no longer finds its text: $relative',
+    );
   }
   fixed = fixed.replaceAllMapped(_trailingCondition, (m) => '\n${m[1]}');
   final path = relative.replaceAll(r'\', '/');
@@ -86,14 +93,18 @@ String _fixSource(String relative, String text) {
       final crlf = fixed.contains('\r\n');
       final f = crlf ? from.replaceAll('\n', '\r\n') : from;
       if (!fixed.contains(f)) {
-        stderr.writeln('warning: a Passion fix no longer finds "$from" in $relative');
+        stderr.writeln(
+          'warning: a Passion fix no longer finds "$from" in $relative',
+        );
       }
       fixed = fixed.replaceFirst(f, crlf ? to.replaceAll('\n', '\r\n') : to);
     }
   }
   if (path.endsWith('Francais/Tempora/Quad6-2.txt')) {
     if (!_frenchMark.hasMatch(fixed)) {
-      stderr.writeln('warning: the French Passion fix no longer finds its text');
+      stderr.writeln(
+        'warning: the French Passion fix no longer finds its text',
+      );
     }
     fixed = fixed.replaceFirstMapped(_frenchMark, (m) => m[1]!);
   }

@@ -270,6 +270,25 @@ class AppLocalizationsPt extends AppLocalizations {
   String get addedNone => 'Nenhuma';
 
   @override
+  String get chantChoice => 'Cantos da Missa';
+
+  @override
+  String get chantChoiceNote =>
+      'A escolha do Kyriale é um costume, não uma rubrica: escolha o que o seu coro canta. Por tradição, a Missa I é própria do Tempo Pascal, a XVII dos domingos do Advento e da Quaresma, a IX e a X de Nossa Senhora; a IV canta-se muitas vezes nas festas dos Apóstolos.';
+
+  @override
+  String chantByRubrics(String mass) {
+    return 'Como indica o Kyriale ($mass)';
+  }
+
+  @override
+  String get knowledge => 'Sobre a Missa';
+
+  @override
+  String get homeKnowledge =>
+      'As formas da Missa, as posturas dos fiéis, o ano litúrgico, os acólitos, o canto';
+
+  @override
   String get addedVotiveNotAllowed =>
       'Só numa Missa rezada, num dia de IV classe.';
 
@@ -318,6 +337,14 @@ class AppLocalizationsPt extends AppLocalizations {
   @override
   String get aboutSpanishMissals =>
       'Orações e cantos em espanhol que faltam ao Divinum Officium, lidos de digitalizações dos livros';
+
+  @override
+  String get aboutGueranger =>
+      'Orações e cantos em francês que faltam ao Divinum Officium';
+
+  @override
+  String get aboutGlaire =>
+      'Leituras em francês que faltam ao Divinum Officium';
 
   @override
   String get aboutAllioli => 'Leituras em alemão';

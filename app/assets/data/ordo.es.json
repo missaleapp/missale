@@ -314,11 +314,11 @@
        "t": "Y mi clamor llegue a Vos."
       },
       {
-       "k": "priest",
+       "k": "versicle",
        "t": "El Señor esté con vosotros."
       },
       {
-       "k": "server",
+       "k": "response",
        "t": "Y con tu espíritu."
       },
       {
@@ -639,10 +639,10 @@
   },
   {
    "title": "Evangelio",
-   "when": "SnD",
+   "when": "MnD",
    "blocks": [
     {
-     "when": "SnD",
+     "when": "MnD",
      "lines": [
       {
        "k": "rubric",
@@ -677,11 +677,11 @@
        "t": "Ahora, volviéndose al libro, con las manos unidas, el sacerdote -en las Misas Solemnes el diácono- dice:"
       },
       {
-       "k": "priest",
+       "k": "versicle",
        "t": "El Señor esté con vosotros."
       },
       {
-       "k": "server",
+       "k": "response",
        "t": "Y con tu espíritu."
       },
       {
@@ -748,10 +748,10 @@
   },
   {
    "title": "Evangelio",
-   "when": "RnD",
+   "when": "nMnD",
    "blocks": [
     {
-     "when": "RnD",
+     "when": "nMnD",
      "lines": [
       {
        "k": "rubric",
@@ -770,11 +770,11 @@
        "t": ""
       },
       {
-       "k": "priest",
+       "k": "versicle",
        "t": "El Señor esté con vosotros."
       },
       {
-       "k": "server",
+       "k": "response",
        "t": "Y con tu espíritu."
       },
       {
@@ -855,11 +855,11 @@
        "t": ""
       },
       {
-       "k": "priest",
+       "k": "versicle",
        "t": "El Señor esté con vosotros."
       },
       {
-       "k": "server",
+       "k": "response",
        "t": "Y con tu espíritu."
       },
       {
@@ -950,11 +950,11 @@
        "t": "El sacerdote besa el altar y saluda al pueblo que estará de pie, y dice:"
       },
       {
-       "k": "priest",
+       "k": "versicle",
        "t": "El Señor esté con vosotros."
       },
       {
-       "k": "server",
+       "k": "response",
        "t": "Y con tu espíritu."
       },
       {
@@ -1275,11 +1275,11 @@
        "t": "El sacerdote comienza el prefacio, una llamada de acción de gracias a Dios Padre por Jesucristo, en unión con todos los espíritus celestiales. La oración de acción de gracias difiere para las Fiestas importantes. El sacerdote comienza el prefacio poniendo las manos sobre el altar. Las eleva ligeramente al decir «Arriba los corazones». Une las manos ante el pecho e inclina la cabeza al decir «Demos gracias al Señor, Dios nuestro». Luego separa las manos y las mantiene separadas hasta el final del prefacio. Terminado este, las junta de nuevo e inclinado dice «Santo». Y cuando dice «Bendito el que viene», hace sobre sí el Signo de la Cruz."
       },
       {
-       "k": "priest",
+       "k": "versicle",
        "t": "El Señor esté con vosotros."
       },
       {
-       "k": "server",
+       "k": "response",
        "t": "Y con tu espíritu."
       },
       {
@@ -2279,11 +2279,11 @@
        "t": "Volviendo al centro del altar y al pueblo, el Sacerdote dice:"
       },
       {
-       "k": "priest",
+       "k": "versicle",
        "t": "El Señor esté con vosotros."
       },
       {
-       "k": "server",
+       "k": "response",
        "t": "Y con tu espíritu."
       },
       {
@@ -2314,11 +2314,11 @@
        "t": "Inclinado el Sacerdote en el centro del altar, dice:"
       },
       {
-       "k": "priest",
+       "k": "versicle",
        "t": "El Señor esté con vosotros."
       },
       {
-       "k": "server",
+       "k": "response",
        "t": "Y con tu espíritu."
       }
      ],
@@ -2452,11 +2452,11 @@
        "t": "Este Evangelio final se omite cuando a la Misa le sigue alguna procesión, absolución del túmulo y en otras misas:"
       },
       {
-       "k": "priest",
+       "k": "versicle",
        "t": "El Señor esté con vosotros."
       },
       {
-       "k": "server",
+       "k": "response",
        "t": "Y con tu espíritu."
       },
       {
