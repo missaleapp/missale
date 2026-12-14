@@ -156,6 +156,7 @@ class _MassTile extends StatelessWidget {
           if (occasion.incipit case final i?) '«$i»',
           if (translated != null && translated != latin) translated,
           if (occasion.note case final note?) massLabel(note, lang),
+          if (occasion.date case final date?) dateLabel(date, lang),
         ].join(' · '),
         style: t.bodySmall?.copyWith(
           color: p.muted,

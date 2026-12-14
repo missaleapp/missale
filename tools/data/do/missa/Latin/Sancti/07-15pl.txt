@@ -1,0 +1,8 @@
+[Officium]
+S. Brunonis Bonifatii Episcopi et Martyris
+
+[Rank]
+S. Brunonis Bonifatii Episcopi et Martyris;;Duplex;;3;;vide C2
+
+[Rule]
+Gloria

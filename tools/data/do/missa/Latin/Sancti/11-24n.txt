@@ -1,0 +1,13 @@
+[Officium]
+Ss. Andreæ Dung-Lac Presbyteri et Sociorum Martyrum
+
+[Rank]
+Ss. Andreæ Dung-Lac Presbyteri et Sociorum Martyrum;;Duplex;;3;;vide C3a
+
+[Rule]
+vide C3a;
+Gloria
+
+[Name]
+Andréæ et Sociórum
+Postcommunio=Andréæ et Sóciis

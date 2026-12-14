@@ -24,6 +24,48 @@ void main() {
     DateTime(2026, 4, 21),
   ];
 
+  test('every feast of a particular calendar is offered, as it is next said', () {
+    final local = occasionMasses(
+      calendar,
+      latin,
+      DateTime(2026, 12, 14),
+    ).firstWhere((g) => g.key == 'local');
+    // A feast always in Lent (St Clement Hofbauer, 15 March) is said only in
+    // a rare year: those said within twelve years.
+    final listed = local.masses.map((o) => o.mass.winner).toSet();
+    expect(calendar.localFeasts.keys, containsAll(listed));
+    expect(listed.length, greaterThan(calendar.localFeasts.length - 5));
+    expect(
+      listed,
+      containsAll([
+        'Sancti/12-12n',
+        'Sancti/05-03pl',
+        'Sancti/10-12br',
+        'Tempora/Pent03-4br',
+      ]),
+    );
+    for (final o in local.masses) {
+      final m = o.mass;
+      expect(m.local, calendar.localFeasts[m.winner]);
+      // On its own date, which shows it beside the day's Mass.
+      if (m.winner.startsWith('Sancti/')) {
+        expect(m.date.month, int.parse(m.winner.substring(7, 9)));
+        expect(m.date.day, int.parse(m.winner.substring(10, 12)));
+      }
+      expect(
+        calendar.day(m.date).otherMasses.map((x) => x.winner),
+        contains(m.winner),
+      );
+      for (final lang in ['la', ...translationLangs]) {
+        expect(
+          massLabel('local-${m.local}', lang),
+          isNot('local-${m.local}'),
+          reason: '$lang ${m.local}',
+        );
+      }
+    }
+  });
+
   test('every Mass for an occasion has its Latin parts and a title', () {
     for (final date in dates) {
       final groups = occasionMasses(calendar, latin, date);

@@ -1,0 +1,8 @@
+[Officium]
+S. Sarbelii Makhluf Presbyteri et Confessoris
+
+[Rank]
+S. Sarbelii Makhluf Presbyteri et Confessoris;;Duplex;;3;;vide C5
+
+[Name]
+Sarbélii

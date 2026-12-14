@@ -1,0 +1,12 @@
+[Officium]
+B. Melchioris Grodziecki Martyris
+
+[Rank]
+B. Melchioris Grodziecki Martyris;;Duplex;;3;;vide C2a
+
+[Rule]
+vide C2a;
+Gloria
+
+[Name]
+Melchióre

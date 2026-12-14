@@ -1,0 +1,9 @@
+[Officium]
+S. Sigismundi Regis et Martyris
+
+[Rank]
+S. Sigismundi Regis et Martyris;;Duplex;;3;;vide C2a
+
+[Rule]
+vide C2a;
+Gloria

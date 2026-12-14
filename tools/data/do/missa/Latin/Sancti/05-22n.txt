@@ -1,0 +1,12 @@
+[Officium]
+S. Ritæ de Cascia Viduæ
+
+[Rank]
+S. Ritæ de Cascia Viduæ;;Duplex;;3;;vide C7a
+
+[Rule]
+vide C7a;
+Gloria
+
+[Name]
+Ritæ

@@ -25,9 +25,13 @@ class OccasionGroup {
 /// One Mass for an occasion: the Mass, and what tells it apart from the
 /// others of its kind (a Common's Introit: "Statuit").
 class OccasionMass {
-  const OccasionMass(this.mass, {this.incipit, this.note});
+  const OccasionMass(this.mass, {this.incipit, this.note, this.date});
 
   final MassDay mass;
+
+  /// The date it is said on, for a feast of a particular calendar (as it is
+  /// next said: commemorations and season are that day's).
+  final DateTime? date;
 
   /// The Introit's first words, for Commons with more than one Mass.
   final String? incipit;
@@ -498,6 +502,25 @@ List<OccasionGroup> occasionMasses(
         OccasionMass(o.mass, incipit: o.incipit, note: note),
   ];
 
+  // The feasts of particular calendars, each as it is next said (a date on
+  // which the rubrics let it be said, within twelve years), in date order.
+  final local = <OccasionMass>[];
+  for (final file in calendar.localFeasts.keys) {
+    for (var y = d.year; y < d.year + 12 && calendar.covers(y); y++) {
+      final date = _localDate(file, y);
+      if (date == null || date.isBefore(d)) continue;
+      final found = calendar
+          .day(date)
+          .otherMasses
+          .where((m) => m.winner == file)
+          .firstOrNull;
+      if (found == null) continue;
+      local.add(OccasionMass(found, note: 'local-${found.local}', date: date));
+      break;
+    }
+  }
+  local.sort((a, b) => a.date!.compareTo(b.date!));
+
   return [
     if (frequent.isNotEmpty) OccasionGroup('frequent', frequent),
     OccasionGroup('dead', dead),
@@ -505,7 +528,23 @@ List<OccasionGroup> occasionMasses(
     if (needs.isNotEmpty) OccasionGroup('needs', needs),
     if (chrism.isNotEmpty) OccasionGroup('rites', chrism),
     OccasionGroup('commons', commons),
+    if (local.isNotEmpty) OccasionGroup('local', local),
   ];
+}
+
+/// The date in [year] of a feast of a particular calendar: its file's
+/// `MM-DD`, or for one of the Temporal after Pentecost (`Tempora/Pent03-4br`,
+/// the Thursday of the third week) its day counted from Easter.
+DateTime? _localDate(String file, int year) {
+  if (RegExp(r'^Sancti/(\d\d)-(\d\d)').firstMatch(file) case final m?) {
+    return DateTime.utc(year, int.parse(m[1]!), int.parse(m[2]!));
+  }
+  if (RegExp(r'^Tempora/Pent(\d\d)-(\d)').firstMatch(file) case final m?) {
+    return easter(year).add(
+      Duration(days: 49 + 7 * int.parse(m[1]!) + int.parse(m[2]!)),
+    );
+  }
+  return null;
 }
 
 /// The first words of [file]'s Introit ("Statuit ei Dóminus"), without its

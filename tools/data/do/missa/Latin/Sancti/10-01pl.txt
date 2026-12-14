@@ -1,0 +1,12 @@
+[Officium]
+B. Joannis de Dukla Confessoris
+
+[Rank]
+B. Joannis de Dukla Confessoris;;Duplex;;3;;vide C5
+
+[Rule]
+vide C5;
+Gloria
+
+[Name]
+Joánne

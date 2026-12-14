@@ -1,0 +1,41 @@
+[Officium]
+Beatæ Mariæ Virginis Immaculatæ de Apparecida, Brasiliæ Patronæ principalis
+
+[Rank]
+Beatæ Mariæ Virginis Immaculatæ de Apparecida, Brasiliæ Patronæ principalis;;Duplex I classis;;6;;vide C11
+
+[Rule]
+vide C11;
+Gloria
+Credo
+Prefatio=Maria=Conceptióne immaculáta;
+
+[Introitus]
+@Sancti/12-08
+
+[Oratio]
+Deus, qui per immaculátam Unigéniti tui Matrem in nos fámulos tuos grátiæ tuæ dona multíplicas: concéde propítius; ut, qui ejúsdem Vírginis laudes celebrámus in terris, ipsíus matérnis précibus prǽmia cónsequi mereámur in cælis.
+$Per eundem
+
+[Lectio]
+Léctio libri Apocalýpsis beáti Joánnis Apóstoli
+!Apoc 12:1, 5, 14-16
+Signum magnum appáruit in cælo: Múlier amícta sole, et luna sub pédibus ejus, et in cápite ejus coróna stellárum duódecim. Et péperit fílium másculum, qui rectúrus erat omnes gentes in virga férrea: et raptus est fílius ejus ad Deum, et ad thronum ejus. Et datæ sunt mulíeri alæ duæ áquilæ magnæ, ut voláret in desértum in locum suum. Et misit serpens ex ore suo post mulíerem aquam tamquam flumen, ut eam fáceret trahi a flúmine. Et adjúvit terra mulíerem, et apéruit terra os suum, et absórbuit flumen, quod misit draco de ore suo.
+
+[Graduale]
+@Sancti/12-08
+
+[Evangelium]
+@Sancti/12-08
+
+[Offertorium]
+@Sancti/12-08
+
+[Secreta]
+@Sancti/12-08
+
+[Communio]
+@Sancti/12-08
+
+[Postcommunio]
+@Sancti/12-08

@@ -15,6 +15,7 @@ import 'dart:io';
 
 import 'package:missale_tools/calendar_import.dart';
 import 'package:missale_tools/line_store.dart';
+import 'package:missale_tools/local_feasts.dart';
 import 'package:path/path.dart' as p;
 
 Future<void> main(List<String> args) async {
@@ -37,6 +38,33 @@ Future<void> main(List<String> args) async {
       ? args[3]
       : p.join('..', '.cache', 'perl5', 'CGI-4.67', 'lib');
 
+  // The feasts of particular calendars (`local_feasts.dart`), with this
+  // missal's own [Rank]s for them; DO's output is run again when they change.
+  // Relative: golden.pl (Cygwin's Perl) makes them absolute its own way.
+  final overlay = p.join('data', 'do', 'missa');
+  final localJson = jsonEncode(localFeastsByDate());
+  final stamp = [
+    localJson,
+    for (final f in localFeasts.keys)
+      if (File(p.join(overlay, 'Latin', '$f.txt')) case final o
+          when o.existsSync())
+        // Only what golden.pl reads of them.
+        o
+            .readAsStringSync()
+            .split(RegExp(r'^(?=\[)', multiLine: true))
+            .where((s) => RegExp(r'^\[(Rank|Rule|Officium)\]').hasMatch(s))
+            .join(),
+  ].join('\n');
+  final stampFile = File(p.join(cache.path, 'local.stamp'));
+  if (!stampFile.existsSync() || stampFile.readAsStringSync() != stamp) {
+    for (final f in cache.listSync().whereType<File>()) {
+      if (f.path.endsWith('.jsonl')) f.deleteSync();
+    }
+    stampFile.writeAsStringSync(stamp);
+  }
+  final localFile = File(p.join(cache.path, 'local.json'))
+    ..writeAsStringSync(localJson);
+
   final kinds = yearsByKind();
   final wanted = {for (final ys in kinds.values) ...ys.take(2)}.toList()
     ..sort();
@@ -47,6 +75,10 @@ Future<void> main(List<String> args) async {
       final r = await Process.run(
         'perl',
         ['-I', perlLib, script, cgi, '$year'],
+        environment: {
+          'MISSALE_LOCAL': p.relative(localFile.path),
+          'MISSALE_OVERLAY': overlay,
+        },
         stdoutEncoding: utf8,
         stderrEncoding: utf8,
       );

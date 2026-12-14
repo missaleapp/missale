@@ -1,0 +1,13 @@
+[Officium]
+Ss. Augustini Zhao Rong Presbyteri et Sociorum Martyrum
+
+[Rank]
+Ss. Augustini Zhao Rong Presbyteri et Sociorum Martyrum;;Duplex;;3;;vide C3a
+
+[Rule]
+vide C3a;
+Gloria
+
+[Name]
+Augustíni et Sociórum
+Postcommunio=Augustíno et Sóciis

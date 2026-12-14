@@ -15,16 +15,39 @@ void main() {
       await testSettings({'appLanguage': 'pt'}),
       DateTime(2024, 12, 4),
     );
+    // The title, and the chip choosing it beside the Polish proper's
+    // St Barbara.
     expect(
       find.text(
         'S. Petri Chrysologi Episcopi Confessoris et Ecclesiæ Doctoris',
       ),
-      findsOneWidget,
+      findsNWidgets(2),
     );
+    expect(find.text('S. Barbaræ Virginis et Martyris'), findsOneWidget);
     expect(find.text('3.ª classe · branco'), findsOneWidget);
     expect(find.text('Quarta-feira, 4 de dezembro de 2024'), findsOneWidget);
     expect(textContaining('Petrum Chrysólogum'), findsOneWidget);
     expect(textContaining('Comemoração de'), findsWidgets);
+    // The day's Gospel announcement keeps the Ordinary's ℣. (the priest
+    // says it), the people's sign of the small crosses after it.
+    expect(
+      textContaining('℣. ⁺⁺⁺ Sequéntia ✠ sancti Evangélii'),
+      findsOneWidget,
+    );
+  });
+
+  testWidgets('the verses of the Gradual and Alleluia are ℣.', (tester) async {
+    // DO writes no "V." where a verse follows its own reference.
+    await openDayMass(
+      tester,
+      await testSettings({'appLanguage': 'en'}),
+      DateTime(2026, 1, 11), // the Holy Family: Tempora/Epi1-0
+    );
+    expect(textContaining('℣. Beáti, qui hábitant'), findsOneWidget);
+    expect(textContaining('℣. Vere tu es Rex'), findsOneWidget);
+    // The Gradual's respond opens the chant: no sign.
+    expect(textContaining('℣. Unam pétii'), findsNothing);
+    expect(textContaining('Unam pétii'), findsOneWidget);
   });
 
   testWidgets('a text not from DO is marked, and the mark names its source', (
@@ -78,6 +101,65 @@ void main() {
       find.widgetWithText(ChoiceChip, 'Feria Quinta in Cœna Domini'),
     );
     expect(chip.selected, isTrue);
+  });
+
+  testWidgets('a feast of a particular calendar is offered on its day', (
+    tester,
+  ) async {
+    // 12 December 2026, a feria of Advent: Our Lady of Guadalupe beside it,
+    // as DO's precedence would say her feast there, the feria commemorated.
+    await openDayMass(
+      tester,
+      await testSettings({'appLanguage': 'pt'}),
+      DateTime(2026, 12, 12),
+    );
+    final chip = find.widgetWithText(
+      ChoiceChip,
+      'Beatæ Mariæ Virginis de Guadalupe',
+    );
+    expect(chip, findsOneWidget);
+    expect(find.text('Próprio das Américas'), findsNothing);
+    await tester.tap(chip);
+    await tester.pumpAndSettle();
+    expect(find.text('Nossa Senhora de Guadalupe'), findsOneWidget);
+    expect(find.text('Próprio das Américas'), findsOneWidget);
+    expect(find.text('3.ª classe · branco'), findsOneWidget);
+    expect(textContaining('Deus, qui sub beatíssimæ'), findsOneWidget);
+    expect(textContaining('Salve, sancta parens'), findsWidgets);
+    expect(textContaining('Comemoração de'), findsWidgets);
+  });
+
+  testWidgets('Our Lady Aparecida, from the Brazilian proper', (tester) async {
+    // 12 October 2026, a feria: her Mass of the I class (Keckeisen's Latin,
+    // this missal's Portuguese), the Immaculate Conception's chants.
+    await openDayMass(
+      tester,
+      await testSettings({'appLanguage': 'pt'}),
+      DateTime(2026, 10, 12),
+    );
+    await tester.tap(
+      find.widgetWithText(
+        ChoiceChip,
+        'Beatæ Mariæ Virginis Immaculatæ de Apparecida, '
+        'Brasiliæ Patronæ principalis',
+      ),
+    );
+    await tester.pumpAndSettle();
+    expect(
+      find.text(
+        'Nossa Senhora da Conceição Aparecida, Padroeira principal do Brasil',
+      ),
+      findsOneWidget,
+    );
+    expect(find.text('Próprio do Brasil'), findsOneWidget);
+    expect(find.text('1.ª classe · branco'), findsOneWidget);
+    expect(textContaining('Deus, qui per immaculátam'), findsOneWidget);
+    expect(
+      textContaining('pela imaculada Mãe do vosso Unigênito'),
+      findsOneWidget,
+    );
+    expect(textContaining('Signum magnum'), findsWidgets);
+    expect(textContaining('Gaudens gaudébo'), findsWidgets);
   });
 
   testWidgets('All Souls is a Requiem', (tester) async {

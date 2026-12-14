@@ -4,10 +4,10 @@ Texts of the 1962 Missal that Divinum Officium has in Latin but not in the trans
 
 | Language | Missing texts | Days a year with a gap | Also missing in English |
 |---|---|---|---|
-| [English](en.md) ([CSV](en.csv)) | 0 | 0 | — |
-| [Portuguese](pt.md) ([CSV](pt.csv)) | 0 | 0 | 0 |
-| [Spanish](es.md) ([CSV](es.csv)) | 0 | 0 | 0 |
-| [French](fr.md) ([CSV](fr.csv)) | 0 | 0 | 0 |
-| [German](de.md) ([CSV](de.csv)) | 0 | 0 | 0 |
+| [English](en.md) ([CSV](en.csv)) | 79 | 22 | — |
+| [Portuguese](pt.md) ([CSV](pt.csv)) | 116 | 25 | 79 |
+| [Spanish](es.md) ([CSV](es.csv)) | 25 | 8 | 6 |
+| [French](fr.md) ([CSV](fr.csv)) | 64 | 16 | 50 |
+| [German](de.md) ([CSV](de.csv)) | 115 | 25 | 79 |
 
 Where a text is missing, the app shows it in English with a note, or in Latin only when English lacks it too. To fill a gap, add the section to the DO file named in the list (and send it upstream), then run `tools/bin/import_propers.dart`.

@@ -7,6 +7,8 @@ import 'ordo.dart';
 
 const formLabels = {
   MassForm.low: 'Missa lecta',
+  MassForm.dialogue: 'Missa dialogata',
+  MassForm.sung: 'Missa cantata',
   MassForm.solemn: 'Missa solemnis',
   MassForm.requiem: 'Missa defunctorum',
 };
@@ -1165,6 +1167,64 @@ const _massLabels = <String, Map<String, String>>{
     'es': 'Común de los Santos',
     'fr': 'Commun des Saints',
     'de': 'Commune der Heiligen',
+  },
+  // The feasts of particular calendars (`MassDay.local`): the group of the
+  // Masses for occasions, and where each is kept, under its class.
+  'occasions-local': {
+    'la': 'Missæ pro aliquibus locis',
+    'en': 'Masses for particular places',
+    'pt': 'Missas próprias de alguns lugares',
+    'es': 'Misas propias de algunos lugares',
+    'fr': 'Messes propres à certains lieux',
+    'de': 'Messen für einzelne Orte',
+  },
+  'local-usa': {
+    'la': 'Pro Statibus Fœderatis Americæ',
+    'en': 'Proper of the United States (calendar of 2020)',
+    'pt': 'Próprio dos Estados Unidos (calendário de 2020)',
+    'es': 'Propio de los Estados Unidos (calendario de 2020)',
+    'fr': 'Propre des États-Unis (calendrier de 2020)',
+    'de': 'Eigenfeier der Vereinigten Staaten (Kalender von 2020)',
+  },
+  'local-america': {
+    'la': 'Pro America',
+    'en': 'Proper of the Americas',
+    'pt': 'Próprio das Américas',
+    'es': 'Propio de las Américas',
+    'fr': 'Propre des Amériques',
+    'de': 'Eigenfeier Amerikas',
+  },
+  'local-poland': {
+    'la': 'Pro Polonia',
+    'en': 'Proper of Poland',
+    'pt': 'Próprio da Polônia',
+    'es': 'Propio de Polonia',
+    'fr': 'Propre de la Pologne',
+    'de': 'Eigenfeier Polens',
+  },
+  'local-brazil': {
+    'la': 'Pro Brasilia',
+    'en': 'Proper of Brazil',
+    'pt': 'Próprio do Brasil',
+    'es': 'Propio del Brasil',
+    'fr': 'Propre du Brésil',
+    'de': 'Eigenfeier Brasiliens',
+  },
+  'local-bohemia': {
+    'la': 'Pro Bohemia',
+    'en': 'Proper of Bohemia',
+    'pt': 'Próprio da Boêmia',
+    'es': 'Propio de Bohemia',
+    'fr': 'Propre de la Bohême',
+    'de': 'Eigenfeier Böhmens',
+  },
+  'local-local': {
+    'la': 'Pro aliquibus locis',
+    'en': 'For particular places',
+    'pt': 'Para alguns lugares',
+    'es': 'Para algunos lugares',
+    'fr': 'Pour certains lieux',
+    'de': 'Für einzelne Orte',
   },
   'votive-requiem-obitus': {
     'la': 'Missa in die obitus seu depositionis defuncti',

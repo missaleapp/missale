@@ -1,0 +1,8 @@
+[Officium]
+Ss. Protomartyrum Poloniæ
+
+[Rank]
+Ss. Protomartyrum Poloniæ;;Duplex;;3;;vide C3
+
+[Rule]
+Gloria

@@ -1,0 +1,13 @@
+[Officium]
+Ss. Protomartyrum Sanctæ Romanæ Ecclesiæ
+
+[Rank]
+Ss. Protomartyrum Sanctæ Romanæ Ecclesiæ;;Duplex;;3;;vide C3a
+
+[Rule]
+vide C3a;
+Gloria
+
+[Name]
+primórum Sanctæ Románæ Ecclésiæ
+Postcommunio=primis Sanctæ Románæ Ecclésiæ

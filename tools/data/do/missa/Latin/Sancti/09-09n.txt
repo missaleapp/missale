@@ -1,0 +1,5 @@
+[Officium]
+S. Petri Claver Confessoris
+
+[Rank]
+S. Petri Claver Confessoris;;Duplex;;3;;vide C5

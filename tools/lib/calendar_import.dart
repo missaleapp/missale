@@ -11,6 +11,8 @@ library;
 
 import 'dart:convert';
 
+import 'local_feasts.dart';
+
 /// Easter Sunday (Gregorian), as in DO's `geteaster` (Date::Easter).
 DateTime easter(int year) {
   final g = year % 19, c = year ~/ 100;
@@ -104,6 +106,17 @@ Map<String, Object?> dayEntry(Map<String, Object?> record) {
   // Missam" after it (stripping of the altars).
   final winner = record['winner'] as String;
   final fullText = rule.contains('full text');
+  // The feasts of particular calendars DO would say this day, but not one
+  // over a feast of the general calendar of a higher class (DO, given the
+  // local feast as the day's, only commemorates the general one).
+  final locals = [
+    for (final m in (record['localMasses'] as List?) ?? const [])
+      if (_classOf((m as Map)['rank']) <= _classOf(record['rank']))
+        {
+          ...dayEntry({'week': record['week'], ...m.cast<String, Object?>()}),
+          'local': localFeasts[m['winner']] ?? 'local',
+        },
+  ];
   return {
     if (fullText) 'fullText': true,
     if (fullText || RegExp(r'^\s*prelude\s*$', multiLine: true).hasMatch(rule))
@@ -111,6 +124,7 @@ Map<String, Object?> dayEntry(Map<String, Object?> record) {
     if (rule.contains('post missam')) 'postMissam': '$winner|Post Missam',
     for (final MapEntry(:key, :value) in record.entries)
       if (!_dropped.contains(key) &&
+          key != 'localMasses' &&
           !(fullText && (key == 'propers' || key == 'commemorations')))
         key: key == 'title'
             ? _titleFixes[value] ?? value
@@ -129,8 +143,19 @@ Map<String, Object?> dayEntry(Map<String, Object?> record) {
     if (omit.isNotEmpty) 'omit': omit,
     // Holy Thursday: "miserere nobis" thrice at the Agnus Dei.
     if (rule.contains('ter miserere')) 'agnusTer': true,
+    if (locals.isNotEmpty) 'localMasses': locals,
   };
 }
+
+/// I to IV for a class as DO names it (`II. classis`); 5 for anything else.
+int _classOf(Object? rank) =>
+    switch (RegExp(r'^(I{1,3}|IV)\. classis').firstMatch('$rank')?[1]) {
+      'I' => 1,
+      'II' => 2,
+      'III' => 3,
+      'IV' => 4,
+      _ => 5,
+    };
 
 class CalendarData {
   CalendarData(this.days, this.years);
@@ -141,7 +166,21 @@ class CalendarData {
   /// Kind of year → index into [days] for each day of the year.
   final Map<String, List<int>> years;
 
-  Map<String, Object?> toJson() => {'days': days, 'years': years};
+  /// The feasts of particular calendars some day offers: file → region
+  /// (`localFeasts`), for the app's list of them.
+  Map<String, String> get local => {
+    for (final d in days)
+      for (final m in (d['localMasses'] as List?) ?? const [])
+        (m as Map)['winner'] as String: m['local'] as String,
+  };
+
+  Map<String, Object?> toJson() => {
+    'days': days,
+    'years': years,
+    'local': Map.fromEntries(
+      local.entries.toList()..sort((a, b) => a.key.compareTo(b.key)),
+    ),
+  };
 }
 
 /// [record] with each office commemorated at the Collect also at the Secret
@@ -185,6 +224,22 @@ Map<String, Object?> _completeCommemorations(
   return {...record, 'commemorations': fixed};
 }
 
+/// [record] with its feasts of particular calendars' commemorations
+/// completed too.
+Map<String, Object?> _completeLocal(
+  Map<String, Object?> record,
+  Map<String, Map> feasts,
+) => switch (record['localMasses']) {
+  final List locals => {
+    ...record,
+    'localMasses': [
+      for (final m in locals)
+        _completeCommemorations((m as Map).cast<String, Object?>(), feasts),
+    ],
+  },
+  _ => record,
+};
+
 /// Builds the app's calendar from DO's records, one list of days (in date
 /// order) per kind of year.
 CalendarData buildCalendar(
@@ -202,7 +257,8 @@ CalendarData buildCalendar(
   for (final kind in recordsByKind.keys.toList()..sort()) {
     years[kind] = [
       for (final r0 in recordsByKind[kind]!)
-        if (_completeCommemorations(r0, feasts) case final r)
+        if (_completeLocal(_completeCommemorations(r0, feasts), feasts)
+            case final r)
           index.putIfAbsent(jsonEncode(dayEntry(r)), () {
             days.add(dayEntry(r));
             return days.length - 1;

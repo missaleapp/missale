@@ -1,0 +1,9 @@
+[Officium]
+B. Cunegundis Virginis
+
+[Rank]
+B. Cunegundis Virginis;;Duplex;;3;;vide C6a
+
+[Rule]
+vide C6a;
+Gloria

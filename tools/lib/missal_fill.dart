@@ -133,6 +133,22 @@ final _shortConclusion = RegExp(
 /// only from a Bible, which the Missal's own wording replaces) from the
 /// missal's [entries]. [conclusionsLatin] and [conclusions] are the
 /// `$Per Dominum`-style conclusions of the two languages.
+/// Sections a hand missal's text must not fill, by language: the entry its
+/// Latin's opening finds is another form of the text, or the scan ran it on
+/// into another part (each read against the Latin, which the Bible or this
+/// missal's own translation then follows).
+const missalRefused = <String, Set<String>>{
+  'en': {
+    // Apoc 12:1, then a Psalm verse and the Gloria Patri of an Introit.
+    'Sancti/10-12br [Lectio]',
+    // The New Roman Missal's Mediatrix Mass has Ps 44:2 at its Introit, the
+    // Brazilian proper (Keckeisen, 1947) Ps 120:1.
+    'Sancti/10-01br [Introitus]',
+    // Another Mass's "Quam magna", without the feast's Alleluia.
+    'Tempora/Pent03-4br [Offertorium]',
+  },
+};
+
 FillResult fillFromMissal(
   String lang,
   String sourceName,
@@ -169,6 +185,7 @@ FillResult fillFromMissal(
       }
       final existing = translated[id]?.sections[name];
       if (existing != null && existing.source == null) continue;
+      if (missalRefused[lang]?.contains('$id [$name]') ?? false) continue;
       final spoken = la.lines.where((l) => l.kind.isSpoken).toList();
       final all = missalLetters(spoken.map((l) => l.text).join(' '));
       final main = spoken

@@ -14,7 +14,10 @@ e-ink readers first; iOS later. Goals and requirements: `docs/quickstart.md`.
       commemorations, Gloria/Credo/Preface/dismissal; implements `DayRubrics` for the Ordinary);
       `line_store.dart` reads the data files a record at a time; `mass.dart` the day's Propers;
       `chant.dart` the chants (scores, systems, shared glyphs); `kyriale.dart` what the day sings
-      (the Kyriale's Mass by its rubrics, Credo, Asperges, dismissal, preface and Pater tones)
+      (the Kyriale's Mass by its rubrics, Credo, Asperges, dismissal, preface and Pater tones; the
+      choir's own Mass and Credo, `dayChants(kyriale:, credo:)`); `citations.dart` references as each
+      language writes them ("Jo 6, 3"; English "John 6:3"), applied as rows are drawn (`row_view.dart`);
+      `knowledge.dart` the articles about the Mass
   - `lib/data/` — `missal_repository.dart` (bundled texts and calendar), `licenses.dart` (the licence
     texts of `assets/licenses/` registered for Flutter's licence page: the fonts' OFL, Greciliae's,
     Divinum Officium's MIT),
@@ -32,10 +35,14 @@ e-ink readers first; iOS later. Goals and requirements: `docs/quickstart.md`.
   - `lib/l10n/` — the interface in each language (`app_LANG.arb`; `app_localizations*.dart` generated)
   - `assets/data/` — **generated** by `tools/`, do not edit by hand
   - `assets/guide/guide.json` — **hand-written**: people's actions (cues anchored to a Latin phrase
-    within a Latin section title; `marks`, the actions at their place inside a prayer, shown in the
+    within a Latin section title, by form; `marks`, the actions at their place inside a prayer, shown in the
     Latin text as the action's `symbol`, "↓ Jesu Christe" (in Libertinus whatever the reading font, `actionSignStyle`;
-    explained in the action boxes and in Settings › Guide), a genuflection followed by its "▲" stand; `sermon`, the heading and note after the Gospel), explanations, silent prayers, translated inline rubrics, notes
+    explained in the action boxes and in Settings › Guide), a genuflection followed by its "▲" stand; `sermon`, after the Gospel: the readings in the vernacular, then the sermon, each a heading and note), explanations, silent prayers, translated inline rubrics, notes
     for omitted parts, in en/pt/es. `test/core/guide_test.dart` fails if an anchor stops matching.
+  - `assets/guide/knowledge.json` — **hand-written**: the home screen's "De Missa"
+    (`features/knowledge/`): the forms of the Mass, the people's postures (a table by form, its values
+    guide.json's actions), the liturgical year, the servers, the chant; en/pt/es/fr/de
+    (`test/core/knowledge_test.dart`)
   - `assets/chant/` — **generated**: the scores (`ID.n|m|w.score`: GregoBase id,
     narrow/middle/wide), stored compact (`compactScore`: a line per glyph, `id dx dy`; 5.7 MB)
   - `assets/fonts/` — OFL fonts; Junicode is the glyph fallback for ℣ ℟ ✠
@@ -62,7 +69,7 @@ e-ink readers first; iOS later. Goals and requirements: `docs/quickstart.md`.
   `DoLanguage.fromLatin`, which also gives the Holy Week rubrics DO leaves in Latin, `french_rubrics.dart`, and
   the 1955 Ordo's rubrics DO's French has as OCR'd Latin, `french_holy_week_rubrics.dart`: keyed by DO's line, compared
   without spacing or the scan's "!" line breaks;
-  French punctuation with no-break spaces as its `spelling`). The rubrics and labels DO's English,
+  French punctuation with no-break spaces as its `spelling`). DO's French is not its volunteers' (its credits: the Propers the Abbaye du Barroux's, the Ordinary Sancta Missa's and introibo.fr's; `docs/permissions/`). The Barroux's Propers are shipped with its permission (2026-12-11), for this app only and with its credit line (`barrouxCredit` in the About screen; left out of `LICENSE-TEXTS`, `data/SOURCES.md`); Glaire and Guéranger below fill only what DO lacks, Guéranger before this missal's own translation (`DoLanguage.booksBeforeOwn`: elsewhere a book fills only what ours leaves). `import_propers.dart --public-domain-first fr` builds the French without them: the readings from Glaire's Bible even where DO has them (DO's set aside before the Bible fill, kept only where it cannot give them, REPORT "DO's readings kept"; Glaire's verse capitals lowered inside a sentence by `Bible.isCommonWord`, `_frenchJoins`; "En ce temps-là, Jésus…" with a comma, `_withFormula`; openings `_openings['fr']`), and, always, the Ordinary this missal's own, translated line by line from DO's Latin files (`tools/data/do/missa/Francais/Ordo/`: a file without `[Section]`s replaces DO's whole, `readDo`); and prayers and chants from Dom Guéranger's *L'Année liturgique* (vols. 1–15, 10–15 by his continuator Dom Lucien Fromage, d. 1916, public domain; vol. 12 not yet in `data/sources/`) in place of DO's (with `--public-domain-first`: DO's text of the same Latin set aside before the book's `tools/data/translations/fr.gueranger.json` is assembled, kept where it does not fit). The book prints French beside Latin, which side changing by page: `tools/ocr/gueranger_columns.py` cuts each page's columns at the gutter (the scan's OCR lines, or baselines where its OCR has a word or two per line: vols. 1, 2, 6, 9), joins a text running on to the next page by language; `gueranger_ocr.py` reads every page again with Tesseract (fra+lat, 500 dpi; the gutter read as "|" dropped); `gueranger_match.py` takes both readings as copies, finds each prayer (one spoken line) and chant (verse by verse, cut at "V."/"Ps.", the Introit's Gloria Patri left out) by its Latin (letter trigrams, a book text going to the Latin it fits best, Saints' names agreeing), mends it (lines joined, the drop capital, accents Tesseract misreads and a lost first letter where one known word fits, the book's conclusion cut) and checks its words against DO's, Glaire's and Hunspell's French (`.cache/dict/fr.*`); the book's own texts are left out of that vocabulary, so a run does not depend on the last import. Nothing ships unread: each text is read against its Latin and recorded in `fr.gueranger-review.json` (Latin's spoken lines → the French as found, as shown, or rejected: the book paraphrases some chants and its commentary can follow a Postcommunion), written by `gueranger_review.py` from verdicts by index on a frozen copy of the to-read list (`.cache/gueranger/to_read.json`); once read, a text stands for its Latin even if a later run reads the scans otherwise. Read also through LanguageTool's French, run locally (`tools/ocr/french_grammar.py`, server on port 8081): its flags are mostly false (the vocative's "Ô Dieu, qui avez", names, the adjective after its noun); a real one goes into `normal()` in `gueranger_review.py` ("A votre" → "À votre", "tressaillera" → "tressaillira"). A Common's prayer the book gives for one Saint gets "N." (and the Saint's title). The rubrics and labels DO's English,
   Portuguese and Spanish leave in Latin ("Tractus", Ash Wednesday): `vernacular_rubrics.dart`, their
   `fromLatin`. German: DO has the
   Ordinary (its rubrics, the Canon and the prayers DO leaves in Latin are translated in `textFixes`) and almost no Propers: readings from Allioli's Bible, titles from the
@@ -109,7 +116,26 @@ e-ink readers first; iOS later. Goals and requirements: `docs/quickstart.md`.
   translation's `N.` with the Latin's inflected name ("Robértum").
 - Translations pair with the Latin **by section and block index**; the importer guarantees
   identical block/condition structure across languages and fails loudly (warnings) otherwise.
-- DO condition codes: letters (`D` Requiem, `S` solemn, `R` low, `n` = not) mean *show only if*;
+- Forms of the Mass (`MassForm`, the Instruction *De musica sacra* 1958 n. 3): `low` (Missa lecta: the
+  server answers, the people silent), `dialogue` (read, the people answer aloud; the default), `sung`
+  (Missa cantata: sung, incense, no deacon: the priest's Gospel, no kiss of peace), `solemn` (deacon and
+  subdeacon), `requiem` (by the calendar; postures as a low Mass). The Pontifical Mass is not a form: its
+  texts barely differ and its postures are the solemn Mass's (explained in `knowledge.json`). The
+  people's postures (guide.json's cues by form) follow a table given by a reader who studied chant at
+  Le Barroux, "A posição dos fiéis na Missa" (`data/references/mass_stands.jpeg`; `guide_test.dart`
+  checks each form's sequence): few rubrics bind the people (before 1960: kneel throughout a low Mass
+  but the Gospel), so the notes say where custom varies. No bow at the Gloria Patri at the foot of the
+  altar (kneeling is the reverence), none at the Consecration (only the priest genuflects); the
+  Gospel's three small crosses and no sign of the cross after them.
+- The Kyriale's Mass and the Credo are a custom, not a rubric: the form menu's "Chants of the Mass"
+  (`chant_choice_sheet.dart`, shown when scores are loaded) picks another for the Mass shown, cleared
+  like the added prayers; the Easter octave's dismissal keeps Mass I's alleluias.
+- The Gradual's, Alleluia's and Tract's verses are ℣. as in the Missal (DO drops its `V.` after a verse's
+  reference): `MassPropers._speakers`, which also makes Good Friday's "Ecce lignum Crucis" ℣.; the day's
+  Gospel announcement keeps the Ordinary's ℣. (`gospelAnnouncement`).
+- DO condition codes: letters (`D` Requiem, `S` sung, `R` read, `M` deacon and subdeacon, `n` = not)
+  mean *show only if*; `M` is the importer's (`ministersCode` in `ordo_import.dart`: DO's Gospel forms
+  `SnD`/`RnD` written `MnD`/`nMnD`, so a Missa cantata takes the priest's Gospel);
   `&Func` means *skip if Func() is true* (DO `cgi-bin/missa/propers.pl` ~line 64).
 - A section condition (`!*S` before `# Heading`) hides only the heading and the first block; later
   blocks (e.g. Lavabo after the solemn incensation) show in every form.
@@ -240,6 +266,34 @@ e-ink readers first; iOS later. Goals and requirements: `docs/quickstart.md`.
   calendar live in `golden.pl` (`fix_sources`); Mass titles DO writes wrong, in `calendar_import.dart` (`_titleFixes`); commemorations from another Common than the Missal's (`_commemorationFixes`: St Mark, Pope, from C4b), and a commemoration DO gives at the Collect only completed from its feast's sources (`_completeCommemorations`: the Ascension Vigil). A sung Mass (the solemn form) keeps one privileged commemoration only (n. 111 a, `MassPropers.sung`, `_privileged` in `mass.dart`: n. 109). Not done:
   votive Masses other than Our Lady's (DO has no others) (the Pope's anniversary prayer is left out on purpose: it
   changes with each pontificate).
+- Feasts of particular calendars (`tools/lib/local_feasts.dart`: file → region `usa`, `america`, `poland`,
+  `bohemia`, `local`): Masses DO has outside the general calendar (its "Rubrics 1960 - 2020 USA" calendar's,
+  Our Lady of Guadalupe, the Polish proper's `…pl` files, which no DO calendar uses, St Sigismund's,
+  a few others), offered beside the day's Mass on their date. DO decides: `golden.pl` (`MISSALE_LOCAL`, a JSON
+  of date → files) runs each date again as if a particular calendar put the feast there, the general
+  calendar's Saint commemorated, and keeps it where it wins (`localMasses`, then `dayEntry` drops one over a
+  general feast of a higher class); `import_calendar.dart` reruns DO when the list or the overlays' `[Rank]`,
+  `[Rule]`, `[Officium]` change (`local.stamp`). Their Latin titles, classes (III; the Polish patrons I),
+  Commons (C3a for groups of Martyrs not Bishops, where DO's USA files say C3, "paritérque Pontíficum") and
+  `[Name]`s are this missal's overlays (`tools/data/do/missa/Latin/Sancti/`, which `golden.pl` reads too,
+  `MISSALE_OVERLAY`), their translated titles `_feasts` in `day_titles.dart`, their names `saint_names.dart`.
+  The app: `MassDay.local` (the region, shown under the class: `local-REGION` in `labels.dart`), first among
+  `otherMasses`; `MissalCalendar.localFeasts` (the calendar header's `local`); the occasions' group
+  "Missæ pro aliquibus locis", each where it is next said (`OccasionMass.date`). Left out: older rubrics'
+  files (octaves, vigils, feasts removed in 1955/1960), Masses the general calendar has on another date, files
+  without texts. Most have no translation yet (`docs/checks/days.md`, rows).
+  The Brazilian proper (`brazil`): DO has it for the Office only (`horas/Latin/Sancti/Brasilia/`, calendar
+  `Tabulae/Tempora/Brasilia.txt`), so its Masses are this missal's files (`Sancti/MM-DDbr`, the Eucharistic
+  Heart `Tempora/Pent03-4br`), their Latin from the page images of Keckeisen's *Missal Quotidiano* (1947;
+  only the Latin, his Portuguese is protected), classes and dates as DO's Brazilian calendar for 1960 (Aparecida
+  12 October, I class; the book of 1947 still has 7 September); DO's `Sancti/05-03t` for the Finding of the
+  Cross, which Brazil kept. A file DO lacks is read by DO's own parser through a path relative to its Latin
+  folder (`%own` in `golden.pl`; `checklatinfile` wrapped too, as DO tests a Temporal file on disk); a key of
+  the Temporal (`Tempora/Pent03-4`) puts the feast in that day's place (DO's `tempora` table). The paths
+  reach Cygwin's Perl relative (`MISSALE_LOCAL`, `MISSALE_OVERLAY`). The app dates a Temporal one from Easter
+  (`_localDate` in `occasions.dart`, `PentNN-D`). Their translations: `translations/LANG.json`; the Bibles
+  fill the readings, cut where the Missal stops in a verse (`_passages`: Is 55:3, Apoc 12:14); Lasance's
+  matches that are another text are refused (`missalRefused` in `missal_fill.dart`).
 - Votive Masses on a day of the IV class (1960 rubrics nn. 387-389, 423), added by the app
   (`MissalCalendar._withVotives`, `MassDay.votive`) to the day's `otherMasses`, so the masthead offers
   them like Christmas's three: Our Lady's (the season's Saturday Mass DO gives nearest, C10/C10b/
@@ -254,7 +308,8 @@ e-ink readers first; iOS later. Goals and requirements: `docs/quickstart.md`.
   Latin as JSON (one file per language) for the review artifact
   (https://claude.ai/artifact/VnZjdVwcLBdyjrZKTszcQ3); reviewers' verdicts are in its database,
   collection `reviews_LANG`, a document per text; a line whose translation is one already trusted for the same Latin (the Ordinary's, DO's, a Bible's or a hand missal's elsewhere, `german-holy-week.json`, a line the Schott of 1962 confirms: its `confirmedTexts`) or the same words ("Alleluja") is left out (`hidden`), and a text with nothing left is not reviewed (a ceremony keeps its rubrics) (`Sancti~01-21:Oratio`: status ok|fix, note); Holy Week's ceremonies reviewed part by part, from heading to heading (`Tempora~Quad6-6r:Prelude~3`); Claude's suggested verdicts (the page's "Ask Claude", a batch per click) in `ai_LANG`, hints only.
-- Source fixes live in `tools/lib/ordo_import.dart` (`textFixes`, `kindFixes`, the Ite/Requiescant split),
+- Source fixes live in `tools/lib/ordo_import.dart` (`textFixes`, `kindFixes`, the Ite/Requiescant split,
+  `_greetingsAsVersicles`: every "Dóminus vobíscum" ℣. and its answer ℟., where DO has some as S./M.),
   never in the generated JSON; a conclusion a DO translation has wrong: `_conclusionFixes` in
   `propers_import.dart` (English `[Qui tecum]` is a copy of `[Qui vivis]`). A translation's closing
   conclusion other than the Latin's (DO's Spanish Advent II "Qui vivis" for "Qui tecum") becomes its own
@@ -282,7 +337,8 @@ e-ink readers first; iOS later. Goals and requirements: `docs/quickstart.md`.
 - Text size (`textScale`) also scales the interface (`ScreenMetrics.interfaceScale`, 0.8–2; Interface size is an adjustment on top) and the reader's titles (`ReadingScale`). Settings' sample (lorem ipsum, as the reader draws it) follows the slider while dragged; the rest changes when it is let go.
 - Android widget (`DayWidget.kt`, label "Missa hodierna", channel `missale/widget`): runs without Flutter, so `lib/data/day_widget.dart` gives it 400 days ahead (renewed below 300, or when the language or the translation changes), worded as `DayMasthead` words them, and the theme's colours and font files, in SharedPreferences `missale_widget`. Text views in a widget cannot use an app's fonts, so the masthead is drawn as one bitmap, with the fonts of `flutter_assets`, and leaves out the ✠ and then the translated title on a small widget. The day's colour is a small chasuble (`VestmentIcon`, the same path in `DayWidget.kt`), none on e-ink (`monochrome`). Redrawn by an inexact RTC alarm after midnight, every 6 h as a fallback.
 - Themes: classic, night, OLED (pure black), e-ink (pure black/white, no animations, rubrics marked
-  by a left rule since italics mean "translation"). Page mode turns pages with taps and volume/page keys.
+  by a left rule since italics mean "translation"; no greys from a seed: `_einkScheme`, every control
+  framed, the selected chip black with white text). Page mode turns pages with taps and volume/page keys.
 - Chant: pre-rendered SVG scores, no audio. Open source release. Plan: the chant library, ♪ links
   from the Mass's sung parts, and scores inline, chosen in Settings. Decided by a spike (2026-10):
   - Scores: GregoBase's database dump (github.com/gregorio-project/GregoBase, `gregobase_online.sql`:
@@ -390,9 +446,11 @@ cd tools && dart run bin/import_ordo.dart <DO>/web/www/missa ../app/assets/data
 #   in .cache/bibles/engDRA; Spanish: --bible es=../.cache/bibles/spaScio, from CrossWire SpaScioNT and
 #   the KJV USFM (ebible engkjv) for its versification:
 #   cd tools && dart run bin/sword_to_usfm.dart ../.cache/bibles/spaScioNT/modules/texts/ztext/spasciont nt ../.cache/bibles/engkjv ../.cache/bibles/spaScio --modern-spanish;
+#   French: Glaire's (CrossWire FreVulgGlaire, as for check_readings.dart) in .cache/bibles/frGlaire, with the
+#   Clementine Vulgate's USFM copied into frGlaire/latin to choose the verses the Missal reads;
 #   German: allioli.tsv of github.com/AlexBocken/allioli, in .cache/bibles:
 #   cd tools && dart run bin/allioli_to_usfm.dart ../.cache/bibles/allioli.tsv ../.cache/bibles/allioli)
-cd tools && dart run bin/import_propers.dart <DO>/web/www ../app/assets/data ../.cache/tmp/report.txt --missal en=../.cache/missals/lasance-sunday.txt --missal-ocr en=../.cache/missals/lasance1945.txt --witness en=../data/sources/lasance --bible en=../.cache/bibles/engDRA --bible es=../.cache/bibles/spaScio --bible2 es=../.cache/bibles/spaTorresAmatMerged --bible de=../.cache/bibles/allioli --schott "../data/sources/Das Messbuch der hl_ Kirche (Missale Romanum) lateinisch/b4020262" --pachtler "../data/sources/Messbuch fur das katholiche Pfarrkind/33433068249337" --wickel "../data/sources/Das Messbuch der römisch-katholischen Kirche/b3471237" --german-report ../docs/checks/german-missals.md   # ~1 min
+cd tools && dart run bin/import_propers.dart <DO>/web/www ../app/assets/data ../.cache/tmp/report.txt --missal en=../.cache/missals/lasance-sunday.txt --missal-ocr en=../.cache/missals/lasance1945.txt --witness en=../data/sources/lasance --bible en=../.cache/bibles/engDRA --bible es=../.cache/bibles/spaScio --bible2 es=../.cache/bibles/spaTorresAmatMerged --bible de=../.cache/bibles/allioli --bible fr=../.cache/bibles/frGlaire --schott "../data/sources/Das Messbuch der hl_ Kirche (Missale Romanum) lateinisch/b4020262" --pachtler "../data/sources/Messbuch fur das katholiche Pfarrkind/33433068249337" --wickel "../data/sources/Das Messbuch der römisch-katholischen Kirche/b3471237" --german-report ../docs/checks/german-missals.md   # ~1 min
 # check the Lasance texts against the second OCR and the Saint Andrew Daily Missal (references only)
 #   -> docs/checks/lasance-check.md: words out of order, places both books read alike against ours
 cd tools && dart run bin/check_missal.dart ../app/assets/data ../.cache/tmp/report.txt ../docs/checks/lasance-check.md --witness ../data/sources/lasance --reference "Saint Andrew Daily Missal, vol. 4=../data/sources/saint_andrew"
@@ -466,6 +524,16 @@ PYTHONIOENCODING=utf-8 python -P tools/ocr/bible_repair.py .cache/bibles/spaTorr
 PYTHONIOENCODING=utf-8 python -P tools/ocr/bible_repair.py .cache/bibles/spaTorresAmat1894b .cache/bibles/spaTorresAmat1894bClean
 PYTHONIOENCODING=utf-8 python -P tools/ocr/bible_merge.py .cache/bibles/spaTorresAmatMerged .cache/bibles/spaTorresAmatClean .cache/bibles/spaTorresAmat1894Clean .cache/bibles/spaTorresAmat1894bClean --trusted .cache/bibles/spaTorresAmatClean --check .cache/bibles/spaStraubinger --fixes tools/data/bibles/torres_amat_verses.json --latin .cache/bibles/latClementine
 #   then import_propers.dart ... --bible2 es=../.cache/bibles/spaTorresAmatMerged
+# French prayers and chants from Guéranger's L'Année liturgique (the Internet Archive's PDFs
+# lanneliturgiqu01gu..15gu in data/sources; Tesseract with tessdata_best fra and lat in .cache/tessdata;
+# Hunspell's French, npm dictionary-fr, as .cache/dict/fr.aff/.dic): the text layer's columns, every page
+# read again (~1 h), both matched, then the texts not yet read are in .cache/gueranger/to_read.json
+python -W ignore -P tools/ocr/gueranger_columns.py .cache/gueranger/all.jsonl data/sources/lanneliturgiqu*gu.pdf
+python -W ignore -P tools/ocr/gueranger_ocr.py .cache/gueranger/tess data/sources/lanneliturgiqu*gu.pdf
+python -W ignore -P tools/ocr/gueranger_columns.py --tess .cache/gueranger/tess .cache/gueranger/tess.jsonl data/sources/lanneliturgiqu*gu.pdf
+PYTHONIOENCODING=utf-8 python -P tools/ocr/gueranger_match.py .cache/bibles/frGlaire tools/data/translations/fr.gueranger.json .cache/gueranger/report.md .cache/gueranger/tess.jsonl .cache/gueranger/all.jsonl
+#   read what it lists (copy to_read.json first: verdicts go by index), then
+PYTHONIOENCODING=utf-8 python -P tools/ocr/gueranger_review.py SNAPSHOT.json VERDICTS.py...   # and run gueranger_match.py again, then import_propers.dart
 # what is left against the old missals -> docs/checks/german-old-missals.md, .json (read by review_data.dart)
 cd tools && dart run bin/check_old_missals.dart ../app/assets/data ../docs/checks/german-old-missals.md ../docs/checks/german-old-missals.json --bible ../.cache/bibles/allioli --schott SCHOTT --pachtler PACHTLER --wickel WICKEL
 # our German against the Schott of 1962 (mariawalder-messbuch.de/as62, under copyright: downloaded

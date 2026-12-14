@@ -1,0 +1,9 @@
+[Officium]
+S. Floriani Martyris
+
+[Rank]
+S. Floriani Martyris;;Duplex;;3;;vide C2a
+
+[Rule]
+vide C2a;
+Gloria

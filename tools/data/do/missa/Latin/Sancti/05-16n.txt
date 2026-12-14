@@ -1,0 +1,12 @@
+[Officium]
+S. Joannis Nepomuceni Martyris
+
+[Rank]
+S. Joannis Nepomuceni Martyris;;Duplex;;3;;vide C2a
+
+[Rule]
+vide C2a;
+Gloria
+
+[Name]
+Joánnis

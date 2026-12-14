@@ -25,42 +25,49 @@ const _formulas = <String, Map<String, String>>{
     'en': 'At that time',
     'pt': 'Naquele tempo',
     'es': 'En aquel tiempo',
+    'fr': 'En ce temps-là',
     'de': 'In jener Zeit',
   },
   'in diebus illis': {
     'en': 'In those days',
     'pt': 'Naqueles dias',
     'es': 'En aquellos días',
+    'fr': 'En ces jours-là',
     'de': 'In jenen Tagen',
   },
   'fratres': {
     'en': 'Brethren',
     'pt': 'Irmãos',
     'es': 'Hermanos',
+    'fr': 'Mes Frères',
     'de': 'Brüder',
   },
   'carissimi': {
     'en': 'Dearly beloved',
     'pt': 'Caríssimos',
     'es': 'Carísimos',
+    'fr': 'Mes bien-aimés',
     'de': 'Geliebteste',
   },
   'carissime': {
     'en': 'Dearly beloved',
     'pt': 'Caríssimo',
     'es': 'Carísimo',
+    'fr': 'Mon bien-aimé',
     'de': 'Geliebtester',
   },
   'haec dicit dominus deus': {
     'en': 'Thus saith the Lord God',
     'pt': 'Isto diz o Senhor Deus',
     'es': 'Esto dice el Señor Dios',
+    'fr': 'Voici ce que dit le Seigneur Dieu',
     'de': 'So spricht Gott der Herr',
   },
   'haec dicit dominus': {
     'en': 'Thus saith the Lord',
     'pt': 'Isto diz o Senhor',
     'es': 'Esto dice el Señor',
+    'fr': 'Voici ce que dit le Seigneur',
     'de': 'So spricht der Herr',
   },
 };
@@ -212,6 +219,10 @@ class FillResult {
   /// Readings of some of their reference's verses (see [_missalVerses]).
   final chosen = <String>[]; // "file [section]: ... without 44:18, ..."
 
+  /// DO's readings kept where the Bible could not give them
+  /// (`--public-domain-first`): "file [section]".
+  final keptDo = <String>[];
+
   /// Openings changed by [_ruleOpening]: "file [section]: before → after".
   final opened = <String>[];
 
@@ -228,8 +239,12 @@ FillResult fillReadings(
   Map<String, ProperFile> latin,
   Map<String, ProperFile> translated, {
   Bible? vulgate,
+
+  /// How the translation titles its readings, if learned before its own
+  /// readings were taken out (`--public-domain-first`).
+  String? Function(Block latinReading, String section)? titles,
 }) {
-  final titleOf = readingTitles(latin, translated);
+  final titleOf = titles ?? readingTitles(latin, translated);
 
   final result = FillResult();
   for (final MapEntry(key: id, value: f) in latin.entries) {
@@ -305,6 +320,7 @@ FillResult fillReadings(
             )
             .replaceAllMapped(RegExp(r'([,;?!])\.(?=\s|$)'), (m) => m[1]!);
       }
+      if (lang == 'fr') text = _frenchJoins(text, bible);
       final formula = parts.formula == null
           ? null
           : _formulas[parts.formula]![lang];
@@ -359,7 +375,10 @@ FillResult fillReadings(
         ..lines.addAll([
           Line(Kind.text, title),
           Line(Kind.rubric, parts.reference),
-          Line(Kind.text, withFormula ? '$formula: $body' : body),
+          Line(
+            Kind.text,
+            withFormula ? _withFormula(lang, formula, body, bible) : body,
+          ),
           for (final l in parts.ending)
             Line(l.kind, _endings[_plain(l.text)]![lang]!),
         ]);
@@ -752,6 +771,743 @@ const _openings = <String, List<(String, String)>>{
       'Wenn du den Zehnten von allen deinen Früchten entrichtet hast, sollst du vor dem Herrn, deinem Gott, sprechen:',
     ),
   ],
+  'fr': [
+    // Glaire's Bible, where the Missal opens inside a verse, after the
+    // Bible's own link to what goes before, or names who acts (read against
+    // the Missal's Latin, 2026-12-06). Glaire's verses joined as
+    // `_frenchJoins` joins them.
+    // Neh 8:1, "Congregátus est omnis pópulus".
+    (
+      'Et le septième mois était venu, et les enfants d’Israël étaient dans leurs villes. Or tout le peuple',
+      'Tout le peuple',
+    ),
+    // Luke 7:36, "Rogábat Jesum quidam de pharisǽis".
+    (
+      'Or un des pharisiens le pria de manger avec lui.',
+      'Un des pharisiens pria Jésus de manger avec lui.',
+    ),
+    // Lev 23:39, "Locútus est Dóminus ad Móysen, dicens: A quintodécimo".
+    (
+      'Depuis donc le quinzième jour',
+      'Le Seigneur parla à Moïse, disant: Depuis le quinzième jour',
+    ),
+    // Mic 7:14, "Dómine, Deus noster, pasce", without "in médio Carméli:
+    // pascéntur Basan et Gálaad".
+    (
+      'Seigneur, paissez avec votre verge votre peuple, le troupeau de votre héritage, qui demeure seul dans la forêt, au milieu du Carmel; ils paîtront en Basan et en Galaad, comme aux jours anciens.',
+      'Seigneur notre Dieu, paissez avec votre verge votre peuple, le troupeau de votre héritage, qui demeure seul dans la forêt, comme aux jours anciens.',
+    ),
+    // Zech 8:14, "Factum est verbum Dómini ad me, dicens: Hæc dicit".
+    (
+      'Parce que voici ce que dit le Seigneur des armées:',
+      'La parole du Seigneur me fut adressée, disant: Voici ce que dit le Seigneur des armées:',
+    ),
+    // Luke 13:6, "Dicébat Jesus turbis hanc similitúdinem".
+    (
+      'Il leur disait encore cette parabole:',
+      'Jésus disait aux foules cette parabole:',
+    ),
+    // Rom 13:11, "Sciéntes, quia hora est jam".
+    (
+      'De plus, nous savons par le temps qu’il est déjà l’heure',
+      'Vous savez qu’il est déjà l’heure',
+    ),
+    // John 1:19, "Misérunt Judǽi ... Et conféssus est".
+    (
+      'Or voici le témoignage de Jean, lorsque les Juifs lui envoyèrent de Jérusalem des prêtres et des lévites pour lui demander: Qui es-tu? Car il confessa',
+      'Les Juifs envoyèrent de Jérusalem des prêtres et des lévites à Jean, pour lui demander: Qui es-tu? Et il confessa',
+    ),
+    // Isa 2:2, "Dixit Isaías Prophéta: Erit".
+    (
+      'Et il arrivera dans les derniers jours',
+      'Isaïe le prophète dit: Il arrivera dans les derniers jours',
+    ),
+    // Isa 7:10, "Locútus est Dóminus ad Achaz".
+    (
+      'Le Seigneur parla encore à Achaz, disant:',
+      'Le Seigneur parla à Achaz, disant:',
+    ),
+    // Luke 1:26, "Missus est Angelus Gábriel".
+    ('Au sixième mois, l’ange Gabriel fut envoyé', 'L’ange Gabriel fut envoyé'),
+    // Luke 1:39, "Exsúrgens María".
+    ('Or en ces jours-là, Marie, se levant,', 'Marie, se levant,'),
+    // Isa 19:20, "Clamábunt ad Dóminum".
+    (
+      'Ce sera en signe et en témoignage au Seigneur des armées dans la terre d’Égypte. Car ils crieront',
+      'Ils crieront',
+    ),
+    // 2 Thess 2:1, Rom 12:1, the "fratres" in the formula.
+    ('Or nous vous conjurons, mes frères, par', 'Nous vous conjurons par'),
+    ('Je vous conjure donc, mes frères, par', 'Je vous conjure par'),
+    // John 2:1, "Núptiæ factæ sunt".
+    ('Trois jours après, il se fit des noces', 'Il se fit des noces'),
+    // Rom 12:16, from "Nolíte esse prudéntes".
+    (
+      'Vous unissant tous dans les mêmes sentiments; n’aspirant point à ce qui est élevé, mais vous inclinant vers ce qu’il y a de plus humble. Ne soyez point sages à vos propres yeux;',
+      'Ne soyez point sages à vos propres yeux;',
+    ),
+    // Matt 8:1, "Cum descendísset Jesus".
+    (
+      'Or, lorsqu’il fut descendu de la montagne',
+      'Lorsque Jésus fut descendu de la montagne',
+    ),
+    // Matt 8:23, "Ascendénte Jesu in navículam".
+    (
+      'Étant ensuite monté dans la barque, ses disciples le suivirent',
+      'Jésus étant monté dans la barque, ses disciples le suivirent.',
+    ),
+    // 1 Thess 1:2, "Grátias ágimus Deo".
+    ('Grâce à vous et paix. Nous rendons', 'Nous rendons'),
+    // Gal 4:1, "Quanto témpore heres".
+    ('Je dis de plus: Tant que', 'Tant que'),
+    // Luke 2:33, "Erat Joseph et María Mater Jesu".
+    (
+      'Et son père et sa mère étaient',
+      'Joseph et Marie, mère de Jésus, étaient',
+    ),
+    // Acts 4:8, "Petrus, replétus Spíritu Sancto, dixit".
+    (
+      'Alors, rempli de l’Esprit-Saint, Pierre leur dit:',
+      'Pierre, rempli de l’Esprit-Saint, dit:',
+    ),
+    // Titus 3:4, "Appáruit benígnitas".
+    (
+      'Mais lorsqu’est apparue la bonté et l’humanité de notre Sauveur Dieu, ce n’est point',
+      'La bonté et l’humanité de notre Sauveur Dieu ont paru: ce n’est point',
+    ),
+    // Luke 2:15, "Pastóres loquebántur".
+    (
+      'Et il arriva que lorsque les anges, remontant au ciel, les eurent quittés, les bergers',
+      'Les bergers',
+    ),
+    // Mark 16:1, "María Magdaléne ... emérunt".
+    ('Lorsque le sabbat fut passé, Marie-Madeleine', 'Marie-Madeleine'),
+    // Acts 10:37, "Stans Petrus in médio plebis, dixit: Viri fratres".
+    (
+      'Vous savez, vous, ce qui est arrivé',
+      'Pierre, debout au milieu du peuple, dit: Mes frères, vous savez ce qui est arrivé',
+    ),
+    // Luke 24:13, "Duo ex discípulis Jesu".
+    (
+      'Or voici que deux d’entre eux allaient',
+      'Deux des disciples de Jésus allaient',
+    ),
+    // Luke 24:36, "Stetit Jesus in médio discipulórum suórum".
+    (
+      'Or, pendant qu’ils s’entretenaient ainsi, Jésus parut au milieu d’eux,',
+      'Jésus parut au milieu de ses disciples,',
+    ),
+    // Acts 3:13, "Apériens Petrus os suum, dixit".
+    (
+      'Le Dieu d’Abraham',
+      'Pierre, ouvrant la bouche, dit: Israélites, et vous qui craignez Dieu, écoutez. Le Dieu d’Abraham',
+    ),
+    // John 21:1, "Manifestávit se íterum Jesus".
+    ('Après cela, Jésus se manifesta', 'Jésus se manifesta'),
+    // 1 Pet 3:18 and 2:21, "Christus semel", "Christus passus est".
+    ('Puisque le Christ lui-même est mort', 'Le Christ est mort'),
+    (
+      'Car c’est à quoi vous avez été appelés, parce que le Christ même a souffert',
+      'Le Christ a souffert',
+    ),
+    // John 17:1, "Sublevátis Jesus óculis".
+    (
+      'Jésus parla ainsi; puis, levant les yeux au ciel, il dit:',
+      'Jésus, levant les yeux au ciel, dit:',
+    ),
+    // Mark 16:14, "Recumbéntibus úndecim discípulis, appáruit illis Jesus".
+    (
+      'Enfin il apparut aux onze lorsqu’ils étaient à table,',
+      'Comme les onze disciples étaient à table, Jésus leur apparut,',
+    ),
+    // 1 Pet 4:7, "Estóte prudéntes".
+    (
+      'Or la fin de toutes choses est proche. Soyez donc prudents',
+      'Soyez prudents',
+    ),
+    // John 3:16, "Dixit Jesus Nicodémo: Sic Deus".
+    (
+      'Car Dieu a tellement aimé le monde',
+      'Jésus dit à Nicodème: Dieu a tellement aimé le monde',
+    ),
+    // Joel 2:23 and 2:28, after "Hæc dicit Dóminus Deus".
+    ('Et vous, fils de Sion, exultez', 'Fils de Sion, exultez'),
+    ('Et il arrivera après cela que je répandrai', 'Je répandrai'),
+    // Deut 26:1, "Dixit Moyses fíliis Israël: Audi, Israël".
+    (
+      'Lorsque tu seras entré dans la terre',
+      'Moïse dit aux enfants d’Israël: Écoute, Israël, ce que je te prescris aujourd’hui. Lorsque tu seras entré dans la terre',
+    ),
+    // Lev 26:3, "Dixit Dóminus ad Móysen: Lóquere fíliis Israël".
+    (
+      'Si vous marchez dans mes préceptes',
+      'Le Seigneur dit à Moïse: Parle aux enfants d’Israël, et dis-leur: Si vous marchez dans mes préceptes',
+    ),
+    // Dan 3:47-51 as the Missal orders it: 49, 50a, 47-48, 50b, 51.
+    (
+      'Et la flamme se répandait au-dessus de la fournaise à quarante-neuf coudées; et elle s’élança, et elle brûla d’entre les Chaldéens ceux qu’elle trouva près de la fournaise. Mais l’ange du Seigneur descendit avec Azarias et ses compagnons dans la fournaise, et il écarta la flamme de feu de la fournaise. Et il rendit le milieu de la fournaise comme un vent qui répand la rosée; et le feu',
+      'L’ange du Seigneur descendit avec Azarias et ses compagnons dans la fournaise, et il écarta la flamme de feu de la fournaise, et il rendit le milieu de la fournaise comme un vent qui répand la rosée. Or la flamme se répandait au-dessus de la fournaise à quarante-neuf coudées; et elle s’élança, et elle brûla ceux des Chaldéens, serviteurs du roi, qu’elle trouva près de la fournaise et qui l’allumaient. Et le feu',
+    ),
+    // 1 John 3:13, Rom 8:12, the "fratres" in the formula.
+    (
+      'Ne vous étonnez point, mes frères, si le monde vous hait.',
+      'Ne vous étonnez point si le monde vous hait.',
+    ),
+    (
+      'Ainsi, mes frères, nous ne sommes point redevables',
+      'Nous ne sommes point redevables',
+    ),
+    // Luke 5:1, "Cum turbæ irrúerent in Jesum".
+    (
+      'Or il arriva que lorsque la foule se précipitait sur lui pour entendre la parole de Dieu,',
+      'Comme la foule se précipitait sur Jésus pour entendre la parole de Dieu,',
+    ),
+    // 1 Pet 3:8, "Omnes unánimes in oratióne estóte".
+    (
+      'Enfin soyez tous unis d’un même cœur,',
+      'Soyez tous unis d’un même cœur dans la prière,',
+    ),
+    // Rom 6:3, "Quicúmque baptizáti sumus".
+    (
+      'Ignorez-vous que nous tous qui avons été baptisés dans le Christ Jésus, nous avons été baptisés en sa mort?',
+      'Nous tous qui avons été baptisés dans le Christ Jésus, nous avons été baptisés en sa mort.',
+    ),
+    // Mark 8:1, "Cum turba multa esset cum Jesu".
+    (
+      'En ces jours-là, comme la multitude était grande encore et n’avait pas de quoi manger, il appela',
+      'Comme une grande multitude était avec Jésus et n’avait pas de quoi manger, il appela',
+    ),
+    // 1 Cor 10:6, "Non simus concupiscéntes malórum".
+    (
+      'Or toutes ces choses ont été des figures de ce qui nous regarde, afin que nous ne convoitions pas les choses mauvaises, comme eux les convoitèrent; et que vous ne deveniez point idolâtres',
+      'Ne convoitons pas les choses mauvaises, comme eux les convoitèrent; et ne devenez point idolâtres',
+    ),
+    // Luke 19:41, "Cum appropinquáret Jesus Jerúsalem".
+    (
+      'Et comme il approchait, voyant la ville,',
+      'Comme Jésus approchait de Jérusalem, voyant la ville,',
+    ),
+    // Luke 18:9, "Dixit Jesus ad quosdam".
+    (
+      'Il dit encore cette parabole pour quelques-uns',
+      'Jésus dit cette parabole pour quelques-uns',
+    ),
+    // Mark 7:31, "Exiens Jesus de fínibus Tyri".
+    (
+      'Quittant de nouveau les confins de Tyr, il vint',
+      'Jésus, quittant les confins de Tyr, vint',
+    ),
+    // Luke 17:11, "Dum iret Jesus in Jerúsalem".
+    (
+      'Il arriva qu’en allant à Jérusalem, il traversait',
+      'Comme Jésus allait à Jérusalem, il traversait',
+    ),
+    // Gal 5:16, "Spíritu ambuláte".
+    ('Or je dis: Marchez selon l’esprit', 'Marchez selon l’esprit'),
+    // Luke 7:11, "Ibat Jesus in civitátem".
+    (
+      'Il arriva qu’il s’en alla ensuite dans une ville appelée Naïm;',
+      'Jésus s’en allait dans une ville appelée Naïm;',
+    ),
+    // Eph 3:13, "Obsecro vos, ne deficiátis".
+    (
+      'Aussi je vous demande de ne vous point laisser abattre',
+      'Je vous demande de ne vous point laisser abattre',
+    ),
+    // Luke 14:1, "Cum intráret Jesus".
+    ('Il arriva que comme Jésus était entré', 'Comme Jésus était entré'),
+    // Matt 22:34, "Accessérunt ad Jesum pharisǽi".
+    (
+      'Mais les pharisiens apprenant qu’il avait réduit les sadducéens au silence, s’assemblèrent; et l’un d’eux',
+      'Les pharisiens s’approchèrent de Jésus, et l’un d’eux',
+    ),
+    // Matt 22:1, "Loquebátur Jesus princípibus sacerdótum et pharisǽis".
+    (
+      'Jésus reprenant, leur parla de nouveau en paraboles, disant:',
+      'Jésus parla aux princes des prêtres et aux pharisiens en paraboles, disant:',
+    ),
+    // Eph 5:15, Eph 6:10, the "fratres" in the formula.
+    ('Ayez donc soin, mes frères, de marcher', 'Ayez soin de marcher'),
+    ('Du reste, mes frères, fortifiez-vous', 'Fortifiez-vous'),
+    // John 4:46, "Erat quidam régulus".
+    (
+      'Il vint donc de nouveau à Cana de Galilée, où il avait changé l’eau en vin. Or il y avait un officier du roi',
+      'Il y avait un officier du roi',
+    ),
+    // Phil 1:6, "Confídimus in Dómino Jesu".
+    (
+      'Ayant cette confiance, que celui qui a commencé',
+      'Nous avons cette confiance dans le Seigneur Jésus, que celui qui a commencé',
+    ),
+    // Matt 9:18, "Loquénte Jesu ad turbas".
+    (
+      'Comme il leur disait ces choses, un chef de synagogue',
+      'Comme Jésus parlait à la foule, un chef de synagogue',
+    ),
+    // Col 1:9, "Non cessámus".
+    (
+      'C’est pourquoi, du jour où nous l’avons appris, nous ne cessons',
+      'Nous ne cessons',
+    ),
+    // 2 Cor 6:1, "Exhortámur vos".
+    ('Or, comme coopérateurs, nous vous exhortons', 'Nous vous exhortons'),
+    // Ezek 34:11 and Isa 66:12, "Hæc dicit Dóminus".
+    (
+      'Parce que voici ce que dit le Seigneur Dieu: Voilà que',
+      'Voici ce que dit le Seigneur Dieu: Voilà que',
+    ),
+    (
+      'Parce que voici ce que dit le Seigneur: Voilà que moi',
+      'Voici ce que dit le Seigneur: Voilà que moi',
+    ),
+    // Isa 55:6, "Locútus est Isaías Prophéta, dicens".
+    (
+      'Cherchez le Seigneur, tandis qu’on peut le trouver',
+      'Isaïe le prophète parla, disant: Cherchez le Seigneur, tandis qu’on peut le trouver',
+    ),
+    // Matt 21:10, "Cum intrásset Jesus Jerosólymam".
+    (
+      'Lorsqu’il fut entré dans Jérusalem',
+      'Lorsque Jésus fut entré dans Jérusalem',
+    ),
+    // 3 Kings 19:3, "Venit Elías in Bersabée".
+    (
+      'Élie craignit donc, et, se levant, il s’en alla partout où le portait son désir; or il vint à Bersabée',
+      'Élie vint à Bersabée',
+    ),
+    // Matt 12:38, "Respondérunt Jesu quidam de scribis".
+    (
+      'Alors quelques-uns des scribes et des pharisiens prirent la parole après lui, disant:',
+      'Quelques-uns des scribes et des pharisiens répondirent à Jésus, disant:',
+    ),
+    // Matt 15:21, "Egréssus Jesus secéssit".
+    ('Jésus étant parti de là, se retira', 'Jésus étant parti, se retira'),
+    // John 5:1, "Erat dies festus Judæórum".
+    ('Après cela se trouvait la fête des Juifs', 'C’était la fête des Juifs'),
+    // Deut 26:12, "Locútus est Móyses ad pópulum ... loquéris".
+    (
+      'Quand tu auras accompli la dîme de tous tes fruits, à la troisième année des décimes, tu les donneras au Lévite, à l’étranger, à l’orphelin et à la veuve, afin qu’ils les mangent au dedans de tes portes, et qu’ils soient rassasiés; et tu diras',
+      'Moïse parla au peuple, disant: Quand tu auras accompli la dîme de tous tes fruits, tu diras',
+    ),
+    // Deut 11:22, "Dixit Móyses fíliis Israël: Si custodiéritis".
+    ('Car si vous gardez', 'Moïse dit aux enfants d’Israël: Si vous gardez'),
+    // 1 Thess 5:14, 4:1, the "fratres" in the formula.
+    (
+      'Nous vous en prions aussi, mes frères, reprenez',
+      'Nous vous en prions, reprenez',
+    ),
+    ('Au reste, mes frères, nous vous prions', 'Nous vous prions'),
+    // Matt 17:1, "Assúmpsit Jesus".
+    ('Six jours après, Jésus prit', 'Jésus prit'),
+    // Dan 9:15, "Orávit Dániel Dóminum, dicens".
+    (
+      'Et maintenant, Seigneur notre Dieu,',
+      'Daniel pria le Seigneur, disant: Seigneur notre Dieu,',
+    ),
+    // Esther 13:8, "Orávit Mardochǽus ad Dóminum, dicens".
+    (
+      'Or Mardochée pria le Seigneur, se souvenant de toutes ses œuvres, et il dit:',
+      'Mardochée pria le Seigneur, disant:',
+    ),
+    // Jer 17:5, after "Hæc dicit Dóminus Deus".
+    ('Voici ce que dit le Seigneur: Maudit l’homme', 'Maudit l’homme'),
+    // Gen 37:6, "Dixit Joseph frátribus suis".
+    (
+      'Il leur dit donc: Écoutez mon songe',
+      'Joseph dit à ses frères: Écoutez mon songe',
+    ),
+    // Matt 21:33, "Dixit Jesus turbis Judæórum et princípibus sacerdótum".
+    (
+      'Écoutez une autre parabole: Il y avait un homme',
+      'Jésus dit aux foules des Juifs et aux princes des prêtres cette parabole: Il y avait un homme',
+    ),
+    // Gen 27:6, "Dixit Rebécca".
+    ('Elle dit à son fils Jacob:', 'Rébecca dit à son fils Jacob:'),
+    // Luke 15:11, "Dixit Jesus pharisǽis et scribis parábolam istam".
+    (
+      'Et il ajouta: Un homme avait deux fils.',
+      'Jésus dit aux pharisiens et aux scribes cette parabole: Un homme avait deux fils.',
+    ),
+    // Luke 11:14, "Erat Jesus ejíciens dæmónium".
+    ('Or il chassait un démon', 'Jésus chassait un démon'),
+    // 4 Kings 4:1, "Múlier quædam clamábat ad Eliséum Prophétam".
+    (
+      'Or une certaine femme d’entre les femmes des prophètes criait à Élisée, disant:',
+      'Une certaine femme criait à Élisée le prophète, disant:',
+    ),
+    // Matt 15:1, "Accessérunt ad Jesum ab Jerosólymis".
+    (
+      'Alors s’approchèrent de lui les scribes et les pharisiens de Jérusalem, disant:',
+      'Les scribes et les pharisiens de Jérusalem s’approchèrent de Jésus, disant:',
+    ),
+    // Jer 7:1 and 1:17, "Factum est verbum Dómini ad me, dicens".
+    (
+      'Parole qui a été adressée à Jérémie par le Seigneur, disant:',
+      'La parole du Seigneur me fut adressée, disant:',
+    ),
+    (
+      'Toi donc, ceins tes reins',
+      'La parole du Seigneur me fut adressée, disant: Ceins tes reins',
+    ),
+    // Num 20:1, 3, 6, "Convenérunt fílii Israël adversum Móysen ... Date
+    // nobis aquam".
+    (
+      'Or, les enfants d’Israël et toute la multitude vinrent dans le désert de Sin, au premier mois; et le peuple demeura à Cadès. Et Marie mourut là, et elle fut ensevelie au même lieu. Et tournant à la sédition, ils dirent: Plût à Dieu que nous eussions péri au milieu de nos frères devant le Seigneur! Alors Moïse et Aaron, la multitude congédiée, entrèrent dans le tabernacle,',
+      'Les enfants d’Israël s’assemblèrent contre Moïse et Aaron, et tournant à la sédition, ils dirent: Donnez-nous de l’eau, afin que nous buvions. Alors Moïse et Aaron, la multitude congédiée, entrèrent dans le tabernacle de l’alliance,',
+    ),
+    // John 4:5, "Venit Jesus in civitátem Samaríæ".
+    (
+      'Il vint donc dans une ville de Samarie',
+      'Jésus vint dans une ville de Samarie',
+    ),
+    // John 6:1, "Abiit Jesus".
+    ('Après cela Jésus s’en alla', 'Jésus s’en alla'),
+    // 4 Kings 4:25, "Venit múlier Sunamítis ad Eliséum".
+    (
+      'Elle partit donc, et vint vers l’homme de Dieu',
+      'La Sunamite vint vers Élisée',
+    ),
+    // 3 Kings 17:17, "Ægrotávit fílius mulíeris".
+    (
+      'Or il arriva ensuite que le fils de cette femme, mère de famille, fut malade;',
+      'Le fils d’une femme, mère de famille, fut malade;',
+    ),
+    // John 8:12, "Locútus est Jesus turbis Judæórum".
+    (
+      'Jésus leur parla de nouveau, disant:',
+      'Jésus parla aux foules des Juifs, disant:',
+    ),
+    // John 7:32, "Misérunt príncipes et pharisǽi minístros".
+    (
+      'Les pharisiens entendirent le peuple murmurant ainsi à son sujet; et les princes des prêtres et les pharisiens envoyèrent des archers pour le prendre. Jésus leur dit:',
+      'Les princes des prêtres et les pharisiens envoyèrent des archers pour prendre Jésus. Jésus leur dit donc:',
+    ),
+    // Dan 14:27, "Congregáti sunt Babylónii ad regem".
+    (
+      'Lorsque les Babyloniens eurent appris cela, ils furent extrêmement indignés, et, s’étant assemblés contre le roi, ils dirent: Le roi est devenu Juif; il a détruit Bel, il a tué le dragon, et il a fait mourir les prêtres. Et ils dirent, lorsqu’ils furent venus vers le roi:',
+      'Les Babyloniens s’assemblèrent auprès du roi, et lui dirent:',
+    ),
+    // John 7:1, "Ambulábat Jesus".
+    ('Après cela Jésus parcourait', 'Jésus parcourait'),
+    // Dan 3:25, 34, "Orávit Azarías Dóminum, dicens: Dómine, Deus noster".
+    (
+      'Or, se tenant debout, Azarias pria ainsi, et, ouvrant sa bouche au milieu du feu, dit: Ne nous livrez pas',
+      'Azarias pria le Seigneur, disant: Seigneur notre Dieu, ne nous livrez pas',
+    ),
+    // Judith 13:22-23, "Benedíxit te Dóminus ... Benedícta es tu, fília".
+    (
+      'Alors tous, adorant le Seigneur, lui dirent: Le Seigneur vous a bénie en sa puissance, puisque par vous il a réduit à néant nos ennemis. Or Ozias, prince du peuple d’Israël, lui dit: Vous êtes bénie, vous, ma fille,',
+      'Le Seigneur vous a bénie en sa puissance, puisque par vous il a réduit à néant nos ennemis. Vous êtes bénie, ma fille,',
+    ),
+    // Jer 17:13, "Dixit Jeremías: Dómine, omnes".
+    (
+      'Seigneur, l’attente d’Israël, tous ceux',
+      'Jérémie dit: Seigneur, tous ceux',
+    ),
+    // Jer 18:18, "Dixérunt ímpii Judǽi ad ínvicem".
+    (
+      'Et ils ont dit: Venez, et formons contre Jérémie des desseins',
+      'Les Juifs impies se dirent les uns aux autres: Venez, et formons contre le juste des desseins',
+    ),
+    // Isa 50:5, 53:1, Jer 11:18, "Dixit Isaías", "Dixit Jeremías".
+    ('Le Seigneur Dieu m’a ouvert', 'Isaïe dit: Le Seigneur Dieu m’a ouvert'),
+    (
+      'Qui a cru à ce qu’il a entendu de nous?',
+      'Isaïe dit: Seigneur, qui a cru à ce qu’il a entendu de nous?',
+    ),
+    (
+      'Mais vous, Seigneur, vous m’avez fait voir leurs pensées',
+      'Jérémie dit: Seigneur, vous m’avez fait voir leurs pensées',
+    ),
+    // John 12:1, "Ante sex dies Paschæ venit Jesus".
+    (
+      'Jésus donc, six jours avant la pâque, vint',
+      'Six jours avant la pâque, Jésus vint',
+    ),
+    // Isa 63:1 after Isa 62:11, "Dícite fíliæ Sion".
+    (
+      'Quel est celui qui vient d’Édom',
+      'Dites à la fille de Sion: Voici que ton Sauveur vient; voici que sa récompense est avec lui. Quel est celui qui vient d’Édom',
+    ),
+    // Joel 2:12, after "Hæc dicit Dóminus".
+    (
+      'Maintenant donc, dit le Seigneur, convertissez-vous',
+      'Convertissez-vous',
+    ),
+    // Matt 8:5, "Cum introísset Jesus Caphárnaum".
+    (
+      'Et comme il était entré dans Capharnaüm,',
+      'Comme Jésus était entré dans Capharnaüm,',
+    ),
+    // Isa 58:9, from "Si abstúleris".
+    (
+      'Alors tu invoqueras le Seigneur, et le Seigneur t’exaucera; tu crieras, et il dira: Me voici; si tu ôtes',
+      'Si tu ôtes',
+    ),
+    // John 1:29, "Vidit Joánnes Jesum".
+    ('Le jour suivant Jean vit Jésus', 'Jean vit Jésus'),
+    // Matt 24:3, "Sedénte Jesu super montem Olivéti".
+    (
+      'Et comme il était assis sur le mont des Oliviers,',
+      'Comme Jésus était assis sur le mont des Oliviers,',
+    ),
+    // Heb 11:33, "Sancti per fidem".
+    ('Qui par la foi ont vaincu', 'Les saints, par la foi, ont vaincu'),
+    // Luke 6:17, "Descéndens Jesus de monte".
+    (
+      'Et, descendant avec eux, il s’arrêta',
+      'Jésus, descendant de la montagne, s’arrêta',
+    ),
+    // Ecclus 51:1 without the chapter's title, "Confitébor tibi".
+    (
+      'Prière de Jésus, fils de Sirach: Je vous glorifierai',
+      'Je vous glorifierai',
+    ),
+    // 1 Tim 6:11, "Sectáre justítiam".
+    (
+      'Pour toi, homme de Dieu, fuis ces choses, et recherche la justice',
+      'Recherche la justice',
+    ),
+    // Matt 19:27, "Dixit Petrus ad Jesum".
+    ('Alors reprenant, Pierre lui dit:', 'Pierre dit à Jésus:'),
+    // 1 John 3:10, "Omnis qui non est justus".
+    (
+      'C’est à cela qu’on connaît les enfants de Dieu et les enfants du diable. Quiconque',
+      'Quiconque',
+    ),
+    // Matt 18:1, "Accessérunt discípuli ad Jesum".
+    ('En ce moment-là les disciples', 'Les disciples'),
+    // Matt 19:3, "Accessérunt ad Jesum pharisǽi".
+    (
+      'Et les pharisiens s’approchèrent de lui pour le tenter',
+      'Les pharisiens s’approchèrent de Jésus pour le tenter',
+    ),
+    // Luke 10:1, "Designávit Dóminus".
+    ('Après cela, le Seigneur désigna encore', 'Le Seigneur désigna encore'),
+    // 1 John 2:14b, "Scribo vobis, júvenes".
+    (
+      'Je vous écris, enfants, parce que vous avez connu le Père. Je vous écris, jeunes hommes,',
+      'Je vous écris, jeunes hommes,',
+    ),
+    // Mark 10:13, "Offerébant Jesu párvulos".
+    (
+      'Cependant on lui présentait de petits enfants',
+      'On présentait à Jésus de petits enfants',
+    ),
+    // Wis 7:7, "Optávi".
+    ('À cause de cela j’ai désiré', 'J’ai désiré'),
+    // Ecclus 39:6, "Justus cor suum tradet".
+    ('Il appliquera son cœur', 'Le juste appliquera son cœur'),
+    // Matt 1:18, "Cum esset desponsáta Mater Jesu María Joseph".
+    (
+      'Or telle fut la naissance du Christ: Marie, sa mère, étant fiancée à Joseph,',
+      'Marie, mère de Jésus, étant fiancée à Joseph,',
+    ),
+    // Dan 9:21, "Ecce, vir Gábriel".
+    ('Moi parlant encore dans ma prière, voilà que', 'Voilà que'),
+    // Ezek 1:10, "Similitúdo vultus quátuor animálium".
+    (
+      'Quant à la ressemblance de leur visage, c’était',
+      'Quant à la ressemblance du visage des quatre animaux, c’était',
+    ),
+    // Col 3:14, "Caritátem habéte".
+    ('Mais au-dessus de tout cela ayez la charité', 'Ayez la charité'),
+    // Matt 13:54, "Véniens Jesus in pátriam suam".
+    (
+      'Or étant venu dans son pays, il les instruisait',
+      'Jésus, étant venu dans son pays, les instruisait',
+    ),
+    // Matt 20:20, "Accessit ad Jesum mater filiórum Zebedǽi".
+    (
+      'Alors la mère des fils de Zébédée s’approcha de lui',
+      'La mère des fils de Zébédée s’approcha de Jésus',
+    ),
+    // Apoc 1:1, "Significávit Deus, quæ opórtet fíeri cito".
+    (
+      'Révélation de Jésus-Christ que Dieu lui a donnée pour découvrir à ses serviteurs ce qui doit arriver bientôt, et il l’a fait connaître, en l’envoyant',
+      'Dieu a fait connaître ce qui doit arriver bientôt, en l’envoyant',
+    ),
+    // Apoc 19:1, "Post hæc ego Joánnes audívi".
+    ('Après cela j’entendis', 'Après cela, moi, Jean, j’entendis'),
+    // Ecclus 31:8, "Beátus vir".
+    (
+      'Bienheureux le riche qui a été trouvé sans tache',
+      'Bienheureux l’homme qui a été trouvé sans tache',
+    ),
+    // Luke 11:27, "Loquénte Jesu ad turbas".
+    (
+      'Or il arriva que, comme il disait ces choses, une femme',
+      'Comme Jésus parlait à la foule, une femme',
+    ),
+    // 1 Thess 2:2, "Fidúciam habúimus".
+    (
+      'Puisque d’abord ayant souffert (comme vous le savez) et subi des outrages dans Philippes, nous avons eu',
+      'Nous avons eu',
+    ),
+    // Acts 11:21, "Multus númerus credéntium Antiochíæ".
+    (
+      'Et la main du Seigneur était avec eux; et un grand nombre crurent et se convertirent au Seigneur.',
+      'Un grand nombre de croyants se convertirent au Seigneur à Antioche.',
+    ),
+    // Luke 11:47, Matt 23:34, "Dicébat Jesus scribis et pharisǽis".
+    (
+      'Malheur à vous, qui bâtissez des tombeaux aux prophètes',
+      'Jésus disait aux scribes et aux pharisiens: Malheur à vous, qui bâtissez des tombeaux aux prophètes',
+    ),
+    (
+      'C’est pourquoi voici que moi-même je vous envoie',
+      'Jésus disait aux scribes et aux pharisiens: Voici que moi-même je vous envoie',
+    ),
+    // 1 Pet 4:13, "Communicántes Christi passiónibus".
+    ('Mais participant ainsi', 'Participant'),
+    // Ecclus 44:10, "Hi viri misericórdiæ sunt".
+    (
+      'Mais ces autres sont des hommes de miséricorde',
+      'Ceux-ci sont des hommes de miséricorde',
+    ),
+    // 2 Tim 3:14, 2:1, "Pérmane", "Confortáre".
+    ('Pour toi, demeure ferme', 'Demeure ferme'),
+    ('Toi donc, ô mon fils, fortifie-toi', 'Fortifie-toi'),
+    // Acts 12:1, after "In diébus illis".
+    ('En ce temps-là, le roi Hérode porta', 'Le roi Hérode porta'),
+    // Cant 2:8, "Ecce, iste venit".
+    (
+      'L’Épouse, voix de mon bien-aimé! le voici qui vient',
+      'Le voici qui vient',
+    ),
+    // 1 Tim 4:8, "Píetas ad ómnia utilis est".
+    (
+      'Car les exercices corporels servent peu; mais la piété est utile',
+      'La piété est utile',
+    ),
+    // Matt 14:22, "Cómpulit Jesus discípulos".
+    ('Aussitôt Jésus ordonna', 'Jésus ordonna'),
+    // Matt 12:46, "Loquénte Jesu ad turbas".
+    ('Lorsqu’il parlait encore au peuple,', 'Lorsque Jésus parlait au peuple,'),
+    // 1 Cor 4:9, "Spectáculum facti sumus".
+    (
+      'Car il me semble que Dieu nous a présentés, nous les derniers des apôtres, comme destinés à la mort, puisque nous sommes donnés en spectacle',
+      'Nous sommes donnés en spectacle',
+    ),
+    // Matt 19:13, "Obláti sunt Jesu párvuli".
+    (
+      'Alors on lui présenta des petits enfants',
+      'On présenta à Jésus des petits enfants',
+    ),
+    // Wis 10:17, "Réddidit Deus justis": the Missal names God where the
+    // Bible speaks of Wisdom.
+    (
+      'Elle a rendu à des justes la récompense de leurs travaux, et les a conduits par une voie admirable: et elle a été pour eux',
+      'Dieu a rendu aux justes la récompense de leurs travaux, et les a conduits par une voie admirable: et il a été pour eux',
+    ),
+    // Luke 10:38, "Intrávit Jesus in quoddam castéllum".
+    (
+      'Or il arriva que pendant qu’ils étaient en chemin, il entra dans un village,',
+      'Jésus entra dans un village,',
+    ),
+    // 2 Cor 6:4, "Exhibeámus nosmetípsos".
+    (
+      'Montrons-nous, au contraire, en toutes choses,',
+      'Montrons-nous en toutes choses',
+    ),
+    // 1 Thess 2:13, "Grátias ágimus Deo".
+    ('C’est pourquoi nous aussi nous rendons grâces', 'Nous rendons grâces'),
+    // 2 Cor 9:6, "Qui parce séminat".
+    ('Or je vous le dis: Qui sème peu', 'Qui sème peu'),
+    // Luke 1:41, "Repléta est Spíritu Sancto Elísabeth".
+    (
+      'Et il arriva que lorsque Élisabeth entendit la salutation de Marie, l’enfant tressaillit dans son sein, et Élisabeth fut remplie de l’Esprit-Saint; alors elle s’écria',
+      'Élisabeth fut remplie de l’Esprit-Saint, et elle s’écria',
+    ),
+    // Luke 6:12, "Exiit Jesus in montem oráre".
+    (
+      'Il arriva qu’en ces jours-là il se retira sur la montagne pour prier',
+      'Jésus se retira sur la montagne pour prier',
+    ),
+    // Mark 6:17, "Misit Heródes".
+    (
+      'Car Hérode lui-même avait envoyé prendre Jean',
+      'Hérode avait envoyé prendre Jean',
+    ),
+    // Luke 5:27, Matt 9:9, "Vidit Jesus".
+    ('Après cela il sortit, et vit un publicain', 'Jésus vit un publicain'),
+    ('Lorsqu’il fut sorti de là, Jésus vit', 'Jésus vit'),
+    // 2 Cor 12:11, "Ego a vobis débui commendári".
+    (
+      'J’ai été peu sage, c’est vous qui m’y avez contraint; car vous deviez me recommander',
+      'Vous deviez me recommander',
+    ),
+    // 2 Cor 4:1, "Habéntes administratiónem".
+    ('C’est pourquoi, chargés de ce ministère', 'Chargés de ce ministère'),
+    // Luke 2:43, "Cum redírent, remánsit puer Jesus".
+    (
+      'Et, quand les jours de la fête furent passés, ils s’en retournèrent; mais l’enfant Jésus demeura',
+      'Comme ils s’en retournaient, l’enfant Jésus demeura',
+    ),
+    // 2 Cor 8:16, "Grátias ago Deo".
+    ('Grâces à Dieu qui a mis', 'Je rends grâces à Dieu qui a mis'),
+    // Heb 7:23-24, "Plures facti sunt sacerdótes ... Jesus autem".
+    (
+      'Il y a eu aussi successivement beaucoup de prêtres, parce que la mort les empêchait de l’être toujours; mais comme celui-ci demeure',
+      'Il y a eu successivement beaucoup de prêtres, parce que la mort les empêchait de l’être toujours; mais Jésus, parce qu’il demeure',
+    ),
+    // Tob 12:7, "Dixit Angelus Ráphaël ad Tobíam".
+    (
+      'Car il est bon de cacher',
+      'L’ange Raphaël dit à Tobie: Il est bon de cacher',
+    ),
+    // Apoc 5:6, 7:2, 14:1, "Ecce, ego Joánnes vidi", "Vidi".
+    (
+      'Et je regardai, et voilà au milieu',
+      'Moi, Jean, je regardai, et voilà au milieu',
+    ),
+    ('Et je vis un autre ange', 'Moi, Jean, je vis un autre ange'),
+    (
+      'Je regardai encore, et voilà que l’Agneau',
+      'Je regardai, et voilà que l’Agneau',
+    ),
+    // Col 1:12, "Grátias ágimus Deo Patri".
+    ('Rendant grâces à Dieu le Père', 'Rendons grâces à Dieu le Père'),
+    // John 18:33, "Dixit Pilátus ad Jesum".
+    (
+      'Pilate rentra donc dans le prétoire, appela Jésus, et lui dit:',
+      'Pilate dit à Jésus:',
+    ),
+    // 2 Mach 12:43, "Vir fortíssimus Judas".
+    (
+      'Et, une collecte ayant été faite, il envoya',
+      'Le très vaillant Judas, une collecte ayant été faite, envoya',
+    ),
+    // Mark 11:22, "Respóndens Jesus discípulis suis".
+    (
+      'Et Jésus répondant, leur dit: Ayez foi en Dieu.',
+      'Jésus, répondant à ses disciples, leur dit: Ayez foi en Dieu.',
+    ),
+    // Ecclus 51:13, "Dómine, Deus meus, exaltásti".
+    (
+      'Vous avez élevé sur la terre mon habitation',
+      'Seigneur mon Dieu, vous avez élevé sur la terre mon habitation',
+    ),
+    // John 1:35, "Stabat Joánnes".
+    (
+      'Le jour suivant, Jean se trouvait de nouveau avec deux de ses disciples.',
+      'Jean se trouvait avec deux de ses disciples.',
+    ),
+    // Luke 2:1, "Exiit edíctum".
+    ('Or il arriva en ces jours-là qu’il parut un édit', 'Il parut un édit'),
+    // John 21:19, "Dixit Jesus Petro: Séquere me".
+    (
+      'Or il dit cela, indiquant par quelle mort il devait glorifier Dieu. Et lorsqu’il eut ainsi parlé, il lui dit: Suis-moi.',
+      'Jésus dit à Pierre: Suis-moi.',
+    ),
+    // Matt 2:13, "Angelus Dómini appáruit".
+    ('Après qu’ils furent partis, voilà qu’un ange', 'Un ange'),
+    // Luke 10:29, "Legisperítus quidam".
+    (
+      'Mais lui, voulant se justifier lui-même, dit à Jésus:',
+      'Un docteur de la loi, voulant se justifier lui-même, dit à Jésus:',
+    ),
+  ],
 };
 
 /// Who the Missal says Jesus speaks to, when it opens a Gospel with
@@ -765,6 +1521,22 @@ const _openings = <String, List<(String, String)>>{
 const _passages = <String, List<(String, String)>>{
   // The major feasts (2026-11).
   'de': [
+    // Apoc 12:14, where the Missal stops ("in locum suum": Our Lady
+    // Aparecida, Brazil).
+    (
+      'an ihren Ort, wo sie genährt wird durch eine Zeit und zwei Zeiten und eine halbe Zeit, geborgen vor der Schlange.',
+      'an ihren Ort.',
+    ),
+    // Apoc 12:1 as the Missal opens it, "Signum magnum appáruit".
+    (
+      'Und es erschien ein großes Zeichen im Himmel:',
+      'Es erschien ein großes Zeichen im Himmel:',
+    ),
+    // Is 55:3, where the Missal stops ("et vivet ánima vestra").
+    (
+      'höret und eure Seele wird leben und ich will mit euch einen ewigen Bund schließen, die treuen Gnadenerweise Davids.',
+      'höret und eure Seele wird leben.',
+    ),
     // 1 Peter 3:22 and 2:19, where the Missal ends them, and John 21:19,
     // where St John's Gospel begins ("Dixit Jesus Petro: Séquere me"),
     // checked in the 1962 Missal (bin/check_readings.dart).
@@ -1045,6 +1817,12 @@ const _passages = <String, List<(String, String)>>{
     ),
   ],
   'es': [
+    // Apoc 12:14, where the Missal stops ("in locum suum": Our Lady
+    // Aparecida, Brazil).
+    (
+      'a su lugar, en donde es guardada por un tiempo, y dos tiempos, y la mitad de un tiempo, de la presencia de la serpiente.',
+      'a su lugar.',
+    ),
     // Where the Missal ends inside the last verse, too early in it for
     // _endAsMissal: Exod 23:23, "præcedétque te Angelus meus"; 4 Kings 4:38,
     // "et Eliséus revérsus est in Gálgala".
@@ -1107,56 +1885,110 @@ const _passages = <String, List<(String, String)>>{
     ),
   ],
   'en': [
+    // Apoc 12:14, where the Missal stops ("in locum suum": Our Lady
+    // Aparecida, Brazil).
+    (
+      'unto her place, where she is nourished for a time and times, and half a time, from the face of the serpent.',
+      'unto her place.',
+    ),
+    (
+      'a crown of twelve stars: And she brought forth',
+      'a crown of twelve stars. And she brought forth',
+    ),
+    // Is 55:3, where the Missal stops ("et vivet ánima vestra": Our Lady
+    // Mediatrix of All Graces, Brazil); the Douay-Rheims text's misprints
+    // in the same verses.
+    (
+      'hear and your soul shall lire, and I will make an everlasting covenant with you, the faithful mercies of David.',
+      'hear and your soul shall live.',
+    ),
+    ('for that which is not breed,', 'for that which is not bread,'),
     // Prov 8:24, to "ego jam concépta eram" (bin/missal_vulgate.dart).
     (
       'and I was already conceived. neither had the fountains of waters as yet sprung out: Now therefore',
       'and I was already conceived. Now therefore',
     ),
   ],
+  'fr': [
+    // Apoc 12:14, where the Missal stops ("in locum suum": Our Lady
+    // Aparecida, Brazil).
+    (
+      'en son lieu, où elle est nourrie un temps et des temps, et la moitié d’un temps, hors de la présence du serpent.',
+      'en son lieu.',
+    ),
+    // Is 55:3, where the Missal stops ("et vivet ánima vestra").
+    (
+      'écoutez, et votre âme vivra, et je ferai avec vous un pacte éternel qui montrera véritables les miséricordes promises à David.',
+      'écoutez, et votre âme vivra.',
+    ),
+    // Glaire's misprints in the readings used.
+    ('étions à Lier des gerbes', 'étions à lier des gerbes'),
+    ('Laissez-ces petits enfants', 'Laissez ces petits enfants'),
+    ('ayant tout quitte,', 'ayant tout quitté,'),
+    // Wis 10:18, God where the Bible speaks of Wisdom (see the opening).
+    // (after `_frenchJoins` has lowered the verse's capital)
+    (
+      'elle les a conduits par la mer Rouge',
+      'il les a conduits par la mer Rouge',
+    ),
+    (
+      'Mais elle a enseveli leurs ennemis dans la mer, et elle les a retirés',
+      'Mais il a enseveli leurs ennemis dans la mer, et il les a retirés',
+    ),
+  ],
 };
 
 const _intros = <String, Map<String, String>>{
   'discipulis suis': {
+    'fr': 'Jésus dit à ses disciples',
     'de': 'Jesus sprach zu seinen Jüngern',
     'en': 'Jesus said to His disciples',
     'es': 'Dijo Jesús a sus discípulos',
   },
   'discipulis suis+p': {
+    'fr': 'Jésus dit à ses disciples cette parabole',
     'de': 'Jesus sagte zu seinen Jüngern dieses Gleichnis',
     'en': 'Jesus spoke this parable to His disciples',
     'es': 'Dijo Jesús a sus discípulos esta parábola',
   },
   'turbis': {
+    'fr': 'Jésus dit aux foules',
     'de': 'Jesus sprach zu dem Volke',
     'en': 'Jesus said to the multitudes',
     'es': 'Dijo Jesús a las turbas',
   },
   'turbis+p': {
+    'fr': 'Jésus dit aux foules cette parabole',
     'de': 'Jesus sagte zu dem Volke dieses Gleichnis',
     'en': 'Jesus spoke this parable to the multitudes',
     'es': 'Dijo Jesús a las turbas esta parábola',
   },
   'pharisaeis': {
+    'fr': 'Jésus dit aux pharisiens',
     'de': 'Jesus sprach zu den Pharisäern',
     'en': 'Jesus said to the Pharisees',
     'es': 'Dijo Jesús a los fariseos',
   },
   'pharisaeis+p': {
+    'fr': 'Jésus dit aux pharisiens cette parabole',
     'de': 'Jesus sagte zu den Pharisäern dieses Gleichnis',
     'en': 'Jesus spoke this parable to the Pharisees',
     'es': 'Dijo Jesús a los fariseos esta parábola',
   },
   'turbis judaeorum': {
+    'fr': 'Jésus dit aux foules des Juifs',
     'de': 'Jesus sprach zu den Scharen der Juden',
     'en': 'Jesus said to the multitudes of the Jews',
     'es': 'Dijo Jesús a las turbas de los judíos',
   },
   'judaeis': {
+    'fr': 'Jésus dit aux Juifs',
     'de': 'Jesus sprach zu den Juden',
     'en': 'Jesus said to the Jews',
     'es': 'Dijo Jesús a los judíos',
   },
   'principibus sacerdotum et pharisaeis': {
+    'fr': 'Jésus dit aux princes des prêtres et aux pharisiens',
     'de': 'Jesus sprach zu den Hohenpriestern und Pharisäern',
     'en': 'Jesus said to the chief priests and the Pharisees',
     'es': 'Dijo Jesús a los príncipes de los sacerdotes y a los fariseos',
@@ -1178,6 +2010,9 @@ final _bibleIntros = <String, RegExp>{
   'es': RegExp(
     r'^[^:.?!]{0,140}\b(dijo|dice|decía|respondió)\b[^:.?!]{0,40}:\s*',
   ),
+  'fr': RegExp(
+    r'^[^:.?!]{0,140}\b(dit|disait|dirent|répondit|parla|disant)\b[^:.?!]{0,40}:\s*',
+  ),
 };
 
 /// Words joining a verse to the one before ("aber", "also"): dropped where
@@ -1188,6 +2023,7 @@ final _leadingJoins = <String, RegExp>{
   'de': RegExp(r'^(Aber|Denn|Nun,)\s+'),
   'en': RegExp(r'^(But|Now|For|And|Then|Therefore|Wherefore)\b,?\s+'),
   'es': RegExp(r'^(Mas|Pero|Y|Pues|Porque|Entonces)\b,?\s+'),
+  'fr': RegExp(r'^(Mais|Or|Car|Et|Alors|Puis|Donc)\b,?\s+'),
 };
 final _innerJoins = <String, RegExp>{
   'de': RegExp(r'^((?:\S+\s+){1,4}?)(?:aber|also|nun|denn)\b(,?)\s+'),
@@ -1305,6 +2141,7 @@ String _afterFormula(String text, String lang) {
     'en' => RegExp(r'^(And|But|Now|Then) '),
     'pt' => RegExp(r'^(E|Mas|Então) '),
     'es' => RegExp(r'^(Y|Pero|Entonces) '),
+    'fr' => RegExp(r'^(Et|Mais|Or|Alors) '),
     // "Da" and "Dann" put the verb first: dropped, they leave "Ward …".
     'de' => RegExp(r'^(Und) '),
     _ => null,
@@ -1351,3 +2188,31 @@ String? Function(Block latinReading, String section) readingTitles(
         best(byBook['${kind(section)} ${parts.passage.book}']);
   };
 }
+
+/// The formula before the reading's text: "At that time: Jesus said"; in
+/// French "En ce temps-là, Jésus dit" (the time with a comma, as the French
+/// missals write it), but "Mes Frères : Tout ce qui".
+String _withFormula(String lang, String formula, String body, Bible bible) {
+  if (lang == 'fr' && formula.startsWith('En ce')) {
+    return '$formula, ${_frenchLower(body, bible)}';
+  }
+  return '$formula: $body';
+}
+
+/// [s] with its first word in lower case, if [bible] writes it so inside a
+/// sentence (a name keeps its capital: "Jésus dit"). Glaire's verses each
+/// open with a capital.
+String _frenchLower(String s, Bible bible) {
+  final word = RegExp(r'^\p{L}+', unicode: true).firstMatch(s)?[0];
+  return word != null && word != word.toLowerCase() && bible.isCommonWord(word)
+      ? s[0].toLowerCase() + s.substring(1)
+      : s;
+}
+
+/// Glaire's verses joined as one text: a verse that goes on with the
+/// sentence of the one before (after a comma or a semicolon) loses the
+/// capital its verse gives it ("les étoiles ; et alors").
+String _frenchJoins(String text, Bible bible) => text.replaceAllMapped(
+  RegExp(r'([,;]\s*)([^\s,;]+)'),
+  (m) => '${m[1]}${_frenchLower(m[2]!, bible)}',
+);

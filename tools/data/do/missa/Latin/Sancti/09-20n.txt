@@ -1,0 +1,13 @@
+[Officium]
+Ss. Andreæ Kim Taegon Presbyteri, Pauli Chong Hasang et Sociorum Martyrum
+
+[Rank]
+Ss. Andreæ Kim Taegon Presbyteri, Pauli Chong Hasang et Sociorum Martyrum;;Duplex;;3;;vide C3a
+
+[Rule]
+vide C3a;
+Gloria
+
+[Name]
+Andréæ, Pauli et Sociórum
+Postcommunio=Andréæ, Paulo et Sóciis

@@ -21,7 +21,15 @@ use JSON::PP;
 use Time::Local;
 
 my $cgi;
-BEGIN { $cgi = shift @ARGV or die "usage: golden.pl <DO cgi-bin> <from-year|date> [to-year]\n"; }
+BEGIN {
+  $cgi = shift @ARGV or die "usage: golden.pl <DO cgi-bin> <from-year|date> [to-year]\n";
+  # The feasts of particular calendars' files (below), given relative to the
+  # caller's folder: absolute before DO's chdir.
+  require Cwd;
+  for (qw(MISSALE_LOCAL MISSALE_OVERLAY)) {
+    $ENV{$_} = Cwd::abs_path($ENV{$_}) if $ENV{$_};
+  }
+}
 use lib $cgi;
 chdir "$cgi/missa" or die $!;
 our $Bin = $FindBin::Bin = "$cgi/missa";
@@ -346,9 +354,95 @@ sub mass_record {
   \%r;
 }
 
+# --- feasts of particular calendars -----------------------------------------
+#
+# Masses for feasts outside the general calendar (DO's USA calendar's, the
+# Polish and Brazilian propers...), each tried on its day as if a particular
+# calendar placed it there, the general calendar's Saint of the day
+# commemorated: DO's own precedence then says whether it is said and with
+# what. MISSALE_LOCAL names a JSON file {"MM-DD": ["Sancti/12-12n", ...],
+# "Tempora/Pent03-4": ["Tempora/Pent03-4br"]} (a key of the Temporal puts the
+# feast in that day's place); MISSALE_OVERLAY this missal's own DO files
+# (tools/data/do/missa): a file DO lacks is read from there whole, by DO's
+# own parser; for one DO has, their [Rank], [Rule] and [Officium] replace
+# DO's (titles in Latin, a class).
+our ($local_sday, $local_tday, $local_file);
+my %local;
+my %overlay;
+my %own;    # file → its path from DO's Latin folder
+if (my $path = $ENV{MISSALE_LOCAL}) {
+  open my $fh, '<:encoding(UTF-8)', $path or die "$path: $!";
+  %local = %{decode_json(do { local $/; <$fh> } =~ s/^\x{FEFF}//r)};
+  close $fh;
+  my $dir = $ENV{MISSALE_OVERLAY} || '';
+  my $latin = Cwd::abs_path("$datafolder/Latin");
+  for my $file (map {@$_} values %local) {
+    my $f = "$dir/Latin/$file.txt";
+    next unless $dir && -e $f;
+    unless (-e "$latin/$file.txt") {
+      require File::Spec;
+      $own{$file} = File::Spec->abs2rel($f, $latin);
+      next;
+    }
+    open my $o, '<:encoding(UTF-8)', $f or die "$f: $!";
+    my ($section, %s);
+    while (<$o>) {
+      s/\r?\n$//;
+      if (/^\[([^\]]+)\]\s*$/) { $section = $1; $s{$section} = ''; next; }
+      $s{$section} .= "$_\n" if defined $section;
+    }
+    close $o;
+    s/\n+$// for values %s;
+    $overlay{$file} = {map { $_ => $s{$_} } grep { /^(Rank|Rule|Officium)$/ } keys %s};
+  }
+}
+{
+  my $orig = \&get_from_directorium;
+  *get_from_directorium = sub {
+    my ($subject, $version, $key) = @_;
+    my $found = $orig->(@_);
+    if ($local_tday && $subject eq 'tempora' && $key eq $local_tday) { return $local_file; }
+    return $found unless $local_sday && $subject eq 'kalendar' && $key eq $local_sday;
+    (my $f = $local_file) =~ s{^Sancti/}{};
+    $found ? "$f~$found" : $f;
+  };
+  # DO looks for a Temporal file on disk before reading it.
+  my $check = \&checklatinfile;
+  *checklatinfile = sub {
+    my ($ref) = @_;
+    $own{strip($$ref)} ? 1 : $check->(@_);
+  };
+  my $setup = \&setupstring;
+  *setupstring = sub ($$%) {
+    my ($lang, $fname, @rest) = @_;
+    my $id = strip($fname // '');
+    my $s = $own{$id} && ($lang // '') eq 'Latin' ? $setup->($lang, $own{$id}, @rest) : $setup->(@_);
+    my $o = $overlay{$id};
+    if ($o && ref $s eq 'HASH' && ($lang // '') eq 'Latin') { $s->{$_} = $o->{$_} for keys %$o; }
+    $s;
+  };
+}
+
 sub day_record {
   my ($y, $m, $d) = @_;
   my $r = mass_record($y, $m, $d, 1);
+  # The feasts of particular calendars on this day that DO would say: by
+  # date, and by the day of the Temporal (DO's week and weekday).
+  my $sday = sprintf('%02d-%02d', $m, $d);
+  my $tday = "Tempora/$r->{week}-" . (gmtime(timegm(0, 0, 12, $d, $m - 1, $y)))[6];
+  my @locals;
+  for my $file (@{$local{$sday} || []}, @{$local{$tday} || []}) {
+    local $local_sday = $file =~ /^Sancti/ ? $sday : '';
+    local $local_tday = $file =~ /^Tempora/ ? $tday : '';
+    local $local_file = $file;
+    my $l = mass_record($y, $m, $d, 1);
+    next unless $l->{winner} eq $file;
+    delete @$l{qw(date week)};
+    push @locals, $l;
+  }
+  # The day's own Mass once more, after the local runs (DO's state).
+  $r = mass_record($y, $m, $d, 1) if @{$local{$sday} || []} || @{$local{$tday} || []};
+  $r->{localMasses} = \@locals if @locals;
   # Further Masses of the day, if its office has numbered Masses (m1, m2...).
   if ($r->{winner} =~ /m1$/) {
     for (my $n = 2; -e "$datafolder/Latin/" . ($r->{winner} =~ s/m1$/m$n/r) . '.txt'; $n++) {

@@ -1,0 +1,9 @@
+[Officium]
+B. Ladislai de Gielniow Confessoris
+
+[Rank]
+B. Ladislai de Gielniow Confessoris;;Duplex;;3;;vide C5
+
+[Rule]
+vide C5;
+Gloria

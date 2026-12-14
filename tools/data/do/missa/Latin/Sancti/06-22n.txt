@@ -1,0 +1,13 @@
+[Officium]
+Ss. Joannis Fisher Episcopi et Thomæ More Martyrum
+
+[Rank]
+Ss. Joannis Fisher Episcopi et Thomæ More Martyrum;;Duplex;;3;;vide C3a
+
+[Rule]
+vide C3a;
+Gloria
+
+[Name]
+Joánnis et Thomæ
+Postcommunio=Joánni et Thomæ

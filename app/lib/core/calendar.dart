@@ -106,6 +106,7 @@ class MassDay implements DayRubrics {
       ember = int.tryParse('${j['lessons'] ?? ''}') ?? 0,
       agnusTer = j['agnusTer'] as bool? ?? false,
       votive = j['votive'] as String?,
+      local = j['local'] as String?,
       fullText = j['fullText'] as bool? ?? false,
       insertions = {
         for (final MapEntry(:key, :value)
@@ -122,7 +123,10 @@ class MassDay implements DayRubrics {
       },
       _omit = {...((j['omit'] as List?) ?? const []).cast<String>()},
       otherMasses = [
-        for (final m in (j['otherMasses'] as List?) ?? const [])
+        for (final m in [
+          ...?(j['localMasses'] as List?),
+          ...?(j['otherMasses'] as List?),
+        ])
           MassDay._(date, {'week': j['week'], ...m as Map<String, dynamic>}),
       ];
 
@@ -197,10 +201,16 @@ class MassDay implements DayRubrics {
   /// Dead); null for the day's own.
   final String? votive;
 
+  /// A feast of a particular calendar offered beside the day's Mass: the
+  /// region it is kept for (`usa`, `america`, `poland`, `bohemia`, or
+  /// `local`; `local-REGION` in `labels.dart`); null for the general
+  /// calendar's.
+  final String? local;
+
   /// The other Masses of the day, if it has several (the three Masses of
   /// Christmas and of All Souls; the Chrism Mass and the evening Mass of
-  /// Holy Thursday; the votive Masses of a day of the IV class). This is
-  /// the first of them.
+  /// Holy Thursday; the feasts of particular calendars, first; the votive
+  /// Masses of a day of the IV class). This is the first of them.
   final List<MassDay> otherMasses;
 
   /// A liturgy of its own, written whole in [prelude] (Good Friday, the
@@ -246,6 +256,14 @@ class MissalCalendar {
 
   final LineStore _store;
   final Map<String, List<int>> _years;
+
+  /// The feasts of particular calendars some day offers: file → region
+  /// (`Sancti/12-12n` → `america`), in date order.
+  late final Map<String, String> localFeasts = {
+    for (final MapEntry(:key, :value)
+        in ((_store.header['local'] as Map<String, dynamic>?) ?? {}).entries)
+      key: value as String,
+  };
 
   /// Whether [year] can be shown (DO's calendar covers 1583 to 4099).
   bool covers(int year) =>

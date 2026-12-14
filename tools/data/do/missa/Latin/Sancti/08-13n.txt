@@ -1,0 +1,13 @@
+[Officium]
+Ss. Pontiani Papæ et Hippolyti Presbyteri Martyrum
+
+[Rank]
+Ss. Pontiani Papæ et Hippolyti Presbyteri Martyrum;;Duplex;;3;;vide C3a
+
+[Rule]
+vide C3a;
+Gloria
+
+[Name]
+Pontiáni et Hippólyti
+Postcommunio=Pontiáno et Hippólyto

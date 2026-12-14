@@ -1,0 +1,21 @@
+[Officium]
+BB. Ignatii de Azevedo et Sociorum Martyrum
+
+[Rank]
+BB. Ignatii de Azevedo et Sociorum Martyrum;;Duplex;;3;;vide C3
+
+[Rule]
+vide C3;
+Gloria
+
+[Oratio]
+Omnípotens ætérne Deus, qui nos in beáto Ignátio et Sóciis ejus, ad prædicándam Brasíliæ géntibus cathólicam fidem missis, quadragínta Mártyrum palmas sub una tríbuis solemnitáte venerári: concéde propítius; ut, quorum in cælis glóriam læti suscípimus, eórum invíctam in fide constántiam æmulémur.
+$Per Dominum
+
+[Secreta]
+Súscipe, Dómine, acceptíssimum Unigéniti tui sacrifícium: ac, beáto Ignátio et Sóciis ejus intercedéntibus, præsta: ut, quod illos roborávit ad pugnam, nos effíciat in tuo servítio atque amóre fervéntes.
+$Per eundem
+
+[Postcommunio]
+Fidem in nobis, Dómine, quam de miseréntis grátiæ tuæ múnere suscépimus, áugeant hæc sancta mystéria: nosque ad eam contra spirituália nequítiæ colluctántes profiténdam, beatórum Ignátii et Sociórum ejus exémpla confírment.
+$Per Dominum

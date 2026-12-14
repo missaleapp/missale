@@ -1,0 +1,9 @@
+[Officium]
+S. Adalberti Episcopi et Martyris
+
+[Rank]
+S. Adalberti Episcopi et Martyris;;Duplex I classis;;6;;vide C2
+
+[Rule]
+Gloria
+Credo

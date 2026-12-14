@@ -1,0 +1,10 @@
+[Officium]
+Beatæ Mariæ Virginis Claromontanæ
+
+[Rank]
+Beatæ Mariæ Virginis Claromontanæ;;Duplex I classis;;6;;vide C11
+
+[Rule]
+Gloria
+Credo
+Prefatio=Maria=Festivitate

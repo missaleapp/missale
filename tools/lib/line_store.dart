@@ -95,6 +95,8 @@ Map<String, dynamic> readPropers(String path) =>
 /// line store: the kinds of year in the header, a day per record.
 String encodeCalendar(Map<String, Object?> calendar) => encodeLineStore({
   'years': calendar['years'],
+  if (calendar['local'] case final Map local when local.isNotEmpty)
+    'local': local,
 }, calendar['days'] as List<Object?>);
 
 Map<String, Object?> _compactBlock(Map b) => {

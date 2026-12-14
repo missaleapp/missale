@@ -1,0 +1,8 @@
+[Officium]
+S. Joannis Didaci Cuauhtlatoatzin Confessoris
+
+[Rank]
+S. Joannis Didaci Cuauhtlatoatzin Confessoris;;Duplex;;3;;vide C5
+
+[Name]
+Joánnis Dídaci

@@ -1,0 +1,9 @@
+[Officium]
+B. Bronislavæ Virginis
+
+[Rank]
+B. Bronislavæ Virginis;;Duplex;;3;;vide C6a
+
+[Rule]
+vide C6a;
+Gloria

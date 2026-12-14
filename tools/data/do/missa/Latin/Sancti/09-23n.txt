@@ -1,0 +1,8 @@
+[Officium]
+S. Pii de Pietrelcina Confessoris
+
+[Rank]
+S. Pii de Pietrelcina Confessoris;;Duplex;;3;;vide C5
+
+[Name]
+Pii

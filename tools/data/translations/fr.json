@@ -1,6 +1,10 @@
 {
   "_about": "Traductions de ce missel, faites du latin pour les textes que Divinum Officium n’a pas traduits. Chacune : ’fichier [section]’ -> les lignes du bloc latin dans l’ordre (références et rubriques comprises), sans la conclusion, qui est celle du DO. Elle remplit toutes les sections qui ont le même latin. Style du DO : vouvoiement de Dieu (’Ô Dieu, qui... ’, ’nous vous en prions’). À revoir.",
 
+  "_rubrics": {
+    "Sedulius": "Sédulius"
+  },
+
   "Commune/Propaganda [Oratio]": [
     "Ô Dieu, qui voulez que tous les hommes soient sauvés et parviennent à la connaissance de la vérité, envoyez, nous vous en prions, des ouvriers à votre moisson, et donnez-leur d’annoncer votre parole en toute assurance, afin que votre parole se répande et soit glorifiée, et que toutes les nations vous connaissent, vous, le seul vrai Dieu, et celui que vous avez envoyé, Jésus-Christ, votre Fils, notre Seigneur."
   ],
@@ -2385,5 +2389,91 @@
     "Que son âme (que leurs âmes) et les âmes de tous les fidèles défunts, par la miséricorde de Dieu, reposent en paix.",
     "Amen.",
     "Ce verset est omis si l’absoute est faite pour tous les fidèles défunts."
+  ],
+  "Sancti/10-12br [Oratio]": [
+    "Ô Dieu, qui, par la Mère immaculée de votre Fils unique, multipliez sur nous, vos serviteurs, les dons de votre grâce : accordez-nous dans votre bonté, à nous qui célébrons sur la terre les louanges de cette même Vierge, de mériter par ses prières maternelles d’obtenir la récompense dans les cieux."
+  ],
+  "Sancti/10-01br [Introitus]": [
+    "Hebr 4:16",
+    "Approchons-nous avec confiance du trône de la grâce, afin d’obtenir miséricorde et de trouver grâce pour être secourus au temps opportun. ⦅Alléluia, alléluia.⦆",
+    "Ps 120:1",
+    "J’ai levé mes yeux vers les montagnes, d’où me viendra le secours.",
+    "Approchons-nous avec confiance du trône de la grâce, afin d’obtenir miséricorde et de trouver grâce pour être secourus au temps opportun. ⦅Alléluia, alléluia.⦆"
+  ],
+  "Sancti/10-01br [Oratio]": [
+    "Seigneur Jésus-Christ, notre Médiateur auprès du Père, qui avez daigné établir la très sainte Vierge, votre Mère, pour être aussi notre mère et notre médiatrice auprès de vous : accordez dans votre bonté que quiconque s’approchera de vous pour demander des bienfaits se réjouisse de les avoir tous obtenus par elle."
+  ],
+  "Sancti/10-01br [Graduale]": [
+    "Eccli 24:25-26",
+    "En moi est toute la grâce de la voie et de la vérité, en moi toute l’espérance de la vie et de la vertu.",
+    "Passez à moi, vous tous qui me désirez, et rassasiez-vous de mes fruits.",
+    "Alléluia, alléluia.",
+    "Salut, Mère de miséricorde, Mère de l’espérance et de la grâce, ô Marie. Alléluia."
+  ],
+  "Sancti/10-01br [GradualeP]": [
+    "Alléluia, alléluia.",
+    "Isa 60:4",
+    "Lève les yeux autour de toi, et regarde : tous ceux-ci se sont rassemblés, ils sont venus à toi. Alléluia.",
+    "Tes fils viendront de loin, et tes filles se lèveront à tes côtés. Alléluia."
+  ],
+  "Sancti/10-01br [Secreta]": [
+    "Par les prières de votre Mère et notre Médiatrice, nous vous en supplions, Seigneur : que l’offrande de ces hosties, par la largesse de votre grâce, fasse de nous-mêmes une offrande éternelle pour vous."
+  ],
+  "Sancti/10-01br [Communio]": [
+    "Esth 15:17",
+    "Vous êtes très admirable, ô Marie, et votre visage est plein de grâces. ⦅Alléluia.⦆"
+  ],
+  "Sancti/10-01br [Postcommunio]": [
+    "Que la prière de la bienheureuse Marie, votre Mère et notre Médiatrice, nous vienne en aide, Seigneur : afin que, par ces très saints mystères, et par la largesse de votre grâce, nous progressions dans l’accroissement de la rédemption éternelle."
+  ],
+  "Sancti/02-04br [Oratio]": [
+    "Ô Dieu, qui, pour la propagation de la foi catholique chez les Indiens, avez fortifié d’une constance invincible le bienheureux Jean, votre Martyr : accordez-nous, par ses mérites et son intercession, à nous qui rappelons la mémoire de son triomphe, d’imiter aussi les exemples de sa foi."
+  ],
+  "Sancti/02-04br [Secreta]": [
+    "Recevez favorablement, Seigneur, les dons offerts ; et, par les mérites intercesseurs du bienheureux Jean, votre Martyr, accordez-nous qu’étant rendus conformes à la passion et à la mort de votre Fils unique, nous méritions aussi d’avoir part à sa résurrection et à sa gloire."
+  ],
+  "Sancti/02-04br [Postcommunio]": [
+    "Restaurés par ces mystères avec le gage sacré de la rédemption des hommes, nous vous supplions humblement, Seigneur : que, accablés sous le poids de nos péchés, nous obtenions le pardon et la paix par l’intercession du bienheureux Jean, votre Martyr."
+  ],
+  "Sancti/07-15br [Oratio]": [
+    "Dieu tout-puissant et éternel, qui nous donnez de vénérer en une seule solennité les palmes de quarante Martyrs dans le bienheureux Ignace et ses Compagnons, envoyés prêcher la foi catholique aux peuples du Brésil : accordez-nous dans votre bonté d’imiter l’invincible constance dans la foi de ceux dont nous accueillons avec joie la gloire dans les cieux."
+  ],
+  "Sancti/07-15br [Secreta]": [
+    "Recevez, Seigneur, le très agréable sacrifice de votre Fils unique : et, par l’intercession du bienheureux Ignace et de ses Compagnons, faites que ce qui les a fortifiés pour le combat nous rende fervents dans votre service et votre amour."
+  ],
+  "Sancti/07-15br [Postcommunio]": [
+    "Que ces saints mystères, Seigneur, accroissent en nous la foi que nous avons reçue comme un don de votre grâce miséricordieuse ; et que les exemples des bienheureux Ignace et de ses Compagnons nous affermissent à la professer, tandis que nous luttons contre les esprits de malice."
+  ],
+  "Sancti/11-17br [Oratio]": [
+    "Dieu tout-puissant, qui avez fait de vos bienheureux Martyrs Roch, Alphonse et Jean de vaillants hérauts de votre Évangile : accordez-nous, nous vous en prions, de confesser à notre tour, par nos mœurs et par notre langue, la foi qu’ils ont propagée par la parole et par le sang."
+  ],
+  "Tempora/Pent03-4br [Introitus]": [
+    "Joann 13:1",
+    "Jésus, sachant que son heure était venue de passer de ce monde à son Père, ayant aimé les siens qui étaient dans le monde, les aima jusqu’à la fin. Alléluia, alléluia.",
+    "Ps 97:1",
+    "Chantez au Seigneur un cantique nouveau : car il a fait des merveilles.",
+    "Jésus, sachant que son heure était venue de passer de ce monde à son Père, ayant aimé les siens qui étaient dans le monde, les aima jusqu’à la fin. Alléluia, alléluia."
+  ],
+  "Tempora/Pent03-4br [Oratio]": [
+    "Seigneur Jésus-Christ, qui, répandant sur les hommes les richesses de votre amour, avez institué le Sacrement de l’Eucharistie : accordez-nous, nous vous en prions, d’aimer votre Cœur très aimant et d’user toujours dignement d’un si grand Sacrement."
+  ],
+  "Tempora/Pent03-4br [Graduale]": [
+    "Isa 12:6",
+    "Tressaille et loue, habitation de Sion, car il est grand au milieu de toi, le Saint d’Israël.",
+    "Isa 12:4",
+    "Faites connaître parmi les peuples ses œuvres.",
+    "Alléluia, alléluia.",
+    "Zach 9:17",
+    "Qu’y a-t-il de bon en lui, et qu’y a-t-il de beau, sinon le froment des élus et le vin qui fait germer les vierges ? Alléluia."
+  ],
+  "Tempora/Pent03-4br [Secreta]": [
+    "Protégez-nous, Seigneur, nous qui vous offrons vos propres holocaustes : et, pour que nos cœurs s’y préparent avec plus de ferveur, embrasez-les des flammes de votre divine charité."
+  ],
+  "Tempora/Pent03-4br [Communio]": [
+    "Matt 28:20",
+    "Voici que je suis avec vous tous les jours, jusqu’à la consommation des siècles, dit le Seigneur. Alléluia."
+  ],
+  "Tempora/Pent03-4br [Postcommunio]": [
+    "Rassasiés des dons divins de votre Cœur, nous vous prions, Seigneur Jésus, de nous faire mériter de demeurer toujours dans votre amour et d’y croître jusqu’à la fin."
   ]
 }

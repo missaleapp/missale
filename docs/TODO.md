@@ -44,10 +44,12 @@ What is left before the first release, and after. Strike an item when it is done
       `tools/ocr/overlap_check.py`, `docs/checks/spanish-overlap.md`): 75 texts of `es.json` shared half
       their wording or more with Lefebvre's, Prado's, Ribera's or Pérez de Urbel's missals (composed from
       DO's renderings of the same Latin elsewhere, Lefebvre's), translated anew from the Latin; none left.
-- [ ] French Propers: DO's credits (`web/www/horas/Help/credits.html`) say they are "l'œuvre et la
-      propriété de l'Abbaye Ste. Madeleine du Barroux". Ask the abbey for permission to ship them in a free,
-      open-source app (credited to them); until it answers, French is not to be released. Its Ordinary
-      is credited to the Sancta Missa site and introibo.fr: their terms unknown.
+- [ ] French Propers: the Barroux's (DO's French) shipped by the abbey's permission (2026-12-11,
+      `docs/permissions/barroux.md`): app only, its credit in About, out of the open licence. Still to
+      confirm by reply: the letter names "l'application Divinum Officium", and the texts sit in the public
+      repository. If the abbey refuses either, build with `import_propers.dart --public-domain-first fr`
+      (Glaire's readings, Guéranger's prayers and chants; 3,086 sections then still DO's: the Lenten
+      weekdays' Secrets and Postcommunions, many Saints', the Commons, volume 12, Holy Week).
 - [ ] Spanish: DO's credits give its Proper of the Seasons from the blog "El rincón litúrgico" (Iglesia
       del Salvador, Toledo; Lefebvre's texts came through it) and its Ordinary from Una Voce Sevilla's site.
       What DO's Spanish still has from them is measured against the protected missals only as far as those
@@ -124,6 +126,70 @@ What is left before the first release, and after. Strike an item when it is done
 - [ ] Portuguese readings from Matos Soares's Bible (from the Vulgate, editions 1932–1952) once it is
       public domain (1 January 2028 or 2029: confirm his death year), in place of this missal's own
       translations of the readings; not in the repository before then.
+
+## Feasts not yet covered
+
+The feasts of particular calendars are offered beside the day's Mass (`tools/lib/local_feasts.dart`,
+CLAUDE.md "Feasts of particular calendars"): so far DO's USA calendar of 2020, Guadalupe, DO's Polish
+files, St Sigismund, and the Brazilian proper (2026-12-14). A protected hand missal's Latin may be
+transcribed (the Church's text, as Keckeisen's for Brazil); its translation never. Most important
+first:
+
+- [ ] **The 1962 Missal's own "Missae pro aliquibus locis"** (`data/sources/missale62.pdf`, pp. [138]
+      to [218]; then the "Commune Sanctorum pro aliquibus locis", pp. [222] ff.), written as this
+      missal's files from the page images, like the votive Masses. Not covered yet:
+  - [ ] Our Lady: of Good Counsel (26 Apr), Queen of All Saints and Mother of Fair Love (8 May),
+        Mother of Grace (9 Jun), of Perpetual Help (27 Jun), Refuge of Sinners (13 Aug), Mother of
+        the Divine Shepherd (4 Sep), of the Miraculous Medal (27 Nov).
+  - [ ] The Most Holy Redeemer (23 Oct), the Holy Relics (5 Nov), All Holy Popes (4 Jul), the
+        Finding of St Stephen (3 Aug).
+  - [ ] Saints: Gaspar del Bufalo (3 Jan), Ildephonsus (23 Jan), Margaret of Cortona (21 Feb),
+        Louise de Marillac (15 Mar), Benedict Joseph Labre (16 Apr), Joseph Cottolengo (29 Apr),
+        Isidore the Farmer (15 May; DO's USA file has him on 25 Oct), Ferdinand (30 May), John Francis
+        Regis (16 Jun), Veronica Giuliani (9 Jul), Emygdius (11 Aug), Roch (16 Aug), Helena (18 Aug),
+        Catherine of Genoa (15 Sep), Leonard of Port Maurice (26 Nov).
+  - [ ] The other Masses it gives for Saints of the general calendar (Ambrose, Francis de Sales,
+        Benedict, Anthony, Vincent de Paul, Laurence of Brindisi, John Vianney, Bernard, Augustine,
+        Teresa, Charles, John of the Cross): another Mass of the same feast, offered beside it.
+  - Already covered through DO's files: Peter Chanel, the Finding of the Cross, John Nepomucene,
+    Rita, John Baptist de Rossi, Help of Christians, Maria Goretti, Peter Claver, the North
+    American Martyrs, Stanislaus Kostka (the Polish file's).
+- [ ] **Spain** (the Spanish-speaking users after Latin America): Our Lady of the Pillar (12 Oct,
+      I class), St Isidore of Madrid, St Ferdinand, Our Lady of Montserrat (27 Apr), St Teresa and
+      St James as Spain keeps them. Gubianas's *El misal de los fieles* (1917, public domain,
+      `.cache/gubianas`) prints the Pillar's Mass in Latin and Spanish: its Spanish may be used too.
+- [ ] **Latin America**: St Rose of Lima as Patroness of the Americas (I class; the general
+      calendar's Mass, raised), Our Lady of Luján (Argentina), of Copacabana (Bolivia), of Coromoto
+      (Venezuela), St Mariana of Jesus (Ecuador, 26 May), St Francis Solano, St Turibius as
+      patron (Peru), Our Lady of Guadalupe as I class (Mexico; offered now as DO's USA file, III
+      class). Sources: Lefebvre's *Misal diario* (1962) and Ribera's (1957) in `data/sources/`, for
+      their Latin only (protected).
+- [ ] **Portugal**: the Guardian Angel of Portugal (10 Jun), St Anthony of Lisbon as patron (I
+      class), Our Lady of Fatima with Portugal's own Mass (DO's USA file takes Lourdes's), Bl. Nuno,
+      St Theotonius (18 Feb), St John de Brito (Portugal too). Source: a Portuguese hand missal with
+      the "Próprio de Portugal" (e.g. Freitas Barros's *Missal Romano Quotidiano*, 1955: Latin only).
+- [ ] **Brazil, what is left**: St Rose of Lima and St Anthony as Brazil raised them (the general
+      calendar's Masses, another class), the dioceses' patrons and titular feasts (Keckeisen's
+      "Missas próprias no Brasil", pp. 1116–1154); Guadalupe as I class (DO's Brazilian calendar).
+- [ ] **France**: St Joan of Arc (30 May, II class), St Bernadette (16 Apr), St Genevieve (3 Jan,
+      Paris), St Clotilde (3 Jun), Our Lady of La Salette, St Louis-Marie Grignion de Montfort (28
+      Apr). Source: the propers of the French dioceses in a French hand missal (Lefebvre's *Missel
+      quotidien*, Latin only).
+- [ ] **German-speaking lands**: St Leopold (Austria, 15 Nov), St Clement Hofbauer (Vienna; DO's
+      Polish file has him), St Benno, St Corbinian, Sts Rupert and Virgil, St Wolfgang, St Ulrich,
+      Bl. Notker. DO's Office has Bavaria's and Rome's propers (`horas/Latin/Sancti/Bavaria`,
+      `Urbis`), but not their Masses; the Schott of 1962 (Mariawald, comparison only) for the Latin.
+- [ ] **English-speaking lands**: the English Martyrs (4 May), St Brigid (1 Feb) and St Columba
+      (9 Jun, Ireland), St Laurence O'Toole (14 Nov), St Malachy (3 Nov), St Frances Xavier Cabrini
+      (13 Nov) and the USA's Saints of the 2020 decree that DO's file lacks (Elizabeth Ann Seton,
+      John Neumann, Katharine Drexel, Kateri Tekakwitha, Junípero Serra, Damien), and Thanksgiving
+      Day's votive Mass (USA).
+- [ ] **Poland**: the classes of the Polish files checked against a Polish ordo (now the patrons I
+      class, the rest III, a guess); 10-10pl (thanksgiving for Chocim) needs its Common.
+- [ ] **Translations**: the Polish and USA Masses have no translation yet (`docs/checks/days.md`,
+      "rows": 361 groups, nearly all Polish); the Brazilian ones are done but not read by a reader.
+- [ ] The Saints canonized after 1960 that the decree *Cum sanctissima* (2020) allows as optional
+      feasts, beyond DO's USA file: a list for the whole Church, not by country.
 
 ## Give back to Divinum Officium
 

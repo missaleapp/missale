@@ -1,0 +1,8 @@
+[Officium]
+S. Andreæ Bobola Martyris
+
+[Rank]
+S. Andreæ Bobola Martyris;;Duplex;;3;;vide C2a
+
+[Rule]
+Gloria

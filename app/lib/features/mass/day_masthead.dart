@@ -118,6 +118,16 @@ class DayMasthead extends StatelessWidget {
               ),
             ],
           ),
+          // A feast of a particular calendar: where it is kept.
+          if (mass.local case final region?)
+            Text(
+              massLabel('local-$region', lang),
+              textAlign: TextAlign.center,
+              style: t.bodySmall?.copyWith(
+                color: p.muted,
+                fontStyle: FontStyle.italic,
+              ),
+            ),
           if (titles.length > 1) ...[
             const SizedBox(height: 10),
             Wrap(

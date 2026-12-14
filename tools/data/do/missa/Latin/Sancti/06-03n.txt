@@ -1,0 +1,12 @@
+[Officium]
+Ss. Caroli Lwanga, Matthiæ Murumba et Sociorum Martyrum
+
+[Rank]
+Ss. Caroli Lwanga, Matthiæ Murumba et Sociorum Martyrum;;Duplex;;3;;vide C3a
+
+[Rule]
+vide C3a;
+Gloria
+
+[Name]
+Postcommunio=Carolo et Sóciis

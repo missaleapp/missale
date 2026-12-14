@@ -1,0 +1,5 @@
+[Officium]
+S. Isidori Agricolæ Confessoris
+
+[Rank]
+S. Isidori Agricolæ Confessoris;;Duplex;;3;;vide C5

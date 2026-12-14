@@ -1,0 +1,55 @@
+[Officium]
+Eucharistici Cordis Jesu
+
+[Rank]
+Eucharistici Cordis Jesu;;Duplex;;3
+
+[Rule]
+Gloria
+Credo
+Prefatio=Cord
+
+[Introitus]
+!Joann 13:1
+v. Sciens Jesus, quia venit hora ejus, ut tránseat ex hoc mundo ad Patrem: cum dilexísset suos, qui erant in mundo, in finem diléxit eos. Allelúja, allelúja.
+!Ps 97:1
+Cantáte Dómino cánticum novum: quia mirabília fecit.
+&Gloria
+v. Sciens Jesus, quia venit hora ejus, ut tránseat ex hoc mundo ad Patrem: cum dilexísset suos, qui erant in mundo, in finem diléxit eos. Allelúja, allelúja.
+
+[Oratio]
+Dómine Jesu Christe, qui divítias amóris tui erga hómines effúndens, Eucharístiæ Sacraméntum condidísti: da nobis, quǽsumus; ut amantíssimum Cor tuum dilígere, et tanto Sacraménto digne semper uti valeámus:
+$Qui vivis
+
+[Lectio]
+@Tempora/Pent02-5
+
+[Graduale]
+!Isa 12:6
+Exsúlta et lauda, habitátio Sion, quia magnus in médio tui Sanctus Israël.
+!Isa 12:4
+V. Notas fácite in pópulis adinventiónes ejus.
+Allelúja, allelúja.
+!Zach 9:17
+V. Quid bonum ejus est, et quid pulchrum ejus, nisi fruméntum electórum et vinum gérminans vírgines? Allelúja.
+
+[Evangelium]
+Sequéntia ++ sancti Evangélii secúndum Lucam
+!Luc 22:15-20
+In illo témpore: Dixit Jesus discípulis suis: Desidério desiderávi hoc pascha manducáre vobíscum, ántequam pátiar. Dico enim vobis, quia ex hoc non manducábo illud, donec impleátur in regno Dei. Et accépto cálice grátias egit, et dixit: Accípite et divídite inter vos. Dico enim vobis, quod non bibam de generatióne vitis, donec regnum Dei véniat. Et accépto pane, grátias egit, et fregit, et dedit eis, dicens: Hoc est corpus meum, quod pro vobis datur: hoc fácite in meam commemoratiónem. Simíliter et cálicem, postquam cenávit, dicens: Hic est calix novum testaméntum in sánguine meo, qui pro vobis fundétur.
+
+[Offertorium]
+!Ps 30:20
+Quam magna multitúdo dulcédinis tuæ, Dómine, quam abscondísti timéntibus te! Allelúja.
+
+[Secreta]
+Tuére nos, Dómine, tua tibi holocáusta offeréntes: ad quæ ut fervéntius corda nostra præparéntur, flammis adúre tuæ divínæ caritátis:
+$Qui vivis
+
+[Communio]
+!Matt 28:20
+Ecce, ego vobíscum sum ómnibus diébus usque ad consummatiónem sǽculi: dicit Dóminus. Allelúja.
+
+[Postcommunio]
+Divínis donis Cordis tui satiáti: quǽsumus, Dómine Jesu, ut in tui semper amóre permanére et usque in finem créscere mereámur:
+$Qui vivis

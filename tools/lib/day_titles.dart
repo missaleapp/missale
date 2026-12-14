@@ -887,6 +887,123 @@ const _saints = {
 /// Feasts named otherwise than by a Saint's name and titles, by DO's Latin
 /// title: "en|pt|es|fr|de".
 const _feasts = {
+  // The feasts of particular calendars (local_feasts.dart).
+  'Beatæ Mariæ Virginis Immaculatæ de Apparecida, Brasiliæ Patronæ principalis':
+      'Our Lady of the Immaculate Conception Aparecida, Principal Patroness of Brazil|Nossa Senhora da Conceição Aparecida, Padroeira principal do Brasil|Nuestra Señora de la Concepción Aparecida, Patrona principal del Brasil|Notre-Dame de la Conception Aparecida, patronne principale du Brésil|Unsere Liebe Frau von der Empfängnis von Aparecida, Hauptpatronin Brasiliens',
+  'Beatæ Mariæ Virginis Omnium Gratiarum Mediatricis':
+      'Our Lady, Mediatrix of All Graces|Nossa Senhora Medianeira de Todas as Graças|Nuestra Señora, Medianera de todas las gracias|Notre-Dame, Médiatrice de toutes grâces|Maria, Mittlerin aller Gnaden',
+  'Beatæ Mariæ Virginis Reginæ Pacis':
+      'Our Lady, Queen of Peace|Nossa Senhora, Rainha da Paz|Nuestra Señora, Reina de la Paz|Notre-Dame, Reine de la Paix|Maria, Königin des Friedens',
+  'S. Joannis de Britto Martyris':
+      'St. John de Brito, Martyr|S. João de Brito, Mártir|San Juan de Brito, Mártir|Saint Jean de Britto, martyr|Hl. Johannes de Britto, Märtyrer',
+  'BB. Ignatii de Azevedo et Sociorum Martyrum':
+      'Bl. Ignatius de Azevedo and Companions, Martyrs|Beatos Inácio de Azevedo e Companheiros, Mártires|Beatos Ignacio de Azevedo y Compañeros, Mártires|Bienheureux Ignace de Azevedo et ses compagnons, martyrs|Sel. Ignatius von Azevedo und Gefährten, Märtyrer',
+  'BB. Rochi Gonzalez, Alphonsi Rodriguez et Joannis del Castillo Martyrum':
+      'Bl. Roque González, Alonso Rodríguez and Juan del Castillo, Martyrs|Beatos Roque González, Afonso Rodrigues e João de Castilho, Mártires|Beatos Roque González, Alonso Rodríguez y Juan del Castillo, Mártires|Bienheureux Roch González, Alphonse Rodríguez et Jean del Castillo, martyrs|Sel. Rochus González, Alfons Rodríguez und Johannes del Castillo, Märtyrer',
+  'Eucharistici Cordis Jesu':
+      'The Eucharistic Heart of Jesus|Coração Eucarístico de Jesus|Corazón Eucarístico de Jesús|Le Cœur eucharistique de Jésus|Eucharistisches Herz Jesu',
+  'In Inventione Sanctæ Crucis':
+      'The Finding of the Holy Cross|Invenção da Santa Cruz|Invención de la Santa Cruz|Invention de la Sainte Croix|Kreuzauffindung',
+  'S. Clementis Mariæ Hofbauer Confessoris':
+      'St. Clement Mary Hofbauer, Confessor|S. Clemente Maria Hofbauer, Confessor|San Clemente María Hofbauer, Confesor|Saint Clément-Marie Hofbauer, confesseur|Hl. Klemens Maria Hofbauer, Bekenner',
+  'S. Joannis Sarkander Martyris':
+      'St. John Sarkander, Martyr|S. João Sarkander, Mártir|San Juan Sarkander, Mártir|Saint Jean Sarkander, martyr|Hl. Johannes Sarkander, Märtyrer',
+  'S. Adalberti Episcopi et Martyris':
+      'St. Adalbert, Bishop and Martyr|S. Adalberto, Bispo e Mártir|San Adalberto, Obispo y Mártir|Saint Adalbert, évêque et martyr|Hl. Adalbert, Bischof und Märtyrer',
+  'S. Petri Chanel Presbyteri et Martyris':
+      'St. Peter Chanel, Priest and Martyr|S. Pedro Chanel, Presbítero e Mártir|San Pedro Chanel, Presbítero y Mártir|Saint Pierre Chanel, prêtre et martyr|Hl. Petrus Chanel, Priester und Märtyrer',
+  'S. Sigismundi Regis et Martyris':
+      'St. Sigismund, King and Martyr|S. Sigismundo, Rei e Mártir|San Segismundo, Rey y Mártir|Saint Sigismond, roi et martyr|Hl. Sigismund, König und Märtyrer',
+  'Beatæ Mariæ Virginis Reginæ Poloniæ':
+      'Our Lady, Queen of Poland|Nossa Senhora, Rainha da Polônia|Nuestra Señora, Reina de Polonia|Notre-Dame, Reine de Pologne|Maria, Königin von Polen',
+  'S. Floriani Martyris':
+      'St. Florian, Martyr|S. Floriano, Mártir|San Florián, Mártir|Saint Florian, martyr|Hl. Florian, Märtyrer',
+  'Beatæ Mariæ Virginis de Fatima':
+      'Our Lady of Fatima|Nossa Senhora de Fátima|Nuestra Señora de Fátima|Notre-Dame de Fatima|Unsere Liebe Frau von Fatima',
+  'S. Joannis Nepomuceni Martyris':
+      'St. John Nepomucene, Martyr|S. João Nepomuceno, Mártir|San Juan Nepomuceno, Mártir|Saint Jean Népomucène, martyr|Hl. Johannes Nepomuk, Märtyrer',
+  'S. Andreæ Bobola Martyris':
+      'St. Andrew Bobola, Martyr|S. André Bobola, Mártir|San Andrés Bobola, Mártir|Saint André Bobola, martyr|Hl. Andreas Bobola, Märtyrer',
+  'Ss. Christophori Magallanes Presbyteri et Sociorum Martyrum':
+      'Sts. Christopher Magallanes, Priest, and Companions, Martyrs|Ss. Cristóvão Magallanes, Presbítero, e Companheiros, Mártires|Santos Cristóbal Magallanes, Presbítero, y Compañeros, Mártires|Saints Christophe Magallanes, prêtre, et ses compagnons, martyrs|Hll. Christophorus Magallanes, Priester, und Gefährten, Märtyrer',
+  'S. Ritæ de Cascia Viduæ':
+      'St. Rita of Cascia, Widow|Sta. Rita de Cássia, Viúva|Santa Rita de Casia, Viuda|Sainte Rita de Cascia, veuve|Hl. Rita von Cascia, Witwe',
+  'S. Joannis Baptistæ de Rossi Confessoris':
+      'St. John Baptist de Rossi, Confessor|S. João Batista de Rossi, Confessor|San Juan Bautista de Rossi, Confesor|Saint Jean-Baptiste de Rossi, confesseur|Hl. Johannes Baptist de Rossi, Bekenner',
+  'Beatæ Mariæ Virginis Auxilii Christianorum':
+      'Our Lady Help of Christians|Nossa Senhora Auxiliadora|María Auxiliadora|Notre-Dame Auxiliatrice|Maria, Hilfe der Christen',
+  'Ss. Caroli Lwanga, Matthiæ Murumba et Sociorum Martyrum':
+      'Sts. Charles Lwanga, Matthias Mulumba and Companions, Martyrs|Ss. Carlos Lwanga, Matias Mulumba e Companheiros, Mártires|Santos Carlos Lwanga, Matías Mulumba y Compañeros, Mártires|Saints Charles Lwanga, Matthias Mulumba et leurs compagnons, martyrs|Hll. Karl Lwanga, Matthias Mulumba und Gefährten, Märtyrer',
+  'B. Bogumili Episcopi et Confessoris':
+      'Bl. Bogumil, Bishop and Confessor|Beato Bogumilo, Bispo e Confessor|Beato Bogumilo, Obispo y Confesor|Bienheureux Bogumił, évêque et confesseur|Sel. Bogumil, Bischof und Bekenner',
+  'B. Jolantæ Viduæ':
+      'Bl. Jolenta, Widow|Beata Iolanda, Viúva|Beata Yolanda, Viuda|Bienheureuse Yolande, veuve|Sel. Jolenta, Witwe',
+  'Ss. Joannis Fisher Episcopi et Thomæ More Martyrum':
+      'Sts. John Fisher, Bishop, and Thomas More, Martyrs|Ss. João Fisher, Bispo, e Tomás More, Mártires|Santos Juan Fisher, Obispo, y Tomás Moro, Mártires|Saints Jean Fisher, évêque, et Thomas More, martyrs|Hll. John Fisher, Bischof, und Thomas Morus, Märtyrer',
+  'Ss. Protomartyrum Sanctæ Romanæ Ecclesiæ':
+      'The First Martyrs of the Holy Roman Church|Santos Protomártires da Santa Igreja Romana|Santos Protomártires de la Santa Iglesia Romana|Saints premiers martyrs de la sainte Église romaine|Hll. Erstmärtyrer der heiligen römischen Kirche',
+  'S. Mariæ Goretti Virginis et Martyris':
+      'St. Maria Goretti, Virgin and Martyr|Sta. Maria Goretti, Virgem e Mártir|Santa María Goretti, Virgen y Mártir|Sainte Maria Goretti, vierge et martyre|Hl. Maria Goretti, Jungfrau und Märtyrin',
+  'Ss. Augustini Zhao Rong Presbyteri et Sociorum Martyrum':
+      'Sts. Augustine Zhao Rong, Priest, and Companions, Martyrs|Ss. Agostinho Zhao Rong, Presbítero, e Companheiros, Mártires|Santos Agustín Zhao Rong, Presbítero, y Compañeros, Mártires|Saints Augustin Zhao Rong, prêtre, et ses compagnons, martyrs|Hll. Augustinus Zhao Rong, Priester, und Gefährten, Märtyrer',
+  'Ss. Andreæ Zoerardi et Benedicti Eremitarum':
+      'Sts. Andrew Zorard and Benedict, Hermits|Ss. André Zorardo e Bento, Eremitas|Santos Andrés Zoerardo y Benito, Eremitas|Saints André Zorard et Benoît, ermites|Hll. Andreas Zoerard und Benedikt, Einsiedler',
+  'S. Brunonis Bonifatii Episcopi et Martyris':
+      'St. Bruno Boniface of Querfurt, Bishop and Martyr|S. Bruno Bonifácio de Querfurt, Bispo e Mártir|San Bruno Bonifacio de Querfurt, Obispo y Mártir|Saint Brunon-Boniface de Querfurt, évêque et martyr|Hl. Brun Bonifatius von Querfurt, Bischof und Märtyrer',
+  'B. Simonis de Lipnica Confessoris':
+      'Bl. Simon of Lipnica, Confessor|Beato Simão de Lipnica, Confessor|Beato Simón de Lipnica, Confesor|Bienheureux Simon de Lipnica, confesseur|Sel. Simon von Lipnica, Bekenner',
+  'B. Ceslai Confessoris':
+      'Bl. Ceslaus, Confessor|Beato Ceslau, Confessor|Beato Ceslao, Confesor|Bienheureux Ceslas, confesseur|Sel. Ceslaus, Bekenner',
+  'S. Sarbelii Makhluf Presbyteri et Confessoris':
+      'St. Sharbel Makhluf, Priest and Confessor|S. Charbel Makhlouf, Presbítero e Confessor|San Charbel Makhluf, Presbítero y Confesor|Saint Charbel Makhlouf, prêtre et confesseur|Hl. Scharbel Machluf, Priester und Bekenner',
+  'B. Cunegundis Virginis':
+      'Bl. Kinga (Cunegunda), Virgin|Beata Cunegundes (Kinga), Virgem|Beata Cunegunda (Kinga), Virgen|Bienheureuse Cunégonde (Kinga), vierge|Sel. Kinga (Kunigunde), Jungfrau',
+  'S. Xysti II Papæ et Sociorum Martyrum':
+      'St. Sixtus II, Pope, and Companions, Martyrs|S. Sisto II, Papa, e Companheiros, Mártires|San Sixto II, Papa, y Compañeros, Mártires|Saint Sixte II, pape, et ses compagnons, martyrs|Hl. Sixtus II., Papst, und Gefährten, Märtyrer',
+  'S. Terésiæ Benedictæ a Cruce (Edith Stein) Virginis et Martyris':
+      'St. Teresa Benedicta of the Cross (Edith Stein), Virgin and Martyr|Sta. Teresa Benedita da Cruz (Edith Stein), Virgem e Mártir|Santa Teresa Benedicta de la Cruz (Edith Stein), Virgen y Mártir|Sainte Thérèse-Bénédicte de la Croix (Edith Stein), vierge et martyre|Hl. Teresia Benedicta vom Kreuz (Edith Stein), Jungfrau und Märtyrin',
+  'Ss. Pontiani Papæ et Hippolyti Presbyteri Martyrum':
+      'Sts. Pontian, Pope, and Hippolytus, Priest, Martyrs|Ss. Ponciano, Papa, e Hipólito, Presbítero, Mártires|Santos Ponciano, Papa, e Hipólito, Presbítero, Mártires|Saints Pontien, pape, et Hippolyte, prêtre, martyrs|Hll. Pontianus, Papst, und Hippolyt, Priester, Märtyrer',
+  'Beatæ Mariæ Virginis Claromontanæ':
+      'Our Lady of Częstochowa|Nossa Senhora de Częstochowa|Nuestra Señora de Częstochowa|Notre-Dame de Częstochowa|Unsere Liebe Frau von Tschenstochau',
+  'B. Bronislavæ Virginis':
+      'Bl. Bronislava, Virgin|Beata Bronislava, Virgem|Beata Bronislava, Virgen|Bienheureuse Bronisława, vierge|Sel. Bronislawa, Jungfrau',
+  'B. Melchioris Grodziecki Martyris':
+      'Bl. Melchior Grodziecki, Martyr|Beato Melquior Grodziecki, Mártir|Beato Melchor Grodziecki, Mártir|Bienheureux Melchior Grodziecki, martyr|Sel. Melchior Grodziecki, Märtyrer',
+  'S. Petri Claver Confessoris':
+      'St. Peter Claver, Confessor|S. Pedro Claver, Confessor|San Pedro Claver, Confesor|Saint Pierre Claver, confesseur|Hl. Petrus Claver, Bekenner',
+  'Ss. Andreæ Kim Taegon Presbyteri, Pauli Chong Hasang et Sociorum Martyrum':
+      'Sts. Andrew Kim Taegon, Priest, Paul Chong Hasang and Companions, Martyrs|Ss. André Kim Taegon, Presbítero, Paulo Chong Hasang e Companheiros, Mártires|Santos Andrés Kim Taegon, Presbítero, Pablo Chong Hasang y Compañeros, Mártires|Saints André Kim Taegon, prêtre, Paul Chong Hasang et leurs compagnons, martyrs|Hll. Andreas Kim Taegon, Priester, Paul Chong Hasang und Gefährten, Märtyrer',
+  'S. Pii de Pietrelcina Confessoris':
+      'St. Pius of Pietrelcina, Confessor|S. Pio de Pietrelcina, Confessor|San Pío de Pietrelcina, Confesor|Saint Pio de Pietrelcina, confesseur|Hl. Pio von Pietrelcina, Bekenner',
+  'B. Ladislai de Gielniow Confessoris':
+      'Bl. Ladislaus of Gielniów, Confessor|Beato Ladislau de Gielniów, Confessor|Beato Ladislao de Gielniów, Confesor|Bienheureux Ladislas de Gielniów, confesseur|Sel. Ladislaus von Gielniów, Bekenner',
+  'Ss. Isaaci Jogues, Joannis de Brébeuf et Sociorum Martyrum':
+      'Sts. Isaac Jogues, John de Brébeuf and Companions, Martyrs|Ss. Isaac Jogues, João de Brébeuf e Companheiros, Mártires|Santos Isaac Jogues, Juan de Brébeuf y Compañeros, Mártires|Saints Isaac Jogues, Jean de Brébeuf et leurs compagnons, martyrs|Hll. Isaak Jogues, Johannes de Brébeuf und Gefährten, Märtyrer',
+  'B. Joannis de Dukla Confessoris':
+      'Bl. John of Dukla, Confessor|Beato João de Dukla, Confessor|Beato Juan de Dukla, Confesor|Bienheureux Jean de Dukla, confesseur|Sel. Johannes von Dukla, Bekenner',
+  'B. Vincentii Kadlubek Episcopi et Confessoris':
+      'Bl. Vincent Kadłubek, Bishop and Confessor|Beato Vicente Kadłubek, Bispo e Confessor|Beato Vicente Kadłubek, Obispo y Confesor|Bienheureux Vincent Kadłubek, évêque et confesseur|Sel. Vinzenz Kadłubek, Bischof und Bekenner',
+  'B. Jacobi Strepæ Episcopi et Confessoris':
+      'Bl. James Strzemię, Bishop and Confessor|Beato Tiago Strzemię, Bispo e Confessor|Beato Jacobo Strzemię, Obispo y Confesor|Bienheureux Jacques Strzemię, évêque et confesseur|Sel. Jakob Strzemię, Bischof und Bekenner',
+  'S. Isidori Agricolæ Confessoris':
+      'St. Isidore the Farmer, Confessor|S. Isidoro Lavrador, Confessor|San Isidro Labrador, Confesor|Saint Isidore le Laboureur, confesseur|Hl. Isidor der Bauer, Bekenner',
+  'S. Martini de Porres Confessoris':
+      'St. Martin de Porres, Confessor|S. Martinho de Porres, Confessor|San Martín de Porres, Confesor|Saint Martin de Porrès, confesseur|Hl. Martin von Porres, Bekenner',
+  'Ss. Protomartyrum Poloniæ':
+      'The First Martyrs of Poland|Santos Protomártires da Polônia|Santos Protomártires de Polonia|Saints premiers martyrs de Pologne|Hll. Erstmärtyrer Polens',
+  'S. Stanislai Kostkæ Confessoris':
+      'St. Stanislaus Kostka, Confessor|S. Estanislau Kostka, Confessor|San Estanislao de Kostka, Confesor|Saint Stanislas Kostka, confesseur|Hl. Stanislaus Kostka, Bekenner',
+  'B. Salomeæ Virginis':
+      'Bl. Salomea, Virgin|Beata Salomé, Virgem|Beata Salomé, Virgen|Bienheureuse Salomé, vierge|Sel. Salome, Jungfrau',
+  'Ss. Andreæ Dung-Lac Presbyteri et Sociorum Martyrum':
+      'Sts. Andrew Dung-Lac, Priest, and Companions, Martyrs|Ss. André Dung-Lac, Presbítero, e Companheiros, Mártires|Santos Andrés Dung-Lac, Presbítero, y Compañeros, Mártires|Saints André Dung-Lac, prêtre, et ses compagnons, martyrs|Hll. Andreas Dung-Lac, Priester, und Gefährten, Märtyrer',
+  'S. Barbaræ Virginis et Martyris':
+      'St. Barbara, Virgin and Martyr|Sta. Bárbara, Virgem e Mártir|Santa Bárbara, Virgen y Mártir|Sainte Barbe, vierge et martyre|Hl. Barbara, Jungfrau und Märtyrin',
+  'S. Joannis Didaci Cuauhtlatoatzin Confessoris':
+      'St. Juan Diego Cuauhtlatoatzin, Confessor|S. João Diego Cuauhtlatoatzin, Confessor|San Juan Diego Cuauhtlatoatzin, Confesor|Saint Juan Diego Cuauhtlatoatzin, confesseur|Hl. Juan Diego Cuauhtlatoatzin, Bekenner',
+  'Beatæ Mariæ Virginis de Guadalupe':
+      'Our Lady of Guadalupe|Nossa Senhora de Guadalupe|Nuestra Señora de Guadalupe|Notre-Dame de Guadalupe|Unsere Liebe Frau von Guadalupe',
   'Sanctæ Mariæ Sabbato':
       'Saturday of Our Lady|Santa Maria no Sábado|Santa María en Sábado|Sainte Marie le samedi|Marienmesse am Samstag',
   'Feria Quarta Cinerum':

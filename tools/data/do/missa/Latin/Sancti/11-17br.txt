@@ -1,0 +1,17 @@
+[Officium]
+BB. Rochi Gonzalez, Alphonsi Rodriguez et Joannis del Castillo Martyrum
+
+[Rank]
+BB. Rochi Gonzalez, Alphonsi Rodriguez et Joannis del Castillo Martyrum;;Duplex;;3;;vide C3a
+
+[Rule]
+vide C3a;
+Gloria
+
+[Name]
+Rochi, Alphónsi et Joánnis
+Postcommunio=Rocho, Alphónso et Joánne
+
+[Oratio]
+Deus omnípotens, qui beátos Mártyres tuos Rochum, Alphónsum et Joánnem strénuos Evangélii tui præcónes effecísti: concéde, quǽsumus; ut, quam ipsi fidem verbo et sánguine propagárunt, eádem et nos móribus ac língua fateámur.
+$Per Dominum
