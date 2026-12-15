@@ -1,0 +1,21 @@
+[Officium]
+S. Veronicæ de Julianis Virginis
+
+[Rank]
+S. Veronicæ de Julianis Virginis;;Duplex;;3;;vide C6a
+
+[Rule]
+vide C6a;
+Gloria
+
+[Oratio]
+Dómine Jesu Christe, qui beátam Verónicam Vírginem passiónis tuæ signis mirábilem effecísti: concéde propítius; ut, carnem crucifigéntes, ad gáudia ætérna perveníre mereámur:
+$Qui vivis
+
+[Secreta]
+Súscipe, miséricors Deus, quas tibi humíliter offérimus, laudis hóstias: et, interveniénte beáta Verónica Vírgine tua, fac eas nobis ad perpétuum proveníre subsídium.
+$Per Dominum
+
+[Postcommunio]
+Cælésti múnere roborátos fac nos, quǽsumus, Dómine Deus noster: beátæ Verónicæ Vírginis tuæ et exémplis ínstrui, et patrocíniis adjuvári.
+$Per Dominum

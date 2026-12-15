@@ -1,0 +1,14 @@
+[Officium]
+Beatæ Mariæ Virginis Matris Gratiæ
+
+[Rank]
+Beatæ Mariæ Virginis Matris Gratiæ;;Duplex;;3;;vide Sancti/09-12
+
+[Rule]
+vide Sancti/09-12;
+Gloria
+Prefatio=Maria=Festivitáte;
+
+[Oratio]
+Deus, qui humáno géneri beátæ Maríæ virginitáte fecúnda reparatiónis grátiam contulísti: concéde; ut, quam grátiæ Matrem appellámus in terris, ejus felíci consórtio perénniter perfruámur in cælis.
+$Per Dominum

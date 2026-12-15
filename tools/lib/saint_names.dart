@@ -7,6 +7,20 @@ library;
 
 const saintNames = <String, Map<String, String>>{
   // The feasts of particular calendars (local_feasts.dart).
+  'Sancti/05-30loc': {
+    'en': 'Ferdinand',
+    'pt': 'Fernando',
+    'es': 'Fernando',
+    'fr': 'Ferdinand',
+    'de': 'Ferdinand',
+  },
+  'Sancti/10-01loc': {
+    'en': 'Gregory',
+    'pt': 'Gregório',
+    'es': 'Gregorio',
+    'fr': 'Grégoire',
+    'de': 'Gregor',
+  },
   'Sancti/11-17br': {
     'en': 'Roque, Alphonsus and John',
     'pt': 'Roque, Afonso e João',

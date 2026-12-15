@@ -35,6 +35,18 @@ const localFeasts = <String, String>{
   'Sancti/11-17br': 'brazil',
   // The Thursday after the Sacred Heart's Friday.
   'Tempora/Pent03-4br': 'brazil',
+  // The 1962 Missal's own "Missae pro aliquibus locis" (pp. [138] ff.),
+  // this missal's files from its page images: a Common with prayers of
+  // their own.
+  'Sancti/01-23loc': 'local',
+  'Sancti/05-30loc': 'local',
+  'Sancti/06-09loc': 'local',
+  'Sancti/07-09loc': 'local',
+  'Sancti/08-03loc': 'local',
+  'Sancti/08-13loc': 'local',
+  'Sancti/09-04loc': 'local',
+  'Sancti/09-04locb': 'local',
+  'Sancti/10-01loc': 'local',
   'Sancti/03-15pl': 'poland',
   'Sancti/03-17pl': 'poland',
   'Sancti/04-23pl': 'poland',

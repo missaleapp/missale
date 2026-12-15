@@ -888,6 +888,24 @@ const _saints = {
 /// title: "en|pt|es|fr|de".
 const _feasts = {
   // The feasts of particular calendars (local_feasts.dart).
+  'S. Ildefonsi Episcopi et Confessoris':
+      'St. Ildephonsus, Bishop and Confessor|S. Ildefonso, Bispo e Confessor|San Ildefonso, Obispo y Confesor|Saint Ildefonse, évêque et confesseur|Hl. Ildefons, Bischof und Bekenner',
+  'S. Ferdinandi Regis Confessoris':
+      'St. Ferdinand, King and Confessor|S. Fernando, Rei e Confessor|San Fernando, Rey y Confesor|Saint Ferdinand, roi et confesseur|Hl. Ferdinand, König und Bekenner',
+  'Beatæ Mariæ Virginis Matris Gratiæ':
+      'Our Lady, Mother of Grace|Nossa Senhora, Mãe da Graça|Nuestra Señora, Madre de la Gracia|Notre-Dame, Mère de la grâce|Maria, Mutter der Gnade',
+  'S. Veronicæ de Julianis Virginis':
+      'St. Veronica Giuliani, Virgin|Sta. Verônica Giuliani, Virgem|Santa Verónica Giuliani, Virgen|Sainte Véronique Giuliani, vierge|Hl. Veronika Giuliani, Jungfrau',
+  'In Inventione S. Stephani Protomartyris':
+      'The Finding of St. Stephen, Protomartyr|Invenção de S. Estêvão, Protomártir|Invención de San Esteban, Protomártir|Invention de saint Étienne, protomartyr|Auffindung des hl. Erzmärtyrers Stephanus',
+  'Beatæ Mariæ Virginis titulo Refugium peccatorum':
+      'Our Lady, Refuge of Sinners|Nossa Senhora, Refúgio dos Pecadores|Nuestra Señora, Refugio de los Pecadores|Notre-Dame, Refuge des pécheurs|Maria, Zuflucht der Sünder',
+  'Beatæ Mariæ Virginis Divini Pastoris Matris':
+      'Our Lady, Mother of the Divine Shepherd|Nossa Senhora, Mãe do Divino Pastor|Nuestra Señora, Madre del Divino Pastor|Notre-Dame, Mère du divin Pasteur|Maria, Mutter des göttlichen Hirten',
+  'S. Rosæ Viterbiensis Virginis':
+      'St. Rose of Viterbo, Virgin|Sta. Rosa de Viterbo, Virgem|Santa Rosa de Viterbo, Virgen|Sainte Rose de Viterbe, vierge|Hl. Rosa von Viterbo, Jungfrau',
+  'S. Gregorii Episcopi majoris Armeniæ et Martyris':
+      'St. Gregory the Illuminator, Bishop of Greater Armenia and Martyr|S. Gregório Iluminador, Bispo da Armênia Maior e Mártir|San Gregorio el Iluminador, Obispo de la Armenia Mayor y Mártir|Saint Grégoire l’Illuminateur, évêque de la Grande Arménie et martyr|Hl. Gregor der Erleuchter, Bischof von Großarmenien und Märtyrer',
   'Beatæ Mariæ Virginis Immaculatæ de Apparecida, Brasiliæ Patronæ principalis':
       'Our Lady of the Immaculate Conception Aparecida, Principal Patroness of Brazil|Nossa Senhora da Conceição Aparecida, Padroeira principal do Brasil|Nuestra Señora de la Concepción Aparecida, Patrona principal del Brasil|Notre-Dame de la Conception Aparecida, patronne principale du Brésil|Unsere Liebe Frau von der Empfängnis von Aparecida, Hauptpatronin Brasiliens',
   'Beatæ Mariæ Virginis Omnium Gratiarum Mediatricis':

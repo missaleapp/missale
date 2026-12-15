@@ -1,0 +1,13 @@
+[Officium]
+S. Rosæ Viterbiensis Virginis
+
+[Rank]
+S. Rosæ Viterbiensis Virginis;;Duplex;;3;;vide C6a
+
+[Rule]
+vide C6a;
+Gloria
+
+[Oratio]
+Deus, qui beátam Rosam sanctárum tuárum Vírginum collégio aggregáre dignátus es: tríbue nobis, quǽsumus; ut ejus précibus et méritis a culpis ómnibus expiémur, et tuæ majestátis consórtio perfruámur ætérno.
+$Per Dominum

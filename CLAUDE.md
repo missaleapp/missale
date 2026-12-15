@@ -294,6 +294,10 @@ e-ink readers first; iOS later. Goals and requirements: `docs/quickstart.md`.
   (`_localDate` in `occasions.dart`, `PentNN-D`). Their translations: `translations/LANG.json`; the Bibles
   fill the readings, cut where the Missal stops in a verse (`_passages`: Is 55:3, Apoc 12:14); Lasance's
   matches that are another text are refused (`missalRefused` in `missal_fill.dart`).
+  The 1962 Missal's own "Missae pro aliquibus locis" (`local`): `Sancti/MM-DDloc` (`…locb` a second on the
+  same day), from its page images, those that are a Common (or another feast's Mass, by `vide` or `@` per
+  section: the Finding of St Stephen takes 26 December's sections one by one, as `vide Sancti/12-26` would
+  bring its rule's Christmas Preface and Credo) with prayers of their own; the rest are in `docs/TODO.md`.
 - Votive Masses on a day of the IV class (1960 rubrics nn. 387-389, 423), added by the app
   (`MissalCalendar._withVotives`, `MassDay.votive`) to the day's `otherMasses`, so the masthead offers
   them like Christmas's three: Our Lady's (the season's Saturday Mass DO gives nearest, C10/C10b/

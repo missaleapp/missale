@@ -1,0 +1,14 @@
+[Officium]
+Beatæ Mariæ Virginis Divini Pastoris Matris
+
+[Rank]
+Beatæ Mariæ Virginis Divini Pastoris Matris;;Duplex;;3;;vide C11
+
+[Rule]
+vide C11;
+Gloria
+Prefatio=Maria=Festivitáte;
+
+[Oratio]
+Dómine Jesu Christe, Pastor bone, qui pro óvibus tuis ánimam dedísti, nosque pópulum tuum et oves páscuæ tuæ in Cruce pendens Matri Vírgini commendásti: ipsa interveniénte concéde; ut, te Pastórem nostrum sequéntes in terris, ad páscua ætérnæ vitæ perducámur in cælis:
+$Qui vivis

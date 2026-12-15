@@ -1,6 +1,6 @@
 # Messbuch von P. Schott (1894)
 
-820 sections now read as it has them.
+822 sections now read as it has them.
 
 ## Replaced, beside this missal's translation
 ```
@@ -3529,6 +3529,16 @@ Sancti/08-03 [Offertorium] (p. 102, words 0.86)
   ours:     Die Apostel erwählten Stephanus zum Leviten, einen Mann voll Glauben und Heiligen Geistes; ihn steinigten die Juden, während er betete und sprach: Herr Jesus, nimm meinen Geist auf, alleluja.
 ```
 ```
+Sancti/08-03loc [Secreta] (p. 102, words 0.64)
+  book: Nimm auf, o Herr, die Gaben zum Gedächtnis Deiner Heiligen, auf dass, wie das Leiden dieselben verherrlichte, unsere Andacht uns rein von Sünde mache.
+  ours:     Nimm an, o Herr, die Gaben zum Gedächtnis Deiner Heiligen, damit, wie das Leiden sie glorreich gemacht hat, so die Andacht uns schuldlos mache.
+```
+```
+Sancti/08-03loc [Offertorium] (p. 102, words 0.86)
+  book: Es wählten die Apostel den Stephanus zum Diakon, einen Mann voll des Glaubens und des Heil. Geistes; ihn steinigten die Juden, da er betete und sprach: Herr Jesus, nimm meinen Geist auf, Alleluja.
+  ours:     Die Apostel erwählten Stephanus zum Leviten, einen Mann voll Glauben und Heiligen Geistes; ihn steinigten die Juden, während er betete und sprach: Herr Jesus, nimm meinen Geist auf, alleluja.
+```
+```
 Sancti/12-25m1 [Secreta] (p. 88, words 0.61)
   book: Genehm sei Dir, o Herr, die Opfergabe der heutigen Festesfeier; auf dass wir mit dem Beistande Deiner Gnade durch diese hochheilige Verbindung nach dem Ebenbild dessen erfunden werden, durch den unsere Natur mit Dir vereint ist.
   ours:     Wohlgefällig sei Dir, o Herr, wir bitten Dich, die Opfergabe des heutigen Festes, damit wir durch Deine Gnade in diesem hochheiligen Austausch in Seiner Gestalt erfunden werden, in dem unser Wesen mit Dir ist:
@@ -4587,6 +4597,7 @@ Sancti/10-20 [Introitus] (p. 747, words 0.65)
 - Sancti/11-02m1 [Secreta]: daß → dass
 - Sancti/11-03secm1 [Secreta]: daß → dass
 - Sancti/08-03 [Secreta]: Gedächtniß → Gedächtnis; daß → dass
+- Sancti/08-03loc [Secreta]: Gedächtniß → Gedächtnis; daß → dass
 - Sancti/12-25m1 [Secreta]: daß → dass
 - Sancti/08-28cc [Secreta]: daß → dass; Glorie → (Latin, left out)
 - Sancti/09-18 [Offertorium]: fie → sie; demüthigte → demütigte
@@ -5212,6 +5223,7 @@ Sancti/10-20 [Introitus] (p. 747, words 0.65)
 - Sancti/08-10 [Graduale]: p. 690: minavit
 - Sancti/08-10 [Offertorium]: p. 985: Juli, Juli, Juli, Juli, Juli, Juli
 - Sancti/08-03 [Introitus]: verses not one to one (p. 98) [3]: Es sißen Fürften und reden wider mich, und Frevler verfolgen mich. Hilf mir, Herr, mein Gott; denn dein Knecht übet sich in deinen Sagungen. Pſalm. Fest des hl. Erzmartyrers Stephanus. mini. Gloria Patri. Glückselig die, ſo makellofen Wandels sind, die im Gefeße des Herrn einhergehen. Ehre sei dem Vau. s. w. Die Collecte erfleht uns die wichtige Christenpflicht der Feindesliebe, von welcher der hl. Stephanus ein so herrliches Beispiel gegeben.
+- Sancti/08-03loc [Introitus]: verses not one to one (p. 98) [3]: Es sißen Fürften und reden wider mich, und Frevler verfolgen mich. Hilf mir, Herr, mein Gott; denn dein Knecht übet sich in deinen Sagungen. Pſalm. Fest des hl. Erzmartyrers Stephanus. mini. Gloria Patri. Glückselig die, ſo makellofen Wandels sind, die im Gefeße des Herrn einhergehen. Ehre sei dem Vau. s. w. Die Collecte erfleht uns die wichtige Christenpflicht der Feindesliebe, von welcher der hl. Stephanus ein so herrliches Beispiel gegeben.
 - Sancti/12-25m1 [Oratio]: p. 84: III, Frankenkönigé, auffezte
 - Sancti/12-25m1 [Introitus]: p. 84: Eit
 - Sancti/12-08o [Postcommunio]: p. 501: "Jungfrau"
@@ -5327,10 +5339,11 @@ Sancti/10-20 [Introitus] (p. 747, words 0.65)
 - Commune/GratiarumActio [Secreta]: p. 849: garbled
 - Sancti/10-31 [Offertorium]: p. 798: ihMunde, hosaredCO, Diab
 - Tempora/Pent03-4br [Offertorium]: p. 394: debris: a number
+- Sancti/01-23loc [Postcommunio]: p. 271: Sacramensupplemen, fühlbarer, Sacrafeierte, Uebertragung, Geläute, Abbetung
 
 # Messbuch von P. Pachtler (1863)
 
-351 sections now read as it has them.
+352 sections now read as it has them.
 
 ## Replaced, beside this missal's translation
 ```
@@ -6924,6 +6937,11 @@ Sancti/08-03 [Postcommunio] (p. 88, words 0.54)
   ours:     Die empfangenen Geheimnisse mögen uns helfen, o Herr, und uns auf die Fürsprache des heiligen Stephanus, Deines Martyrers, durch immerwährenden Schutz stärken.
 ```
 ```
+Sancti/08-03loc [Postcommunio] (p. 88, words 0.54)
+  book: Herr, die hl. Geheimnisse, welche wir empfingen, mögen uns helfen: und uns, auf die Fürbitte Deines hl. Martyrers Stephanus, durch ewigen Schutz kräftigen.
+  ours:     Die empfangenen Geheimnisse mögen uns helfen, o Herr, und uns auf die Fürsprache des heiligen Stephanus, Deines Martyrers, durch immerwährenden Schutz stärken.
+```
+```
 Sancti/01-29 [Oratio] (p. 640, words 0.88)
   book: O Gott, der Du zum Heile der Seelen gewollt hast, dass Dein hl. Bekenner und Bischof Franz Allen Alles werde; verleihe gnädig, dass wir von der Süßigkeit Deiner Liebe erfüllt werden, und unter der Leitung seiner Vorschriften und unter Vermittlung seiner Verdienste die ewigen Freuden erlangen.
   ours:     O Gott, der Du gewollt hast, dass der heilige Franz, Dein Bekenner und Bischof, zum Heile der Seelen allen alles werde, verleihe gnädig, dass wir, von der Süßigkeit Deiner Liebe durchdrungen, unter der Leitung seiner Mahnungen und mit der Hilfe seiner Verdienste die ewigen Freuden erlangen.
@@ -7342,6 +7360,7 @@ Sancti/08-10 [Oratio] (p. 699, words 0.83)
 - Sancti/11-02m1 [Oratio]: conditor → (Latin, left out); Sün → Für; daß → dass; Nachlaffung → Nachlassung; burch → durch
 - Sancti/11-03secm1 [Oratio]: conditor → (Latin, left out); Sün → Für; daß → dass; Nachlaffung → Nachlassung; burch → durch
 - Sancti/08-03 [Postcommunio]: Schut → Schuf
+- Sancti/08-03loc [Postcommunio]: Schut → Schuf
 - Sancti/01-29 [Oratio]: Süßig feit → Süßigfeit; daß → dass; daß → dass; Süßigfeit → Süßigkeit
 - Sancti/08-02 [Introitus]: Geset → Gesetz
 - Sancti/08-02 [Oratio]: Sprößlingen → Sprösslingen; laß → lass
@@ -8174,6 +8193,7 @@ Sancti/08-10 [Oratio] (p. 699, words 0.83)
 - Sancti/08-06 [Graduale]: verses not one to one (p. 698) [4]: Ps. 44, 3. Schön von Gestalt bist du vor den Menschenkindern, Anmuth ist ausgegofsen über deine Lippen. B. 2. Es quillt mein Herz von guter Nede; ich finge mein Lied für den König. Allel., Allel. Weish. 7, 26. Er ist der Glanz des ewigen Lichtes, der mackellose Spiegel und das Bild seiner Güte. Allel.
 - Sancti/11-02m1 [Postcommunio]: p. 739: entledigest
 - Sancti/11-03secm1 [Postcommunio]: p. 739: entledigest
+- Sancti/08-03loc [Oratio]: p. 97: names {Thomas}
 - Sancti/12-25m1 [Oratio]: p. 73: ten, my, leuchgewähre
 - Sancti/12-25m1 [Introitus]: verses not one to one (p. 73) [3]: Ps. 2, 7. Der Herr hat zu mir gesagt: „Du bist mein Sohn, heute habe ich dich gezeuget." Gloria Patri... V. 1. Warum toben die Heiden: und sinnen die Völker auf Eitles? Ehre sei dem V... Der Herr hat zu mir...
 - Sancti/12-25m1 [Graduale]: p. 74: Aulet
@@ -8286,10 +8306,12 @@ Sancti/08-10 [Oratio] (p. 699, words 0.83)
 - Sancti/07-15br [Secreta]: p. -25: ent, Abhandlung, Hochschäßung, Paderborn, Militärstationen, Standquartieren
 - Sancti/07-15br [Postcommunio]: p. 787: Ablaffes, erseye, w, G, jedesmaí, einschaltet
 - Tempora/Pent03-4br [Communio]: p. 661: Wos, reim, Potcommunion, Sunden, Chr, dupl
+- Sancti/01-23loc [Secreta]: p. 574: empfeh
+- Sancti/01-23loc [Postcommunio]: p. 574: "N." or a name
 
 # Messbuch von M. A. Wickel (1845)
 
-495 sections now read as it has them.
+496 sections now read as it has them.
 
 ## Replaced, beside this missal's translation
 ```
@@ -10498,6 +10520,11 @@ Sancti/08-03 [Communio] (p. 52, words 0.92)
   ours:     Ich sehe die Himmel offen und Jesus zur Rechten der Kraft Gottes stehen; Herr Jesus, nimm meinen Geist auf und rechne ihnen diese Sünde nicht an.
 ```
 ```
+Sancti/08-03loc [Communio] (p. 52, words 0.92)
+  book: Ich sehe den Himmel offen, und Jesum zur Rechten Gottes stehen; Herr Jesu! nimm meinen Geist auf! Rechne ihnen dieses nicht zur Sünde!
+  ours:     Ich sehe die Himmel offen und Jesus zur Rechten der Kraft Gottes stehen; Herr Jesus, nimm meinen Geist auf und rechne ihnen diese Sünde nicht an.
+```
+```
 Sancti/12-25m1 [Postcommunio] (p. 47, words 0.69)
   book: Wir bitten Dich, Herr, unser Gott! verleihe, dass wir, die wir durch die Wiederholung der heiligsten Geheimnisse die Geburt unsers Herrn Jesu Christi mit Freude feiern, auch durch einen hl. Lebenswandel Seiner Gemeinschaft teilhaftig zu werden verdienen.
   ours:     Gib uns, wir bitten Dich, o Herr, unser Gott, dass wir, die wir uns freuen, die Geburt unseres Herrn Jesus Christus in den Geheimnissen zu feiern, durch würdigen Wandel zu Seiner Gemeinschaft zu gelangen verdienen:
@@ -12092,6 +12119,9 @@ Sancti/02-10 [Oratio] (p. 416, words 0.79)
 - Sancti/08-10 [Offertorium]: p. 19: ebrfurchtsvoll, herabsenkend, Orfergaben, anzunehdurch, men, reichhet
 - Sancti/08-03 [Graduale]: verses not one to one (p. 51) [4]: Es figen die Fürsten und reden wider mich, und Gottlose verfolgen mich ; hilf mir, Herr, mein Gott! Rette mich nach Deiner Barmherzigkeit. Alleluja! Alleluja! Psalm 118. Ich sehe den Himmel offen, und Jesum zur Rechten Gottes stehen. Alleluja! Apostelgeſch. 7, 55.
 - Sancti/08-03 [Introitus]: p. 50: debris: a number
+- Sancti/08-03loc [Graduale]: verses not one to one (p. 51) [4]: Es figen die Fürsten und reden wider mich, und Gottlose verfolgen mich ; hilf mir, Herr, mein Gott! Rette mich nach Deiner Barmherzigkeit. Alleluja! Alleluja! Psalm 118. Ich sehe den Himmel offen, und Jesum zur Rechten Gottes stehen. Alleluja! Apostelgeſch. 7, 55.
+- Sancti/08-03loc [Introitus]: p. 50: debris: a number
+- Sancti/08-03loc [Oratio]: p. 50: unlike ours (length 1.05, words 0.52)
 - Sancti/12-25m1 [Oratio]: p. 46: debris: a second sentence
 - Sancti/12-25m1 [Introitus]: p. 46: debris: a number
 - Sancti/12-25m1 [Graduale]: verses not one to one (p. 46) [3]: Bei Dir ist die Herrschaft am Tage Deiner Kraft; im Glanze der Heiligen; aus dem Innern erzeugt' Ich Dich vor dem Morgensterne ic. Es sprach der Herr zu Meinem Herrn : Seze Dich zu Meiner Rechten, bis Ich Deine Feinde zum Schemel Deiner Füße lege. Alleluja! Alleluja! Pfalm 109, Der Herr hat zu Mir gesagt: Du bist Mein Sohn, heute hab' Ich Dich gezeuget. Alleluja! Pſalm 2, 7.
@@ -12227,3 +12257,4 @@ Sancti/02-10 [Oratio] (p. 416, words 0.79)
 - Commune/ConsecratioEpiscopi [Postcommunio]: p. 621: garbled
 - Commune/ReconciliatioEcclesiae [Oratio]: p. 0: XI, Communiongebete, Schußgebete, allerfeligst, Weihuachtsfeste, Pflugftfeste
 - Sancti/10-31 [Offertorium]: p. 377: nd
+- Sancti/06-09loc [Oratio]: p. 0: XI, Communiongebete, Schußgebete, allerfeligst, Weihuachtsfeste, Pflugftfeste

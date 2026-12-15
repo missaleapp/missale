@@ -1,0 +1,17 @@
+[Officium]
+S. Gregorii Episcopi majoris Armeniæ et Martyris
+
+[Rank]
+S. Gregorii Episcopi majoris Armeniæ et Martyris;;Duplex;;3;;vide C2
+
+[Rule]
+vide C2;
+Gloria
+
+[Name]
+Gregórii
+Postcommunio=Gregório
+
+[Oratio]
+Deus, qui per beátum Gregórium Pontíficem et Mártyrem tuum Arméniæ gentis pópulum regémque veræ fídei lucem recípere tribuísti: da Ecclésiæ tuæ de tantis gaudére triúmphis, et apud te méritis ejúsdem et précibus adjuvári.
+$Per Dominum

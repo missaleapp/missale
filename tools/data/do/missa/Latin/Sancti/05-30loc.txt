@@ -1,0 +1,16 @@
+[Officium]
+S. Ferdinandi Regis Confessoris
+
+[Rank]
+S. Ferdinandi Regis Confessoris;;Duplex;;3;;vide C5-1
+
+[Rule]
+vide C5-1;
+Gloria
+
+[Name]
+Postcommunio=Ferdinándo
+
+[Oratio]
+Deus, qui beáto Confessóri tuo Ferdinándo prœliári prœ́lia tua et fídei inimícos superáre dedísti: concéde; ut, ejus nos intercessióne muníti, ab hóstibus mentis et córporis liberémur.
+$Per Dominum

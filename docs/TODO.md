@@ -137,17 +137,23 @@ first:
 
 - [ ] **The 1962 Missal's own "Missae pro aliquibus locis"** (`data/sources/missale62.pdf`, pp. [138]
       to [218]; then the "Commune Sanctorum pro aliquibus locis", pp. [222] ff.), written as this
-      missal's files from the page images, like the votive Masses. Not covered yet:
-  - [ ] Our Lady: of Good Counsel (26 Apr), Queen of All Saints and Mother of Fair Love (8 May),
-        Mother of Grace (9 Jun), of Perpetual Help (27 Jun), Refuge of Sinners (13 Aug), Mother of
-        the Divine Shepherd (4 Sep), of the Miraculous Medal (27 Nov).
-  - [ ] The Most Holy Redeemer (23 Oct), the Holy Relics (5 Nov), All Holy Popes (4 Jul), the
-        Finding of St Stephen (3 Aug).
-  - [ ] Saints: Gaspar del Bufalo (3 Jan), Ildephonsus (23 Jan), Margaret of Cortona (21 Feb),
-        Louise de Marillac (15 Mar), Benedict Joseph Labre (16 Apr), Joseph Cottolengo (29 Apr),
-        Isidore the Farmer (15 May; DO's USA file has him on 25 Oct), Ferdinand (30 May), John Francis
-        Regis (16 Jun), Veronica Giuliani (9 Jul), Emygdius (11 Aug), Roch (16 Aug), Helena (18 Aug),
-        Catherine of Genoa (15 Sep), Leonard of Port Maurice (26 Nov).
+      missal's files from the page images, like the votive Masses.
+  - [x] Those that are a Common with prayers of their own (2026-12-14, `Sancti/MM-DDloc`):
+        Ildephonsus (23 Jan), Ferdinand (30 May), Mother of Grace (9 Jun), Veronica Giuliani
+        (9 Jul), the Finding of St Stephen (3 Aug), Refuge of Sinners (13 Aug), Mother of the Divine
+        Shepherd and Rose of Viterbo (4 Sep), Gregory the Illuminator (1 Oct). Roch (16 Aug) left
+        out: St Joachim, II class, always outranks him.
+  - [ ] Our Lady, whole proper Masses: of Good Counsel (26 Apr), Queen of All Saints and Mother of
+        Fair Love (8 May), of Perpetual Help (27 Jun), of the Miraculous Medal (27 Nov); Mother of
+        Mercy (a Common's, but on the Saturday before the fourth Sunday of July: a movable date).
+  - [ ] The Most Holy Redeemer (23 Oct), the Holy Relics (5 Nov), All Holy Popes (4 Jul).
+  - [ ] Saints with proper Masses: Gaspar del Bufalo (3 Jan), Margaret of Cortona (21 Feb, a
+        Common with her own prayers and Epistle), Louise de Marillac (15 Mar), Benedict Joseph Labre
+        (16 Apr), Joseph Cottolengo (29 Apr), Isidore the Farmer (15 May; DO's USA file has him on
+        25 Oct), John Francis Regis (16 Jun), Emygdius (11 Aug), Helena (18 Aug), Catherine of Genoa
+        (15 Sep), Leonard of Port Maurice (26 Nov).
+  - [ ] The appendix's Help of Christians (24 May) is the Common of Our Lady with its own Collect,
+        Secret and Postcommunion; the Polish file offered now has another Offertory and Communion.
   - [ ] The other Masses it gives for Saints of the general calendar (Ambrose, Francis de Sales,
         Benedict, Anthony, Vincent de Paul, Laurence of Brindisi, John Vianney, Bernard, Augustine,
         Teresa, Charles, John of the Cross): another Mass of the same feast, offered beside it.
@@ -156,8 +162,10 @@ first:
     American Martyrs, Stanislaus Kostka (the Polish file's).
 - [ ] **Spain** (the Spanish-speaking users after Latin America): Our Lady of the Pillar (12 Oct,
       I class), St Isidore of Madrid, St Ferdinand, Our Lady of Montserrat (27 Apr), St Teresa and
-      St James as Spain keeps them. Gubianas's *El misal de los fieles* (1917, public domain,
-      `.cache/gubianas`) prints the Pillar's Mass in Latin and Spanish: its Spanish may be used too.
+      St James as Spain keeps them. The Pillar's Mass of the 1950s and 1960s is a whole proper
+      ("Colúmnam ducem", Ecclus 24:5-13, "In petra exaltávit", Luke 11:27-28; Ribera's *Misal
+      diario*, 1957, pp. 1374 ff., its Latin only); Gubianas (1917, public domain) prints an older
+      one (the Visitation's Introit, the Common of Our Lady), not to be used for 1962.
 - [ ] **Latin America**: St Rose of Lima as Patroness of the Americas (I class; the general
       calendar's Mass, raised), Our Lady of Luján (Argentina), of Copacabana (Bolivia), of Coromoto
       (Venezuela), St Mariana of Jesus (Ecuador, 26 May), St Francis Solano, St Turibius as
@@ -168,8 +176,9 @@ first:
       class), Our Lady of Fatima with Portugal's own Mass (DO's USA file takes Lourdes's), Bl. Nuno,
       St Theotonius (18 Feb), St John de Brito (Portugal too). Source: a Portuguese hand missal with
       the "Próprio de Portugal" (e.g. Freitas Barros's *Missal Romano Quotidiano*, 1955: Latin only).
-- [ ] **Brazil, what is left**: St Rose of Lima and St Anthony as Brazil raised them (the general
-      calendar's Masses, another class), the dioceses' patrons and titular feasts (Keckeisen's
+- [ ] **Brazil, what is left**: St Rose of Lima (I class) and St Anthony (II class) as Brazil keeps
+      them: the general calendar's Masses at another class, which a second chip of the same title
+      would only confuse (a class of the day's own Mass by region would do it); the dioceses' patrons and titular feasts (Keckeisen's
       "Missas próprias no Brasil", pp. 1116–1154); Guadalupe as I class (DO's Brazilian calendar).
 - [ ] **France**: St Joan of Arc (30 May, II class), St Bernadette (16 Apr), St Genevieve (3 Jan,
       Paris), St Clotilde (3 Jun), Our Lady of La Salette, St Louis-Marie Grignion de Montfort (28

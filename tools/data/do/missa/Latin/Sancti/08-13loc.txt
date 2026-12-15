@@ -1,0 +1,14 @@
+[Officium]
+Beatæ Mariæ Virginis titulo Refugium peccatorum
+
+[Rank]
+Beatæ Mariæ Virginis titulo Refugium peccatorum;;Duplex;;3;;vide C11
+
+[Rule]
+vide C11;
+Gloria
+Prefatio=Maria=Festivitáte;
+
+[Oratio]
+Omnípotens et miséricors Deus, qui in beáta semper Vírgine María peccatórum refúgium et auxílium collocásti: concéde; ut, ipsa protegénte, a culpis ómnibus absolúti, misericórdiæ tuæ efféctum felícem consequámur.
+$Per Dominum

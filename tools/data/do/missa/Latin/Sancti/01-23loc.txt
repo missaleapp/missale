@@ -1,0 +1,21 @@
+[Officium]
+S. Ildefonsi Episcopi et Confessoris
+
+[Rank]
+S. Ildefonsi Episcopi et Confessoris;;Duplex;;3;;vide C4a
+
+[Rule]
+vide C4a;
+Gloria
+
+[Oratio]
+Deus, qui per gloriosíssimam Fílii tui Matrem beátum Ildefónsum Confessórem tuum atque Pontíficem, misso de thesáuris cæléstibus múnere, decorásti: concéde propítius; ut, per ejus preces et mérita, múnera capiámus ætérna.
+$Per eundem
+
+[Secreta]
+Sancti Ildefónsi Confessóris tui atque Pontíficis, quǽsumus, Dómine, ánnua solémnitas pietáti tuæ nos reddat accéptos: ut, per hæc piæ placatiónis offícia, et illum beáta retribútio comitétur, et nobis grátiæ tuæ dona concíliet.
+$Per Dominum
+
+[Postcommunio]
+Deus, fidélium remunerátor animárum: præsta; ut beáti Ildefónsi Confessóris tui atque Pontíficis, cujus venerándam celebrámus festivitátem, précibus indulgéntiam consequámur.
+$Per Dominum
