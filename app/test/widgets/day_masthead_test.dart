@@ -53,4 +53,35 @@ void main() {
     expect(find.byType(VestmentIcon), findsNothing);
     expect(find.text(rank()), findsOneWidget);
   });
+
+  testWidgets('e-ink chips: black text, white on the selected one', (
+    tester,
+  ) async {
+    await tester.pumpWidget(
+      MaterialApp(
+        theme: buildTheme(AppTheme.eink, 'EB Garamond'),
+        home: Scaffold(
+          body: Row(
+            children: [
+              ChoiceChip(
+                label: const Text('chosen'),
+                selected: true,
+                onSelected: (_) {},
+              ),
+              ChoiceChip(
+                label: const Text('other'),
+                selected: false,
+                onSelected: (_) {},
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+    Color? colorOf(String text) => DefaultTextStyle.of(
+      tester.element(find.text(text)),
+    ).style.color;
+    expect(colorOf('chosen'), Colors.white);
+    expect(colorOf('other'), Colors.black);
+  });
 }

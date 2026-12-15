@@ -186,15 +186,20 @@ ThemeData buildTheme(AppTheme kind, String font) {
                   : Colors.white,
             ),
             checkmarkColor: Colors.white,
-            labelStyle: WidgetStateTextStyle.resolveWith(
-              (s) => TextStyle(
-                color: s.contains(WidgetState.selected)
+            // The chip resolves only its label's colour by state (a
+            // WidgetStateTextStyle loses it: the unselected labels went
+            // blank); ChoiceChip puts secondaryLabelStyle over it when
+            // selected.
+            labelStyle: TextStyle(
+              color: WidgetStateColor.resolveWith(
+                (s) => s.contains(WidgetState.selected)
                     ? Colors.white
                     : Colors.black,
-                fontWeight: s.contains(WidgetState.selected)
-                    ? FontWeight.bold
-                    : null,
               ),
+            ),
+            secondaryLabelStyle: const TextStyle(
+              color: Colors.white,
+              fontWeight: FontWeight.bold,
             ),
           )
         : null,
