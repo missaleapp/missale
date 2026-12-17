@@ -28,7 +28,7 @@ e-ink readers first; iOS later. Goals and requirements: `docs/quickstart.md`.
   - `lib/features/<name>/` — screens: about (from Settings: version, the sources as `data/SOURCES.md`
     lists them, the licences; `appVersion` must match pubspec's, `test/widgets/about_test.dart`), feedback (Settings › "Report a problem": the app's details,
     version, device, settings, the Mass and position read, copied as JSON and sent in the form's
-    address after `#r=`; `feedbackUrl` empty until the site exists, then the e-mail address is given;
+    address after `#r=` of `feedbackUrl`, the site `missale-feedback` (https://missale-feedback.olenscki.com/); without a browser the e-mail address is given;
     channel `missale/device`; the site's specification and prompt, `docs/feedback-site.md`), home, ordinary (screen, section view, contents menu, the added prayers' chooser), settings,
     chant (`chant_screens.dart` the library and a score screen on the reader; `chant_in_mass.dart`
     where each part's score goes in the Ordinary: a Latin phrase of its section)

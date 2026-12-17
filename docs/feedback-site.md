@@ -2,14 +2,13 @@
 
 **Built instead as `missale-feedback`** (a repository of its own: FastAPI and SQLite on the family's
 Raspberry Pi 5, behind the Cloudflare Tunnel, at `https://missale-feedback.olenscki.com`; its README
-says how to set it up). It follows this specification but for the hosting, and keeps the report's
+says how to set it up). Live since 2026-12-17, and the app's `feedbackUrl`. It follows this specification but for the hosting, and keeps the report's
 format, the kinds and areas, and the digest's JSON. The prompt below is kept as the specification.
 
 The app's Settings › "Report a problem or suggest an improvement" copies the app's details to the
-clipboard and opens a form (`feedbackUrl` in `app/lib/features/feedback/feedback.dart`; empty until
-the site exists, and the app then gives the e-mail address instead). This file is the prompt for
-whoever builds that site: give everything below the line to an LLM (Claude Code works well), then
-put the site's address in `feedbackUrl`.
+clipboard and opens a form (`feedbackUrl` in `app/lib/features/feedback/feedback.dart`; where no
+browser opens it, an e-reader's, the app gives the e-mail address instead). This file was the prompt
+for whoever built that site: everything below the line, given to an LLM (Claude Code works well).
 
 ---
 

@@ -10,9 +10,9 @@ import '../about/about_screen.dart';
 import '../settings/settings.dart';
 
 /// The form where problems and suggestions are sent (a site of its own,
-/// `docs/feedback-site.md`). Empty until it exists: the app then gives the
-/// address [feedbackEmail] instead.
-const feedbackUrl = '';
+/// `docs/feedback-site.md`). Empty, the app would give the address
+/// [feedbackEmail] instead, as it does when no browser opens it.
+const feedbackUrl = 'https://missale-feedback.olenscki.com/';
 
 /// Where to write when the form cannot be opened.
 const feedbackEmail = 'missale.app@gmail.com';
