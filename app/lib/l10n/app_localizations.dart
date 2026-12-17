@@ -751,6 +751,36 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'The app\'s code is under the MIT License; the texts written for this missal under the Creative Commons Attribution 4.0 License (CC BY 4.0).'**
   String get aboutOwnLicence;
+
+  /// No description provided for @feedback.
+  ///
+  /// In en, this message translates to:
+  /// **'Report a problem or suggest an improvement'**
+  String get feedback;
+
+  /// No description provided for @feedbackNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Opens a form; the app\'s details are copied for you to paste there'**
+  String get feedbackNote;
+
+  /// No description provided for @feedbackCopied.
+  ///
+  /// In en, this message translates to:
+  /// **'The app\'s details are copied: paste them into the form.'**
+  String get feedbackCopied;
+
+  /// No description provided for @feedbackByEmail.
+  ///
+  /// In en, this message translates to:
+  /// **'The app\'s details are copied. Write to {email} and paste them into your message.'**
+  String feedbackByEmail(String email);
+
+  /// No description provided for @feedbackNoBrowser.
+  ///
+  /// In en, this message translates to:
+  /// **'No browser could be opened. Go to {url} or write to {email}, and paste the details copied.'**
+  String feedbackNoBrowser(String url, String email);
 }
 
 class _AppLocalizationsDelegate

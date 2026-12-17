@@ -1,5 +1,9 @@
 package app.missale
 
+import android.content.ActivityNotFoundException
+import android.content.Intent
+import android.net.Uri
+import android.os.Build
 import android.view.KeyEvent
 import io.flutter.embedding.android.FlutterActivity
 import io.flutter.embedding.engine.FlutterEngine
@@ -27,6 +31,38 @@ class MainActivity : FlutterActivity() {
                 result.success(mapOf("xdpi" to m.xdpi.toDouble(), "density" to m.density.toDouble()))
             } else {
                 result.notImplemented()
+            }
+        }
+        // Reporting a problem (lib/features/feedback/feedback.dart): the device,
+        // for the report, and the form opened in the browser. An e-reader may
+        // have no browser: "open" answers false and the app says where to write.
+        MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "missale/device").setMethodCallHandler { call, result ->
+            when (call.method) {
+                "info" -> {
+                    val info = packageManager.getPackageInfo(packageName, 0)
+                    @Suppress("DEPRECATION")
+                    val build = if (Build.VERSION.SDK_INT >= 28) info.longVersionCode else info.versionCode.toLong()
+                    result.success(
+                        mapOf(
+                            "manufacturer" to Build.MANUFACTURER,
+                            "model" to Build.MODEL,
+                            "android" to Build.VERSION.RELEASE,
+                            "sdk" to Build.VERSION.SDK_INT,
+                            "version" to (info.versionName ?: ""),
+                            "build" to build,
+                        ),
+                    )
+                }
+                "open" -> {
+                    val opened = try {
+                        startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(call.arguments as String)))
+                        true
+                    } catch (e: ActivityNotFoundException) {
+                        false
+                    }
+                    result.success(opened)
+                }
+                else -> result.notImplemented()
             }
         }
         // The home-screen widget's data (DayWidget.kt, lib/data/day_widget.dart).

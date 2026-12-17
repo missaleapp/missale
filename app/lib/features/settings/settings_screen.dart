@@ -10,6 +10,7 @@ import '../../ui/theme.dart';
 import '../../ui/widgets/reading_styles.dart';
 import '../../ui/widgets/row_view.dart';
 import '../about/about_screen.dart';
+import '../feedback/feedback.dart';
 import '../ordinary/section_view.dart';
 import 'settings.dart';
 
@@ -27,9 +28,12 @@ Map<BilingualLayout, String> _layoutLabels(AppLocalizations l) => {
 };
 
 class SettingsScreen extends StatelessWidget {
-  const SettingsScreen({super.key, required this.settings});
+  const SettingsScreen({super.key, required this.settings, this.reading});
 
   final Settings settings;
+
+  /// What the reader that opened Settings shows, for a problem report.
+  final ReadingReport? reading;
 
   @override
   Widget build(BuildContext context) {
@@ -219,6 +223,13 @@ class SettingsScreen extends StatelessWidget {
                         builder: (_) => const AboutScreen(),
                       ),
                     ),
+                  ),
+                  ListTile(
+                    contentPadding: const EdgeInsets.symmetric(horizontal: 20),
+                    title: Text(l.feedback),
+                    subtitle: Text(l.feedbackNote),
+                    trailing: Icon(Icons.feedback_outlined, color: p.ornament),
+                    onTap: () => sendFeedback(context, s, reading: reading),
                   ),
                 ],
               ),

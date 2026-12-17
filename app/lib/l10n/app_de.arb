@@ -107,5 +107,10 @@
   "aboutFontList": "Die Leseschriften; Junicode auch für ℣ ℟ ✠",
   "publicDomain": "Gemeinfrei",
   "aboutLicences": "Lizenzen",
-  "aboutOwnLicence": "Der Code der App steht unter der MIT-Lizenz, die für dieses Messbuch geschriebenen Texte unter der Lizenz Creative Commons Namensnennung 4.0 (CC BY 4.0)."
+  "aboutOwnLicence": "Der Code der App steht unter der MIT-Lizenz, die für dieses Messbuch geschriebenen Texte unter der Lizenz Creative Commons Namensnennung 4.0 (CC BY 4.0).",
+  "feedback": "Fehler melden oder Verbesserung vorschlagen",
+  "feedbackNote": "Öffnet ein Formular; die Angaben der App werden kopiert, damit Sie sie dort einfügen",
+  "feedbackCopied": "Die Angaben der App sind kopiert: Fügen Sie sie in das Formular ein.",
+  "feedbackByEmail": "Die Angaben der App sind kopiert. Schreiben Sie an {email} und fügen Sie sie in Ihre Nachricht ein.",
+  "feedbackNoBrowser": "Es ließ sich kein Browser öffnen. Besuchen Sie {url} oder schreiben Sie an {email} und fügen Sie die kopierten Angaben ein."
 }

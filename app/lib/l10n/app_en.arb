@@ -151,5 +151,27 @@
   "aboutFontList": "The reading fonts; Junicode also for ℣ ℟ ✠",
   "publicDomain": "Public domain",
   "aboutLicences": "Licences",
-  "aboutOwnLicence": "The app's code is under the MIT License; the texts written for this missal under the Creative Commons Attribution 4.0 License (CC BY 4.0)."
+  "aboutOwnLicence": "The app's code is under the MIT License; the texts written for this missal under the Creative Commons Attribution 4.0 License (CC BY 4.0).",
+  "feedback": "Report a problem or suggest an improvement",
+  "feedbackNote": "Opens a form; the app's details are copied for you to paste there",
+  "feedbackCopied": "The app's details are copied: paste them into the form.",
+  "feedbackByEmail": "The app's details are copied. Write to {email} and paste them into your message.",
+  "@feedbackByEmail": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "feedbackNoBrowser": "No browser could be opened. Go to {url} or write to {email}, and paste the details copied.",
+  "@feedbackNoBrowser": {
+    "placeholders": {
+      "url": {
+        "type": "String"
+      },
+      "email": {
+        "type": "String"
+      }
+    }
+  }
 }

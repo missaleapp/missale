@@ -107,5 +107,10 @@
   "aboutFontList": "As fontes de leitura; a Junicode também para ℣ ℟ ✠",
   "publicDomain": "Domínio público",
   "aboutLicences": "Licenças",
-  "aboutOwnLicence": "O código do aplicativo está sob a Licença MIT; os textos escritos para este missal, sob a licença Creative Commons Atribuição 4.0 (CC BY 4.0)."
+  "aboutOwnLicence": "O código do aplicativo está sob a Licença MIT; os textos escritos para este missal, sob a licença Creative Commons Atribuição 4.0 (CC BY 4.0).",
+  "feedback": "Relatar um problema ou sugerir uma melhoria",
+  "feedbackNote": "Abre um formulário; os dados do app são copiados para você colá-los lá",
+  "feedbackCopied": "Os dados do app foram copiados: cole-os no formulário.",
+  "feedbackByEmail": "Os dados do app foram copiados. Escreva para {email} e cole-os na mensagem.",
+  "feedbackNoBrowser": "Não foi possível abrir o navegador. Acesse {url} ou escreva para {email} e cole os dados copiados."
 }

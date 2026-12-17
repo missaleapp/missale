@@ -373,4 +373,25 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get aboutOwnLicence =>
       'The app\'s code is under the MIT License; the texts written for this missal under the Creative Commons Attribution 4.0 License (CC BY 4.0).';
+
+  @override
+  String get feedback => 'Report a problem or suggest an improvement';
+
+  @override
+  String get feedbackNote =>
+      'Opens a form; the app\'s details are copied for you to paste there';
+
+  @override
+  String get feedbackCopied =>
+      'The app\'s details are copied: paste them into the form.';
+
+  @override
+  String feedbackByEmail(String email) {
+    return 'The app\'s details are copied. Write to $email and paste them into your message.';
+  }
+
+  @override
+  String feedbackNoBrowser(String url, String email) {
+    return 'No browser could be opened. Go to $url or write to $email, and paste the details copied.';
+  }
 }

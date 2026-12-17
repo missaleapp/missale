@@ -107,5 +107,10 @@
   "aboutFontList": "Les polices de lecture ; Junicode aussi pour ℣ ℟ ✠",
   "publicDomain": "Domaine public",
   "aboutLicences": "Licences",
-  "aboutOwnLicence": "Le code de l’application est sous licence MIT ; les textes écrits pour ce missel, sous licence Creative Commons Attribution 4.0 (CC BY 4.0)."
+  "aboutOwnLicence": "Le code de l’application est sous licence MIT ; les textes écrits pour ce missel, sous licence Creative Commons Attribution 4.0 (CC BY 4.0).",
+  "feedback": "Signaler un problème ou suggérer une amélioration",
+  "feedbackNote": "Ouvre un formulaire ; les informations de l’application sont copiées pour que vous les y colliez",
+  "feedbackCopied": "Les informations de l’application sont copiées : collez-les dans le formulaire.",
+  "feedbackByEmail": "Les informations de l’application sont copiées. Écrivez à {email} et collez-les dans votre message.",
+  "feedbackNoBrowser": "Aucun navigateur n’a pu s’ouvrir. Allez sur {url} ou écrivez à {email}, et collez les informations copiées."
 }
