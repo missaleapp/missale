@@ -61,8 +61,8 @@ What is left before the first release, and after. Strike an item when it is done
       Ordinary was at hand, so not proven.
 - [x] The 1962 Missal's notated prefaces and Pater noster: the ancient tones, public domain (`data/SOURCES.md`).
 - [ ] Never import DO's Spanish Propers taken from Lefebvre (PRs #5780-#5831) when updating DO.
-- [ ] The copyright holder in `LICENSE` and `LICENSE-TEXTS` ("The Missale Romanum (1962) authors"):
-      your name instead, if you prefer (and the copies in `app/assets/licenses/`).
+- [x] The copyright holder in `LICENSE` and `LICENSE-TEXTS` and their copies in `app/assets/licenses/`:
+      "Missale Romanum (missale.app@gmail.com)", the project's name and address (2026-12-17).
 - [x] Merge `checks-and-fixes` into `main` (2026-11-16).
 
 ## Play Store

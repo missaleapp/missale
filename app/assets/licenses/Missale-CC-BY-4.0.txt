@@ -1,5 +1,5 @@
 Texts written for this project
-Copyright (c) 2026 The Missale Romanum (1962) authors
+Copyright (c) 2026 Missale Romanum (missale.app@gmail.com)
 
 The texts written for this missal are licensed under the Creative Commons
 Attribution 4.0 International License (CC BY 4.0), whose full text follows.
