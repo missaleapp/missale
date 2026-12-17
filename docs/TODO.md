@@ -17,7 +17,8 @@ What is left before the first release, and after. Strike an item when it is done
 
 - [x] The release build signs with the upload key from `app/android/key.properties` when it exists
       (`build.gradle.kts`), else with the debug key.
-- [ ] The upload keystore itself (yours, kept out of git, backed up) and `key.properties` beside it.
+- [ ] The upload keystore itself (yours, kept out of git, backed up) and `key.properties` beside it:
+      the steps in `docs/releasing.md`.
 - [x] Where DO's translations of the Ordinary come from (`data/SOURCES.md`, "The translations of the
       Ordinary"): English, German, Portuguese clear of protected books.
 - [x] Spanish Ordinary: 15 rubrics copied from Ribera's Misal diario (1957) and 5 prayers in his
@@ -44,10 +45,10 @@ What is left before the first release, and after. Strike an item when it is done
       `tools/ocr/overlap_check.py`, `docs/checks/spanish-overlap.md`): 75 texts of `es.json` shared half
       their wording or more with Lefebvre's, Prado's, Ribera's or Pérez de Urbel's missals (composed from
       DO's renderings of the same Latin elsewhere, Lefebvre's), translated anew from the Latin; none left.
-- [ ] French Propers: the Barroux's (DO's French) shipped by the abbey's permission (2026-12-11,
-      `docs/permissions/barroux.md`): app only, its credit in About, out of the open licence. Still to
-      confirm by reply: the letter names "l'application Divinum Officium", and the texts sit in the public
-      repository. If the abbey refuses either, build with `import_propers.dart --public-domain-first fr`
+- [x] French Propers: the Barroux's (DO's French) shipped by the abbey's permission (2026-12-11,
+      `docs/permissions/barroux.md`): app only, its credit in About, out of the open licence. Confirmed
+      (2026-12-17): this app, though the letter names "l'application Divinum Officium", and the texts in the
+      public repository. Should the abbey ever withdraw it, build with `import_propers.dart --public-domain-first fr`
       (Glaire's readings, Guéranger's prayers and chants; 3,086 sections then still DO's: the Lenten
       weekdays' Secrets and Postcommunions, many Saints', the Commons, volume 12, Holy Week).
 - [ ] Spanish: DO's credits give its Proper of the Seasons from the blog "El rincón litúrgico" (Iglesia
@@ -88,7 +89,8 @@ What is left before the first release, and after. Strike an item when it is done
 
 - [ ] A release build tested on a phone and the e-reader: R8, the widget, the page keys, and the
       scores re-engraved after the bracket fix (1006, 1089, 1184, 2232, 272, 2923, 474).
-- [ ] The version: `version:` in `app/pubspec.yaml` and `appVersion` in `about_screen.dart`.
+- [x] The version: `0.9.0+2` for the closed test, the scheme in `docs/releasing.md` (2026-12-17); raise it
+      for every upload.
 - [x] `README.md` rewritten for the public repository (2026-11-16).
 - [x] A fresh history for the public repository (2026-11-16): `main` starts from one commit; the
       old history, with the Solesmes-notation scores and the GABC with Solesmes' rhythmic signs, is

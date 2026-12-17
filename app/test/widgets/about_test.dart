@@ -12,11 +12,12 @@ import 'package:missale/ui/theme.dart';
 void main() {
   test('the version shown is the pubspec\'s', () {
     final pubspec = File('pubspec.yaml').readAsStringSync();
-    final version = RegExp(
-      r'^version:\s*([^+\s]+)',
+    final m = RegExp(
+      r'^version:\s*([^+\s]+)\+(\d+)',
       multiLine: true,
-    ).firstMatch(pubspec)![1];
-    expect(appVersion, version);
+    ).firstMatch(pubspec)!;
+    expect(appVersion, m[1]);
+    expect(appBuild, int.parse(m[2]!));
   });
 
   test('the app\'s own licences are the repository\'s', () {

@@ -3,9 +3,14 @@ import 'package:flutter/material.dart';
 import '../../l10n/app_localizations.dart';
 import '../../ui/theme.dart';
 
-/// The app's version, as `version:` in pubspec.yaml (without the build
-/// number); `test/widgets/about_test.dart` fails when they differ.
-const appVersion = '0.1.0';
+/// The app's version and build number, as `version:` in pubspec.yaml
+/// (`0.9.0+2`); `test/widgets/about_test.dart` fails when they differ.
+/// MAJOR.MINOR.PATCH: 0.9.x the closed test, 1.0.0 the first public
+/// release; MINOR for new features or texts, PATCH for fixes. The build
+/// number is Play's version code: one more for every build uploaded, never
+/// reused (`docs/releasing.md`).
+const appVersion = '0.9.0';
+const appBuild = 2;
 
 /// A source of the app's texts, scores or fonts: its name, what it gives,
 /// and its licence.
@@ -152,7 +157,7 @@ class AboutScreen extends StatelessWidget {
               ),
               Padding(
                 padding: const EdgeInsets.fromLTRB(20, 4, 20, 0),
-                child: Text(l.aboutVersion(appVersion), style: t.bodySmall),
+                child: Text(l.aboutVersion('$appVersion ($appBuild)'), style: t.bodySmall),
               ),
               Padding(
                 padding: const EdgeInsets.fromLTRB(20, 12, 20, 0),

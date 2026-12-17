@@ -1,7 +1,7 @@
 name: missale
 description: "Missale Romanum 1962 — Traditional Latin Mass missal"
 publish_to: 'none'
-version: 0.1.0+1
+version: 0.9.0+2
 
 environment:
   sdk: ^3.13.5

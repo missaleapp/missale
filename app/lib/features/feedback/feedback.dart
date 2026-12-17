@@ -83,7 +83,7 @@ Map<String, Object?> buildReport({
     'format': reportFormat,
     'app': {
       'version': device['version'] ?? appVersion,
-      'build': ?device['build'],
+      'build': device['build'] ?? appBuild,
     },
     'created': t.toUtc().toIso8601String(),
     // The person's own date: "today's Mass" depends on it.
