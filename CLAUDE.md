@@ -128,7 +128,7 @@ e-ink readers first; iOS later. Goals and requirements: `docs/quickstart.md`.
   subdeacon), `requiem` (by the calendar; postures as a low Mass). The Pontifical Mass is not a form: its
   texts barely differ and its postures are the solemn Mass's (explained in `knowledge.json`). The
   people's postures (guide.json's cues by form) follow a table given by a reader who studied chant at
-  Le Barroux, "A posição dos fiéis na Missa" (`data/references/mass_stands.jpeg`; `guide_test.dart`
+  Le Barroux, "A posição dos fiéis na Missa" (`data/references/mass_stands.jpeg`, a photo of the printed page, kept locally, git-ignored; `guide_test.dart`
   checks each form's sequence): few rubrics bind the people (before 1960: kneel throughout a low Mass
   but the Gospel), so the notes say where custom varies. No bow at the Gloria Patri at the foot of the
   altar (kneeling is the reverence), none at the Consecration (only the priest genuflects); the

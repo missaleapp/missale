@@ -17,3 +17,12 @@ data/sources/MISA TRIDENTINA*.epub
 data/sources/Misal diario*/
 data/sources/Misal diario, año*/
 data/sources/mariawald/
+
+# Python's compiled files; Claude Code's local state and worktrees
+__pycache__/
+*.pyc
+.claude/
+
+# A photo of a printed page (the people's postures table), kept locally as the guide's reference:
+# the book is not ours to publish
+data/references/

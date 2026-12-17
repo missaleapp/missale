@@ -10,15 +10,21 @@ asks for no permissions and collects nothing.
   commemorations, Gloria, Credo, Preface and dismissal, for every day of any year.
 - **Latin with a translation beside it**, sentence by sentence: English, Portuguese, Spanish, French
   or German (or Latin alone).
-- **The Mass in its three forms**: Low, Solemn and Requiem; Holy Week's ceremonies, Candlemas, Ash
-  Wednesday; Masses for the dead, the votive Masses, the Nuptial Mass and the Commons of the Saints.
+- **Every form of the Mass**: low, dialogue, sung and solemn, and the Requiem; Holy Week's
+  ceremonies, Candlemas, Ash Wednesday; the votive Masses, the Masses for the dead and for various
+  needs, the Nuptial Mass, the Commons of the Saints, and prayers added to the day's Mass.
+- **Feasts of particular calendars** (the United States, Latin America, Brazil, Poland, the Missal's
+  own "pro aliquibus locis"), offered beside the day's Mass.
 - **For newcomers**: the people's actions (stand, kneel, sign of the cross) in the text, short
-  explanations of each part, and the priest's silent prayers, which can be hidden.
+  explanations of each part, the priest's silent prayers (which can be hidden), and short articles
+  on the Mass: its forms, the people's postures, the liturgical year, the servers, the chant.
 - **Gregorian chant**: the Kyriale, the Credos, the Mass tones, the Marian antiphons and hymns, in
   the Vatican edition's notation; the day's chants linked from the Mass or shown in place.
 - **For e-readers**: a page mode turned by taps or the hardware page buttons, a black-and-white
   theme without animations; also classic, night and OLED themes, five reading fonts and text sizes.
 - A home-screen widget with the day's Mass.
+- A way to report a mistake from the page being read: the app opens a form in the browser with its
+  details attached (it sends nothing itself).
 
 ## Repository
 
@@ -49,8 +55,9 @@ commands are in `CLAUDE.md`.
 
 The Latin, the calendar and most translations come from
 [Divinum Officium](https://github.com/DivinumOfficium/divinum-officium) (MIT). What it lacks comes
-from public-domain hand missals and Bibles (Lasance's New Roman Missal, Schott 1894, the
-Douay-Rheims, Allioli, Scío) or was translated for this missal; the chant from
+from public-domain hand missals, books and Bibles (Lasance's New Roman Missal, Schott 1894,
+Guéranger's *L'Année liturgique*, Spanish missals of 1846–1917, the Douay-Rheims, Allioli, Scío,
+Torres Amat, Glaire) or was translated for this missal; the chant from
 [GregoBase](https://gregobase.selapa.net) (CC0), engraved with Gregorio. Every source and its terms:
 `data/SOURCES.md`.
 
@@ -59,6 +66,9 @@ Douay-Rheims, Allioli, Scío) or was translated for this missal; the chant from
 The code is under the [MIT License](LICENSE). The texts written for this missal
 (its own translations, the people's actions and explanations) are under
 [Creative Commons Attribution 4.0](LICENSE-TEXTS). Texts, scores and fonts taken
-from others keep their own licenses, listed in `data/SOURCES.md`.
+from others keep their own licenses, listed in `data/SOURCES.md`. Divinum Officium's French
+Propers are the Abbaye Sainte-Madeleine du Barroux's translation, included by its permission for
+this app only: they are under neither licence, and anyone reusing them must ask the abbey.
 
-Privacy: the app collects no data ([privacy policy](docs/privacy-policy.html)).
+Privacy: the app collects no data; a problem report is sent only if you fill in the form it opens
+([privacy policy](docs/privacy-policy.html)).
