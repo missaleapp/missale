@@ -17,8 +17,8 @@ What is left before the first release, and after. Strike an item when it is done
 
 - [x] The release build signs with the upload key from `app/android/key.properties` when it exists
       (`build.gradle.kts`), else with the debug key.
-- [ ] The upload keystore itself (yours, kept out of git, backed up) and `key.properties` beside it:
-      the steps in `docs/releasing.md`.
+- [x] The upload keystore itself (yours, kept out of git, backed up) and `key.properties` beside it:
+      the steps in `docs/releasing.md` (2026-12-17).
 - [x] Where DO's translations of the Ordinary come from (`data/SOURCES.md`, "The translations of the
       Ordinary"): English, German, Portuguese clear of protected books.
 - [x] Spanish Ordinary: 15 rubrics copied from Ribera's Misal diario (1957) and 5 prayers in his
@@ -69,10 +69,9 @@ What is left before the first release, and after. Strike an item when it is done
 
 - [x] The privacy policy written: `docs/privacy-policy.html`, a standalone page. Update it with any
       change that touches data (the rating prompt below).
-- [ ] Its URL for the Play Console: GitHub Pages from the public repository (Settings › Pages,
-      branch `main`, folder `/docs`: https://USER.github.io/REPO/privacy-policy.html; free only for a
-      public repository). Until then, if needed, the claude.ai copy shared as "anyone with the link":
-      https://claude.ai/artifact/HPQE4JG2dVhhAGVmKPCfRT (delete it once Pages serves the page).
+- [x] Its URL for the Play Console: https://missaleapp.github.io/missale/privacy-policy.html (GitHub
+      Pages, branch `main`, folder `/docs`; live 2026-12-18). The claude.ai copy
+      (https://claude.ai/artifact/HPQE4JG2dVhhAGVmKPCfRT) is no longer needed.
 - [ ] A prompt asking to rate the app on Google Play (Google's In-App Review API, the
       `in_app_review` package): shown rarely, after real use (say the tenth Mass opened, never in the
       first week), never while reading the Mass, and at most as often as Google allows (it may show
@@ -95,8 +94,8 @@ What is left before the first release, and after. Strike an item when it is done
 - [x] A fresh history for the public repository (2026-11-16): `main` starts from one commit; the
       old history, with the Solesmes-notation scores and the GABC with Solesmes' rhythmic signs, is
       kept locally only, on the branch `full-history` (never push it).
-- [ ] Push `main` to github.com/USER/missale (public), then turn on GitHub Pages (`/docs`) for the
-      privacy policy.
+- [x] Push `main` to https://github.com/missaleapp/missale (public), then turn on GitHub Pages (`/docs`)
+      for the privacy policy (2026-12-18).
 - [x] The package name `app.missale` (was `com.olenscki.missale`), before the first Play upload.
 
 ## After 1.0
